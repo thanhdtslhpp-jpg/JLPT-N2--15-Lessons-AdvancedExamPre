@@ -7145,7 +7145,7 @@ Nữ sinh viên đã quyết định sửa luận văn tốt nghiệp như thế
           "type": "audio",
           "audio": "audio/buoi_14/m5_06.mp3",
           "audioSrc": "audio/buoi_14/m5_06.mp3",
-          "questionText": "質問1：男の人はどのクラスにしましたか。",
+          "questionText": "質問1：男の人はどのクラスにしましたか。（※Lưu ý: Thư mục nguồn Google Drive bị thiếu file audio cd1-043.mp3, hiện chỉ có track hướng dẫn cd1-042.mp3 — vui lòng tham khảo Script đầy đủ trong phần giải thích）",
           "options": [
             "政治・経済入門クラス",
             "コーラスクラス",
@@ -7194,7 +7194,7 @@ Câu hỏi 1: Người đàn ông đã chọn lớp học nào?<br><br>
           "type": "audio",
           "audio": "audio/buoi_14/m5_06.mp3",
           "audioSrc": "audio/buoi_14/m5_06.mp3",
-          "questionText": "質問2：女の人はどのクラスにしましたか。",
+          "questionText": "質問2：女の人はどのクラスにしましたか。（※Lưu ý: Thư mục nguồn Google Drive bị thiếu file audio cd1-043.mp3, hiện chỉ có track hướng dẫn cd1-042.mp3 — vui lòng tham khảo Script đầy đủ trong phần giải thích）",
           "options": [
             "政治・経済入門クラス",
             "コーラスクラス",
@@ -7204,10 +7204,10 @@ Câu hỏi 1: Người đàn ông đã chọn lớp học nào?<br><br>
           "correctAnswer": 4,
           "explanation": `<b>❓ Dịch câu hỏi:</b> Câu hỏi 2: Người phụ nữ đã chọn lớp nào?<br><br>
 <b>📝 Dịch chi tiết 4 đáp án:</b><br>
-1. 政治・経済入門クラス<br>
-2. コーラスクラス<br>
-3. 折り紙クラス<br>
-4. ヨガ入門クラス<br><br>
+1. 政治・経済入門クラス: Lớp nhập môn Chính trị - Kinh tế<br>
+2. コーラスクラス: Lớp hợp xướng<br>
+3. 折り紙クラス: Lớp gấp giấy Origami<br>
+4. ヨガ入門クラス: Lớp nhập môn Yoga<br><br>
 <b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
 市民講座についての説明を聞いて、夫婦が話しています。<br>
 F1：東山市の市民講座では、現在登録が可能なクラスが全部で4つあります。まずは、「政治・経済入門クラス」です。ニュースで取り上げられるようなテーマに沿って、政治と経済をわかりやすく解説します。2つ目は「折り紙クラス」です。折り紙作家の講師から、さまざまな折り方を教わります。子供から年配の方まで、幅広く参加されています。3つ目は「コーラスクラス」です。何人かのグループできれいに合唱できるよう、プロの講師の指導が受けられます。参加者が最も多く、気の合う仲間をつくるのにもいいでしょう。<b>4つ目は「ヨガ入門クラス」です。ヨガの基本的な動きや呼吸法が学べます。体操に近いので、運動が苦手な方でも安心して参加できます。日頃のストレスから解放されて、心と体が健康的になると評判です。</b><br>
