@@ -2202,7 +2202,7 @@ window.JLPT_DATA[13] = {
             "科学研究でノーベル賞を受賞する人"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>❓ Dịch câu hỏi:</b> 「①科学ソムリエ」 (Sommelier khoa học) dùng để chỉ kiểu người như thế nào?<br><b>📌 Dẫn chứng:</b> Ngay trước phần gạch chân có viết: 「そこには当然学芸員がいて、展示物の解説をしたり、それに関する質問に答えたりしてくれる。学芸員がいわば①科学ソムリエの役割を果たしているのである。」 (Ở đó đương nhiên có người phụ trách bảo tàng, họ giải thích về vật trưng bày và trả lời các câu hỏi liên quan. Có thể nói họ đóng vai trò như một \"sommelier khoa học\"). Kết hợp với chú thích cuối bài: sommelier là người có kiến thức chuyên môn về rượu vang giúp khách chọn rượu.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Người có thể phản ứng nhạy bén với các chủ đề khoa học mới — Sai vì đây là một trong những nỗi vất vả trong công việc của 学芸員 ở đoạn 2 (để khách khỏi chán), không phải ý nghĩa trực tiếp của phép ẩn dụ \"sommelier khoa học\" ở đoạn 1.<br>✅ <b>Đáp án 2 (Đúng):</b> Người giải thích về khoa học một cách dễ hiểu — Đúng vì giống như sommelier tư vấn rượu vang cho khách, 学芸員 giải thích các hiện vật trưng bày và giải đáp thắc mắc cho khách tham quan.<br>❌ <b>Đáp án 3 (Sai):</b> Người có thể chuyên môn hóa/phân nhánh toàn bộ các lĩnh vực khoa học — Sai vì bài đọc nói bản thân khoa học đang ngày càng phân nhánh chuyên sâu (「どんどん専門分化する科学」) và 学芸員 chỉ là người phải cố gắng bao quát chúng, chứ không phải người tạo ra sự phân nhánh đó.<br>❌ <b>Đáp án 4 (Sai):</b> Người giành giải Nobel trong nghiên cứu khoa học — Sai vì giải Nobel chỉ được nhắc đến ở đoạn 2 như một ví dụ về sự kiện bất ngờ buộc bảo tàng phải gấp rút đổi kế hoạch trưng bày.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> \"Sommelier khoa học\" (科学ソムリエ) ① chỉ những người như thế nào?<br><br><b>📖 Tóm tắt &amp; Dịch ý chính đoạn văn:</b><br>Tại Nhật Bản có rất nhiều bảo tàng khoa học, cung thiên văn... cho phép khách tham quan trải nghiệm thực tế. Ở đó luôn có nhân viên bảo tàng (学芸員) giải thích các hiện vật trưng bày và giải đáp thắc mắc cho khách; họ đóng vai trò như những \"sommelier khoa học\" (tương tự sommelier – chuyên gia am hiểu rượu vang giúp thực khách chọn rượu tại nhà hàng). Tuy nhiên, đây là công việc không hề đơn giản vì phải liên tục đổi mới chủ đề trưng bày mỗi tháng và phải nắm vững kiến thức ở mọi lĩnh vực khoa học.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. (Sai) <i>Người có thể phản ứng nhạy bén với các chủ đề mới liên quan đến khoa học:</i> Lệch trọng tâm. Đây là một yêu cầu vất vả trong công việc của nhân viên bảo tàng được nêu ở đoạn 2 để tránh gây nhàm chán, không phải ý nghĩa của hình ảnh ví von \"科学ソムリエ\" ở đoạn 1.<br>• 2. <b>(Đúng)</b> <i>Người giải thích dễ hiểu về khoa học:</i> Căn cứ ngay câu trước vị trí gạch chân ① ở đoạn 1: \"展示物の解説をしたり、それに関する質問に答えたりしてくれる。学芸員がいわば①科学ソムリエの役割を果たしているのである\" (giải thích hiện vật trưng bày và trả lời các câu hỏi liên quan cho khách tham quan, giống như sommelier hỗ trợ khách hiểu và chọn rượu).<br>• 3. (Sai) <i>Người có thể không ngừng phân chia chuyên môn hóa toàn bộ các lĩnh vực khoa học:</i> Trái ý bài. Đoạn 3 nói bản thân khoa học ngày càng phân hóa chuyên môn sâu (\"どんどん専門分化する科学\"), nên số ít nhân viên bảo tàng phải cố gắng bao quát hết, chứ không phải họ là người tạo ra sự phân hóa đó.<br>• 4. (Sai) <i>Người đoạt giải Nobel trong nghiên cứu khoa học:</i> Sai ngữ cảnh. Giải Nobel của người Nhật chỉ được nhắc đến ở đoạn 2 như một ví dụ về sự kiện bất ngờ buộc bảo tàng phải thay đổi gấp kế hoạch trưng bày.",
           "id": 153
         },
         {
@@ -2216,7 +2216,7 @@ window.JLPT_DATA[13] = {
             "インターネットさえあれば、すぐに専門家並みの知識を身に付けることができるから。"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>❓ Dịch câu hỏi:</b> Bài viết có câu 「②いかにもその専門家であるかのように振る舞うことになる」 (trở nên phải cư xử như thể thực sự là chuyên gia của lĩnh vực đó), tại sao lại như vậy?<br><b>📌 Dẫn chứng:</b> Đoạn 3 giải thích: mỗi 学芸員 chỉ chuyên về một lĩnh vực hẹp, nhưng với số nhân sự ít ỏi lại phải bao quát toàn bộ các lĩnh vực khoa học đang ngày càng phân nhánh để giải thích và trả lời câu hỏi cho khách tham quan. Vì vậy dù chỉ mới tìm hiểu qua Internet cũng buộc phải thể hiện như một chuyên gia.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Vì khách tham quan coi người phụ trách bảo tàng là chuyên gia, nên họ không thể viện cớ là mình không biết — Đúng vì với vai trò \"sommelier khoa học\" chuyên giải đáp cho khách ở mọi lĩnh vực trưng bày, họ buộc phải trang bị kiến thức như chuyên gia để đáp ứng kỳ vọng của khách.<br>❌ <b>Đáp án 2 (Sai):</b> Vì họ có lòng tự trọng cao với tư cách chuyên gia nên không muốn thừa nhận là không biết — Sai vì bài không hề nói do sĩ diện hay tự ái cá nhân, mà do yêu cầu công việc phải bao quát toàn bộ các mảng khoa học dù nhân lực ít.<br>❌ <b>Đáp án 3 (Sai):</b> Vì nếu cư xử như chuyên gia thì dù ít kiến thức cũng có thể lừa/che mắt khéo léo — Sai sắc thái nghiêm trọng; tác giả đồng cảm với nỗi vất vả của nghề 学芸員 chứ không hề phê phán họ lừa dối hay qua mặt khách.<br>❌ <b>Đáp án 4 (Sai):</b> Vì chỉ cần có Internet là có thể lập tức có được kiến thức ngang tầm chuyên gia — Sai vì bài nói 「インターネットで知識を得ただけであっても」 (dù chỉ là kiến thức mới tìm hiểu trên mạng đi nữa), mang nghĩa đó là giải pháp bất đắc dĩ chứ không phải có ngay trình độ chuyên gia thật sự.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Trong bài có viết \"sẽ phải hành xử như thể là chuyên gia thực thụ về lĩnh vực đó\" ②, tại sao lại như vậy?<br><br><b>📖 Tóm tắt &amp; Dịch ý chính đoạn liên quan:</b><br>Nhân viên bảo tàng phải nắm vững kiến thức ngang tầm chuyên gia ở mọi lĩnh vực. Dù mỗi người thực chất chỉ chuyên sâu một lĩnh vực hẹp, nhưng vì nhân sự ít ỏi nên họ phải bao quát toàn bộ các mảng khoa học ngày càng phân hóa để hướng dẫn, giải đáp cho khách tham quan. Do đó, ngay cả khi mới chỉ tìm hiểu kiến thức qua Internet, họ vẫn phải thể hiện bản thân như một chuyên gia thực thụ.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. <b>(Đúng)</b> <i>Vì khách tham quan coi nhân viên bảo tàng là chuyên gia, nên họ không thể viện cớ là không biết được:</i> Căn cứ từ vai trò \"科学ソムリエ\" ở đoạn 1 (giải thích hiện vật và trả lời mọi câu hỏi của khách) kết hợp với đoạn 3 (chỉ có số ít người phải bao quát toàn bộ các lĩnh vực khoa học để đáp ứng khách, nên dù kiến thức mới tìm qua mạng vẫn phải ứng xử như chuyên gia thực thụ, không thể thoái thác).<br>• 2. (Sai) <i>Vì lòng tự trọng của chuyên gia cao nên dù không có kiến thức cũng không muốn nói là không biết:</i> Không đề cập. Bài viết nhấn mạnh áp lực từ yêu cầu công việc và sự thiếu hụt nhân sự, hoàn toàn không nhắc đến lòng tự trọng cá nhân.<br>• 3. (Sai) <i>Vì nếu hành xử như chuyên gia thì dù không có nhiều kiến thức cũng có thể lấp liếm khéo léo:</i> Trái ý bài. Đoạn 3 khẳng định rõ họ \"phải trang bị kiến thức ngang tầm chuyên gia ở bất kỳ lĩnh vực nào\" (\"どんな分野についても専門家並みの知識を身に付ける必要がある\"), chứ không phải nhằm mục đích lừa dối hay lấp liếm sự thiếu hiểu biết.<br>• 4. (Sai) <i>Vì chỉ cần có Internet là có thể lập tức trang bị kiến thức ngang tầm chuyên gia:</i> Suy diễn sai sắc thái câu văn. Cụm \"インターネットで知識を得ただけであっても\" mang sắc thái vất vả, bất đắc dĩ (dù mới chỉ kịp tìm hiểu qua mạng thôi mà đã phải đứng ra ứng xử như chuyên gia rồi), không phải ca ngợi Internet giúp thành chuyên gia ngay lập tức.",
           "id": 154
         },
         {
@@ -2230,7 +2230,7 @@ window.JLPT_DATA[13] = {
             "展示の企画だけではなく、科学のどの分野についても豊富な知識を身につけなければならない大変な仕事だ。"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>❓ Dịch câu hỏi:</b> Tác giả nhận xét như thế nào về người phụ trách bảo tàng (学芸員)?<br><b>📌 Dẫn chứng:</b> Cuối đoạn 1 tác giả khẳng định 「並大抵な仕事ではないことがよくわかる」 (rất hiểu rằng đây không phải công việc tầm thường/đơn giản). Đoạn 2 nêu vất vả thứ nhất là liên tục đổi mới, lập kế hoạch trưng bày (và đổi gấp khi có sự kiện như giải Nobel); đoạn 3 nêu vất vả đi kèm là phải trang bị kiến thức sâu rộng như chuyên gia ở mọi lĩnh vực khoa học.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Triển lãm khoa học của Nhật nhiều và tuyệt vời hơn Âu Mỹ nên họ nên tự tin hơn — Sai vì câu mở đầu chỉ nêu số lượng cơ sở khoa học ở Nhật nhiều hơn Âu Mỹ để dẫn nhập, tác giả không hề khuyên 学芸員 phải tự tin hơn.<br>❌ <b>Đáp án 2 (Sai):</b> Dù ít kiến thức khoa học, chỉ cần tra Internet là ai cũng làm được — Sai hoàn toàn, trái ngược với khẳng định của tác giả rằng đây là công việc vô cùng vất vả (「並大抵な仕事ではない」) và bản thân mỗi 学芸員 đều đã là chuyên gia của một lĩnh vực.<br>❌ <b>Đáp án 3 (Sai):</b> Vì phải nghĩ ra kế hoạch mới liên tục nên hợp với người có nhiều ý tưởng — Sai vì bài không bàn đến việc ai \"hợp\" với nghề này và phương án này cũng bỏ sót vế quan trọng thứ hai về yêu cầu kiến thức chuyên môn đa lĩnh vực.<br>✅ <b>Đáp án 4 (Đúng):</b> Đây là công việc rất vất vả, không chỉ phải lên kế hoạch trưng bày mà còn phải trang bị kiến thức phong phú về mọi lĩnh vực khoa học — Đúng vì bao quát trọn vẹn cả hai nỗi vất vả cốt lõi ở đoạn 2 và đoạn 3.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Tác giả trình bày như thế nào về nhân viên bảo tàng (学芸員)?<br><br><b>📖 Tóm tắt &amp; Dịch ý chính toàn bài:</b><br>Tác giả ví nhân viên bảo tàng như những \"sommelier khoa học\" giúp giải thích và trả lời câu hỏi cho khách. Qua lời kể của cựu sinh viên cao học đang làm nghề này, tác giả nhận thấy đây không phải công việc bình thường/đơn giản (\"並大抵な仕事ではない\"): thứ nhất là luôn phải thay đổi nội dung trưng bày hàng tháng và ứng biến theo sự kiện bất ngờ; thứ hai là dù chỉ chuyên một mảng nhưng với ít nhân sự, họ phải trang bị kiến thức sâu rộng ở mọi lĩnh vực khoa học.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. (Sai) <i>Các triển lãm liên quan đến khoa học của Nhật nhiều và tuyệt vời hơn Âu Mỹ nên họ cần tự tin hơn:</i> Không đề cập. Đoạn 1 chỉ nhận xét số lượng cơ sở khoa học ở Nhật vượt trội hơn Âu Mỹ, hoàn toàn không đưa ra lời khuyên \"nên tự tin hơn\".<br>• 2. (Sai) <i>Dù không có nhiều kiến thức khoa học, chỉ cần tra cứu Internet thì ai cũng có thể làm được công việc này:</i> Trái ý bài. Tác giả khẳng định đây là công việc vô cùng vất vả, không hề dễ dàng (\"並大抵な仕事ではない\") và bản thân họ vốn đã là chuyên gia ở một lĩnh vực nhất định.<br>• 3. (Sai) <i>Vì phải liên tục nghĩ ra kế hoạch mới nên người có nhiều ý tưởng sẽ phù hợp với công việc này:</i> Phiến diện và suy diễn quá mức. Tác giả chỉ nêu việc phải sáng tạo, thay đổi nội dung trưng bày hàng tháng như một nỗi vất vả, không hề kết luận tiêu chuẩn người phù hợp và bỏ sót ý lớn thứ hai về yêu cầu kiến thức đa lĩnh vực.<br>• 4. <b>(Đúng)</b> <i>Không chỉ lên kế hoạch trưng bày mà còn phải trang bị kiến thức phong phú về mọi lĩnh vực khoa học, đây là một công việc rất vất vả:</i> Tóm lược chính xác trọn vẹn các luận điểm của tác giả từ đầu đến cuối bài (\"並大抵な仕事ではない\" + đoạn 2 về đổi mới trưng bày + đoạn 3 về việc phải có kiến thức chuyên môn ở mọi lĩnh vực).",
           "id": 155
         }
       ]
@@ -2253,23 +2253,7 @@ window.JLPT_DATA[13] = {
             "やっと気が付いたんですね。"
           ],
           "correctAnswer": 2,
-          "explanation": `<b>❓ Dịch câu thoại dẫn:</b> Nam: Lại bị trưởng phòng mắng rồi.<br><br>
-<b>📝 Dịch chi tiết 3 đáp án:</b><br>
-1. それは気になりますね。: Chuyện đó đáng bận tâm thật đấy nhỉ.<br>
-2. 気にすることはないですよ。: Không có gì phải bận tâm/để bụng đâu bạn.<br>
-3. やっと気が付いたんですね。: Cuối cùng thì bạn cũng nhận ra rồi nhỉ.<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-M: また部長に怒られちゃいました。<br>
-1. それは気になりますね。<br>
-<b>2. 気にすることはないですよ。</b><br>
-3. やっと気が付いたんですね。<br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-Nam: Lại bị trưởng phòng mắng rồi.<br>
-1. Chuyện đó đáng bận tâm thật đấy nhỉ.<br>
-<b>2. Không có gì phải bận tâm/để bụng đâu bạn.</b><br>
-3. Cuối cùng thì bạn cũng nhận ra rồi nhỉ.<br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- Khi đồng nghiệp than phiền bị sếp mắng, câu an ủi và động viên tự nhiên nhất trong giao tiếp công sở là "気にすることはないですよ" (Đừng để bụng làm gì / Đừng bận tâm quá).<br>&rarr; <b>Đáp án đúng là 2</b>.`
+          "explanation": "<b>❓ Dịch câu thoại dẫn:</b> Nam: Lại bị trưởng phòng mắng rồi.<br><br>\n<b>📝 Dịch chi tiết 3 đáp án:</b><br>\n1. それは気になりますね。: Chuyện đó đáng bận tâm thật đấy nhỉ.<br>\n2. 気にすることはないですよ。: Không có gì phải bận tâm/để bụng đâu bạn.<br>\n3. やっと気が付いたんですね。: Cuối cùng thì bạn cũng nhận ra rồi nhỉ.<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\nM: また部長に怒られちゃいました。<br>\n1. それは気になりますね。<br>\n<b>2. 気にすることはないですよ。</b><br>\n3. やっと気が付いたんですね。<br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\nNam: Lại bị trưởng phòng mắng rồi.<br>\n1. Chuyện đó đáng bận tâm thật đấy nhỉ.<br>\n<b>2. Không có gì phải bận tâm/để bụng đâu bạn.</b><br>\n3. Cuối cùng thì bạn cũng nhận ra rồi nhỉ.<br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- Khi đồng nghiệp than phiền bị sếp mắng, câu an ủi và động viên tự nhiên nhất trong giao tiếp công sở là \"気にすることはないですよ\" (Đừng để bụng làm gì / Đừng bận tâm quá).<br>&rarr; <b>Đáp án đúng là 2</b>."
         },
         {
           "id": 142,
@@ -2285,23 +2269,7 @@ Nam: Lại bị trưởng phòng mắng rồi.<br>
             "仕事はなかなか休めないもんね。"
           ],
           "correctAnswer": 3,
-          "explanation": `<b>❓ Dịch câu thoại dẫn:</b> Nữ: Tớ muốn xem bộ phim này ghê, mà nó chỉ chiếu vào ban ngày các ngày trong tuần thôi.<br><br>
-<b>📝 Dịch chi tiết 3 đáp án:</b><br>
-1. その映画、すごくおもしろかったよ。: Bộ phim đó hay lắm đấy.<br>
-2. そうなんだ。人気なんだね。: Thế à, phim hot thế nhỉ.<br>
-3. 仕事はなかなか休めないもんね。: Ừ nhỉ, công việc đi làm thì khó mà xin nghỉ được.<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-F: この映画見たいけど、平日の昼間しかやってないのよ。<br>
-1. その映画、すごくおもしろかったよ。<br>
-2. そうなんだ。人気なんだね。<br>
-<b>3. 仕事はなかなか休めないもんね。</b><br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-Nữ: Tớ muốn xem bộ phim này ghê, mà nó chỉ chiếu vào ban ngày các ngày trong tuần thôi.<br>
-1. Bộ phim đó hay lắm đấy.<br>
-2. Thế à, phim hot thế nhỉ.<br>
-<b>3. Ừ nhỉ, công việc đi làm thì khó mà xin nghỉ được.</b><br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- Người nữ tiếc nuối vì phim chỉ chiếu ban ngày ngày thường (lúc người đi làm phải đi làm). Người nam đồng cảm rằng ngày thường thì khó mà nghỉ làm đi xem phim được (仕事はなかなか休めないもんね).<br>&rarr; <b>Đáp án đúng là 3</b>.`
+          "explanation": "<b>❓ Dịch câu thoại dẫn:</b> Nữ: Tớ muốn xem bộ phim này ghê, mà nó chỉ chiếu vào ban ngày các ngày trong tuần thôi.<br><br>\n<b>📝 Dịch chi tiết 3 đáp án:</b><br>\n1. その映画、すごくおもしろかったよ。: Bộ phim đó hay lắm đấy.<br>\n2. そうなんだ。人気なんだね。: Thế à, phim hot thế nhỉ.<br>\n3. 仕事はなかなか休めないもんね。: Ừ nhỉ, công việc đi làm thì khó mà xin nghỉ được.<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\nF: この映画見たいけど、平日の昼間しかやってないのよ。<br>\n1. その映画、すごくおもしろかったよ。<br>\n2. そうなんだ。人気なんだね。<br>\n<b>3. 仕事はなかなか休めないもんね。</b><br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\nNữ: Tớ muốn xem bộ phim này ghê, mà nó chỉ chiếu vào ban ngày các ngày trong tuần thôi.<br>\n1. Bộ phim đó hay lắm đấy.<br>\n2. Thế à, phim hot thế nhỉ.<br>\n<b>3. Ừ nhỉ, công việc đi làm thì khó mà xin nghỉ được.</b><br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- Người nữ tiếc nuối vì phim chỉ chiếu ban ngày ngày thường (lúc người đi làm phải đi làm). Người nam đồng cảm rằng ngày thường thì khó mà nghỉ làm đi xem phim được (仕事はなかなか休めないもんね).<br>&rarr; <b>Đáp án đúng là 3</b>."
         },
         {
           "id": 143,
@@ -2317,23 +2285,7 @@ Nữ: Tớ muốn xem bộ phim này ghê, mà nó chỉ chiếu vào ban ngày 
             "賞を取っただけのことはありますね。"
           ],
           "correctAnswer": 3,
-          "explanation": `<b>❓ Dịch câu thoại dẫn:</b> Nam: Rượu sake này công nhận ngon thật đấy nhỉ!<br><br>
-<b>📝 Dịch chi tiết 3 đáp án:</b><br>
-1. きっとおいしいに決まってますよ。: Nhất định là ngon rồi (dùng phán đoán trước khi nếm thử).<br>
-2. そういうわけではありません。: Không hẳn là vì lý do đó đâu.<br>
-3. 賞を取っただけのことはありますね。: Quả không hổ danh là rượu từng đoạt giải thưởng.<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-M: この日本酒、本当においしいですよね。<br>
-1. きっとおいしいに決まってますよ。<br>
-2. そういうわけではありません。<br>
-<b>3. 賞を取っただけのことはありますね。</b><br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-Nam: Rượu sake này công nhận ngon thật đấy nhỉ!<br>
-1. Nhất định là ngon rồi (dùng phán đoán trước khi nếm thử).<br>
-2. Không hẳn là vì lý do đó đâu.<br>
-<b>3. Quả không hổ danh là rượu từng đoạt giải thưởng.</b><br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- Mẫu câu 「〜だけのことはある」(quả đúng là danh bất hư truyền, xứng đáng với danh tiếng/giải thưởng). Khi người nam khen rượu ngon, người nghe đồng cảm và khen ngợi thêm bằng mẫu câu này.<br>&rarr; <b>Đáp án đúng là 3</b>.`
+          "explanation": "<b>❓ Dịch câu thoại dẫn:</b> Nam: Rượu sake này công nhận ngon thật đấy nhỉ!<br><br>\n<b>📝 Dịch chi tiết 3 đáp án:</b><br>\n1. きっとおいしいに決まってますよ。: Nhất định là ngon rồi (dùng phán đoán trước khi nếm thử).<br>\n2. そういうわけではありません。: Không hẳn là vì lý do đó đâu.<br>\n3. 賞を取っただけのことはありますね。: Quả không hổ danh là rượu từng đoạt giải thưởng.<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\nM: この日本酒、本当においしいですよね。<br>\n1. きっとおいしいに決まってますよ。<br>\n2. そういうわけではありません。<br>\n<b>3. 賞を取っただけのことはありますね。</b><br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\nNam: Rượu sake này công nhận ngon thật đấy nhỉ!<br>\n1. Nhất định là ngon rồi (dùng phán đoán trước khi nếm thử).<br>\n2. Không hẳn là vì lý do đó đâu.<br>\n<b>3. Quả không hổ danh là rượu từng đoạt giải thưởng.</b><br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- Mẫu câu 「〜だけのことはある」(quả đúng là danh bất hư truyền, xứng đáng với danh tiếng/giải thưởng). Khi người nam khen rượu ngon, người nghe đồng cảm và khen ngợi thêm bằng mẫu câu này.<br>&rarr; <b>Đáp án đúng là 3</b>."
         },
         {
           "id": 144,
@@ -2349,23 +2301,7 @@ Nam: Rượu sake này công nhận ngon thật đấy nhỉ!<br>
             "大変申し訳ありませんでした。"
           ],
           "correctAnswer": 1,
-          "explanation": `<b>❓ Dịch câu thoại dẫn:</b> Nữ: Dạo gần đây trông anh có vẻ hơi mệt mỏi nhỉ.<br><br>
-<b>📝 Dịch chi tiết 3 đáp án:</b><br>
-1. お気遣いありがとうございます。: Cảm ơn chị đã quan tâm lo lắng cho tôi.<br>
-2. こちらこそ、お世話になりました。: Chính tôi mới là người được giúp đỡ.<br>
-3. 大変申し訳ありませんでした。: Tôi vô cùng xin lỗi.<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-F: 最近、疲れ気味のようですね。<br>
-<b>1. お気遣いありがとうございます。</b><br>
-2. こちらこそ、お世話になりました。<br>
-3. 大変申し訳ありませんでした。<br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-Nữ: Dạo gần đây trông anh có vẻ hơi mệt mỏi nhỉ.<br>
-<b>1. Cảm ơn chị đã quan tâm lo lắng cho tôi.</b><br>
-2. Chính tôi mới là người được giúp đỡ.<br>
-3. Tôi vô cùng xin lỗi.<br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- Khi ai đó nhận thấy tình trạng sức khỏe và lo lắng hỏi han mình (気遣い), câu đáp lễ lịch sự chuẩn mực là "お気遣いありがとうございます" (Cảm ơn anh/chị đã quan tâm).<br>&rarr; <b>Đáp án đúng là 1</b>.`
+          "explanation": "<b>❓ Dịch câu thoại dẫn:</b> Nữ: Dạo gần đây trông anh có vẻ hơi mệt mỏi nhỉ.<br><br>\n<b>📝 Dịch chi tiết 3 đáp án:</b><br>\n1. お気遣いありがとうございます。: Cảm ơn chị đã quan tâm lo lắng cho tôi.<br>\n2. こちらこそ、お世話になりました。: Chính tôi mới là người được giúp đỡ.<br>\n3. 大変申し訳ありませんでした。: Tôi vô cùng xin lỗi.<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\nF: 最近、疲れ気味のようですね。<br>\n<b>1. お気遣いありがとうございます。</b><br>\n2. こちらこそ、お世話になりました。<br>\n3. 大変申し訳ありませんでした。<br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\nNữ: Dạo gần đây trông anh có vẻ hơi mệt mỏi nhỉ.<br>\n<b>1. Cảm ơn chị đã quan tâm lo lắng cho tôi.</b><br>\n2. Chính tôi mới là người được giúp đỡ.<br>\n3. Tôi vô cùng xin lỗi.<br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- Khi ai đó nhận thấy tình trạng sức khỏe và lo lắng hỏi han mình (気遣い), câu đáp lễ lịch sự chuẩn mực là \"お気遣いありがとうございます\" (Cảm ơn anh/chị đã quan tâm).<br>&rarr; <b>Đáp án đúng là 1</b>."
         },
         {
           "id": 145,
@@ -2381,23 +2317,7 @@ Nữ: Dạo gần đây trông anh có vẻ hơi mệt mỏi nhỉ.<br>
             "本当に安くて、得したね。"
           ],
           "correctAnswer": 2,
-          "explanation": `<b>❓ Dịch câu thoại dẫn:</b> Nam: Bịch khăn giấy này rẻ ghê, hay mình mua để dành nhỉ.<br><br>
-<b>📝 Dịch chi tiết 3 đáp án:</b><br>
-1. あんまり高くないのがいいな。: Loại không đắt quá thì tốt nhỉ.<br>
-2. まだ家にたくさんあるから、いいんじゃない。: Ở nhà vẫn còn nhiều lắm, thôi khỏi mua cũng được mà.<br>
-3. 本当に安くて、得したね。: Thật sự rẻ thật, hời quá (nói sau khi đã mua).<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-M: このティッシュ安いね。買っとこうかな。<br>
-1. あんまり高くないのがいいな。<br>
-<b>2. まだ家にたくさんあるから、いいんじゃない。</b><br>
-3. 本当に安くて、得したね。<br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-Nam: Bịch khăn giấy này rẻ ghê, hay mình mua để dành nhỉ.<br>
-1. Loại không đắt quá thì tốt nhỉ.<br>
-<b>2. Ở nhà vẫn còn nhiều lắm, thôi khỏi mua cũng được mà.</b><br>
-3. Thật sự rẻ thật, hời quá (nói sau khi đã mua).<br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- Khi một người đang phân vân có nên mua không (買っとこうかな), người kia nêu lý do ở nhà còn nhiều để khuyên thôi không cần mua (いいんじゃない mang nghĩa "thôi khỏi/không cần đâu").<br>&rarr; <b>Đáp án đúng là 2</b>.`
+          "explanation": "<b>❓ Dịch câu thoại dẫn:</b> Nam: Bịch khăn giấy này rẻ ghê, hay mình mua để dành nhỉ.<br><br>\n<b>📝 Dịch chi tiết 3 đáp án:</b><br>\n1. あんまり高くないのがいいな。: Loại không đắt quá thì tốt nhỉ.<br>\n2. まだ家にたくさんあるから、いいんじゃない。: Ở nhà vẫn còn nhiều lắm, thôi khỏi mua cũng được mà.<br>\n3. 本当に安くて、得したね。: Thật sự rẻ thật, hời quá (nói sau khi đã mua).<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\nM: このティッシュ安いね。買っとこうかな。<br>\n1. あんまり高くないのがいいな。<br>\n<b>2. まだ家にたくさんあるから、いいんじゃない。</b><br>\n3. 本当に安くて、得したね。<br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\nNam: Bịch khăn giấy này rẻ ghê, hay mình mua để dành nhỉ.<br>\n1. Loại không đắt quá thì tốt nhỉ.<br>\n<b>2. Ở nhà vẫn còn nhiều lắm, thôi khỏi mua cũng được mà.</b><br>\n3. Thật sự rẻ thật, hời quá (nói sau khi đã mua).<br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- Khi một người đang phân vân có nên mua không (買っとこうかな), người kia nêu lý do ở nhà còn nhiều để khuyên thôi không cần mua (いいんじゃない mang nghĩa \"thôi khỏi/không cần đâu\").<br>&rarr; <b>Đáp án đúng là 2</b>."
         },
         {
           "id": 146,
@@ -2413,23 +2333,7 @@ Nam: Bịch khăn giấy này rẻ ghê, hay mình mua để dành nhỉ.<br>
             "ときどき行列ができてますね。"
           ],
           "correctAnswer": 2,
-          "explanation": `<b>❓ Dịch câu thoại dẫn:</b> Nữ: Tôi thì không nghĩ mình muốn xếp hàng dài đến mức ấy chỉ để ăn mì ramen đâu.<br><br>
-<b>📝 Dịch chi tiết 3 đáp án:</b><br>
-1. さまざまなラーメンがありますね。: Có nhiều loại ramen phong phú nhỉ.<br>
-2. 考え方は人それぞれですよ。: Cách nghĩ và sở thích thì mỗi người mỗi khác mà.<br>
-3. ときどき行列ができてますね。: Thỉnh thoảng quán có xếp hàng nhỉ.<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-F: 私は並んでまでラーメンを食べたいと思わないな。<br>
-1. さまざまなラーメンがありますね。<br>
-<b>2. 考え方は人それぞれですよ。</b><br>
-3. ときどき行列ができてますね。<br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-Nữ: Tôi thì không nghĩ mình muốn xếp hàng dài đến mức ấy chỉ để ăn mì ramen đâu.<br>
-1. Có nhiều loại ramen phong phú nhỉ.<br>
-<b>2. Cách nghĩ và sở thích thì mỗi người mỗi khác mà.</b><br>
-3. Thỉnh thoảng quán có xếp hàng nhỉ.<br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- Người nữ nêu quan điểm cá nhân về việc không thích xếp hàng dài vì đồ ăn. Người nam đáp lại thể hiện sự cởi mở, chấp nhận sự khác biệt giữa mọi người: "考え方は人それぞれですよ" (Quan điểm thì mỗi người một khác).<br>&rarr; <b>Đáp án đúng là 2</b>.`
+          "explanation": "<b>❓ Dịch câu thoại dẫn:</b> Nữ: Tôi thì không nghĩ mình muốn xếp hàng dài đến mức ấy chỉ để ăn mì ramen đâu.<br><br>\n<b>📝 Dịch chi tiết 3 đáp án:</b><br>\n1. さまざまなラーメンがありますね。: Có nhiều loại ramen phong phú nhỉ.<br>\n2. 考え方は人それぞれですよ。: Cách nghĩ và sở thích thì mỗi người mỗi khác mà.<br>\n3. ときどき行列ができてますね。: Thỉnh thoảng quán có xếp hàng nhỉ.<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\nF: 私は並んでまでラーメンを食べたいと思わないな。<br>\n1. さまざまなラーメンがありますね。<br>\n<b>2. 考え方は人それぞれですよ。</b><br>\n3. ときどき行列ができてますね。<br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\nNữ: Tôi thì không nghĩ mình muốn xếp hàng dài đến mức ấy chỉ để ăn mì ramen đâu.<br>\n1. Có nhiều loại ramen phong phú nhỉ.<br>\n<b>2. Cách nghĩ và sở thích thì mỗi người mỗi khác mà.</b><br>\n3. Thỉnh thoảng quán có xếp hàng nhỉ.<br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- Người nữ nêu quan điểm cá nhân về việc không thích xếp hàng dài vì đồ ăn. Người nam đáp lại thể hiện sự cởi mở, chấp nhận sự khác biệt giữa mọi người: \"考え方は人それぞれですよ\" (Quan điểm thì mỗi người một khác).<br>&rarr; <b>Đáp án đúng là 2</b>."
         },
         {
           "id": 147,
@@ -2445,23 +2349,7 @@ Nữ: Tôi thì không nghĩ mình muốn xếp hàng dài đến mức ấy ch�
             "よろしくお願い申し上げます。"
           ],
           "correctAnswer": 1,
-          "explanation": `<b>❓ Dịch câu thoại dẫn:</b> Nữ: Bạn có thể nhắn lại/chuyển lời giúp tôi đến trưởng phòng được không?<br><br>
-<b>📝 Dịch chi tiết 3 đáp án:</b><br>
-1. 後ほどお伝えしておきます。: Lát nữa tôi sẽ chuyển lời giúp bạn.<br>
-2. 何をお願いしますか。: Bạn nhờ việc gì vậy?<br>
-3. よろしくお願い申し上げます。: Xin nhờ bạn giúp đỡ.<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-F: 部長にお伝え願えますか。<br>
-<b>1. 後ほどお伝えしておきます。</b><br>
-2. 何をお願いしますか。<br>
-3. よろしくお願い申し上げます。<br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-Nữ: Bạn có thể nhắn lại/chuyển lời giúp tôi đến trưởng phòng được không?<br>
-<b>1. Lát nữa tôi sẽ chuyển lời giúp bạn.</b><br>
-2. Bạn nhờ việc gì vậy?<br>
-3. Xin nhờ bạn giúp đỡ.<br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- Mẫu câu nhờ chuyển lời: "〜お伝え願えますか" (xin chuyển lời giúp). Người nhận lời sẽ đáp: "後ほどお伝えしておきます" (Lát nữa tôi sẽ nói lại với sếp).<br>&rarr; <b>Đáp án đúng là 1</b>.`
+          "explanation": "<b>❓ Dịch câu thoại dẫn:</b> Nữ: Bạn có thể nhắn lại/chuyển lời giúp tôi đến trưởng phòng được không?<br><br>\n<b>📝 Dịch chi tiết 3 đáp án:</b><br>\n1. 後ほどお伝えしておきます。: Lát nữa tôi sẽ chuyển lời giúp bạn.<br>\n2. 何をお願いしますか。: Bạn nhờ việc gì vậy?<br>\n3. よろしくお願い申し上げます。: Xin nhờ bạn giúp đỡ.<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\nF: 部長にお伝え願えますか。<br>\n<b>1. 後ほどお伝えしておきます。</b><br>\n2. 何をお願いしますか。<br>\n3. よろしくお願い申し上げます。<br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\nNữ: Bạn có thể nhắn lại/chuyển lời giúp tôi đến trưởng phòng được không?<br>\n<b>1. Lát nữa tôi sẽ chuyển lời giúp bạn.</b><br>\n2. Bạn nhờ việc gì vậy?<br>\n3. Xin nhờ bạn giúp đỡ.<br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- Mẫu câu nhờ chuyển lời: \"〜お伝え願えますか\" (xin chuyển lời giúp). Người nhận lời sẽ đáp: \"後ほどお伝えしておきます\" (Lát nữa tôi sẽ nói lại với sếp).<br>&rarr; <b>Đáp án đúng là 1</b>."
         },
         {
           "id": 148,
@@ -2477,23 +2365,7 @@ Nữ: Bạn có thể nhắn lại/chuyển lời giúp tôi đến trưởng ph
             "注文してからのほうがいいかな。"
           ],
           "correctAnswer": 1,
-          "explanation": `<b>❓ Dịch câu thoại dẫn:</b> Nữ: Ủa? Quán này hôm nay đóng cửa nghỉ hay sao ý nhỉ...<br><br>
-<b>📝 Dịch chi tiết 3 đáp án:</b><br>
-1. 電話してから来ればよかったね。: Biết thế trước khi đến mình gọi điện hỏi trước có phải tốt hơn không.<br>
-2. 開店してからにしたら？: Hay đợi mở cửa rồi tính?<br>
-3. 注文してからのほうがいいかな。: Hay đợi gọi món xong thì hơn?<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-F: あれ？このお店、今日お休みなのかな・・・<br>
-<b>1. 電話してから来ればよかったね。</b><br>
-2. 開店してからにしたら？<br>
-3. 注文してからのほうがいいかな。<br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-Nữ: Ủa? Quán này hôm nay đóng cửa nghỉ hay sao ý nhỉ...<br>
-<b>1. Biết thế trước khi đến mình gọi điện hỏi trước có phải tốt hơn không.</b><br>
-2. Hay đợi mở cửa rồi tính?<br>
-3. Hay đợi gọi món xong thì hơn?<br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- Đến nơi thấy quán đóng cửa nghỉ bất ngờ, người nam bày tỏ tiếc nuối bằng mẫu câu 「〜ばよかった」(giá mà/biết thế thì): "電話してから来ればよかったね" (Biết thế gọi điện trước).<br>&rarr; <b>Đáp án đúng là 1</b>.`
+          "explanation": "<b>❓ Dịch câu thoại dẫn:</b> Nữ: Ủa? Quán này hôm nay đóng cửa nghỉ hay sao ý nhỉ...<br><br>\n<b>📝 Dịch chi tiết 3 đáp án:</b><br>\n1. 電話してから来ればよかったね。: Biết thế trước khi đến mình gọi điện hỏi trước có phải tốt hơn không.<br>\n2. 開店してからにしたら？: Hay đợi mở cửa rồi tính?<br>\n3. 注文してからのほうがいいかな。: Hay đợi gọi món xong thì hơn?<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\nF: あれ？このお店、今日お休みなのかな・・・<br>\n<b>1. 電話してから来ればよかったね。</b><br>\n2. 開店してからにしたら？<br>\n3. 注文してからのほうがいいかな。<br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\nNữ: Ủa? Quán này hôm nay đóng cửa nghỉ hay sao ý nhỉ...<br>\n<b>1. Biết thế trước khi đến mình gọi điện hỏi trước có phải tốt hơn không.</b><br>\n2. Hay đợi mở cửa rồi tính?<br>\n3. Hay đợi gọi món xong thì hơn?<br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- Đến nơi thấy quán đóng cửa nghỉ bất ngờ, người nam bày tỏ tiếc nuối bằng mẫu câu 「〜ばよかった」(giá mà/biết thế thì): \"電話してから来ればよかったね\" (Biết thế gọi điện trước).<br>&rarr; <b>Đáp án đúng là 1</b>."
         },
         {
           "id": 149,
@@ -2509,23 +2381,7 @@ Nữ: Ủa? Quán này hôm nay đóng cửa nghỉ hay sao ý nhỉ...<br>
             "どういうところが魅力なんですか。"
           ],
           "correctAnswer": 3,
-          "explanation": `<b>❓ Dịch câu thoại dẫn:</b> Nam: Nếu có thể, tôi muốn một lần được trực tiếp gặp mặt ca sĩ đó quá đi.<br><br>
-<b>📝 Dịch chi tiết 3 đáp án:</b><br>
-1. ええ？コンサートに行ったんですか。: Hả? Bạn đã đi xem concert rồi à?<br>
-2. 昔から歌がお上手だったんですか。: Người đó từ xưa đã hát hay rồi à?<br>
-3. どういうところが魅力なんですか。: Người đó có điểm gì lôi cuốn/hấp dẫn bạn vậy?<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-M: できることなら、一度あの歌手に会ってみたいなあ。<br>
-1. ええ？コンサートに行ったんですか。<br>
-2. 昔から歌がお上手だったんですか。<br>
-<b>3. どういうところが魅力なんですか。</b><br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-Nam: Nếu có thể, tôi muốn một lần được trực tiếp gặp mặt ca sĩ đó quá đi.<br>
-1. Hả? Bạn đã đi xem concert rồi à?<br>
-2. Người đó từ xưa đã hát hay rồi à?<br>
-<b>3. Người đó có điểm gì lôi cuốn/hấp dẫn bạn vậy?</b><br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- Khi nghe đối phương bày tỏ sự ngưỡng mộ tha thiết muốn gặp một ca sĩ, câu hỏi đáp tiếp nối tự nhiên là hỏi về nét cuốn hút của ca sĩ đó: "どういうところが魅力なんですか" (Ở người đó có sức hút thế nào thế?).<br>&rarr; <b>Đáp án đúng là 3</b>.`
+          "explanation": "<b>❓ Dịch câu thoại dẫn:</b> Nam: Nếu có thể, tôi muốn một lần được trực tiếp gặp mặt ca sĩ đó quá đi.<br><br>\n<b>📝 Dịch chi tiết 3 đáp án:</b><br>\n1. ええ？コンサートに行ったんですか。: Hả? Bạn đã đi xem concert rồi à?<br>\n2. 昔から歌がお上手だったんですか。: Người đó từ xưa đã hát hay rồi à?<br>\n3. どういうところが魅力なんですか。: Người đó có điểm gì lôi cuốn/hấp dẫn bạn vậy?<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\nM: できることなら、一度あの歌手に会ってみたいなあ。<br>\n1. ええ？コンサートに行ったんですか。<br>\n2. 昔から歌がお上手だったんですか。<br>\n<b>3. どういうところが魅力なんですか。</b><br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\nNam: Nếu có thể, tôi muốn một lần được trực tiếp gặp mặt ca sĩ đó quá đi.<br>\n1. Hả? Bạn đã đi xem concert rồi à?<br>\n2. Người đó từ xưa đã hát hay rồi à?<br>\n<b>3. Người đó có điểm gì lôi cuốn/hấp dẫn bạn vậy?</b><br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- Khi nghe đối phương bày tỏ sự ngưỡng mộ tha thiết muốn gặp một ca sĩ, câu hỏi đáp tiếp nối tự nhiên là hỏi về nét cuốn hút của ca sĩ đó: \"どういうところが魅力なんですか\" (Ở người đó có sức hút thế nào thế?).<br>&rarr; <b>Đáp án đúng là 3</b>."
         },
         {
           "id": 150,
@@ -2541,23 +2397,7 @@ Nam: Nếu có thể, tôi muốn một lần được trực tiếp gặp mặt
             "ええ。先日拝見しましたよ。"
           ],
           "correctAnswer": 2,
-          "explanation": `<b>❓ Dịch câu thoại dẫn:</b> Nữ: Đã lâu không liên lạc, bác/anh dạo này vẫn khỏe mạnh cả chứ ạ?<br><br>
-<b>📝 Dịch chi tiết 3 đáp án:</b><br>
-1. ええ。こないだお見えになりましたね。: Vâng, dạo trước bác vừa ghé qua nhỉ (sai ngữ cảnh lâu không gặp).<br>
-2. ええ。去年お会いして以来ですね。: Vâng, cũng từ lần gặp nhau năm ngoái tới giờ mới gặp lại nhỉ.<br>
-3. ええ。先日拝見しましたよ。: Vâng, hôm trước tôi có xem/nhìn rồi (sai nghĩa kính ngữ).<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-F: ご無沙汰しております。お元気でいらっしゃいますか。<br>
-1. ええ。こないだお見えになりましたね。<br>
-<b>2. ええ。去年お会いして以来ですね。</b><br>
-3. ええ。先日拝見しましたよ。<br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-Nữ: Đã lâu không liên lạc, bác/anh dạo này vẫn khỏe mạnh cả chứ ạ?<br>
-1. Vâng, dạo trước bác vừa ghé qua nhỉ (sai ngữ cảnh lâu không gặp).<br>
-<b>2. Vâng, cũng từ lần gặp nhau năm ngoái tới giờ mới gặp lại nhỉ.</b><br>
-3. Vâng, hôm trước tôi có xem/nhìn rồi (sai nghĩa kính ngữ).<br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- "ご無沙汰しております" dùng chào hỏi sau khoảng thời gian dài không gặp gỡ hay liên lạc. Câu đáp lại tương xứng là xác nhận khoảng thời gian cách biệt: "去年お会いして以来ですね" (Đúng vậy, từ tận năm ngoái tới giờ).<br>&rarr; <b>Đáp án đúng là 2</b>.`
+          "explanation": "<b>❓ Dịch câu thoại dẫn:</b> Nữ: Đã lâu không liên lạc, bác/anh dạo này vẫn khỏe mạnh cả chứ ạ?<br><br>\n<b>📝 Dịch chi tiết 3 đáp án:</b><br>\n1. ええ。こないだお見えになりましたね。: Vâng, dạo trước bác vừa ghé qua nhỉ (sai ngữ cảnh lâu không gặp).<br>\n2. ええ。去年お会いして以来ですね。: Vâng, cũng từ lần gặp nhau năm ngoái tới giờ mới gặp lại nhỉ.<br>\n3. ええ。先日拝見しましたよ。: Vâng, hôm trước tôi có xem/nhìn rồi (sai nghĩa kính ngữ).<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\nF: ご無沙汰しております。お元気でいらっしゃいますか。<br>\n1. ええ。こないだお見えになりましたね。<br>\n<b>2. ええ。去年お会いして以来ですね。</b><br>\n3. ええ。先日拝見しましたよ。<br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\nNữ: Đã lâu không liên lạc, bác/anh dạo này vẫn khỏe mạnh cả chứ ạ?<br>\n1. Vâng, dạo trước bác vừa ghé qua nhỉ (sai ngữ cảnh lâu không gặp).<br>\n<b>2. Vâng, cũng từ lần gặp nhau năm ngoái tới giờ mới gặp lại nhỉ.</b><br>\n3. Vâng, hôm trước tôi có xem/nhìn rồi (sai nghĩa kính ngữ).<br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- \"ご無沙汰しております\" dùng chào hỏi sau khoảng thời gian dài không gặp gỡ hay liên lạc. Câu đáp lại tương xứng là xác nhận khoảng thời gian cách biệt: \"去年お会いして以来ですね\" (Đúng vậy, từ tận năm ngoái tới giờ).<br>&rarr; <b>Đáp án đúng là 2</b>."
         },
         {
           "id": 151,
@@ -2573,23 +2413,7 @@ Nữ: Đã lâu không liên lạc, bác/anh dạo này vẫn khỏe mạnh cả
             "それはよかったですね。"
           ],
           "correctAnswer": 1,
-          "explanation": `<b>❓ Dịch câu thoại dẫn:</b> Nam: Ngày kia tôi xin phép nghỉ một hôm có được không ạ?<br><br>
-<b>📝 Dịch chi tiết 3 đáp án:</b><br>
-1. ええ、かまわないですよ。: Vâng, không sao cả, bạn cứ nghỉ đi.<br>
-2. いや、できないこともありますよ。: Không, cũng có những việc không làm được.<br>
-3. それはよかったですね。: Thế thì tốt quá rồi.<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-M: あさってお休みをいただいてもよろしいでしょうか。<br>
-<b>1. ええ、かまわないですよ。</b><br>
-2. いや、できないこともありますよ。<br>
-3. それはよかったですね。<br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-Nam: Ngày kia tôi xin phép nghỉ một hôm có được không ạ?<br>
-<b>1. Vâng, không sao cả, bạn cứ nghỉ đi.</b><br>
-2. Không, cũng có những việc không làm được.<br>
-3. Thế thì tốt quá rồi.<br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- Người cấp dưới xin phép nghỉ 「〜てもよろしいでしょうか」. Cấp trên đồng ý cấp phép sẽ dùng "ええ、かまわないですよ" (Được chứ, không sao đâu).<br>&rarr; <b>Đáp án đúng là 1</b>.`
+          "explanation": "<b>❓ Dịch câu thoại dẫn:</b> Nam: Ngày kia tôi xin phép nghỉ một hôm có được không ạ?<br><br>\n<b>📝 Dịch chi tiết 3 đáp án:</b><br>\n1. ええ、かまわないですよ。: Vâng, không sao cả, bạn cứ nghỉ đi.<br>\n2. いや、できないこともありますよ。: Không, cũng có những việc không làm được.<br>\n3. それはよかったですね。: Thế thì tốt quá rồi.<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\nM: あさってお休みをいただいてもよろしいでしょうか。<br>\n<b>1. ええ、かまわないですよ。</b><br>\n2. いや、できないこともありますよ。<br>\n3. それはよかったですね。<br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\nNam: Ngày kia tôi xin phép nghỉ một hôm có được không ạ?<br>\n<b>1. Vâng, không sao cả, bạn cứ nghỉ đi.</b><br>\n2. Không, cũng có những việc không làm được.<br>\n3. Thế thì tốt quá rồi.<br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- Người cấp dưới xin phép nghỉ 「〜てもよろしいでしょうか」. Cấp trên đồng ý cấp phép sẽ dùng \"ええ、かまわないですよ\" (Được chứ, không sao đâu).<br>&rarr; <b>Đáp án đúng là 1</b>."
         },
         {
           "id": 152,
@@ -2605,23 +2429,7 @@ Nam: Ngày kia tôi xin phép nghỉ một hôm có được không ạ?<br>
             "もう一度メールを送ってみたら？"
           ],
           "correctAnswer": 2,
-          "explanation": `<b>❓ Dịch câu thoại dẫn:</b> Nữ: Tớ lỡ quên mất mật khẩu rồi nên không mở được email ra nữa.<br><br>
-<b>📝 Dịch chi tiết 3 đáp án:</b><br>
-1. 開こうと思ったら、開けるんじゃない。: Nếu muốn mở thì chắc mở được thôi mà (không thực tế khi đã quên pass).<br>
-2. パスワードを変更するしかないね。: Thế thì chỉ còn cách đặt lại/đổi mật khẩu thôi.<br>
-3. もう一度メールを送ってみたら？: Thử gửi lại email xem sao?<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-F: パスワードを忘れちゃって、メールが開けないんです。<br>
-1. 開こうと思ったら、開けるんじゃない。<br>
-<b>2. パスワードを変更するしかないね。</b><br>
-3. もう一度メールを送ってみたら？<br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-Nữ: Tớ lỡ quên mất mật khẩu rồi nên không mở được email ra nữa.<br>
-1. Nếu muốn mở thì chắc mở được thôi mà (không thực tế khi đã quên pass).<br>
-<b>2. Thế thì chỉ còn cách đặt lại/đổi mật khẩu thôi.</b><br>
-3. Thử gửi lại email xem sao?<br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- Khi quên mật khẩu không vào được hòm thư, giải pháp duy nhất là thiết lập/thay đổi mật khẩu mới: 「パスワードを変更するしかないね」 (Chỉ còn cách đổi mật khẩu thôi).<br>&rarr; <b>Đáp án đúng là 2</b>.`
+          "explanation": "<b>❓ Dịch câu thoại dẫn:</b> Nữ: Tớ lỡ quên mất mật khẩu rồi nên không mở được email ra nữa.<br><br>\n<b>📝 Dịch chi tiết 3 đáp án:</b><br>\n1. 開こうと思ったら、開けるんじゃない。: Nếu muốn mở thì chắc mở được thôi mà (không thực tế khi đã quên pass).<br>\n2. パスワードを変更するしかないね。: Thế thì chỉ còn cách đặt lại/đổi mật khẩu thôi.<br>\n3. もう一度メールを送ってみたら？: Thử gửi lại email xem sao?<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\nF: パスワードを忘れちゃって、メールが開けないんです。<br>\n1. 開こうと思ったら、開けるんじゃない。<br>\n<b>2. パスワードを変更するしかないね。</b><br>\n3. もう一度メールを送ってみたら？<br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\nNữ: Tớ lỡ quên mất mật khẩu rồi nên không mở được email ra nữa.<br>\n1. Nếu muốn mở thì chắc mở được thôi mà (không thực tế khi đã quên pass).<br>\n<b>2. Thế thì chỉ còn cách đặt lại/đổi mật khẩu thôi.</b><br>\n3. Thử gửi lại email xem sao?<br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- Khi quên mật khẩu không vào được hòm thư, giải pháp duy nhất là thiết lập/thay đổi mật khẩu mới: 「パスワードを変更するしかないね」 (Chỉ còn cách đổi mật khẩu thôi).<br>&rarr; <b>Đáp án đúng là 2</b>."
         }
       ]
     }

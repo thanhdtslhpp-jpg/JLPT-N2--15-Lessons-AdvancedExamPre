@@ -1977,7 +1977,7 @@ window.JLPT_DATA[8] = {
             "買うわけではなかった"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>～てもらったものだった</b>: hồi nhỏ thường được mẹ mua cho đủ thứ &rarr; <b>Đáp án 1</b>."
+          "explanation": "<b>Trọng tâm:</b> Kết hợp <b>V-てもらう</b> (nhận được hành động từ người khác: mẹ mua cho) với <b>～ものだった</b> (hồi tưởng thói quen/kỷ niệm thời thơ ấu: \"hồi đó thường...\").<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. <b>買ってもらったものだった</b>: <b>(Đúng)</b> Diễn tả đúng ký ức hồi nhỏ thường được mẹ mua cho đủ thứ (<i>買ってもらう</i> = được mẹ mua cho, <i>ものだった</i> = hồi tưởng quá khứ).<br>• 2. <b>買わされるはずだった</b>: <i>買わされる</i> là thể sai khiến bị động (\"bị ép mua\") kèm <i>はずだった</i> (\"đáng lẽ đã...\"), sai hoàn toàn về sắc thái tình cảm gia đình.<br>• 3. <b>買ってあげたそうだ</b>: <i>買ってあげる</i> là \"tôi mua cho mẹ\" (ngược chiều hành động) và <i>そうだ</i> là nghe người khác kể lại, không hợp với hồi ức tự thân.<br>• 4. <b>買うわけではなかった</b>: \"không hẳn là mua\", sai cấu trúc hồi tưởng và trái ngữ cảnh kể chuyện mua sắm cùng mẹ."
         },
         {
           "id": 158,
@@ -1992,7 +1992,7 @@ window.JLPT_DATA[8] = {
             "なぜなら"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>なぜなら～からだ</b>: bởi vì... &rarr; <b>Đáp án 4</b>."
+          "explanation": "<b>Trọng tâm:</b> Cặp cấu trúc giải thích nguyên nhân chuẩn mực <b>なぜなら～からだ</b> (\"Bởi vì... là do...\"), dùng để làm rõ lý do cho câu văn đứng ngay trước đó.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. <b>もしくは</b>: \"hoặc là\", liên từ nối hai lựa chọn thay thế cho nhau, không dùng để mở đầu câu giải thích nguyên nhân kết thúc bằng <i>～からだ</i>.<br>• 2. <b>とはいえ</b>: \"tuy nói vậy nhưng\", liên từ nhượng bộ tương phản, mâu thuẫn với chức năng giải thích nguyên nhân của <i>～からだ</i>.<br>• 3. <b>それには</b>: \"để làm điều đó thì...\", dùng để nêu phương tiện hoặc điều kiện cần thiết, không tương ứng với đuôi câu <i>～からだ</i>.<br>• 4. <b>なぜなら</b>: <b>(Đúng)</b> Khớp chặt chẽ với <i>～からだ</i> ở cuối câu để giải thích lý do (\"Bởi vì...\")."
         },
         {
           "id": 159,
@@ -2007,7 +2007,7 @@ window.JLPT_DATA[8] = {
             "使いがいがあって"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>使い切れずに</b>: không dùng hết nổi &rarr; <b>Đáp án 3</b>."
+          "explanation": "<b>Trọng tâm ngữ pháp & ngữ cảnh:</b> Trong bài đục lỗ về việc mua sắm của người mẹ (母の買い物), chỗ trống cần động từ ghép mang nghĩa tiêu cực/tiếc nuối vì mua quá nhiều nên không thể tiêu thụ hết: <b>使い切れずに</b> (không dùng hết nổi).<br><b>Dịch nghĩa gợi ý:</b> ...không thể dùng hết nổi (mà đành bỏ phí/cất đi).<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 使い込んで (つかいこんで): chia từ 使い込む, nghĩa là \"dùng lâu ngày đến thành thục/quen tay\" hoặc \"biển thủ tiền bạc\". Không phù hợp với ngữ cảnh thực phẩm/đồ dùng mua về bị dư thừa.<br>• 2. 使い続けて (つかいつづけて): chia từ 使い続ける, nghĩa là \"tiếp tục sử dụng\". Trái ngược với ý nói đồ mua nhiều đến mức không tiêu dùng kịp.<br>• 3. 使い切れずに (つかいきれずに): <b>(Đúng)</b> ghép từ 使い切る (dùng hết sạch) + ずに (mà không), nghĩa là \"không dùng hết nổi\", diễn tả chính xác tình trạng mua dư thừa không tiêu thụ kịp.<br>• 4. 使いがいがあって (つかいがいがあって): từ 使いがいがある, nghĩa là \"đáng để sử dụng / dùng thấy bõ công\". Sai sắc thái và ngữ nghĩa trong bối cảnh lãng phí đồ mua về."
         },
         {
           "id": 160,
@@ -2022,7 +2022,7 @@ window.JLPT_DATA[8] = {
             "あいにく"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>よほど～のか</b>: hẳn là rất (tiếc nuối) &rarr; <b>Đáp án 2</b>."
+          "explanation": "<b>Trọng tâm ngữ pháp & ngữ cảnh:</b> Cấu trúc phó từ hô ứng <b>よほど～のか</b> dùng để suy đoán mức độ rất cao của một trạng thái hoặc cảm xúc ở phía sau: hẳn là rất (tiếc nuối / xót xa).<br><b>Dịch nghĩa gợi ý:</b> Hẳn là rất tiếc nuối hay sao ấy mà...<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. むしろ: nghĩa là \"thà... còn hơn / đúng hơn là\", dùng để so sánh lựa chọn hoặc chỉnh sửa nhận định, không đi với ～のか để nhấn mạnh mức độ.<br>• 2. よほど: <b>(Đúng)</b> phó từ nghĩa là \"rất, cực kỳ, hẳn là\", thường kết hợp với ～のか / ～のだろう để suy đoán rằng mức độ cảm xúc hay tình trạng nào đó rất lớn.<br>• 3. いちおう: nghĩa là \"tạm thời, trước mắt, cứ cho là\", mang sắc thái làm cho có hoặc chưa triệt để, không phù hợp để nhấn mạnh mức độ cảm xúc mạnh.<br>• 4. あいにく: nghĩa là \"thật không may\", dùng khi có sự việc bất tiện xảy ra (như thời tiết xấu, vắng mặt), không hợp ngữ cảnh suy đoán tâm trạng."
         },
         {
           "id": 161,
@@ -2037,7 +2037,7 @@ window.JLPT_DATA[8] = {
             "あればいいというものではない"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>～というものではない</b>: không phải cứ có nhiều là tốt đâu nhỉ &rarr; <b>Đáp án 4</b>."
+          "explanation": "<b>Trọng tâm ngữ pháp & ngữ cảnh:</b> Câu kết luận bài (母の買い物) nêu nhận định chung mang tính giáo dục/chiêm nghiệm: <b>～ばいいというものではない</b> (không phải cứ có nhiều là tốt đâu nhỉ).<br><b>Dịch nghĩa gợi ý:</b> Không phải cứ có (nhiều đồ) là tốt đâu.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. あるわけではない: cấu trúc ～わけではない nghĩa là \"không hẳn là có\", dùng để phủ định một phần sự việc đang tồn tại, không mang nghĩa bác bỏ quan niệm \"cứ nhiều là tốt\".<br>• 2. あるということだ: cấu trúc ～ということだ nghĩa là \"có nghĩa là / nghe nói là có\", mang nghĩa khẳng định, trái ngược với thông điệp khuyên không nên tham mua nhiều.<br>• 3. あればいいのかもしれない: nghĩa là \"có lẽ cứ có là được\", diễn đạt sự tán thành dè dặt, ngược với ý phủ nhận của đoạn văn.<br>• 4. あればいいというものではない: <b>(Đúng)</b> mẫu ngữ pháp ～ばいいというものではない (không phải cứ... là được/là tốt), dùng để phủ nhận suy nghĩ phiến diện rằng chỉ cần có nhiều đồ là ổn."
         },
         {
           "id": 162,
@@ -2052,7 +2052,7 @@ window.JLPT_DATA[8] = {
             "ものを"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>～ものの</b>: tuy rằng... nhưng... &rarr; <b>Đáp án 3</b>."
+          "explanation": "<b>Trọng tâm ngữ pháp & ngữ cảnh:</b> Trong bài về ảnh xưa và ảnh nay (昔の写真と今の写真), chỗ trống nối hai vế câu mang quan hệ tương phản/nghịch tiếp: <b>～ものの</b> (tuy rằng... nhưng...).<br><b>Dịch nghĩa gợi ý:</b> Tuy rằng (lúc mới chụp không thấy đặc biệt / thế nhưng sau này nhìn lại...).<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. ものだから: nghĩa là \"vì... nên...\", dùng để nêu lý do mang tính chủ quan hoặc biện minh, sai quan hệ tương phản giữa hai vế.<br>• 2. ものではなく: nghĩa là \"không phải là thứ/việc... mà là...\", dùng để phủ định bản chất sự vật, không dùng nối hai mệnh đề nghịch tiếp.<br>• 3. ものの: <b>(Đúng)</b> liên từ nghịch tiếp N2 nghĩa là \"tuy rằng... nhưng...\", nối mệnh đề thừa nhận sự thật phía trước với nội dung tương phản phía sau.<br>• 4. ものを: nghĩa là \"giá mà... / thế mà lại...\", thường biểu thị sự tiếc nuối hoặc trách móc (với cảm xúc mạnh), không hợp văn phong phân tích khách quan của bài."
         },
         {
           "id": 163,
@@ -2067,7 +2067,7 @@ window.JLPT_DATA[8] = {
             "だけに"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>～としても</b>: cho dù là không nhận ra ngay lúc đó... &rarr; <b>Đáp án 1</b>."
+          "explanation": "<b>Trọng tâm ngữ pháp & ngữ cảnh:</b> Chỗ trống đứng sau mệnh đề giả định/nhượng bộ: <b>～としても</b> (cho dù là không nhận ra ngay lúc đó đi chăng nữa...).<br><b>Dịch nghĩa gợi ý:</b> Cho dù là lúc đó không nhận ra được giá trị ấy đi chăng nữa...<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. としても: <b>(Đúng)</b> cấu trúc nhượng bộ nghĩa là \"cho dù... đi chăng nữa / ngay cả khi giả sử...\", phù hợp với vế sau nói về việc sau này nhìn lại vẫn thấy quý giá.<br>• 2. ならば: nghĩa là \"nếu là...\", chỉ điều kiện giả định thông thường dựa trên lời nói hoặc bối cảnh trước đó, không mang sắc thái nhượng bộ \"cho dù\".<br>• 3. ばかりに: nghĩa là \"chỉ vì... mà...\", nhấn mạnh nguyên nhân duy nhất dẫn đến kết quả tiêu cực, sai hoàn toàn logic của câu.<br>• 4. だけに: nghĩa là \"chính vì... nên càng...\", chỉ mối quan hệ nhân quả tương xứng, không phù hợp khi hai vế mang ý nhượng bộ."
         },
         {
           "id": 164,
@@ -2082,7 +2082,7 @@ window.JLPT_DATA[8] = {
             "一方で"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>例えば</b>: ví dụ như... &rarr; <b>Đáp án 3</b>."
+          "explanation": "<b>Trọng tâm ngữ pháp & ngữ cảnh:</b> Liên từ đầu câu dùng để dẫn ra trường hợp cụ thể minh họa cho nhận định vừa nêu ở câu trước về sự thay đổi của ảnh ngày nay: <b>例えば</b> (ví dụ như).<br><b>Dịch nghĩa gợi ý:</b> Ví dụ như (ngày nay ai cũng dễ dàng chụp ảnh đẹp...).<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. ところで: nghĩa là \"nhân tiện đây\", dùng để chuyển sang một chủ đề hoàn toàn khác, không dùng để nêu ví dụ minh họa.<br>• 2. つまり: nghĩa là \"tóm lại là, tức là\", dùng để tổng kết hoặc diễn giải lại ý trước, không dùng để liệt kê ví dụ cụ thể.<br>• 3. 例えば (たとえば): <b>(Đúng)</b> nghĩa là \"ví dụ như\", liên kết mượt mà giữa luận điểm khái quát và tình huống cụ thể ngay sau đó.<br>• 4. 一方で (いっぽうで): nghĩa là \"mặt khác / trái lại\", dùng để đối chiếu hai khía cạnh song song hoặc trái ngược, không phải để nêu ví dụ."
         },
         {
           "id": 165,
@@ -2097,7 +2097,7 @@ window.JLPT_DATA[8] = {
             "なったに相違ない"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>まるで～かのようだ</b>: cứ như thể đã trở thành nhiếp ảnh gia chuyên nghiệp vậy &rarr; <b>Đáp án 2</b>."
+          "explanation": "<b>Trọng tâm ngữ pháp & ngữ cảnh:</b> Cụm hô ứng quen thuộc với phó từ <b>まるで</b> (cứ như thể) để ví von trạng thái không có thật ngoài đời: <b>まるで～かのようだ</b> (cứ như thể đã trở thành nhiếp ảnh gia chuyên nghiệp vậy).<br><b>Dịch nghĩa gợi ý:</b> ...cứ như thể đã trở thành nhiếp ảnh gia chuyên nghiệp vậy.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. なろうとしている: cấu trúc ～ようとしている nghĩa là \"đang định / sắp sửa trở thành\", không dùng để ví von giả định cùng まるで.<br>• 2. なったかのようだ: <b>(Đúng)</b> cấu trúc ～かのようだ nghĩa là \"cứ như thể là...\", chuyên dùng kết hợp với まるで để ví von sự việc giống hệt thực tế dù không phải thật.<br>• 3. ならないとも限らない: cấu trúc ～ないとも限らない nghĩa là \"chưa chắc đã không... / có khả năng trở thành\", diễn đạt khả năng xảy ra chứ không phải phép ví von.<br>• 4. なったに相違ない: cấu trúc ～に相違ない nghĩa là \"chắc chắn đã trở thành...\", khẳng định suy đoán mang tính chắc nịch, mâu thuẫn với phép so sánh giả định."
         },
         {
           "id": 166,
@@ -2112,7 +2112,7 @@ window.JLPT_DATA[8] = {
             "思えてならない"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>～てならない</b>: cảm thấy không thể kìm được (rất cảm thấy có giá trị hơn) &rarr; <b>Đáp án 4</b>."
+          "explanation": "<b>Trọng tâm ngữ pháp & ngữ cảnh:</b> Câu kết bày tỏ cảm xúc tự nhiên, dâng trào của tác giả khi so sánh giá trị của những bức ảnh: <b>～てならない</b> (cảm thấy vô cùng / không thể kìm được cảm giác rằng...).<br><b>Dịch nghĩa gợi ý:</b> Tôi cảm thấy vô cùng (có giá trị hơn / đáng trân trọng hơn).<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 思うべきではない: cấu trúc ～べきではない nghĩa là \"không nên nghĩ...\", mang sắc thái khuyên răn/cấm đoán, không hợp để bày tỏ cảm nhận cá nhân.<br>• 2. 思えることはない: nghĩa là \"chẳng bao giờ có chuyện nghĩ được như vậy\", mang nghĩa phủ định hoàn toàn, trái ngược với thông điệp bài.<br>• 3. 思うに越したことはない: cấu trúc ～に越したことはない nghĩa là \"tốt nhất là nên nghĩ...\", dùng để đưa ra lời khuyên tối ưu chứ không diễn tả cảm xúc tự nhiên.<br>• 4. 思えてならない: <b>(Đúng)</b> cấu trúc ～てならない đi với động từ cảm xúc/tri giác tự phát (思える) để nhấn mạnh \"cảm thấy vô cùng..., không sao kìm nổi cảm giác...\"."
         },
         {
           "id": 167,
@@ -2127,7 +2127,7 @@ window.JLPT_DATA[8] = {
             "からではなく"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>～からいえば</b>: xét từ lập trường của chúng ta thì... &rarr; <b>Đáp án 3</b>."
+          "explanation": "<b>Trọng tâm ngữ pháp & ngữ cảnh:</b> Mở đầu bài đọc về chiếc gương (鏡), tác giả đưa ra góc nhìn xuất phát từ phía chúng ta: <b>～からいえば</b> (xét từ góc độ / lập trường của chúng ta thì...).<br><b>Dịch nghĩa gợi ý:</b> Xét từ phía chúng ta mà nói thì...<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. からといって: nghĩa là \"dù nói là... nhưng không hẳn...\", dùng để bác bỏ một suy luận thông thường, không dùng nêu góc nhìn.<br>• 2. からには: nghĩa là \"một khi đã... thì (tất yếu/phải)...\", nối sau động từ/tính từ để nêu quyết tâm hoặc kết quả tất yếu, không đi với danh từ chỉ lập trường.<br>• 3. からいえば: <b>(Đúng)</b> nghĩa là \"xét từ góc độ/lập trường của... mà nói thì...\", dùng để xác định điểm xuất phát của nhận định.<br>• 4. からではなく: nghĩa là \"không phải xuất phát từ... mà là...\", cấu trúc phủ định nguyên nhân, không khớp với ý mở đầu nêu quan điểm."
         },
         {
           "id": 168,
@@ -2142,7 +2142,7 @@ window.JLPT_DATA[8] = {
             "感じるどころではない"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>～てしまうのである</b>: lỡ cảm thấy ngại/kháng cự tâm lý &rarr; <b>Đáp án 1</b>."
+          "explanation": "<b>Trọng tâm ngữ pháp & ngữ cảnh:</b> Diễn tả tâm lý tự nhiên, ngoài ý muốn khi đối diện với gương (lỡ cảm thấy ngại ngùng/kháng cự) kết hợp với đuôi câu giải thích <b>のである</b>: <b>感じてしまうのである</b>.<br><b>Dịch nghĩa gợi ý:</b> ...lại lỡ cảm thấy (ngại ngùng/bức bối) như vậy đấy.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 感じてしまうのである: <b>(Đúng)</b> ～てしまう diễn tả trạng thái tâm lý xảy ra một cách vô thức, ngoài mong muốn; kết hợp のである để giải thích nguyên nhân hiện tượng.<br>• 2. 感じるはずはないだろう: nghĩa là \"chắc chắn không đời nào cảm thấy...\", phủ định hoàn toàn cảm giác đó nên trái ngược với lập luận của bài.<br>• 3. 感じてもさしつかえない: cấu trúc ～てもさしつかえない nghĩa là \"dù cảm thấy cũng không sao/không gây trở ngại gì\", mang nghĩa cho phép, sai ngữ cảnh.<br>• 4. 感じるどころではない: cấu trúc ～どころではない nghĩa là \"không phải lúc để cảm thấy... / còn tệ hơn thế\", không dùng để giải thích phản ứng tâm lý thông thường."
         },
         {
           "id": 169,
@@ -2157,7 +2157,7 @@ window.JLPT_DATA[8] = {
             "鏡"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>鏡</b>: lý do chính là 'cái gương' &rarr; <b>Đáp án 4</b>."
+          "explanation": "<b>Trọng tâm ngữ pháp & ngữ cảnh:</b> Tác giả chỉ thẳng nguyên nhân cốt lõi của hiện tượng tâm lý vừa nêu bằng danh từ chung chỉ sự vật đó: <b>鏡</b> (chính là cái gương).<br><b>Dịch nghĩa gợi ý:</b> Nguyên nhân chính là \"cái gương\".<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. その鏡: có từ chỉ định その (cái gương đó), khiến nghĩa bị thu hẹp vào một chiếc gương cụ thể nào đó thay vì khái niệm \"chiếc gương\" nói chung.<br>• 2. 日本の鏡: nghĩa là \"gương của Nhật Bản\", thêm yếu tố địa lý không liên quan đến tâm lý chung khi soi gương.<br>• 3. 自分の鏡: nghĩa là \"gương của bản thân\", nhấn mạnh quyền sở hữu không cần thiết, làm lệch trọng tâm câu.<br>• 4. 鏡: <b>(Đúng)</b> danh từ trần chỉ khái niệm chung \"cái gương\", chính xác và tự nhiên nhất khi kết luận nguyên nhân chung của hiện tượng tâm lý."
         },
         {
           "id": 170,
@@ -2172,7 +2172,7 @@ window.JLPT_DATA[8] = {
             "うつりつつある"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>うつっている</b>: hình ảnh bản thân đang phản chiếu ngay trước mặt &rarr; <b>Đáp án 2</b>."
+          "explanation": "<b>Trọng tâm ngữ pháp & ngữ cảnh:</b> Miêu tả trạng thái hiện hữu liên tục ngay trước mắt khi nhìn vào gương: hình ảnh của bản thân đang phản chiếu trong đó (<b>うつっている</b>).<br><b>Dịch nghĩa gợi ý:</b> ...hình ảnh của bản thân đang hiện lên/phản chiếu (trong gương).<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. うつるとは限らない: nghĩa là \"chưa chắc đã phản chiếu\", mâu thuẫn với đặc tính hiển nhiên của gương.<br>• 2. うつっている: <b>(Đúng)</b> thể ～ている của tự động từ 映る (うつる), diễn tả trạng thái hình ảnh đang hiện hữu và phản chiếu rõ ràng trước mặt.<br>• 3. うつらないものでもない: cấu trúc ～ないものでもない (cũng không hẳn là không phản chiếu), diễn đạt dè dặt phủ định kép không phù hợp khi tả thực tế trực quan.<br>• 4. うつりつつある: cấu trúc ～つつある (đang dần dần phản chiếu), diễn tả quá trình biến đổi từ từ, sai với hình ảnh hiện lên tức thời trong gương."
         },
         {
           "id": 171,
@@ -2187,7 +2187,7 @@ window.JLPT_DATA[8] = {
             "めったに"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>さっぱり～ない</b>: hoàn toàn không thể tiến triển công việc &rarr; <b>Đáp án 2</b>."
+          "explanation": "<b>Trọng tâm ngữ pháp & ngữ cảnh:</b> Phó từ chuyên đi với thể phủ định để nhấn mạnh việc hoàn toàn không đạt được kết quả gì (công việc hoàn toàn không tiến triển nổi): <b>さっぱり</b> (～ない).<br><b>Dịch nghĩa gợi ý:</b> ...công việc hoàn toàn chẳng tiến triển được chút nào.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. あいにく: nghĩa là \"thật không may\", dùng cho tình huống trớ trêu ngoài ý muốn, không phải phó từ nhấn mạnh mức độ phủ định của động từ.<br>• 2. さっぱり: <b>(Đúng)</b> phó từ đi kèm thể phủ định (さっぱり～ない/進まない), mang nghĩa \"hoàn toàn không / chẳng chút nào\".<br>• 3. しきりに: nghĩa là \"liên tục, luôn miệng, không ngớt\", thường đi với động từ thể khẳng định.<br>• 4. めったに: nghĩa là \"hiếm khi\" (めったに～ない), chỉ tần suất xảy ra rất ít trong thời gian dài, không dùng để diễn tả việc công việc ngay lúc đó bị đình trệ hoàn toàn."
         },
         {
           "id": 172,
@@ -2202,7 +2202,7 @@ window.JLPT_DATA[8] = {
             "とりあえず"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>どうしても</b>: kiểu gì cũng / không tránh khỏi việc người tham gia chủ yếu là người trung niên/cao tuổi &rarr; <b>Đáp án 2</b>."
+          "explanation": "<b>Trọng tâm ngữ pháp & ngữ cảnh:</b> Trong bài về tình nguyện viên bảo tồn rừng gần làng (里山ボランティア), câu này nêu thực tế khó tránh khỏi về độ tuổi người tham gia: <b>どうしても</b> (kiểu gì cũng / không tránh khỏi việc người tham gia chủ yếu là người trung và cao tuổi).<br><b>Dịch nghĩa gợi ý:</b> Dù muốn hay không thì người tham gia kiểu gì cũng (chủ yếu là người trung niên và cao tuổi).<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 必ず (かならず): nghĩa là \"nhất định, chắc chắn 100%\", mang sắc thái quy tắc tuyệt đối chứ không diễn tả tình trạng thực tế bất đắc dĩ khó thay đổi.<br>• 2. どうしても: <b>(Đúng)</b> nghĩa là \"dù thế nào cũng / không sao tránh khỏi\", diễn tả một xu hướng hoặc hệ quả tất yếu từ hoàn cảnh thực tế.<br>• 3. 一気に (いっきに): nghĩa là \"một mạch, cùng lúc, đồng loạt\", sai hoàn toàn ngữ nghĩa.<br>• 4. とりあえず: nghĩa là \"trước mắt, tạm thời\", không hợp ngữ cảnh mô tả cơ cấu độ tuổi người tham gia."
         },
         {
           "id": 173,
@@ -2217,7 +2217,7 @@ window.JLPT_DATA[8] = {
             "楽な作業だと言ってもよい"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>決して～ない</b>: hoàn toàn không phải là công việc nhẹ nhàng &rarr; <b>Đáp án 1</b>."
+          "explanation": "<b>Trọng tâm ngữ pháp & ngữ cảnh:</b> Phía trước có phó từ phủ định mạnh <b>決して</b> (tuyệt đối không), do đó vế sau bắt buộc phải ở dạng phủ định tương ứng: <b>楽な作業ではない</b> (hoàn toàn không phải là công việc nhẹ nhàng).<br><b>Dịch nghĩa gợi ý:</b> Đó tuyệt đối không phải là một công việc nhẹ nhàng.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 楽な作業ではない: <b>(Đúng)</b> dùng dạng phủ định ～ではない để hô ứng chuẩn xác với 決して (tuyệt đối không phải là công việc nhẹ nhàng).<br>• 2. 楽な作業とは関わりない: nghĩa là \"không liên quan đến công việc nhẹ nhàng\", sai ý muốn nói tính chất vất vả của công việc.<br>• 3. 楽な作業だからだ: nghĩa là \"bởi vì đó là công việc nhẹ nhàng\", vừa sai nghĩa vừa ở thể khẳng định nên không đi được với 決して.<br>• 4. 楽な作業だと言ってもよい: nghĩa là \"có thể nói là công việc nhẹ nhàng\", ngược hoàn toàn về nghĩa và sai quy tắc hô ứng phủ định của 決して."
         },
         {
           "id": 174,
@@ -2232,7 +2232,7 @@ window.JLPT_DATA[8] = {
             "手を組みづらい"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>手を出しづらい</b>: khó mà can thiệp/nhúng tay vào (vì thuộc sở hữu cá nhân) &rarr; <b>Đáp án 2</b>."
+          "explanation": "<b>Trọng tâm ngữ pháp & ngữ cảnh:</b> Vì khu rừng thuộc quyền sở hữu của cá nhân nên người ngoài hay tình nguyện viên rất khó can thiệp tùy tiện: <b>手を出しづらい</b> (khó nhúng tay/can thiệp vào).<br><b>Dịch nghĩa gợi ý:</b> ...vì là tài sản cá nhân nên khó mà can thiệp vào được.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 手を貸しやすい (手を貸す: giúp đỡ + やすい: dễ): nghĩa là \"dễ dàng giúp đỡ\", trái ngược với rào cản quyền sở hữu riêng vừa nêu.<br>• 2. 手を出しづらい (手を出す: nhúng tay/can thiệp + づらい: khó): <b>(Đúng)</b> nghĩa là \"khó can thiệp vào / khó chạm tay vào làm\", lột tả đúng sự e ngại khi xử lý tài sản tư nhân.<br>• 3. 手を抜きやすい (手を抜く: làm ẩu/bớt xén + やすい: dễ): nghĩa là \"dễ làm qua loa, lơ là\", không liên quan đến ngữ cảnh quyền sở hữu.<br>• 4. 手を組みづらい (手を組む: bắt tay hợp tác + づらい: khó): nghĩa là \"khó hợp tác (với người/tổ chức nào đó)\", không đi với đối tượng là khu rừng hay công việc bảo tồn."
         },
         {
           "id": 175,
@@ -2247,7 +2247,7 @@ window.JLPT_DATA[8] = {
             "所有するとしたら"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>たとえ～ていても</b>: cho dù chính quyền địa phương có sở hữu đi chăng nữa... &rarr; <b>Đáp án 3</b>."
+          "explanation": "<b>Trọng tâm ngữ pháp & ngữ cảnh:</b> Có từ nhượng bộ <b>たとえ</b> (cho dù) đứng trước, cần chia động từ ở dạng ～ても để tạo thành cặp hô ứng <b>たとえ～ていても</b> (cho dù chính quyền địa phương có đang sở hữu đi chăng nữa...).<br><b>Dịch nghĩa gợi ý:</b> Cho dù chính quyền địa phương có sở hữu đi chăng nữa...<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 所有しかねるとしても: gồm ～かねる (khó có thể làm được) + としても (cho dù), mang nghĩa \"cho dù khó sở hữu được\", không hợp với lập luận thừa nhận trường hợp đã sở hữu.<br>• 2. 所有するくらいなら: cấu trúc ～くらいなら nghĩa là \"thà... còn hơn...\", dùng để so sánh lựa chọn, không đi cùng たとえ.<br>• 3. 所有していても: <b>(Đúng)</b> thể trạng thái kết hợp ～ても (dù đang sở hữu), tạo thành cấu trúc nhượng bộ chuẩn mực たとえ～ていても.<br>• 4. 所有するとしたら: cấu trúc ～としたら nghĩa là \"nếu giả sử là...\", thiếu sắc thái nhượng bộ ～ても để hô ứng với たとえ."
         },
         {
           "id": 176,
@@ -2262,7 +2262,7 @@ window.JLPT_DATA[8] = {
             "少なくない"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>少なくない</b>: những ví dụ như vậy cũng không ít &rarr; <b>Đáp án 4</b>."
+          "explanation": "<b>Trọng tâm ngữ pháp & ngữ cảnh:</b> Câu kết đoạn muốn nhấn mạnh rằng những ví dụ tương tự không hề hiếm gặp: <b>少なくない</b> (cũng không ít = khá nhiều).<br><b>Dịch nghĩa gợi ý:</b> Những ví dụ như vậy cũng không ít.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 多くはない: nghĩa là \"không nhiều lắm\", phủ định số lượng lớn, đi ngược lại ý muốn nhấn mạnh tính phổ biến của vấn đề.<br>• 2. 少なくなっている: nghĩa là \"đang ngày càng ít đi\", diễn tả xu hướng giảm, không khớp với ý nhận định hiện trạng có nhiều ví dụ.<br>• 3. 多いとは言えない: nghĩa là \"không thể nói là nhiều\", cũng mang hàm ý ít ỏi, trái với mạch văn.<br>• 4. 少なくない: <b>(Đúng)</b> dạng phủ định kép (không ít) nhằm nhấn mạnh một cách trang trọng rằng số lượng trường hợp tương tự khá nhiều."
         },
         {
           "id": 177,
@@ -2277,7 +2277,7 @@ window.JLPT_DATA[8] = {
             "捜査で"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>調査で分かった</b>: được biết qua cuộc điều tra/nghiên cứu của khoa Y &rarr; <b>Đáp án 3</b>."
+          "explanation": "<b>Trọng tâm ngữ pháp & ngữ cảnh:</b> Trong bài đọc về cà phê và bệnh tim mạch (コーヒーと心臓病), danh từ chỉ hoạt động nghiên cứu thu thập dữ liệu của khoa Y dẫn đến phát hiện khoa học là <b>調査</b>: <b>調査で</b>分かった (được biết qua cuộc điều tra/nghiên cứu).<br><b>Dịch nghĩa gợi ý:</b> Qua cuộc điều tra/nghiên cứu (của khoa Y), người ta đã phát hiện ra rằng...<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 手術で (しゅじゅつで): nghĩa là \"bằng ca phẫu thuật\", là thủ thuật điều trị y khoa chứ không phải hoạt động thống kê tìm mối liên hệ giữa thói quen uống cà phê và bệnh.<br>• 2. 会議で (かいぎで): nghĩa là \"tại cuộc họp\", không phải phương pháp thực chứng khoa học để phát hiện mối tương quan y học.<br>• 3. 調査で (ちょうさで): <b>(Đúng)</b> nghĩa là \"qua cuộc điều tra/khảo sát/nghiên cứu\", từ vựng chuẩn xác cho nghiên cứu thống kê y khoa.<br>• 4. 捜査で (そうさで): nghĩa là \"qua cuộc điều tra (hình sự)\", chỉ dùng cho cảnh sát điều tra vụ án/tội phạm, sai hoàn toàn ngữ cảnh."
         },
         {
           "id": 178,
@@ -2292,7 +2292,7 @@ window.JLPT_DATA[8] = {
             "にちがいない"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>～にちがいない</b>: chắc chắn đã liên tưởng đến... &rarr; <b>Đáp án 4</b>."
+          "explanation": "<b>Trọng tâm ngữ pháp & ngữ cảnh:</b> Tác giả suy đoán một cách chắc chắn phản ứng tâm lý của mọi người khi nghe tin tức này: <b>～にちがいない</b> (chắc chắn là đã liên tưởng đến...).<br><b>Dịch nghĩa gợi ý:</b> Hẳn là/chắc chắn là (mọi người đã nghĩ ngay đến mối liên hệ giữa cà phê và bệnh tim).<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. だけのことはある: nghĩa là \"quả không hổ danh là / xứng đáng với công sức bỏ ra\", dùng để khen ngợi kết quả tương xứng, sai ngữ cảnh.<br>• 2. おそれがある: nghĩa là \"có nguy cơ / e rằng\", dùng dự báo sự việc xấu có khả năng xảy ra ở tương lai (đi với V-る/Nの), không dùng suy đoán tâm lý đã diễn ra.<br>• 3. わけではない: nghĩa là \"không hẳn là...\", dùng phủ định một phần, trái ngược với suy đoán khẳng định của tác giả.<br>• 4. にちがいない: <b>(Đúng)</b> nghĩa là \"chắc chắn là... / hẳn là...\", diễn tả phán đoán có độ tin cậy cao của người viết về suy nghĩ của độc giả."
         },
         {
           "id": 179,
@@ -2307,7 +2307,7 @@ window.JLPT_DATA[8] = {
             "どころではない"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>もしかしたら～のかもしれない</b>: biết đâu chừng là do đường &rarr; <b>Đáp án 1</b>."
+          "explanation": "<b>Trọng tâm ngữ pháp & ngữ cảnh:</b> Phía trước có phó từ nghi ngờ <b>もしかしたら</b> (biết đâu chừng), nên đuôi câu cần mẫu suy đoán khả năng tương ứng: <b>～のかもしれない</b> (biết đâu chừng là do đường...).<br><b>Dịch nghĩa gợi ý:</b> Biết đâu chừng (nguyên nhân) lại là do đường cũng nên.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. のかもしれない: <b>(Đúng)</b> nghĩa là \"có lẽ là / biết đâu là...\", hô ứng tự nhiên với もしかしたら để đưa ra một giả thuyết khác có khả năng xảy ra.<br>• 2. に決まっている: nghĩa là \"chắc chắn là... / nhất định là...\", mang tính khẳng định chủ quan 100%, mâu thuẫn hoàn toàn với もしかしたら.<br>• 3. ほどではない: nghĩa là \"không đến mức...\", dùng để so sánh mức độ, không phù hợp đặt giả thuyết nguyên nhân.<br>• 4. どころではない: nghĩa là \"không phải lúc... / còn tệ hơn nhiều\", sai cấu trúc và ngữ nghĩa."
         },
         {
           "id": 180,
@@ -2322,7 +2322,7 @@ window.JLPT_DATA[8] = {
             "決定できなかったのだ"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>決定できないのだ</b>: như thế này thì không thể kết luận được nguyên nhân là gì &rarr; <b>Đáp án 3</b>."
+          "explanation": "<b>Trọng tâm ngữ pháp & ngữ cảnh:</b> Vì chưa tách bạch được ảnh hưởng của cà phê và đường, tác giả khẳng định một thực tế mang tính quy luật hiện tại: <b>決定できないのだ</b> (không thể kết luận được nguyên nhân là gì).<br><b>Dịch nghĩa gợi ý:</b> Như thế này thì không thể kết luận chắc chắn được.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 決定しているのだ: nghĩa là \"đã/đang quyết định rồi\", mâu thuẫn trực tiếp với lập luận rằng dữ liệu vẫn còn nhập nhằng chưa rõ nguyên nhân.<br>• 2. 決定してしまったのだ: nghĩa là \"đã lỡ quyết định mất rồi\", vừa sai nghĩa khẳng định vừa mang sắc thái hối tiếc không phù hợp.<br>• 3. 決定できないのだ: <b>(Đúng)</b> thể khả năng phủ định của 決定する (không thể kết luận/xác định được) + のだ (nhấn mạnh giải thích), diễn tả đúng kết luận logic ở thì hiện tại.<br>• 4. 決定できなかったのだ: dạng quá khứ (đã không thể quyết định được), không hợp với nhận định khái quát mang tính nguyên lý khoa học ở hiện tại."
         },
         {
           "id": 181,
@@ -2337,7 +2337,7 @@ window.JLPT_DATA[8] = {
             "それでは"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>それには</b>: để làm được điều đó (chứng minh được) thì cần loại bỏ ảnh hưởng của đường &rarr; <b>Đáp án 1</b>."
+          "explanation": "<b>Trọng tâm ngữ pháp & ngữ cảnh:</b> Chỗ trống nối câu trước (nêu mục tiêu cần xác định nguyên nhân thực sự) với câu sau (nêu phương pháp thực hiện: loại bỏ ảnh hưởng của đường): <b>それには</b> (để làm được điều đó thì...).<br><b>Dịch nghĩa gợi ý:</b> Để làm được điều đó thì (cần phải loại bỏ ảnh hưởng của đường).<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. それには: <b>(Đúng)</b> nghĩa là \"để thực hiện việc đó thì...\", dùng để chuyển từ mục tiêu vừa nêu sang điều kiện hoặc cách thức cần thiết.<br>• 2. それだから: nghĩa là \"chính vì thế nên...\", chỉ quan hệ nguyên nhân - kết quả chứ không nêu phương thức đạt mục tiêu.<br>• 3. それなら: nghĩa là \"nếu vậy thì...\", đưa ra phán đoán hoặc gợi ý dựa trên giả định điều kiện, không diễn đạt rõ sắc thái \"để đạt được việc đó thì cần...\".<br>• 4. それでは: nghĩa là \"vậy thì...\", thường dùng để chuyển bước hội thoại hoặc bắt đầu/kết thúc hành động, không mang nghĩa mục đích."
         },
         {
           "id": 182,
@@ -2352,7 +2352,7 @@ window.JLPT_DATA[8] = {
             "少なくありません"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>少なくありません</b>: cũng không ít (thường xuyên phải đọc sách phục vụ công việc) &rarr; <b>Đáp án 4</b>."
+          "explanation": "<b>Trọng tâm ngữ pháp & ngữ cảnh:</b> Trong bài về việc đọc sách (本を読む), câu này sử dụng lối nói phủ định kép trang trọng để khẳng định tần suất đọc sách phục vụ công việc là khá thường xuyên: <b>少なくありません</b> (cũng không ít).<br><b>Dịch nghĩa gợi ý:</b> Những lúc phải đọc sách phục vụ công việc cũng không ít (khá nhiều).<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. ありません: nghĩa là \"không có\", phủ định hoàn toàn việc đọc sách vì công việc, ngược với ý bài.<br>• 2. 少なすぎます: nghĩa là \"quá ít\", chê trách số lượng ít ỏi, không phù hợp khi muốn nhấn mạnh mức độ thường xuyên.<br>• 3. 多くありません: nghĩa là \"không nhiều\", mang ý nghĩa ít, trái ngược với thông điệp tác giả muốn truyền tải.<br>• 4. 少なくありません: <b>(Đúng)</b> nghĩa là \"không ít\" (phủ định của 少ない), cách diễn đạt lịch sự, tự nhiên để nói rằng tần suất/số lượng khá nhiều."
         },
         {
           "id": 183,
@@ -2367,7 +2367,7 @@ window.JLPT_DATA[8] = {
             "見せられる"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>見せてもらう</b>: được cho xem/nhìn vào bên trong đầu óc và tâm hồn của ai đó &rarr; <b>Đáp án 3</b>."
+          "explanation": "<b>Trọng tâm ngữ pháp & ngữ cảnh:</b> Khi đọc sách, người đọc (chủ thể tiếp nhận lợi ích) có cơ hội được tác giả cho nhìn thấu vào bên trong suy nghĩ và tâm hồn của họ. Do đó phải dùng cấu trúc cho-nhận đứng từ phía người nhận lợi ích: <b>見せてもらう</b>.<br><b>Dịch nghĩa gợi ý:</b> (Nhờ đọc sách mà chúng ta) được cho xem/nhìn vào bên trong đầu óc và tâm hồn của tác giả.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 見せてあげる: nghĩa là \"cho (ai đó) xem\", hành động hướng từ người nói sang người khác, ngược vai trò khi người đọc là bên tiếp nhận tri thức từ sách.<br>• 2. 見せてくれる: nghĩa là \"(ai đó) cho mình xem\", đòi hỏi chủ ngữ thực hiện hành động phải là tác giả/cuốn sách, không khớp với cấu trúc câu lấy người đọc làm chủ thể.<br>• 3. 見せてもらう: <b>(Đúng)</b> cấu trúc ～てもらう nghĩa là \"được (ai đó) cho xem\", diễn tả đúng vị thế của người đọc sách nhận được đặc quyền khám phá thế giới nội tâm của tác giả.<br>• 4. 見せられる: thể bị động/bắt buộc (bị cho xem / bị ép xem) hoặc khả năng (có thể cho người khác xem), đều không phù hợp sắc thái trân trọng giá trị tích cực của việc đọc sách."
         },
         {
           "id": 184,
@@ -2382,7 +2382,7 @@ window.JLPT_DATA[8] = {
             "それにもかかわらず"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>そのためでしょうか</b>: có lẽ vì thế chăng mà khi gặp 1 cuốn sách hay... &rarr; <b>Đáp án 3</b>."
+          "explanation": "<b>そのためでしょうか</b>（Có lẽ vì thế chăng mà...）: Biểu thị sự suy đoán nguyên nhân dẫn đến kết quả hoặc hiện tượng được nhắc đến trong bài.<br><b>Dịch nghĩa trọng tâm:</b> Có lẽ vì thế chăng mà khi gặp một cuốn sách hay...<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. それ以来（それいらい）: Có nghĩa là \"kể từ đó trở đi\", dùng để chỉ một mốc thời gian bắt đầu cho hành động kéo dài đến hiện tại. Sai vì câu không diễn tả mốc thời gian.<br>• 2. そうとはいえ: Có nghĩa là \"tuy nói vậy nhưng / dù thế nhưng\", dùng để nối hai vế có nghĩa đối lập, nhượng bộ. Sai vì không phù hợp với mạch văn suy đoán nguyên nhân.<br>• 3. そのためでしょうか: <b>(Đúng)</b> Nghĩa là \"có lẽ vì thế chăng\", dùng để đưa ra suy đoán nhẹ nhàng về nguyên nhân của hiện tượng vừa nêu ở câu trước.<br>• 4. それにもかかわらず: Có nghĩa là \"mặc dù vậy / thế nhưng\", diễn tả kết quả trái ngược với điều kiện ở vế trước. Sai vì mạch câu mang quan hệ nhân – quả thuận chiều."
         },
         {
           "id": 185,
@@ -2397,7 +2397,7 @@ window.JLPT_DATA[8] = {
             "反面"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>につれて</b>: cùng với việc số sách như bạn thân tăng lên thì... &rarr; <b>Đáp án 1</b>."
+          "explanation": "<b>～につれて</b>（cùng với việc... / theo đà...）: Diễn tả sự thay đổi song hành của vế sau khi vế trước có sự biến đổi tăng hoặc giảm dần.<br><b>Dịch nghĩa trọng tâm:</b> Cùng với việc số sách giống như những người bạn thân tăng lên thì...<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. につれて: <b>(Đúng)</b> Nghĩa là \"cùng với...\", diễn tả khi số lượng sách tăng lên thì một trạng thái hoặc cảm nhận khác cũng biến đổi tương ứng theo.<br>• 2. に際して（にさいして）: Nghĩa là \"nhân dịp / vào lúc\", dùng cho một thời điểm hoặc sự kiện đặc biệt (như khởi hành, tốt nghiệp). Sai vì việc số sách tăng lên là quá trình kéo dài chứ không phải một sự kiện đơn lẻ.<br>• 3. にしても: Nghĩa là \"cho dù là... đi nữa\", dùng để nhượng bộ. Sai vì câu đang diễn tả sự biến đổi song hành, không mang ý nhượng bộ.<br>• 4. 反面（はんめん）: Nghĩa là \"mặt khác / trái lại\", dùng để đối chiếu hai mặt trái ngược nhau của cùng một sự vật. Sai vì hai vế không đối lập nhau."
         },
         {
           "id": 186,
@@ -2412,7 +2412,7 @@ window.JLPT_DATA[8] = {
             "書きながら"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>～には</b>: để viết được câu văn thì nhất thiết phải có sự chân thành &rarr; <b>Đáp án 2</b>."
+          "explanation": "<b>～には</b>（để làm V thì...）: Biểu thị mục đích, vế sau thường đi kèm các biểu hiện chỉ điều kiện cần thiết hoặc phương pháp phải có để đạt được mục đích đó.<br><b>Dịch nghĩa trọng tâm:</b> Để viết được câu văn thì nhất thiết phải có sự chân thành.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 書くので: Cấu trúc 「～ので」 nghĩa là \"vì viết...\", nêu nguyên nhân – lý do. Sai vì vế sau nêu yêu cầu cần thiết chứ không phải kết quả của việc viết.<br>• 2. 書くには: <b>(Đúng)</b> Cấu trúc 「Vる＋には」 mang nghĩa \"để viết được thì...\", hợp logic với vế sau nêu điều kiện tiên quyết là cần có sự chân thành.<br>• 3. 書くことで: Cấu trúc 「～ことで」 nghĩa là \"bằng việc viết...\", chỉ phương tiện hoặc cách thức. Sai vì \"viết\" là mục đích, còn \"sự chân thành\" mới là điều kiện cần để viết.<br>• 4. 書きながら: Cấu trúc 「～ながら」 nghĩa là \"vừa viết vừa...\", diễn tả hai hành động song song hoặc sự tương phản. Sai hoàn toàn về ngữ nghĩa trong câu này."
         }
       ]
     },
@@ -2434,7 +2434,7 @@ window.JLPT_DATA[8] = {
             "6つ"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>❓ Câu hỏi:</b> Bạn A là sinh viên đại học năm 2, muốn dùng ưu đãi giảm giá sinh viên (学割) để lấy bằng lái xe AT trong vòng 15 ngày trở lại. Có mấy trường đáp ứng điều kiện của bạn A?<br><b>📌 Dữ kiện bài đọc:</b> Điều kiện: (1) Sinh viên năm 2 được dùng 学割 (loại trường 1 chỉ cho SV năm 1, trường 4 chỉ cho học sinh cấp 3, trường 10 chỉ cho xe MT, các trường 3/6/11 không có 学割), (2) thời gian ngắn nhất ≤ 15 ngày (loại trường 7: 18 ngày, trường 9: 21 ngày, trường 12: 16 ngày), (3) xe AT. Các trường thỏa mãn gồm: <b>2. SJI自動車学校</b> (14 ngày, 学割あり), <b>5. KANTO自動車学校</b> (15 ngày, 学割あり), <b>8. 東自動車教習所</b> (14 ngày, 学割あり) — tổng cộng 3 trường.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> 3 trường — Khớp chính xác 3 trường thỏa mãn đủ mọi điều kiện là số 2 (SJI), số 5 (KANTO) và số 8 (東).<br>❌ <b>Đáp án 2 (Sai):</b> 4 trường — Sai do tính nhầm thêm 1 trường không đủ điều kiện (ví dụ bỏ sót ghi chú giới hạn SV năm 1 ở trường 1, giới hạn học sinh cấp 3 ở trường 4 hoặc chỉ áp dụng MT ở trường 10).<br>❌ <b>Đáp án 3 (Sai):</b> 5 trường — Sai do bỏ qua nhiều điều kiện ràng buộc về đối tượng giảm giá 学割 hoặc số ngày tối thiểu ≤ 15 ngày.<br>❌ <b>Đáp án 4 (Sai):</b> 6 trường — Sai vì đã đếm cả những trường vượt quá 15 ngày hoặc có điều kiện hạn chế khiến SV năm 2 học xe AT không được áp dụng 学割."
+          "explanation": "<b>Dịch câu hỏi:</b> Bạn A là sinh viên đại học năm 2, muốn sử dụng ưu đãi giảm giá sinh viên (学割) để lấy bằng lái xe số tự động (AT) trong vòng 15 ngày trở xuống (15日以内). Có bao nhiêu trường phù hợp với điều kiện của bạn A?<br><b>Lọc danh sách 12 trường:</b><br>- Điều kiện: (1) Có 学割 áp dụng cho SV năm 2, (2) Thời gian ngắn nhất &le; 15 ngày, (3) Áp dụng cho xe AT.<br>- Các trường thỏa mãn: <b>2. SJI自動車学校</b> (14 ngày, 学割あり), <b>5. KANTO自動車学校</b> (15 ngày, 学割あり), <b>8. 東自動車教習所</b> (14 ngày, 学割あり) &rarr; Tổng <b>3 trường</b>.<br>- Các trường bị loại: 1. さくら (chỉ SV năm 1), 3. 富士 (17 ngày, không 学割), 4. 山川 (chỉ HS cấp 3), 6. 高田 (không 学割), 7. 馬場 (18 ngày), 9. 平成 (21 ngày), 10. 山手 (学割 chỉ cho MT), 11. 西京 (không 学割), 12. 希望 (16 ngày).<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 3つ: <b>(Đúng)</b> Chỉ có đúng 3 trường thỏa mãn đồng thời cả 3 điều kiện là SJI (số 2), KANTO (số 5) và 東 (số 8).<br>• 2. 4つ: Sai, thường do đếm nhầm thêm trường 山手 (số 10 — có 15 ngày và 学割 nhưng chú thích chỉ áp dụng cho xe MT) hoặc trường さくら (số 1 — chỉ áp dụng cho SV năm 1).<br>• 3. 5つ: Sai, do bỏ qua các chú thích giới hạn đối tượng ở mục 学割 của các trường như さくら (năm 1), 山川 (HS cấp 3), 山手 (chỉ MT).<br>• 4. 6つ: Sai, đếm thừa nhiều trường không đủ điều kiện về số ngày (&gt;15 ngày) hoặc không có 学割 dành cho SV năm 2 học bằng AT."
         },
         {
           "id": 188,
@@ -2449,7 +2449,7 @@ window.JLPT_DATA[8] = {
             "平成ドライビングカレッジ"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>❓ Câu hỏi:</b> Anh B là nhân viên công ty, định lấy bằng lái xe MT. Trường nào có thể đi bộ từ ga trên tuyến 北西線 (nơi có công ty) và có học phí rẻ nhất?<br><b>📌 Dữ kiện bài đọc:</b> Điều kiện: (1) Đi bộ được (徒歩) từ ga thuộc tuyến 北西線 (loại trường 3 và 6 vì phải đi xe buýt đưa đón 送迎バス; loại trường 10 vì phải đi xe buýt công cộng rồi mới đi bộ; loại trường 1, 7, 8, 11 vì thuộc tuyến 東線/南線), (2) so sánh giá xe MT trong các trường còn lại: SJI (320,500円), 山川 (295,000円), KANTO (313,000円), 平成 (261,500円), 希望 (306,800円) → Rẻ nhất là 平成ドライビングカレッジ (261,500円).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> SJI自動車学校 — Đi bộ 3 phút từ ga 山下 (tuyến 北西線) nhưng học phí MT là 320,500円, đắt nhất trong nhóm phù hợp.<br>❌ <b>Đáp án 2 (Sai):</b> 山川自動車教習所 — Đi bộ 5 phút từ ga 山川 (tuyến 北西線) nhưng học phí MT là 295,000円, vẫn đắt hơn 平成ドライビングカレッジ.<br>❌ <b>Đáp án 3 (Sai):</b> 高田モータースクール — Dù học phí MT rất rẻ (261,000円) nhưng từ ga 高田 phải đi xe buýt đưa đón 10 phút (送迎バス10分), không thể đi bộ nên bị loại.<br>✅ <b>Đáp án 4 (Đúng):</b> 平成ドライビングカレッジ — Đi bộ 10 phút từ ga 山中 trên tuyến 北西線 và có học phí MT là 261,500円, rẻ nhất trong tất cả các trường đạt điều kiện."
+          "explanation": "<b>Dịch câu hỏi:</b> Anh B là nhân viên công ty, dự định lấy bằng lái xe số sàn (MT). Trường nào có thể đi bộ từ ga trên tuyến 北西線 (Hokusei) và có học phí rẻ nhất?<br><b>Lọc danh sách theo điều kiện:</b><br>- Tuyến 北西線 và <b>đi bộ được</b> từ ga (loại 高田 và 富士 vì phải đi xe buýt đưa đón; loại 山手 vì phải bắt xe buýt từ ga Ueyama rồi mới đi bộ; loại các trường ở 東線 và 南線).<br>- So sánh học phí MT của các trường đi bộ được trên tuyến 北西線 (B là nhân viên công ty nên không dùng 学割):<br>  + 2. SJI自動車学校 (徒歩3分): 320,500 yên<br>  + 4. 山川自動車教習所 (徒歩5分): 295,000 yên<br>  + 5. KANTO自動車学校 (徒歩3分): 313,000 yên<br>  + 9. 平成ドライビングカレッジ (徒歩10分): <b>261,500 yên</b> (rẻ nhất)<br>  + 12. 希望自動車学校 (徒歩1分): 306,800 yên<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. SJI自動車学校: Tuy đi bộ 3 phút từ ga Yamashita (tuyến 北西線) nhưng học phí MT là 320,500 yên, đắt hơn nhiều so với 平成ドライビングカレッジ (261,500 yên).<br>• 2. 山川自動車教習所: Tuy đi bộ 5 phút từ ga Yamakawa (tuyến 北西線) nhưng học phí MT là 295,000 yên, vẫn đắt hơn 平成ドライビングカレッジ (261,500 yên).<br>• 3. 高田モータースクール: Dù học phí MT là 261,000 yên (thấp hơn 500 yên), nhưng từ ga Takada (tuyến 北西線) phải đi <b>xe buýt đưa đón 10 phút</b> (送迎バス10分), không thể đi bộ từ ga &rarr; Vi phạm điều kiện.<br>• 4. 平成ドライビングカレッジ: <b>(Đúng)</b> Từ ga Yamanaka trên tuyến 北西線 chỉ cần đi bộ 10 phút (徒歩10分) và mức học phí MT 261,500 yên là rẻ nhất trong nhóm trường thỏa mãn điều kiện."
         },
         {
           "id": 189,
@@ -2464,7 +2464,7 @@ window.JLPT_DATA[8] = {
             "一周コース。"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>❓ Câu hỏi:</b> Anika cùng 2 bạn (nhóm 3 người) muốn chọn lộ trình leo núi từ mục 「お勧めコース」 phù hợp nhất với cả 3 yêu cầu: đi tàu leo núi (登山鉄道), tổng thời gian tối đa 2 tiếng, điểm xuất phát và điểm kết thúc khác nhau.<br><b>📌 Dữ kiện bài đọc:</b> So sánh 4 lộ trình với 3 điều kiện: có tàu leo núi, ≤ 2 giờ, điểm đầu ≠ điểm cuối.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Lộ trình らくらくコース — Có tàu leo núi và thời gian 1 tiếng (≤ 2 tiếng), nhưng điểm xuất phát và điểm kết thúc đều là 北口 (北口 → 北口), trái với yêu cầu của Anika.<br>✅ <b>Đáp án 2 (Đúng):</b> Lộ trình 花を楽しむコース — Đáp ứng đủ cả 3 yêu cầu: đi tàu leo núi từ 北口 lên đỉnh, tổng thời gian 1,5 tiếng (≤ 2 tiếng), xuất phát ở 北口 và kết thúc ở 南口 (khác nơi).<br>❌ <b>Đáp án 3 (Sai):</b> Lộ trình 半周コース — Thời gian 1,5 tiếng và điểm đầu/cuối khác nhau (南口 → 北口), nhưng toàn bộ đi bộ, không đi tàu leo núi (登山鉄道), trái với yêu cầu của Teie.<br>❌ <b>Đáp án 4 (Sai):</b> Lộ trình 一周コース — Tổng thời gian là 3 tiếng (vượt quá giới hạn 2 tiếng của Sana) và điểm đầu/cuối đều là 南口 (trái với yêu cầu của Anika)."
+          "explanation": "<b>Dịch câu hỏi:</b> Anika cùng bạn (tổng 3 người) quyết định đi leo núi dã ngoại và chọn từ mục \"Lộ trình gợi ý\" (お勧めコース). Lộ trình nào phù hợp nhất với mong muốn của cả 3 người: Teie (muốn đi tàu leo núi 登山鉄道), Sana (tổng thời gian tối đa 2 tiếng), Anika (điểm xuất phát và điểm kết thúc khác nhau)?<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. らくらくコース。: Có đi tàu leo núi và tổng thời gian là 1 tiếng (&le; 2 tiếng), nhưng xuất phát ở Cổng Bắc (北口) và kết thúc cũng quay về Cổng Bắc (北口) &rarr; Trùng điểm đầu cuối, trái với mong muốn của Anika.<br>• 2. 花を楽しむコース。: <b>(Đúng)</b> Có đi tàu leo núi từ Cổng Bắc lên đỉnh núi (đạt yêu cầu của Teie), tổng thời gian 1.5 tiếng &le; 2 tiếng (đạt yêu cầu của Sana), xuất phát tại Cổng Bắc (北口) và kết thúc tại Cổng Nam (南口) (đạt yêu cầu của Anika).<br>• 3. 半周コース。: Thời gian 1.5 tiếng và điểm đầu (南口) khác điểm cuối (北口), nhưng toàn bộ hành trình đều đi bộ (徒歩), hoàn toàn không có tàu leo núi &rarr; Trái với mong muốn của Teie.<br>• 4. 一周コース。: Tuy có đi tàu leo núi nhưng tổng thời gian lên tới <b>3 tiếng</b> (&gt; 2 tiếng, trái với yêu cầu của Sana), đồng thời xuất phát và kết thúc đều ở Cổng Nam (南口) (trái với yêu cầu của Anika)."
         },
         {
           "id": 190,
@@ -2479,7 +2479,7 @@ window.JLPT_DATA[8] = {
             "出発時間は、午前8時30分から午前11時までの間で指定する必要がある。"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>❓ Câu hỏi:</b> Anh Dan muốn dùng tour có hướng dẫn vào tháng 10 cùng 15 đồng nghiệp (tổng 16 người). Điều nào đúng về lưu ý khi đăng ký?<br><b>📌 Dữ kiện bài đọc:</b> Mục 「ガイドツアーのご案内」 quy định: đăng ký qua điện thoại trước 18h của 10 ngày trước ngày đi; phí hướng dẫn mọi lộ trình đều 500円/người; định mức 1 nhóm là 10 người, từ 11 người trở lên sẽ chia thành nhiều nhóm vào ngày đi; giờ xuất phát từ lúc mở cửa (tháng 10~3 mở cửa lúc 9:00) đến 11:00.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Phải gọi điện đăng ký trước 18h của 3 ngày trước ngày đi — Sai chi tiết thời hạn: 3 ngày trước là hạn hủy (キャンセル), còn hạn đăng ký (申し込み) là 10 ngày trước.<br>❌ <b>Đáp án 2 (Sai):</b> Phí hướng dẫn thay đổi tùy theo lộ trình đã chọn — Trái với thông tin bài đọc: 「どのコースでも、ガイド料金は参加者1名につき500円です」 (lộ trình nào phí hướng dẫn cũng cố định 500円/người).<br>✅ <b>Đáp án 3 (Đúng):</b> Có thể đăng ký gộp chung nhưng đến ngày đi phải chia thành nhiều nhóm — Khớp hoàn toàn vì đoàn có 16 người (≥ 11 người), bài đọc nêu rõ: 「11名以上でお申し込みの場合、当日複数のグループに分かれていただきます」.<br>❌ <b>Đáp án 4 (Sai):</b> Phải chỉ định giờ xuất phát trong khoảng 8:30 đến 11:00 — Sai thời điểm mở cửa: anh Dan đi vào tháng 10, mà khung giờ tháng 10~3 mở cửa lúc 9:00 sáng (8:30 chỉ áp dụng từ tháng 4~9)."
+          "explanation": "<b>Dịch câu hỏi:</b> Anh Dan dự định sử dụng tour có hướng dẫn viên (ガイドツアー) vào tháng 10 cùng với 15 đồng nghiệp trong công ty (tổng cộng 16 người). Điều nào sau đây ĐÚNG về những điểm cần lưu ý khi đăng ký?<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 申し込みはツアーを希望する日の3日前の午後6時までに電話する必要がある。: Sai. Mốc 3 ngày trước lúc 18:00 là hạn <b>hủy tour</b> (キャンセル), còn hạn <b>đăng ký</b> (お申し込み) là 10 ngày trước lúc 18:00.<br>• 2. ガイド料金はどの「お勧めコース」を選ぶかによって変わる。: Sai. Thông báo nêu rõ bất kể chọn lộ trình nào thì phí hướng dẫn đều cố định là 500 yên/người tham gia (どのコースでも、ガイド料金は参加者1名につき500円です).<br>• 3. 申し込みはまとめてできるが、当日は複数のグループに分かれなければならない。: <b>(Đúng)</b> Anh Dan và 15 đồng nghiệp là tổng 16 người (&ge; 11 người). Quy định ghi rõ định mức 1 nhóm tối đa 10 người; nếu đăng ký từ 11 người trở lên thì vào ngày đi phải tách thành nhiều nhóm (11名以上でお申し込みの場合、当日複数のグループに分かれていただきます).<br>• 4. 出発時間は、午前8時30分から午前11時までの間で指定する必要がある。: Sai. Anh Dan đi vào <b>tháng 10</b>, mà trong giai đoạn tháng 10~tháng 3 công viên mở cửa lúc <b>9:00 sáng</b> (午前9時), nên chỉ có thể chọn giờ xuất phát từ 9:00 đến 11:00 (khung 8:30 chỉ áp dụng từ tháng 4~9)."
         },
         {
           "id": 191,
@@ -2494,7 +2494,7 @@ window.JLPT_DATA[8] = {
             "4つ"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>❓ Câu hỏi:</b> Shane là du học sinh đang học tâm lý học ở đại học, có bằng N1, nói được tiếng Anh, muốn làm thêm 2 ngày/tuần từ khoảng 18:00 trong 3 tiếng (18:00~21:00). Có mấy công ty Shane có thể ứng tuyển?<br><b>📌 Dữ kiện bài đọc:</b> Kiểm tra từng công ty với điều kiện: ca làm 18:00~21:00 (3 tiếng), 2 ngày/tuần, N1, đang là sinh viên đại học (chưa tốt nghiệp). Chỉ có <b>日之国屋スーパー</b> (16:00~22:00, ≥ 3h, N3 trở lên) và <b>居酒屋わいわい</b> (16:00~22:00, ≥ 3h, N4/N3 trở lên) là phù hợp — tổng 2 nơi. Các nơi khác bị loại: 東京グリーンサービス (không có ca 18~21h), トークハート (ca 8 tiếng cố định), Good jobサービス (yêu cầu tối thiểu 4h/ngày), ワンダーキッズ (yêu cầu đã tốt nghiệp khoa giáo dục/tâm lý, trong khi Shane mới đang học).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> 1 công ty — Thiếu 1 nơi phù hợp vì cả 日之国屋スーパー lẫn 居酒屋わいわい đều cho phép chọn giờ tự do từ 3 tiếng trở lên trong khung 16:00~22:00.<br>✅ <b>Đáp án 2 (Đúng):</b> 2 công ty — Chính xác là 日之国屋スーパー và 居酒屋わいわい đáp ứng đầy đủ thời gian (18:00~21:00, 3 tiếng) và yêu cầu tuyển dụng.<br>❌ <b>Đáp án 3 (Sai):</b> 3 công ty — Sai do tính nhầm thêm ワンダーキッズ (bỏ sót điều kiện đã tốt nghiệp 「卒業していること」) hoặc Good jobサービス (bỏ sót điều kiện tối thiểu 4h/ngày).<br>❌ <b>Đáp án 4 (Sai):</b> 4 công ty — Sai vì đã tính thêm nhiều công ty không khớp khung giờ 3 tiếng buổi tối hoặc điều kiện tốt nghiệp đại học."
+          "explanation": "<b>Dịch câu hỏi:</b> Shane là du học sinh đang theo học ngành tâm lý học tại trường đại học. Bạn ấy đã đỗ JLPT N1 và nói được tiếng Anh. Bạn ấy muốn làm thêm 2 ngày/tuần, khoảng từ 6 giờ tối (18:00) trong 3 tiếng (18:00~21:00). Có bao nhiêu công ty Shane có thể ứng tuyển?<br><b>Kiểm tra từng tin tuyển dụng:</b><br>- 東京グリーンサービス: Chỉ có ca ①7:30~9:00 và ②22:00~24:00 &rarr; Không có ca 18:00~21:00 (Loại).<br>- トークハート: Bắt buộc làm ca 8 tiếng (①9:00~17:00 hoặc ②13:00~21:00) &rarr; Không nhận làm 3 tiếng từ 18:00 (Loại).<br>- <b>日之国屋スーパー</b>: Ca ③16:00~22:00 (thời gian tự do, tối thiểu 3h/ngày), yêu cầu N3 trở lên, không cần kinh nghiệm &rarr; Phù hợp (1).<br>- <b>居酒屋わいわい</b>: Ca ②16:00~22:00 (thời gian tự do, tối thiểu 3h/ngày), yêu cầu N4/N3 trở lên &rarr; Phù hợp (2).<br>- Good jobサービス: Yêu cầu làm tối thiểu 4 tiếng/ngày (1日4h以上) &rarr; Shane chỉ làm 3 tiếng (Loại).<br>- ワンダーキッズ: Yêu cầu <b>đã tốt nghiệp</b> khoa giáo dục/tâm lý (卒業していること) &rarr; Shane vẫn đang học đại học, chưa tốt nghiệp (Loại).<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 1つ: Sai, vì bỏ sót một trong hai nơi phù hợp là 日之国屋スーパー hoặc 居酒屋わいわい.<br>• 2. 2つ: <b>(Đúng)</b> Có đúng 2 nơi thỏa mãn toàn bộ điều kiện thời gian (18:00~21:00, 3 tiếng) và năng lực là 日之国屋スーパー và 居酒屋わいわい.<br>• 3. 3つ: Sai, thường do không để ý điều kiện \"đã tốt nghiệp khoa giáo dục/tâm lý\" của ワンダーキッズ (Shane mới đang là sinh viên) hoặc điều kiện \"từ 4 tiếng/ngày\" của Good jobサービス.<br>• 4. 4つ: Sai, tính thừa cả các công ty không đáp ứng được khung giờ 18:00~21:00 trong 3 tiếng như トークハート, Good jobサービス hay ワンダーキッズ."
         },
         {
           "id": 192,
@@ -2509,7 +2509,7 @@ window.JLPT_DATA[8] = {
             "Good jobサービス"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>❓ Câu hỏi:</b> Sarah có tiếng mẹ đẻ là tiếng Anh, muốn làm trong lúc con đi học (9:00~15:00, tức 6 tiếng), biết thao tác máy tính cơ bản, có N2, chưa từng đi làm thêm. Công việc nào mang lại thu nhập cao nhất cho Sarah (không tính phí đi lại)?<br><b>📌 Dữ kiện bài đọc:</b> Với khung giờ 9:00~15:00 (6 tiếng) và chưa có kinh nghiệm: so sánh các nơi có thể ứng tuyển là 日之国屋スーパー (9~12h: 1,300×3 = 3,900円; 12~15h: 1,350×3 = 4,050円 → tổng <b>7,950円</b>) và Good jobサービス (1,250×6 = <b>7,500円</b>, không được +100円 vì chưa có kinh nghiệm văn phòng).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> トークハート — Không ứng tuyển được vì thời gian làm việc là 8 tiếng (9:00~17:00 hoặc 13:00~21:00), vượt quá khung giờ 9:00~15:00 của Sarah.<br>✅ <b>Đáp án 2 (Đúng):</b> 日之国屋スーパー — Được chọn giờ tự do trong khung 9:00~15:00, chưa có kinh nghiệm vẫn nhận, tổng thu nhập 1 ngày là 1,300×3 + 1,350×3 = 7,950円, cao nhất trong các lựa chọn phù hợp.<br>❌ <b>Đáp án 3 (Sai):</b> 居酒屋わいわい — Ca làm bắt đầu từ 12:00 (12:00~16:00), chỉ làm được 3 tiếng (12:00~15:00) với tối đa 1,300×3 = 3,900円, thấp hơn nhiều.<br>❌ <b>Đáp án 4 (Sai):</b> Good jobサービス — Dù đủ điều kiện ứng tuyển (N2, biết máy tính, làm 6 tiếng ≥ 4 tiếng) nhưng vì chưa có kinh nghiệm nên lương chỉ 1,250×6 = 7,500円, thấp hơn 日之国屋スーパー (7,950円)."
+          "explanation": "<b>Dịch câu hỏi:</b> Chị Sara có tiếng mẹ đẻ là tiếng Anh, muốn làm việc trong lúc con đi học (9:00~15:00, tức 6 tiếng/ngày). Chị biết thao tác máy tính cơ bản, đã đỗ N2 và chưa từng làm thêm bao giờ. Công việc nào mang lại thu nhập tốt nhất cho chị Sara (không tính tiền đi lại)?<br><b>So sánh các lựa chọn:</b><br>- 日之国屋スーパー (Nhận làm tự do 9:00~15:00, N3 trở lên, không cần kinh nghiệm):<br>  + 9:00~12:00: 3 giờ &times; 1,300 yên = 3,900 yên<br>  + 12:00~15:00: 3 giờ &times; 1,350 yên = 4,050 yên<br>  + Tổng thu nhập: <b>7,950 yên/ngày</b>.<br>- Good jobサービス (Nhận làm 9:00~15:00, N2, máy tính cơ bản, không cần kinh nghiệm): Vì chưa có kinh nghiệm văn phòng nên lương 1,250 yên/giờ &times; 6 giờ = <b>7,500 yên/ngày</b>.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. トークハート: Tuy đáp ứng tiếng Anh bản ngữ, N2 và chưa cần kinh nghiệm nhưng công ty chỉ có 2 ca cố định 8 tiếng (9:00~17:00 hoặc 13:00~21:00), không khớp khung giờ 9:00~15:00 của chị Sara.<br>• 2. 日之国屋スーパー: <b>(Đúng)</b> Cho phép làm linh hoạt từ 9:00~15:00 (đủ điều kiện &ge;3h, N3+, chưa kinh nghiệm), tổng thu nhập đạt 7,950 yên/ngày — cao nhất trong các lựa chọn phù hợp.<br>• 3. 居酒屋わいわい: Không có ca làm buổi sáng (chỉ mở ca từ 12:00 trưa trở đi), nên không thể làm trọn khung 9:00~15:00 (nếu chỉ làm 12:00~15:00 thì tối đa chỉ được 3,750~3,900 yên).<br>• 4. Good jobサービス: Phù hợp điều kiện thời gian và kỹ năng, nhưng vì chị Sara chưa từng làm thêm nên không được cộng 100 yên/giờ kinh nghiệm văn phòng; tổng lương chỉ là 1,250 &times; 6 = 7,500 yên/ngày, thấp hơn 日之国屋スーパー."
         },
         {
           "id": 193,
@@ -2524,7 +2524,7 @@ window.JLPT_DATA[8] = {
             "3,250円"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>❓ Câu hỏi:</b> Anh Matsumoto đã rời câu lạc bộ nửa năm trước, đầu tháng 3 cùng bạn là Aoki tái gia nhập gói hội viên buổi tối ngày thường (平日夜間会員: 6,500円/tháng). Khi tái gia nhập, anh Matsumoto phải trả bao nhiêu tiền?<br><b>📌 Dữ kiện bài đọc:</b> Quy định ghi rõ: người tái gia nhập trong vòng chưa đầy 1 năm kể từ khi rời hội (退会後1年未満) sẽ <b>không thuộc đối tượng áp dụng cả 3 ưu đãi ①~③</b>. Do đó, anh Matsumoto phải đóng đủ toàn bộ chi phí thủ tục nhập hội: phí nhập hội 5,400円 + phí thủ tục lần đầu 3,000円 + hội phí 2 tháng đầu (6,500円 × 2 = 13,000円) = <b>21,400円</b>.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> 21,400円 — Tính đúng tổng 5,400 + 3,000 + 6,500×2 = 21,400円 do anh Matsumoto mới nghỉ nửa năm nên không được hưởng bất kỳ ưu đãi nào.<br>❌ <b>Đáp án 2 (Sai):</b> 18,400円 — Sai vì đã trừ nhầm phí thủ tục 3,000円 theo ưu đãi ③ (đi 2 người), quên rằng người nghỉ dưới 1 năm không được áp dụng cả ưu đãi ③.<br>❌ <b>Đáp án 3 (Sai):</b> 16,000円 — Sai vì đã trừ nhầm phí nhập hội 5,400円 theo ưu đãi ①, trong khi anh Matsumoto không thuộc diện hưởng chiến dịch.<br>❌ <b>Đáp án 4 (Sai):</b> 3,250円 — Sai hoàn toàn vì áp dụng nhầm cả 3 ưu đãi ①, ②, ③ (chỉ trả nửa tháng 4 là 6,500/2 = 3,250円)."
+          "explanation": "<b>Dịch câu hỏi:</b> Anh Matsumoto đã rút khỏi câu lạc bộ cách đây nửa năm, nhưng nay quyết định tái gia nhập cùng bạn là anh Aoki vào đầu tháng 3 với gói thành viên buổi tối ngày thường (平日夜間会員: 6,500 yên/tháng). Khi tái gia nhập, anh Matsumoto phải trả bao nhiêu tiền?<br><b>Căn cứ từ thông báo:</b><br>- Phí gia nhập thông thường gồm: Phí nhập hội (入会金 5,400 yên) + Phí thủ tục ban đầu (初回手数料 3,000 yên) + Hội phí 2 tháng đầu.<br>- Lưu ý quan trọng: Các ưu đãi ①~③ <b>chỉ áp dụng</b> cho người lần đầu gia nhập và người đã nghỉ <b>từ 1 năm trở lên</b>. Người tái gia nhập dưới 1 năm (退会後1年未満) <b>KHÔNG thuộc đối tượng</b> hưởng bất kỳ ưu đãi ①~③ nào.<br>- Anh Matsumoto mới nghỉ <b>nửa năm</b> (&lt; 1 năm) nên phải đóng đủ tất cả các khoản (kể cả việc đi cùng bạn cũng không được hưởng ưu đãi ③): 5,400 + 3,000 + (6,500 &times; 2) = <b>21,400 yên</b>.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 21,400円: <b>(Đúng)</b> Bao gồm đủ phí nhập hội (5,400 yên) + phí thủ tục ban đầu (3,000 yên) + hội phí 2 tháng đầu của gói 平日夜間会員 (6,500 &times; 2 = 13,000 yên) = 21,400 yên vì anh mới nghỉ nửa năm nên không được hưởng ưu đãi ①~③.<br>• 2. 18,400円: Sai, vì tính nhầm rằng đi cùng bạn Aoki sẽ được miễn phí thủ tục 3,000 yên theo ưu đãi ③ (5,400 + 13,000 = 18,400 yên), quên mất người nghỉ dưới 1 năm không được hưởng cả ưu đãi ③.<br>• 3. 16,000円: Sai, vì tính nhầm được miễn phí nhập hội 5,400 yên theo ưu đãi ① (3,000 + 13,000 = 16,000 yên).<br>• 4. 3,250円: Sai, vì áp dụng nhầm toàn bộ ưu đãi ①, ②, ③ (miễn phí nhập hội, miễn phí thủ tục, miễn tháng 3 và chỉ đóng một nửa tháng 4 là 6,500 &divide; 2 = 3,250 yên)."
         },
         {
           "id": 194,
@@ -2539,7 +2539,7 @@ window.JLPT_DATA[8] = {
             "5,400円"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>❓ Câu hỏi:</b> Morimoto cùng bạn là Nakamura đi tham quan chung, nhưng ngày 20/3 chỉ có một mình Morimoto đăng ký gói hội viên ban ngày ngày thường (平日昼間会員: 4,800円/tháng). Morimoto gia nhập lần đầu thì khi đăng ký phải trả bao nhiêu tiền?<br><b>📌 Dữ kiện bài đọc:</b> Morimoto gia nhập lần đầu vào ngày 20/3 (trước 31/3) nên được hưởng ưu đãi ① (miễn phí nhập hội 5,400円) và ưu đãi ② (miễn hội phí tháng 3, giảm nửa hội phí tháng 4: 4,800 ÷ 2 = 2,400円). Tuy nhiên vì chỉ có 1 mình đăng ký nên <b>không</b> được hưởng ưu đãi ③ (phải đóng phí thủ tục 3,000円). Tổng cộng: 0 + 3,000 + 0 + 2,400 = <b>5,400円</b>.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> 18,000円 — Sai vì không áp dụng ưu đãi nào cả (5,400 + 3,000 + 4,800×2 = 18,000円), trái với việc Morimoto nhập hội lần đầu trước 31/3.<br>❌ <b>Đáp án 2 (Sai):</b> 10,200円 — Sai vì tính nhầm hội phí tháng 3 vẫn phải đóng (3,000 + 4,800 + 2,400 = 10,200円), bỏ sót ưu đãi ② miễn phí tháng 3.<br>❌ <b>Đáp án 3 (Sai):</b> 7,200円 — Sai vì tính nhầm hội phí tháng 4 không giảm giá hoặc nhầm sang phí của gói khác.<br>✅ <b>Đáp án 4 (Đúng):</b> 5,400円 — Tính chính xác: phí nhập hội 0円 (ưu đãi ①) + phí thủ tục 3,000円 (không hưởng ưu đãi ③ do đăng ký 1 mình) + tháng 3: 0円 + tháng 4 giảm một nửa: 2,400円 (ưu đãi ②) = 5,400円."
+          "explanation": "<b>Dịch câu hỏi:</b> Bạn Morimoto và bạn Nakamura cùng đi tham quan câu lạc bộ, nhưng vào ngày 20/3 chỉ có một mình bạn Morimoto đăng ký gia nhập gói thành viên ban ngày ngày thường (平日昼間会員: 4,800 yên/tháng). Bạn Morimoto là người lần đầu gia nhập. Khi gia nhập phải đóng bao nhiêu tiền?<br><b>Tính toán theo quy định:</b><br>- Bạn Morimoto là <b>người lần đầu gia nhập</b> vào ngày 20/3 (trước 31/3) nên ĐƯỢC hưởng ưu đãi ① (miễn phí nhập hội 5,400 yên &rarr; 0 yên) và ưu đãi ② (miễn hội phí tháng 3 &rarr; 0 yên; hội phí tháng 4 giảm nửa giá: 4,800 &divide; 2 = 2,400 yên).<br>- Tuy đi tham quan cùng bạn nhưng <b>chỉ có một mình Morimoto đăng ký</b> gia nhập nên KHÔNG đủ điều kiện \"từ 2 người trở lên cùng gia nhập\" của ưu đãi ③ &rarr; vẫn phải đóng phí thủ tục ban đầu <b>3,000 yên</b>.<br>- Tổng số tiền phải trả: 0 + 3,000 + 0 + 2,400 = <b>5,400 yên</b>.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 18,000円: Sai, đây là mức phí nguyên giá khi không áp dụng bất kỳ ưu đãi nào (5,400 + 3,000 + 4,800 &times; 2 = 18,000 yên), trong khi Morimoto lần đầu gia nhập được hưởng ưu đãi ① và ②.<br>• 2. 10,200円: Sai, tính nhầm hội phí tháng 3 không được miễn (3,000 + 4,800 + 2,400 = 10,200 yên), bỏ sót phần \"miễn hội phí tháng 3\" của ưu đãi ②.<br>• 3. 7,200円: Sai, đây là phép tính nhầm hội phí 1.5 tháng (4,800 + 2,400 = 7,200 yên), vừa áp dụng sai ưu đãi ② (tháng 3 được miễn hoàn toàn) vừa bỏ sót phí thủ tục ban đầu 3,000 yên.<br>• 4. 5,400円: <b>(Đúng)</b> Chỉ cần đóng phí thủ tục ban đầu (3,000 yên, do đăng ký 1 mình nên không hưởng ưu đãi ③) + nửa giá hội phí tháng 4 (2,400 yên theo ưu đãi ②) = 5,400 yên (phí nhập hội và tháng 3 đều được miễn)."
         }
       ]
     },
@@ -2561,7 +2561,7 @@ window.JLPT_DATA[8] = {
             "みつしつ"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>密接（みっせつ）</b>: mật thiết, gắn bó chặt chẽ."
+          "explanation": "<b>密接（みっせつ）</b> [Hán Việt: MẬT TIẾP]: mật thiết, gắn bó chặt chẽ không tách rời.<br><b>Dịch nghĩa:</b> Tâm hồn và thể xác của con người gắn kết mật thiết với nhau.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. みっせつ: <b>(Đúng)</b> Chữ 「密」 đọc là 「みつ」, ghép với 「接（せつ）」 tạo biến âm xúc âm thành 「みっせつ」.<br>• 2. みつせつ: Sai vì thiếu biến âm xúc âm 「っ」 khi ghép hai âm tiết 「みつ」 và 「せつ」.<br>• 3. みっしつ: Sai vì đọc nhầm chữ 「接（せつ）」 thành 「しつ」 (dễ nhầm với từ 「密室・みっしつ」 nghĩa là căn phòng kín).<br>• 4. みつしつ: Sai kép cả lỗi không biến âm xúc âm lẫn đọc nhầm chữ 「接（せつ）」 thành 「しつ」."
         },
         {
           "id": 196,
@@ -2576,7 +2576,7 @@ window.JLPT_DATA[8] = {
             "ためて"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>占める（しめる）</b>: chiếm (tỷ lệ, diện tích)."
+          "explanation": "<b>占める（しめる）</b> [Hán Việt: CHIẾM]: chiếm (tỷ lệ, diện tích, vị trí).<br><b>Dịch nghĩa:</b> Biển chiếm 70% diện tích Trái Đất.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. きめて: Sai vì đây là cách đọc của chữ 「決める」（quyết định）, nhầm lẫn với chữ 「占」.<br>• 2. しめて: <b>(Đúng)</b> Âm Kunyomi chuẩn của 「占める」 là 「しめる」, chia sang thể て là 「しめて」.<br>• 3. こめて: Sai vì đây là cách đọc của chữ 「込める」（chất chứa, dồn tâm huyết vào）, không phải chữ 「占」.<br>• 4. ためて: Sai vì đây là cách đọc của chữ 「溜める / 貯める」（tích tụ, để dành）, không phải chữ 「占」."
         },
         {
           "id": 197,
@@ -2591,7 +2591,7 @@ window.JLPT_DATA[8] = {
             "とうぼう"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>逃亡（とうぼう）</b>: đào tẩu, chạy trốn."
+          "explanation": "<b>逃亡（とうぼう）</b> [Hán Việt: ĐÀO VONG]: đào tẩu, bỏ trốn.<br><b>Dịch nghĩa:</b> Khi nguy hiểm cận kề thì việc bỏ chạy khỏi nơi đó cũng là điều đành chịu.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. ちょうぼう: Sai vì đọc nhầm chữ 「逃（とう）」 thành 「ちょう」 (dễ nhầm với 「眺望・ちょうぼう」 nghĩa là tầm nhìn, phong cảnh).<br>• 2. ちょうもう: Sai cả hai chữ khi đọc nhầm 「逃（とう）」 thành 「ちょう」 và 「亡（ぼう）」 thành 「もう」.<br>• 3. とうもう: Sai vì đọc đúng chữ 「逃（とう）」 nhưng đọc nhầm chữ 「亡（ぼう）」 thành 「もう」.<br>• 4. とうぼう: <b>(Đúng)</b> Ghép chuẩn âm Onyomi của 「逃（とう）」 và 「亡（ぼう）」 tạo thành 「とうぼう」."
         },
         {
           "id": 198,
@@ -2606,7 +2606,7 @@ window.JLPT_DATA[8] = {
             "ようしい"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>幼稚（ようち）</b>: ấu trĩ, trẻ con."
+          "explanation": "<b>幼稚（ようち）</b> [Hán Việt: ẤU TRĨ]: ấu trĩ, trẻ con, non nớt.<br><b>Dịch nghĩa:</b> Hãy ngừng những cuộc cãi vã trẻ con như con nít lại và cùng ngồi nói chuyện với nhau đi.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. ようが: Sai vì đọc nhầm chữ 「稚（ち）」 thành 「が」 (dễ nhầm với 「優雅・ゆうが」 hoặc 「洋画・ようが」).<br>• 2. ようすい: Sai vì đọc nhầm chữ 「稚（ち）」 thành 「すい」 (nhầm nét chữ 「稚」 với các chữ có âm 「すい」).<br>• 3. ようち: <b>(Đúng)</b> Âm Onyomi chuẩn của 「幼（よう）」 ghép với 「稚（ち）」 là 「ようち」.<br>• 4. ようしい: Sai vì đọc nhầm âm chữ 「稚（ち）」 thành 「しい」."
         },
         {
           "id": 199,
@@ -2621,7 +2621,7 @@ window.JLPT_DATA[8] = {
             "にぎります"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>握る（にぎる）</b>: nắm, cầm chặt."
+          "explanation": "<b>握る（にぎる）</b> [Hán Việt: ÁC]: nắm, cầm chặt trong tay.<br><b>Dịch nghĩa:</b> Cầm vô-lăng xe ô tô bằng cả hai tay.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. まもります: Sai vì đây là cách đọc của 「守ります」（bảo vệ, giữ gìn, tuân thủ）.<br>• 2. はかります: Sai vì đây là cách đọc của 「図ります / 計ります / 測ります」（đo lường, tính toán, mưu tính）.<br>• 3. さわります: Sai vì đây là cách đọc của 「触ります」（sờ, chạm vào）.<br>• 4. にぎります: <b>(Đúng)</b> Âm Kunyomi chuẩn của 「握ります」 là 「にぎります」 (nắm chặt)."
         },
         {
           "id": 200,
@@ -2636,7 +2636,7 @@ window.JLPT_DATA[8] = {
             "登禄"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>登録（とうろく）</b>: đăng ký."
+          "explanation": "<b>登録（とうろく）</b> [Hán Việt: ĐĂNG LỤC]: đăng ký, ghi danh vào hệ thống.<br><b>Dịch nghĩa:</b> Trước tiên hãy đăng ký tên và thông tin liên lạc.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 問録: Sai chữ đầu 「問」（VẤN - hỏi, như trong 「質問」）, phải dùng 「登」（ĐĂNG - lên, ghi tên）; từ 「問録」 không tồn tại.<br>• 2. 問禄: Sai cả hai chữ: 「問」（hỏi） và 「禄」（LỘC - bổng lộc, phúc lộc）; từ không tồn tại.<br>• 3. 登録: <b>(Đúng)</b> Chữ 「登」（ĐĂNG） ghép với 「録」（LỤC - ghi chép） tạo thành từ 「登録（とうろく）」.<br>• 4. 登禄: Sai chữ sau khi nhầm 「録」（ghi chép） thành 「禄」（bổng lộc）; từ 「登禄」 không tồn tại."
         },
         {
           "id": 201,
@@ -2651,7 +2651,7 @@ window.JLPT_DATA[8] = {
             "訂論"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>討論（とうろん）</b>: thảo luận, tranh luận."
+          "explanation": "<b>討論（とうろん）</b> [Hán Việt: THẢO LUẬN]: thảo luận, tranh luận về một vấn đề.<br><b>Dịch nghĩa:</b> Xin mời mọi người thảo luận sôi nổi về vấn đề này.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 討論: <b>(Đúng)</b> Chữ 「討」（THẢO - 「とう」） ghép với 「論」（LUẬN - 「ろん」） tạo thành 「討論（とうろん）」.<br>• 2. 対論: Sai chữ đầu 「対」（ĐỐI - 「たい」）, không đọc là 「とう」 và không dùng thay cho 「討論」.<br>• 3. 訂倫: Sai cả hai chữ: 「訂」（ĐÍNH - sửa chữa, đọc là 「てい」） và 「倫」（LUÂN - luân lý, đọc là 「りん」）; từ không tồn tại.<br>• 4. 訂論: Sai chữ đầu 「訂」（ĐÍNH - 「てい」, như trong 「訂正」）, không đọc là 「とう」; từ không tồn tại."
         },
         {
           "id": 202,
@@ -2666,7 +2666,7 @@ window.JLPT_DATA[8] = {
             "促いて"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>導く（みちびく）</b>: dẫn dắt."
+          "explanation": "<b>導く（みちびく）</b> [Hán Việt: ĐẠO]: dẫn dắt, đưa lối.<br><b>Dịch nghĩa:</b> Âm nhạc đã dẫn dắt tôi bước vào thế giới của những giấc mơ.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 導いて: <b>(Đúng)</b> Động từ 「導く（みちびく）」 chia sang thể て là 「導いて（みちびいて）」.<br>• 2. 誘いて: Sai vì chữ 「誘」（DỤ） đọc là 「さそう」（rủ rê, lôi cuốn）, chia thể て là 「誘って」, không đọc là 「みちびいて」.<br>• 3. 率いて: Sai vì chữ 「率」（SUẤT） đọc là 「ひきいる」（dẫn đầu, chỉ huy một nhóm）, không dùng âm 「みちびいて」.<br>• 4. 促いて: Sai vì chữ 「促」（XÚC） đọc là 「うながす」（thúc giục）, chia thể て là 「促して」, không đọc là 「みちびいて」."
         },
         {
           "id": 203,
@@ -2681,7 +2681,7 @@ window.JLPT_DATA[8] = {
             "招待"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>招待（しょうたい）</b>: chiêu đãi, mời."
+          "explanation": "<b>招待（しょうたい）</b> [Hán Việt: CHIÊU ĐÃI]: mời, chiêu đãi khách.<br><b>Dịch nghĩa:</b> Những người được mời đến bữa tiệc toàn là người nổi tiếng.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 紹持: Sai cả hai chữ: 「紹」（THIỆU - giới thiệu trong 「紹介」） và 「持」（TRÌ - cầm nắm）; từ không tồn tại.<br>• 2. 紹待: Sai chữ đầu vì nhầm 「招」（chiêu mời） sang 「紹」（giới thiệu）; từ không tồn tại.<br>• 3. 招持: Sai chữ sau vì nhầm 「待」（đãi, tiếp đón） sang 「持」（cầm nắm）; từ không tồn tại.<br>• 4. 招待: <b>(Đúng)</b> Chữ 「招」（CHIÊU - mời gọi） ghép với 「待」（ĐÃI - tiếp đãi） tạo thành 「招待（しょうたい）」."
         },
         {
           "id": 204,
@@ -2696,7 +2696,7 @@ window.JLPT_DATA[8] = {
             "濡っぽい"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>湿っぽい（しめっぽい）</b>: ẩm ướt."
+          "explanation": "<b>湿っぽい（しめっぽい）</b> [Hán Việt: THẤP]: ẩm ướt, âm ẩm.<br><b>Dịch nghĩa:</b> Chiếc áo sơ mi phơi ban ngày mà đến giờ vẫn còn âm ẩm.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 泡っぽい: Sai vì chữ 「泡」（BÀO - bọt, bong bóng, đọc là 「あわ」） không tạo thành từ 「しめっぽい」.<br>• 2. 温っぽい: Sai vì chữ 「温」（ÔN - ấm áp, đọc là 「あたた / ぬる」）, không đọc là 「しめ」.<br>• 3. 湿っぽい: <b>(Đúng)</b> Chữ 「湿」（THẤP - ẩm ướt, trong 「湿る・しめる」） ghép với hậu tố 「～っぽい」 thành 「湿っぽい（しめっぽい）」.<br>• 4. 濡っぽい: Sai vì chữ 「濡」（NHU - ướt sũng, đọc là 「ぬれる」） không đọc là 「しめ」 và không ghép thành 「濡っぽい」."
         },
         {
           "id": 205,
@@ -2710,7 +2710,7 @@ window.JLPT_DATA[8] = {
             "割"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>出席率（しゅっせきりつ）</b>: tỷ lệ đi học chuyên cần."
+          "explanation": "<b>出席率（しゅっせきりつ）</b>: tỷ lệ đi học chuyên cần (hậu tố 「～率（りつ）」 chỉ tỷ lệ phần trăm).<br><b>Dịch nghĩa:</b> Ở trường tiếng Nhật thì không chỉ bài kiểm tra mà tỷ lệ đi học chuyên cần cũng rất quan trọng.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 量（りょう）: Hậu tố chỉ số lượng, khối lượng (ví dụ: 「生産量」 sản lượng, 「仕事量」 khối lượng công việc). Không ghép thành 「出席量」.<br>• 2. 率（りつ）: <b>(Đúng)</b> Hậu tố chỉ tỷ suất, tỷ lệ (ví dụ: 「出席率」 tỷ lệ đi học, 「合格率」 tỷ lệ đỗ, 「失業率」 tỷ lệ thất nghiệp).<br>• 3. 比（ひ）: Hậu tố chỉ tỷ số so sánh giữa hai vế (ví dụ: 「男女比」 tỷ lệ nam nữ). Không dùng 「出席比」.<br>• 4. 割（わり）: Chỉ đơn vị phần mười hoặc ghép trong 「割引」（giảm giá）, 「割合」（tỷ lệ）, không làm hậu tố trực tiếp sau 「出席」."
         },
         {
           "id": 206,
@@ -2724,7 +2724,7 @@ window.JLPT_DATA[8] = {
             "例"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>男女別（だんじょべつ）</b>: phân theo giới tính nam nữ."
+          "explanation": "<b>男女別（だんじょべつ）</b>: phân chia theo giới tính nam – nữ (hậu tố 「～別（べつ）」 nghĩa là phân loại theo từng mục/nhóm).<br><b>Dịch nghĩa:</b> Tôi đã sắp xếp mức độ sử dụng báo chí phân theo độ tuổi và giới tính nam nữ.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 別（べつ）: <b>(Đúng)</b> Hậu tố chỉ sự phân chia theo tiêu chí (ví dụ: 「男女別」 theo giới tính, 「年齢別」 theo độ tuổi, 「国別」 theo quốc gia).<br>• 2. 用（よう）: Hậu tố mang nghĩa \"dành cho mục đích/đối tượng nào đó\" (ví dụ: 「子供用」 dành cho trẻ em, 「業務用」 dùng cho kinh doanh). Không hợp ngữ cảnh phân loại thống kê.<br>• 3. 分（ぶん）: Hậu tố chỉ \"phần, khẩu phần, lượng của...\" (ví dụ: 「3日分」 phần của 3 ngày, 「二人分」 phần cho 2 người). Không dùng để phân nhóm dữ liệu.<br>• 4. 例（れい）: Hậu tố mang nghĩa \"ví dụ, trường hợp\" (ví dụ: 「成功例」 ví dụ thành công, 「失敗例」 trường hợp thất bại). Không ghép thành 「男女例」."
         },
         {
           "id": 207,
@@ -2738,7 +2738,7 @@ window.JLPT_DATA[8] = {
             "類"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>諸外国（しょがいこく）</b>: các nước ngoài."
+          "explanation": "<b>諸外国（しょがいこく）</b>: các nước ngoài (tiền tố 「諸～（しょ～）」 mang nghĩa \"các, nhiều\").<br><b>Dịch nghĩa:</b> Hôm nay tôi đã học về chế độ giáo dục của các nước ngoài.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 多（た）: Tiền tố mang nghĩa \"nhiều, đa\" (ví dụ: 「多目的」 đa mục đích, 「多方面」 nhiều phương diện), không kết hợp thành 「多外国」.<br>• 2. 諸（しょ）: <b>(Đúng)</b> Tiền tố chỉ số nhiều mang sắc thái trang trọng, có nghĩa là \"các...\" (ví dụ: 「諸外国」 các nước ngoài, 「諸問題」 các vấn đề, 「諸事情」 các hoàn cảnh khác nhau).<br>• 3. 各（かく）: Tiền tố nghĩa là \"mỗi, từng\" (ví dụ: 「各国」 từng quốc gia, 「各地」 từng địa phương), nhưng tiếng Nhật không nói 「各外国」.<br>• 4. 類（るい）: Hậu tố chỉ chủng loại, tương đồng (ví dụ: 「書類」 giấy tờ, 「人類」 nhân loại), không làm tiền tố ghép thành 「類外国」."
         },
         {
           "id": 208,
@@ -2752,7 +2752,7 @@ window.JLPT_DATA[8] = {
             "法"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>交替制（こうたいせい）</b>: chế độ làm theo ca."
+          "explanation": "<b>交替制（こうたいせい）</b>: chế độ làm việc luân phiên theo ca (hậu tố 「～制（せい）」 chỉ chế độ, quy chế).<br><b>Dịch nghĩa:</b> Công việc được thực hiện theo chế độ làm việc luân phiên theo ca.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 制（せい）: <b>(Đúng)</b> Hậu tố chỉ chế độ, hệ thống vận hành (ví dụ: 「交替制」 chế độ làm theo ca, 「予約制」 chế độ đặt chỗ trước, 「会員制」 chế độ hội viên).<br>• 2. 形（けい / がた）: Hậu tố chỉ hình dạng, mẫu mã hoặc thể ngữ pháp (ví dụ: 「小型」 cỡ nhỏ, 「進行形」 thể tiếp diễn), không ghép thành 「交替形」.<br>• 3. 状（じょう）: Hậu tố chỉ hình trạng hoặc thư từ/giấy tờ (ví dụ: 「招待状」 thiệp mời, 「網状」 dạng lưới), không ghép thành 「交替状」.<br>• 4. 法（ほう）: Hậu tố chỉ phương pháp hoặc luật lệ (ví dụ: 「勉強法」 phương pháp học, 「労働法」 luật lao động), không ghép thành 「交替法」."
         },
         {
           "id": 209,
@@ -2766,7 +2766,7 @@ window.JLPT_DATA[8] = {
             "後"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>未開発（みかいはつ）</b>: chưa phát triển/khai thác."
+          "explanation": "<b>未開発（みかいはつ）</b>: chưa được khai thác/phát triển (tiền tố 「未～（み～）」 nghĩa là \"vẫn chưa...\").<br><b>Dịch nghĩa:</b> Khu vực gần núi vẫn chưa được khai phá nên thiên nhiên vẫn còn nguyên vẹn.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 不（ふ）: Tiền tố phủ định tính chất nói chung (\"không...\", ví dụ: 「不自由」 bất tiện, 「不十分」 không đầy đủ). Ở đây câu có từ 「まだ」（vẫn chưa） nên phải dùng tiền tố chỉ trạng thái chưa xảy ra 「未」.<br>• 2. 前（ぜん）: Tiền tố chỉ thời gian hoặc vị trí phía trước (ví dụ: 「前回」 lần trước, 「戦前」 trước chiến tranh), không ghép thành 「前開発」.<br>• 3. 未（み）: <b>(Đúng)</b> Tiền tố mang nghĩa \"chưa...\" (ví dụ: 「未開発」 chưa khai phá, 「未完成」 chưa hoàn thành, 「未経験」 chưa có kinh nghiệm), kết hợp rất tự nhiên với 「まだ」.<br>• 4. 後（ご / こう）: Tiền tố/hậu tố chỉ phía sau hoặc sau này (ví dụ: 「戦後」 sau chiến tranh, 「今後」 sau này), không ghép thành 「後開発」."
         },
         {
           "id": 210,
@@ -2780,7 +2780,7 @@ window.JLPT_DATA[8] = {
             "済まさない"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>あいさつを欠かさない</b>: không bao giờ thiếu lời chào hỏi."
+          "explanation": "<b>あいさつを欠かさない（あいさつをかかさない）</b>: không bao giờ thiếu/quên lời chào hỏi.<br><b>Dịch nghĩa:</b> Đứa trẻ đó đối với bất kỳ ai cũng không bao giờ thiếu lời chào hỏi.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 明かさない（あかさない）: Thể phủ định của 「明かす」（tiết lộ bí mật, làm sáng tỏ sự thật）, không đi với 「あいさつ」.<br>• 2. 欠かさない（かかさない）: <b>(Đúng)</b> Thể phủ định của 「欠かす」（làm thiếu sót, bỏ lỡ）, cụm cố định 「あいさつを欠かさない」 mang nghĩa luôn chào hỏi đầy đủ, lễ phép.<br>• 3. 隠さない（かくさない）: Thể phủ định của 「隠す」（che giấu）, không hợp nghĩa duy trì thói quen chào hỏi.<br>• 4. 済まさない（すまさない）: Thể phủ định của 「済ます」（làm cho xong việc）, không mang ý nghĩa không bao giờ bỏ sót phép lịch sự."
         },
         {
           "id": 211,
@@ -2794,7 +2794,7 @@ window.JLPT_DATA[8] = {
             "リスク"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>バランスがいい</b>: giữ thăng bằng/cân đối tốt."
+          "explanation": "<b>バランス</b> (balance): sự cân bằng, thăng bằng, cân đối.<br><b>Dịch nghĩa:</b> Trong bộ môn thể dục dụng cụ, nếu trình diễn phần thi có sự cân bằng tốt thì điểm số sẽ cao.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. バランス: <b>(Đúng)</b> Nghĩa là \"sự cân bằng/thăng bằng\". Cụm 「バランスがいい」 miêu tả rất chuẩn các động tác giữ thăng bằng và nhịp điệu cân đối trong thể dục dụng cụ.<br>• 2. スムーズ: Nghĩa là \"trôi chảy, mượt mà\" (tính từ đuôi な: 「スムーズな演技」), không dùng làm danh từ trong cấu trúc 「スムーズがいい」.<br>• 3. カバー: Nghĩa là \"bao phủ, bù đắp, hỗ trợ\" (thường dùng 「ミスをカバーする」: bù đắp lỗi sai), không dùng 「カバーがいい演技」.<br>• 4. リスク: Nghĩa là \"rủi ro, nguy cơ\" (thường dùng 「リスクが高い」: rủi ro cao), hoàn toàn không hợp nghĩa khen ngợi bài thi."
         },
         {
           "id": 212,
@@ -2808,7 +2808,7 @@ window.JLPT_DATA[8] = {
             "発行"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>席を確保する</b>: giữ/đặt trước chỗ ngồi."
+          "explanation": "<b>確保（かくほ）</b>: đảm bảo, giữ trước (chỗ ngồi, nhân lực, ngân sách...).<br><b>Dịch nghĩa:</b> Vì là nhà hàng nổi tiếng nên việc giữ được chỗ ngồi cho 4 người rất vất vả.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 予想（よそう）: Nghĩa là \"dự đoán, dự liệu\" (ví dụ: 結果を予想する), không đi với tân ngữ là chỗ ngồi 「席」.<br>• 2. 保管（ほかん）: Nghĩa là \"bảo quản, cất giữ\" (dùng cho tài liệu, đồ vật, hành lý), không dùng cho chỗ ngồi.<br>• 3. 確保（かくほ）: <b>(Đúng)</b> Nghĩa là \"đảm bảo, giành giữ trước\". Cụm 「席を確保する」 là cách nói tự nhiên và phổ biến để chỉ việc giữ/đặt được chỗ ngồi.<br>• 4. 発行（はっこう）: Nghĩa là \"phát hành\" (dùng cho sách báo, vé, thẻ, hộ chiếu), không đi với 「席」."
         },
         {
           "id": 213,
@@ -2822,7 +2822,7 @@ window.JLPT_DATA[8] = {
             "ぎっしり"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>ぐったりする</b>: mệt rũ rượi, kiệt sức."
+          "explanation": "<b>ぐったり</b>: mệt rũ rượi, bơ phờ, kiệt sức (ぐったりする).<br><b>Dịch nghĩa:</b> Khi cùng con đi công viên giải trí, phải chờ tới 3 tiếng đồng hồ để lên trò chơi nên tôi đã mệt rũ rượi.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. すっかり: Phó từ nghĩa là \"hoàn toàn, hết sạch\" (ví dụ: すっかり忘れた - quên sạch, すっかり元気になった - khỏe hẳn), không dùng 「すっかりしてしまった」 để tả trạng thái kiệt sức.<br>• 2. ぐったり: <b>(Đúng)</b> Từ láy diễn tả trạng thái mệt rã rời, hết sạch sức lực (ぐったりする), rất khớp với ngữ cảnh phải xếp hàng chờ đợi suốt 3 tiếng.<br>• 3. ばったり: Từ láy nghĩa là \"tình cờ gặp bất ngờ\" (ばったり会う) hoặc \"ngã/dừng đột ngột\" (ばったり倒れる), không diễn tả sự mệt mỏi kéo dài.<br>• 4. ぎっしり: Từ láy nghĩa là \"đầy chật, nêm kín\" (ぎっしり詰まっている: nhét kín mít), không dùng cho trạng thái cơ thể mệt lả."
         },
         {
           "id": 214,
@@ -2836,7 +2836,7 @@ window.JLPT_DATA[8] = {
             "収穫"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>収穫がある（しゅうかく）</b>: có thu hoạch/kết quả bổ ích."
+          "explanation": "<b>収穫（しゅうかく）</b>: sự thu hoạch; nghĩa bóng là thành quả, bài học bổ ích gặt hái được.<br><b>Dịch nghĩa:</b> Tuy thời gian ngắn nhưng khóa tu nghiệp ở nước ngoài đã mang lại cho tôi rất nhiều thu hoạch (kết quả) lớn.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 役割（やくわり）: Nghĩa là \"vai trò, nhiệm vụ\" (thường đi với 果たす: hoàn thành vai trò), không đi với 「〜があった」 để chỉ điều gặt hái được từ khóa học.<br>• 2. 発達（はったつ）: Nghĩa là \"sự phát triển, tiến hóa\" (dùng cho cơ thể, trí tuệ, kỹ thuật, áp thấp nhiệt đới...), không nói 「大きな発達があった」 cho một trải nghiệm đào tạo.<br>• 3. 吸収（きゅうしゅう）: Nghĩa là \"sự hấp thụ\" (kiến thức, nước, dinh dưỡng), thường dùng ở dạng động từ 「知識を吸収する」, không dùng 「大きな吸収があった」.<br>• 4. 収穫（しゅうかく）: <b>(Đúng)</b> Ngoài nghĩa thu hoạch mùa màng, 「大きな収穫がある」 là cụm từ hay dùng để chỉ việc gặt hái được nhiều kinh nghiệm, kiến thức và kết quả quý báu."
         },
         {
           "id": 215,
@@ -2850,7 +2850,7 @@ window.JLPT_DATA[8] = {
             "誤解"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>事実と相違する（そうい）</b>: sai khác với sự thật."
+          "explanation": "<b>相違（そうい）</b>: sự khác biệt, sự sai khác (事実と相違する: khác với sự thật).<br><b>Dịch nghĩa:</b> Đã có báo cáo về vấn đề dân số của Nhật Bản, nhưng một vài con số có sự sai khác so với thực tế.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 不正（ふせい）: Nghĩa là \"bất chính, gian lận\" (ví dụ: 不正をする), không kết hợp theo cấu trúc 「事実と不正している」.<br>• 2. 相違（そうい）: <b>(Đúng)</b> Nghĩa là \"sai khác, không trùng khớp\". Cụm 「事実と相違する」 là cách diễn đạt trang trọng chỉ thông tin/số liệu không khớp với thực tế.<br>• 3. 反対（はんたい）: Nghĩa là \"phản đối\" hoặc \"trái ngược\" (ví dụ: 意見に反対する), không dùng để diễn tả số liệu báo cáo bị sai lệch so với sự thật.<br>• 4. 誤解（ごかい）: Nghĩa là \"hiểu lầm\" (đi với trợ từ を: 相手を誤解する), không dùng với cấu trúc 「事実と誤解している」."
         },
         {
           "id": 216,
@@ -2864,7 +2864,7 @@ window.JLPT_DATA[8] = {
             "めざして"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>合格をめざす</b>: hướng tới mục tiêu đỗ đại học."
+          "explanation": "<b>目指して（めざして）</b>: hướng tới, nhắm tới mục tiêu.<br><b>Dịch nghĩa:</b> Hướng tới mục tiêu đỗ đại học, mỗi ngày tôi đều học đến khuya.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. もとめて（求めて）: Nghĩa là \"tìm kiếm, đòi hỏi, mưu cầu\" (ví dụ: 自由を求める, 助けを求める), không dùng 「合格を求める」 để chỉ mục tiêu phấn đấu.<br>• 2. ひかえて（控えて）: Nghĩa là \"kiềm chế, hạn chế\" (ví dụ: 酒を控える) hoặc \"sắp đến gần\" (ví dụ: 試験を控えて - sắp đến kỳ thi), không hợp với danh từ hóa hành động 「合格することを〜」.<br>• 3. さだめて（定めて）: Nghĩa là \"quy định, ấn định, xác lập\" (ví dụ: 規則を定める, 目標を定める), không dùng 「合格することを定める」.<br>• 4. めざして（目指して）: <b>(Đúng)</b> Nghĩa là \"hướng tới mục tiêu\", rất tự nhiên khi đi với mục tiêu phấn đấu như 「合格することを目指して」."
         },
         {
           "id": 217,
@@ -2879,7 +2879,7 @@ window.JLPT_DATA[8] = {
             "気配り"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>雑談 ＝ おしゃべり</b>: tán gẫu, nói chuyện phiếm."
+          "explanation": "<b>雑談（ざつだん）＝ おしゃべり</b>: tán gẫu, nói chuyện phiếm.<br><b>Dịch nghĩa:</b> Đáng lẽ dự định bàn bạc về kế hoạch mới, nhưng cuối cùng lại chỉ toàn tán gẫu rồi kết thúc mất.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 紹介（しょうかい）: sự giới thiệu. Không cùng nghĩa với việc trò chuyện phiếm ngoài lề.<br>• 2. 願望（がんぼう）: nguyện vọng, mong muốn. Không liên quan đến hành động nói chuyện phiếm.<br>• 3. おしゃべり: nói chuyện phiếm, tán gẫu. <b>(Đúng)</b> Đồng nghĩa trực tiếp với 雑談.<br>• 4. 気配り（きくばり）: sự quan tâm, để ý chu đáo đến người khác. Sai nghĩa so với ngữ cảnh."
         },
         {
           "id": 218,
@@ -2894,7 +2894,7 @@ window.JLPT_DATA[8] = {
             "いっせいに"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>たびたび ＝ 何度も</b>: nhiều lần, thường xuyên."
+          "explanation": "<b>たびたび ＝ 何度も</b>: nhiều lần, thường xuyên.<br><b>Dịch nghĩa:</b> Máy tính cứ nhiều lần (thường xuyên) bị đơ, không hoạt động.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 必ず（かならず）: nhất định, chắc chắn. Biểu thị tính chắc chắn, không phải tần suất lặp đi lặp lại.<br>• 2. 何度も（なんども）: nhiều lần. <b>(Đúng)</b> Đồng nghĩa trực tiếp với たびたび.<br>• 3. 突然（とつぜん）: đột nhiên, bỗng nhiên. Nhấn mạnh tính bất ngờ, không phải sự lặp lại nhiều lần.<br>• 4. いっせいに（一斉に）: đồng loạt, cùng một lúc. Sai nghĩa hoàn toàn trong ngữ cảnh máy tính hỏng nhiều lần."
         },
         {
           "id": 219,
@@ -2909,7 +2909,7 @@ window.JLPT_DATA[8] = {
             "成功"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>ブーム ＝ 流行（りゅうこう）</b>: cơn sốt, trào lưu."
+          "explanation": "<b>ブーム ＝ 流行（りゅうこう）</b>: cơn sốt, trào lưu.<br><b>Dịch nghĩa:</b> Cái gọi là trào lưu (cơn sốt) thì đến một lúc nào đó cũng sẽ kết thúc.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 流行（りゅうこう）: sự thịnh hành, trào lưu, mốt. <b>(Đúng)</b> Đồng nghĩa trực tiếp với ブーム.<br>• 2. 発展（はってん）: sự phát triển, mở mang. Không mang sắc thái cơn sốt nhất thời như ブーム.<br>• 3. 不況（ふきょう）: suy thoái kinh tế, tình trạng ế ẩm. Sai nghĩa.<br>• 4. 成功（せいこう）: sự thành công. Không tương đương với nghĩa trào lưu."
         },
         {
           "id": 220,
@@ -2924,7 +2924,7 @@ window.JLPT_DATA[8] = {
             "ぜんぶ"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>わずかに ＝ すこしだけ</b>: chỉ một chút ít."
+          "explanation": "<b>わずかに（僅かに）＝ すこしだけ</b>: chỉ một chút ít.<br><b>Dịch nghĩa:</b> Đồ đã mua từ năm ngoái hiện vẫn còn sót lại một chút ít.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. ひとつだけ（一つだけ）: chỉ một cái. わずかに chỉ lượng ít ỏi nói chung chứ không khẳng định chính xác là một đơn vị.<br>• 2. すこしだけ（少しだけ）: chỉ một chút ít. <b>(Đúng)</b> Đồng nghĩa trực tiếp với わずかに.<br>• 3. だいたい（大体）: đại khái, phần lớn. Chỉ số lượng nhiều/gần hết, trái với lượng ít ỏi.<br>• 4. ぜんぶ（全部）: toàn bộ, tất cả. Trái nghĩa với わずかに."
         },
         {
           "id": 221,
@@ -2939,7 +2939,7 @@ window.JLPT_DATA[8] = {
             "お金を払った"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>お勘定を済ませる ＝ お金を払う</b>: thanh toán tiền."
+          "explanation": "<b>お勘定を済ませる（おかんじょうをすませる）＝ お金を払う</b>: thanh toán tiền, trả tiền xong.<br><b>Dịch nghĩa:</b> Những ai đã thanh toán tiền xong rồi thì có thể ra về.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 食事が終わった（しょくじがおわった）: đã ăn xong. 勘定 là việc tính/trả hóa đơn chứ không phải việc dùng bữa.<br>• 2. 約束を守った（やくそくをまもった）: đã giữ lời hứa. Sai nghĩa hoàn toàn.<br>• 3. 書類を出した（しょるいをだした）: đã nộp giấy tờ/hồ sơ. Không liên quan đến thanh toán tiền.<br>• 4. お金を払った（おかねをはらった）: đã trả tiền. <b>(Đúng)</b> Đồng nghĩa với お勘定を済ませた."
         },
         {
           "id": 222,
@@ -2954,7 +2954,7 @@ window.JLPT_DATA[8] = {
             "小さい動物は家の中で保てば安全です。"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>保つ（たもつ）</b>: duy trì, giữ gìn (若さを保つ)."
+          "explanation": "<b>保つ（たもつ）</b>: duy trì, giữ gìn một trạng thái tốt hoặc cân bằng (thường đi với: 若さを保つ, 健康を保つ, 平和を保つ, バランスを保つ).<br><b>Dịch nghĩa câu đúng (2):</b> Để duy trì mãi sự trẻ trung thì cần phải vận động mỗi ngày.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 暑い時は外に置かないで冷蔵庫に保ちます。: Sai. 保つ không dùng để chỉ việc cất giữ đồ ăn/đồ vật trong tủ lạnh; phải dùng 保存する (bảo quản) hoặc 入れておく.<br>• 2. いつまでも若さを保つには毎日運動が必要です。: <b>(Đúng)</b> Kết hợp từ <i>若さを保つ</i> (duy trì tuổi xuân/sự trẻ trung) rất tự nhiên và chuẩn xác.<br>• 3. 約束を保つ人は誰からも信用されます。: Sai. Đi với danh từ 約束 (lời hứa) phải dùng động từ 守る (約束を守る: giữ lời hứa), không dùng 保つ.<br>• 4. 小さい動物は家の中で保てば安全です。: Sai. Nuôi giữ động vật trong nhà phải dùng 飼う（かう）, không dùng 保つ."
         },
         {
           "id": 223,
@@ -2969,7 +2969,7 @@ window.JLPT_DATA[8] = {
             "この本を売った利益はすべて社会団体に寄付されます。"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>利益（りえき）</b>: lợi nhuận (tiền lãi)."
+          "explanation": "<b>利益（りえき）</b>: lợi nhuận, tiền lãi thu được (trong kinh doanh/mua bán) hoặc lợi ích thiết thực.<br><b>Dịch nghĩa câu đúng (4):</b> Toàn bộ lợi nhuận thu được từ việc bán cuốn sách này sẽ được quyên góp cho các tổ chức xã hội.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 外国映画を見るとその国を理解する利益になる。: Sai. Nói về ích lợi/tác dụng cho việc hiểu biết nên dùng 役に立つ hoặc 助けになる / ためになる.<br>• 2. 新しい商品は宣伝の利益もあってとてもよく売れた。: Sai. Diễn tả \"nhờ hiệu quả của quảng cáo\" phải dùng 効果（こうか）hoặc おかげ, không dùng 利益.<br>• 3. 自転車旅行の利益は訪ねた町の人たちと話ができることです。: Sai. Nêu ưu điểm/sức hút của chuyến đi nên dùng いいところ / 魅力（みりょく） / メリット.<br>• 4. この本を売った利益はすべて社会団体に寄付されます。: <b>(Đúng)</b> Dùng 利益 để chỉ khoản tiền lãi/lợi nhuận từ việc bán sách là hoàn toàn chuẩn xác."
         },
         {
           "id": 224,
@@ -2984,7 +2984,7 @@ window.JLPT_DATA[8] = {
             "難しいのでもっと質素に説明してください。"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>質素（しっそ）</b>: giản dị, đạm bạc (質素な生活)."
+          "explanation": "<b>質素（しっそ）</b>: giản dị, đạm bạc, mộc mạc (thường miêu tả lối sống, bữa ăn, trang phục như 質素な生活, 質素な食事).<br><b>Dịch nghĩa câu đúng (3):</b> Vì thu nhập có hạn nên tôi đang sống một cuộc sống giản dị/đạm bạc.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. この金属は大部分が質素です。: Sai. 質素 không dùng để chỉ thành phần cấu tạo của kim loại (người viết dễ nhầm với tên nguyên tố như 水素/炭素 hoặc từ chỉ chất liệu).<br>• 2. 計算してみたらおつりが質素です。: Sai. Tiền thừa không thể miêu tả là \"đạm bạc\"; nếu muốn nói ít ỏi phải dùng 少ない hoặc わずか.<br>• 3. 収入が限られているので質素な生活をしています。: <b>(Đúng)</b> Cụm <i>質素な生活</i> (cuộc sống giản dị) là kết hợp từ kinh điển và tự nhiên nhất.<br>• 4. 難しいのでもっと質素に説明してください。: Sai. Yêu cầu giải thích đơn giản, dễ hiểu phải dùng 簡単に hoặc 分かりやすく, không dùng 質素."
         },
         {
           "id": 225,
@@ -2999,7 +2999,7 @@ window.JLPT_DATA[8] = {
             "連絡が来ればとっくに出発するつもりです。"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>とっくに</b>: đã từ lâu rồi (ăn hết từ đời nào rồi)."
+          "explanation": "<b>とっくに</b>: đã từ lâu rồi, từ đời nào rồi (đi với thì quá khứ ～た / ～てしまった để nhấn mạnh việc gì đó đã hoàn thành sớm hơn rất nhiều so với lúc nói hoặc dự đoán).<br><b>Dịch nghĩa câu đúng (2):</b> Chiếc bánh kem có trong tủ lạnh thì tôi đã ăn hết từ lâu rồi.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 人気があるゲームは発売するととっくに売れてしまう。: Sai. Câu nêu quy luật chung ở hiện tại (\"cứ bán ra là hết ngay\"), cần dùng すぐに hoặc あっという間に.<br>• 2. 冷蔵庫にあったケーキはとっくに食べてしまった。: <b>(Đúng)</b> Kết hợp とっくに với 食べてしまった diễn tả tự nhiên việc bánh đã bị ăn hết từ trước đó rất lâu.<br>• 3. あの人とは今でもとっくに会うことがある。: Sai. とっくに không đi cùng 今でも (bây giờ vẫn) hay thói quen hiện tại; ở đây nên dùng たまに hoặc ときどき (thỉnh thoảng).<br>• 4. 連絡が来ればとっくに出発するつもりです。: Sai. とっくに không dùng cho dự định tương lai (つもりです); cần thay bằng すぐに (ngay lập tức)."
         },
         {
           "id": 226,
@@ -3014,7 +3014,7 @@ window.JLPT_DATA[8] = {
             "明日は6時にベルが鳴るように時計の合図をセットした。"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>合図（あいず）</b>: tín hiệu, ám hiệu."
+          "explanation": "<b>合図（あいず）</b>: tín hiệu, ám hiệu, hiệu lệnh (dùng cử chỉ, âm thanh, ánh sáng để báo cho người khác biết thời điểm hành động).<br><b>Dịch nghĩa câu đúng (1):</b> Tôi đã chuẩn bị sẵn sàng để hễ có hiệu lệnh của trưởng nhóm là có thể xuất phát bất cứ lúc nào.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. リーダーの合図があればいつでも出発できるように準備した。: <b>(Đúng)</b> Dùng <i>合図</i> chỉ hiệu lệnh xuất phát là cách dùng chuẩn xác và tự nhiên.<br>• 2. 学校からレポートをいつまでに出せばよいか合図があった。: Sai. Thông báo về hạn nộp bài từ nhà trường phải dùng 連絡（れんらく） hoặc 知らせ / 指示（しじ）.<br>• 3. 台風が近づいているので早く家に帰るよう合図があった。: Sai. Lời nhắc nhở hoặc chỉ thị về nhà sớm do bão phải dùng 指示（しじ） hoặc 注意 / 連絡, không dùng 合図.<br>• 4. 明日は6時にベルが鳴るように時計の合図をセットした。: Sai. Chuông báo thức của đồng hồ phải dùng アラーム hoặc タイマー, không dùng 合図."
         },
         {
           "id": 227,
@@ -3028,7 +3028,7 @@ window.JLPT_DATA[8] = {
             "渡されたばかり"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>～たばかり</b>: vừa mới được trao tài liệu (bị động 渡されたばかり)."
+          "explanation": "<b>～たばかり</b>: vừa mới (vừa mới được trao tài liệu nên chưa kịp đọc xong, dùng thể bị động 渡されたばかり).<br><b>Dịch nghĩa:</b> Trưởng phòng: \"Người giải thích về sản phẩm mới trong cuộc họp chiều nay là cậu Tanaka nhỉ?\"<br>Tanaka: \"Vâng. Nhưng lúc nãy tôi vừa mới được trao tài liệu nên vẫn chưa đọc xong ạ...\"<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 渡しただけ (V-ただけ): chỉ mới trao (cho người khác). Sai cả về sắc thái thời điểm (\"vừa mới\") lẫn chủ thể vì Tanaka là người nhận tài liệu.<br>• 2. 渡そうとしただけ (V-ようとしただけ): chỉ mới định trao (cho người khác). Sai chủ thể hành động và không hợp lý do chưa đọc xong.<br>• 3. 渡したばかり (V-たばかり): vừa mới trao (cho người khác). Nếu Tanaka là người đưa đi thì mâu thuẫn với vế \"tôi vẫn chưa đọc xong\".<br>• 4. 渡されたばかり (bị động 渡される + たばかり): vừa mới được trao cho. <b>(Đúng)</b> Hợp lý hoàn toàn với lời giải thích lý do mới nhận tài liệu nên chưa đọc hết."
         },
         {
           "id": 228,
@@ -3042,7 +3042,7 @@ window.JLPT_DATA[8] = {
             "探しかねない"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>～ようがない</b>: không có cách nào để tìm được."
+          "explanation": "<b>～ようがない</b>: không có cách nào để..., hết cách.<br><b>Dịch nghĩa:</b> Tanaka: \"Tôi có hẹn gặp bạn, ở ga còn cổng soát vé nào khác không ạ?\"<br>Nhân viên nhà ga: \"Tổng cộng có 4 cổng đấy. Đông người quá nên không có cách nào tìm được đâu, bạn nên gọi điện thoại thì hơn.\"<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 探すしかない (V-るしかない): chỉ còn cách tìm thôi. Ngược với lời khuyên ngay sau đó là \"nên gọi điện thoại thì hơn\".<br>• 2. 探しようがない (V-ますようがない): không có cách nào để tìm được. <b>(Đúng)</b> Diễn tả tình huống quá đông và có nhiều cổng nên bất lực trong việc tìm nhau, làm nguyên nhân hợp lý cho lời khuyên gọi điện.<br>• 3. 探さざるを得ない (V-ないざるを得ない): đành phải tìm. Sai ngữ cảnh vì nhân viên khuyên gọi điện thay vì tự đi tìm.<br>• 4. 探しかねない (V-ますかねない): có nguy cơ/e rằng sẽ tìm (việc xấu). Không hợp nghĩa trong câu này."
         },
         {
           "id": 229,
@@ -3056,7 +3056,7 @@ window.JLPT_DATA[8] = {
             "に相違ないことを"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>～でしかない</b>: chẳng qua chỉ là... mà thôi."
+          "explanation": "<b>～でしかない</b>: chẳng qua chỉ là..., chỉ là... mà thôi (nhấn mạnh giá trị thấp, không đáng kể).<br><b>Dịch nghĩa:</b> Ở các giải đấu tôi luôn lập kỷ lục mới và vô địch, nhưng khi biết rằng xét trên tầm thế giới thì kỷ lục đó chẳng qua chỉ ở mức đủ dự vòng loại thôi, tôi đã rất thất vọng.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. だけではないことを (N + だけではない): không chỉ là... Mang nghĩa mở rộng vượt mức, ngược với cảm giác thất vọng (がっかりした).<br>• 2. でしかないことを (N + でしかない): chẳng qua chỉ là... <b>(Đúng)</b> Kết hợp với 程度 để nhấn mạnh kỷ lục ấy thực chất rất khiêm tốn ở tầm thế giới, gây ra sự thất vọng.<br>• 3. にほかならないことを (N + にほかならない): chính là..., không gì khác ngoài... Dùng để khẳng định mạnh mẽ bản chất, không mang sắc thái hạ thấp mức độ.<br>• 4. に相違ないことを (N + にそういない): chắc chắn là..., không sai vào đâu được. Không diễn tả ý \"chỉ ở mức tầm thường\"."
         },
         {
           "id": 230,
@@ -3070,7 +3070,7 @@ window.JLPT_DATA[8] = {
             "頼まざるを得ない"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>～ざるを得ない</b>: đành phải nhờ bố mẹ."
+          "explanation": "<b>～ざるを得ない</b>: đành phải..., không còn cách nào khác ngoài... (diễn tả hành động bắt buộc phải làm dù không muốn).<br><b>Dịch nghĩa:</b> Thực lòng tôi muốn tự xoay xở bằng sức của mình, nhưng trong tình huống thế này thì đành phải nhờ bố mẹ thôi.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 頼まないわけはない (V-ないわけはない): không thể nào không nhờ (suy đoán chắc chắn sẽ nhờ). Thường dùng để suy đoán khách quan chứ không thể hiện sự miễn cưỡng nội tâm như ざるを得ない.<br>• 2. 頼まないでほしい (V-ないでほしい): mong đừng nhờ. Ngược nghĩa hoàn toàn với ý đối lập sau が và sai chủ thể mong muốn.<br>• 3. 頼まないどころではない (V-ないどころではない): không phải lúc để không nhờ. Cấu trúc どころではない dùng để phủ nhận việc nhẹ nhằm nêu tình huống nghiêm trọng hơn, không hợp câu này.<br>• 4. 頼まざるを得ない (V-ないざるを得ない): đành phải nhờ. <b>(Đúng)</b> Phù hợp tuyệt đối với vế trước \"muốn tự làm nhưng hoàn cảnh bắt buộc phải nhờ bố mẹ\"."
         },
         {
           "id": 231,
@@ -3084,7 +3084,7 @@ window.JLPT_DATA[8] = {
             "お呼びくださって"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>お越しくださる</b>: tôn kính ngữ của 来る (đã cất công tới từ xa)."
+          "explanation": "<b>お越しくださる（おこしくださる）</b>: tôn kính ngữ của 来る (đến) + くださる (làm cho mình), dùng để cảm ơn khách hoặc bề trên đã cất công đến.<br><b>Dịch nghĩa:</b> Tại lễ cưới của bạn, người ở bàn tiếp đón đã chào tôi rằng: \"Cảm ơn quý khách đã cất công từ phương xa đến dự ạ.\"<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. お伺いしてくださって: sai ngữ pháp kính ngữ. 伺う là khiêm nhường ngữ (dùng cho bản thân mình đi thăm/hỏi), không thể kết hợp với くださる để nói về hành động của khách.<br>• 2. お運びくださって: sai cách dùng. 運ぶ nghĩa là \"mang, vác\"; dù có thành ngữ 足を運ぶ (đến nơi) nhưng không lược bỏ 足を thành お運びくださる.<br>• 3. お越しくださって: tôn kính ngữ của 来てくださる (đã cất công đến). <b>(Đúng)</b> Câu chào đón khách chuẩn mực trong tiếng Nhật.<br>• 4. お呼びくださって: tôn kính ngữ của 呼ぶ (gọi, mời). Sai nghĩa vì người tiếp đón đang cảm ơn khách đã \"đến\", không phải khách \"gọi\"."
         },
         {
           "id": 232,
@@ -3098,7 +3098,7 @@ window.JLPT_DATA[8] = {
             "あいにく"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>ただし</b>: tuy nhiên (lưu ý thêm điều kiện)."
+          "explanation": "<b>ただし</b>: tuy nhiên, lưu ý rằng (dùng để bổ sung điều kiện, quy định hoặc ngoại lệ cần chú ý cho nội dung vừa nêu).<br><b>Dịch nghĩa:</b> (Thông báo trên tàu điện): \"Tiếp theo là ga Kawai. Quý khách chuyển sang tàu tốc hành đặc biệt tại sân ga số 3. Tuy nhiên, xin vui lòng mua riêng vé tàu tốc hành đặc biệt.\"<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. さらに: hơn nữa, thêm vào đó (bổ sung thông tin cùng chiều). Không mang sắc thái nêu điều kiện đi kèm bắt buộc như ただし.<br>• 2. ただし: tuy nhiên, lưu ý rằng. <b>(Đúng)</b> Rất chuẩn khi thông báo chuyển tàu kèm điều kiện phải mua thêm vé riêng.<br>• 3. いったん: tạm thời, một lần (trước khi chuyển sang bước tiếp theo). Không phù hợp để nối câu quy định mua vé.<br>• 4. あいにく: thật không may, rủi thay. Dùng khi từ chối hoặc báo tin bất lợi, không hợp văn phong hướng dẫn hành khách trên tàu."
         },
         {
           "id": 233,
@@ -3112,7 +3112,7 @@ window.JLPT_DATA[8] = {
             "のにくらべて"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>～ならともかく</b>: nếu ăn trong hôm nay thì không sao, chứ nếu để sang ngày mai thì..."
+          "explanation": "<b>～ならともかく</b>: nếu là A thì không nói làm gì / tạm không bàn, chứ nếu là B thì... (đối chiếu điều kiện dễ bỏ qua với điều kiện cần xử lý).<br><b>Dịch nghĩa:</b> A: \"Cái bánh kẹo này cứ để nguyên thế này liệu có bị hỏng không nhỉ?\"<br>B: \"Ừ. Nếu ăn hết trong hôm nay thì không sao, chứ nếu để sang ngày mai thì phải cho vào tủ lạnh đấy.\"<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. ならともかく: nếu là... thì không sao / tạm gác lại, chứ... <b>(Đúng)</b> Tạo cặp tương phản tự nhiên giữa \"ăn trong hôm nay\" (không cần cất) và \"để đến ngày mai\" (phải bỏ tủ lạnh).<br>• 2. だけあって: đúng là... có khác (khen ngợi tương xứng với danh tiếng/nỗ lực). Sai nghĩa hoàn toàn.<br>• 3. とはいうものの: tuy nói là vậy nhưng... Dùng sau câu khẳng định sự việc đã rõ, không dùng cho mệnh đề giả định đối chiếu hai phương án.<br>• 4. のにくらべて: so với... Dùng so sánh tính chất hai đối tượng, không mang sắc thái giả định \"nếu A thì thôi, còn B thì phải...\"."
         },
         {
           "id": 234,
@@ -3126,7 +3126,7 @@ window.JLPT_DATA[8] = {
             "代わってやることと"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>～てもらうことで</b>: nhờ việc nhờ người khác làm thay ca thứ Sáu mà..."
+          "explanation": "<b>～てもらうことで</b>: nhờ việc được (ai đó) làm giúp cho... mà (chỉ phương tiện/nguyên nhân).<br><b>Dịch nghĩa:</b> Nhờ việc nhờ người khác làm thay ca ngày thứ Sáu mà tôi có thể nghỉ liền 3 ngày, nên đã có thể đi du lịch được rồi.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 代わってあげることが: việc mình làm thay cho người khác. Sai chiều hướng cho-nhận (người nói cần người khác trực thay để mình nghỉ) và sai trợ từ が.<br>• 2. 代わってくれることも: cả việc người khác làm thay cho mình. Trợ từ も không diễn tả quan hệ phương tiện/nguyên nhân giúp được nghỉ 3 ngày.<br>• 3. 代わってもらうことで: nhờ việc nhờ người khác làm thay cho mình. <b>(Đúng)</b> ～てもらう đúng chiều hướng nhận sự giúp đỡ, còn ことで chỉ phương tiện dẫn đến kết quả đi du lịch.<br>• 4. 代わってやることと: việc mình làm thay cho bề dưới. Sai chiều hướng cho-nhận và sai trợ từ と."
         },
         {
           "id": 235,
@@ -3140,7 +3140,7 @@ window.JLPT_DATA[8] = {
             "つけるようにして"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>～たままにしておく</b>: cứ để nguyên trạng thái bật đèn như vậy."
+          "explanation": "<b>～たままにしておく</b>: cứ để nguyên trạng thái như vậy (giữ nguyên hiện trạng đã làm trước đó để phục vụ cho việc tiếp theo).<br><b>Dịch nghĩa:</b> Nhân viên: \"Thưa trưởng phòng, cuộc họp kết thúc rồi nên tôi dọn dẹp phòng họp xong rồi sẽ quay lại ạ.\"<br>Trưởng phòng: \"À, cậu vất vả rồi. Một lát nữa có lịch họp cuộc khác nên điện cứ để bật nguyên như vậy nhé.\"<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. つけた後にもどって: bật lên rồi hãy quay lại. Không tự nhiên vì trong phòng họp lúc đó đèn vốn đang bật sẵn.<br>• 2. つけたままにしておいて: cứ để nguyên trạng thái đang bật như vậy. <b>(Đúng)</b> ～たまま giữ nguyên trạng thái đang sáng đèn, ～ておく để sẵn cho cuộc họp kế tiếp.<br>• 3. つけるのを忘れないで: đừng quên bật lên nhé. Sai ngữ cảnh vì đèn đã bật sẵn từ cuộc họp trước.<br>• 4. つけるようにして: hãy cố gắng bật lên nhé. Không phù hợp với tình huống dặn giữ nguyên đèn đang sáng."
         },
         {
           "id": 236,
@@ -3154,7 +3154,7 @@ window.JLPT_DATA[8] = {
             "されつつある"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>～つつある</b>: đang dần dần được đánh giá cao."
+          "explanation": "<b>～つつある</b>: đang dần dần... (biểu thị một sự biến đổi hoặc xu hướng đang diễn ra từng bước, thường đi kèm với phó từ chỉ mức độ tăng tiến như 少しずつ).<br><b>Dịch nghĩa:</b> Sản phẩm này từ sau khi được bán ra đã được công nhận về sự tiện dụng độc nhất vô nhị, và điểm tốt của nó đang dần dần được đánh giá cao.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. されかかっている (bị động + かかっている): sắp sửa bị / đang làm dở dang. Không hợp với quá trình tiến triển đều đặn 少しずつ (từng chút một).<br>• 2. させはじめている (sai khiến + はじめる): bắt đầu khiến (ai đó) đánh giá. Sai thể động từ vì chủ ngữ là その良さ (điểm tốt) phải chia bị động 評価される (được đánh giá).<br>• 3. させられようとしている (sai khiến bị động + ようとしている): sắp sửa bị ép phải... Sai hoàn toàn về cấu trúc lẫn ý nghĩa tích cực.<br>• 4. されつつある (bị động される + つつある): đang dần dần được đánh giá. <b>(Đúng)</b> Kết hợp chính xác về cả thể bị động lẫn sắc thái biến đổi từng bước của 少しずつ."
         },
         {
           "id": 237,
@@ -3168,7 +3168,7 @@ window.JLPT_DATA[8] = {
             "食べたいだけ"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>V-たいだけ</b>: ăn thỏa thích bao nhiêu tùy muốn."
+          "explanation": "<b>V-たいだけ</b>: muốn làm bao nhiêu tùy thích, thỏa thích (nhấn mạnh mức độ tối đa theo ý muốn, không kiềm chế).<br><b>Dịch nghĩa:</b> Trong cuốn sách giảm cân có kể câu chuyện rằng cứ ăn bánh kẹo thỏa thích mỗi ngày thế là đã tăng tận 30 kg.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 食べたくても: dù muốn ăn (cũng không được...). Ngược nghĩa hoàn toàn với việc ăn nhiều dẫn đến tăng 30 kg.<br>• 2. 食べたいように: theo cách muốn ăn. Cách nói này không tự nhiên bằng 食べたいだけ khi diễn tả số lượng ăn không giới hạn (thường người ta dùng 好きなように hoặc 思うように).<br>• 3. 食べ続けながら: vừa tiếp tục ăn vừa... Cấu trúc ながら đòi hỏi hai hành động song song khác nhau, không khớp với 食べていたら.<br>• 4. 食べたいだけ: ăn bao nhiêu tùy thích, ăn thỏa thích. <b>(Đúng)</b> Cụm <i>食べたいだけ食べる</i> diễn tả việc ăn uống thả ga không kiểm soát, khớp với hậu quả tăng 30 kg."
         },
         {
           "id": 238,
@@ -3182,7 +3182,7 @@ window.JLPT_DATA[8] = {
             "買いたがっていたことか"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>～てほしいのだろうか</b>: không biết sinh nhật này con muốn được mua gì đây."
+          "explanation": "<b>～てほしいのだろうか</b>: không biết (người khác) có muốn được... không nhỉ (câu hỏi tự vấn/suy đoán về mong muốn của ngôi thứ ba).<br><b>Dịch nghĩa:</b> Con trai tôi không còn là đứa trẻ thích thú với đồ chơi nữa rồi. Không biết vào ngày sinh nhật nó muốn được mua cho cái gì đây.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 買ってあげたいのだろうか: không biết (ai đó) có muốn mua tặng cho không. Thể ～たい gắn với chủ ngữ thực hiện hành động \"mua tặng\" (bố/mẹ), không hợp để đoán ý thích của cậu con trai.<br>• 2. 買いたかったことか: đã muốn mua biết bao nhiêu (cảm thán quá khứ với ～ことか). Sai thì và không phải câu hỏi suy đoán cho sinh nhật sắp tới.<br>• 3. 買ってほしいのだろうか: không biết (con) muốn được mua cho cái gì đây. <b>(Đúng)</b> Dùng ～てほしい để hỏi/đoán mong muốn của con trai muốn bố mẹ mua cho thứ gì.<br>• 4. 買いたがっていたことか: cảm thán quá khứ (đã tỏ ra muốn mua biết bao). Không phù hợp để băn khoăn về món quà sinh nhật sắp tới."
         },
         {
           "id": 239,
@@ -3372,7 +3372,7 @@ window.JLPT_DATA[8] = {
             "なかなか"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>なかなか</b>: khá là (có thể cảm nhận được ý nghĩa khá sâu sắc)."
+          "explanation": "<b>なかなか</b>: khá là, tương đối (có thể cảm nhận được ý nghĩa khá sâu sắc).<br><b>Ý nghĩa trọng tâm:</b> Trong ngữ cảnh đoạn văn, cần một phó từ chỉ mức độ đi với câu khẳng định mang sắc thái đánh giá cao để diễn tả rằng có thể cảm nhận được ý nghĩa khá sâu sắc.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. どうせ: đằng nào thì cũng, dù sao thì cũng (thường mang sắc thái buông xuôi, tiêu cực ở vế sau). Không phù hợp để bổ nghĩa mức độ tích cực.<br>• 2. とうてい: dù thế nào cũng không, hoàn toàn không thể (bắt buộc đi với thể phủ định ở cuối câu). Không hợp với câu khẳng định cảm nhận được ý nghĩa sâu sắc.<br>• 3. やはり: quả nhiên, đúng như dự đoán / vẫn là. Dùng để xác nhận lại suy nghĩ trước đó, không phải phó từ chỉ mức độ.<br>• 4. なかなか: khá là, không tầm thường. <b>(Đúng)</b> Khi đi với vế khẳng định, なかなか diễn tả mức độ đáng kể, vượt trên bình thường (\"khá là sâu sắc\")."
         },
         {
           "id": 245,
@@ -3387,7 +3387,7 @@ window.JLPT_DATA[8] = {
             "嫌わせる"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>嫌われるようにする</b>: làm sao để bị bất hạnh ghét."
+          "explanation": "<b>嫌われるようにする</b>: làm sao để bị bất hạnh ghét bỏ.<br><b>Ý nghĩa trọng tâm:</b> Cần chia đúng thể của động từ 嫌う（きらう: ghét）trong mẫu ～ようにする (cố gắng làm sao để...) nhằm diễn tả việc hành xử sao cho bản thân \"bị\" điều bất hạnh ghét bỏ mà tránh xa.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 嫌っている: đang ghét (chủ động, trạng thái). Sai vai ngữ pháp vì người thực hiện hành động \"ghét\" ở đây là sự bất hạnh, còn con người ở vị trí \"bị ghét\".<br>• 2. 嫌う: ghét (chủ động nguyên mẫu). Nếu dùng 嫌うようにする sẽ thành \"cố gắng ghét...\", sai nghĩa so với ý \"làm sao để bị bất hạnh ghét\".<br>• 3. 嫌われる: bị ghét (thể bị động của 嫌う). <b>(Đúng)</b> Tạo thành cụm <i>嫌われるようにする</i> nghĩa là làm sao để bị (sự bất hạnh) ghét bỏ.<br>• 4. 嫌わせる: bắt/khiến cho ghét (thể sai khiến). Không tự nhiên và sai cấu trúc vai tác động trong ngữ cảnh này."
         },
         {
           "id": 246,
@@ -3402,7 +3402,7 @@ window.JLPT_DATA[8] = {
             "なりたくないわけです"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>なりたくないものです</b>: không ai muốn trở thành người được bất hạnh yêu thích cả."
+          "explanation": "<b>なりたくないものです</b>: không ai muốn trở thành người được bất hạnh yêu thích cả.<br><b>Ý nghĩa trọng tâm:</b> Cần chọn đuôi câu phù hợp để bày tỏ tâm trạng, nguyện vọng chung mang tính cảm thán rằng chẳng ai muốn trở thành người được sự bất hạnh ưa thích.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. なりたいものです (V-たいものです): thật muốn trở thành... Ngược hoàn toàn về nghĩa vì không ai mong muốn được bất hạnh yêu thích.<br>• 2. なりたくないものです (V-たくないものです): thật sự không muốn trở thành... <b>(Đúng)</b> Mẫu ～たくないものです kết hợp mong muốn phủ định với ものです để bày tỏ cảm xúc, quan điểm chung hết sức tự nhiên.<br>• 3. なりたくなります (V-たくなる): trở nên muốn... Diễn tả sự thay đổi tâm lý cá nhân theo thời gian, vừa ngược nghĩa vừa không phù hợp để kết luận cảm nghĩ chung.<br>• 4. なりたくないわけです (V-たくない + わけだ): thảo nào/suy ra là không muốn... Mẫu ～わけだ dùng để nêu kết luận logic từ tiền đề trước đó, không mang sắc thái cảm thán nguyện vọng như ～ものです."
         },
         {
           "id": 247,
@@ -3417,7 +3417,7 @@ window.JLPT_DATA[8] = {
             "せめて"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>もっと</b>: còn nhiều điều khác nữa."
+          "explanation": "<b>もっと</b>: còn nhiều điều khác nữa (nhiều hơn nữa, thêm nữa).<br><b>Ý nghĩa ngữ cảnh:</b> Chỗ trống cần một phó từ mang nghĩa mở rộng mức độ hoặc số lượng thêm nữa (\"còn nhiều điều khác nữa\").<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. ずっと: Phó từ mang nghĩa \"suốt, mãi\" (kéo dài liên tục) hoặc \"hơn hẳn\" (so sánh mức độ chênh lệch lớn), không mang nghĩa liệt kê mở rộng \"còn nhiều điều khác nữa\".<br>• 2. もっと <b>(Đúng)</b>: Phó từ nghĩa là \"hơn nữa, nhiều hơn nữa, thêm nữa\", diễn tả ngoài những điều đã nêu còn có nhiều điều khác nữa, hoàn toàn khớp ngữ cảnh.<br>• 3. そのうえ: Liên từ nghĩa là \"hơn nữa, ngoài ra\", dùng để nối giữa hai câu hoặc hai mệnh đề mang tính tăng tiến, không dùng như phó từ bổ nghĩa trực tiếp cho lượng/mức độ theo nghĩa \"nhiều điều khác nữa\".<br>• 4. せめて: Phó từ nghĩa là \"ít nhất là, chí ít là\", biểu thị mong muốn tối thiểu, trái với sắc thái mở rộng thêm nhiều điều khác."
         },
         {
           "id": 248,
@@ -3432,7 +3432,7 @@ window.JLPT_DATA[8] = {
             "気にいりませんか"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>気がしませんか</b>: bạn chẳng cảm thấy là gia đình, đồng nghiệp, bạn bè đang bảo vệ mình sao?"
+          "explanation": "<b>気がしませんか</b>: chẳng phải bạn cảm thấy... sao? (trong bài: bạn chẳng cảm thấy là gia đình, đồng nghiệp, bạn bè đang bảo vệ mình sao?).<br><b>Cấu trúc trọng tâm:</b> <i>～（ような）気がする</i> (có cảm giác rằng, cảm thấy là...) ở dạng phủ định nghi vấn <i>気がしませんか</i> dùng để gợi ý và tìm kiếm sự đồng tình từ người đọc.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 気がしませんか <b>(Đúng)</b>: Cụm quán dụng <i>気がする</i> (cảm thấy rằng, có cảm giác là), dạng nghi vấn phủ định <i>気がしませんか</i> diễn tả ý \"chẳng phải bạn cảm thấy là... sao?\", phù hợp hoàn toàn với nội dung cảm nhận được sự bảo vệ từ những người xung quanh.<br>• 2. 気をつけませんか: Động từ <i>気をつける</i> nghĩa là \"chú ý, cẩn thận\", không thể kết hợp với mệnh đề cảm nhận \"được bảo vệ\" như động từ tri giác.<br>• 3. 気にしませんか: Cụm <i>気にする</i> nghĩa là \"để tâm, bận lòng, lo lắng\", không mang nghĩa \"cảm thấy rằng\".<br>• 4. 気にいりませんか: Cụm <i>気に入る</i> nghĩa là \"vừa lòng, ưng ý, thích\", sai về ý nghĩa và ngữ pháp trong ngữ cảnh này."
         },
         {
           "id": 249,
@@ -3447,7 +3447,7 @@ window.JLPT_DATA[8] = {
             "減給しても休みを増やすか社員の意思を確認するまで判断できない。"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>❓ Câu hỏi:</b> Tác giả nghĩ thế nào về 「選択的週休3日制」 (chế độ tùy chọn nghỉ 3 ngày/tuần)?<br><b>📌 Dữ kiện bài đọc:</b> Tác giả chỉ ra rằng nghỉ 3 ngày/tuần không đơn giản là giảm giờ làm: có công ty tăng lên 10 tiếng/ngày × 4 ngày, có công ty giảm xuống 32 tiếng nhưng lại giảm lương. Cuối bài tác giả kết luận cần phải theo dõi thêm (見守る必要があるだろう) xem có ai muốn giảm lương để thêm ngày nghỉ hay có công ty lý tưởng nào vừa tăng ngày nghỉ vừa tăng lương hay không.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì đồng nghĩa với việc giảm giờ làm nên cần đánh giá cao — Trái ngược bài đọc: tác giả phủ nhận rõ 「単純に労働時間が短くなるということではない」.<br>❌ <b>Đáp án 2 (Sai):</b> Vì giảm giờ làm dẫn đến bị cắt lương nên cần phản đối — Quá cực đoan; tác giả chỉ nêu đó là một khả năng có thể xảy ra ở một số công ty chứ không kêu gọi phản đối.<br>✅ <b>Đáp án 3 (Đúng):</b> Vì mối quan hệ giữa thời gian làm việc và tiền lương chưa rõ ràng nên hiện tại chưa thể phán đoán ngay — Khớp hoàn toàn với lập luận các khả năng giờ làm/lương khác nhau và kết luận cần theo dõi thêm (見守る必要がある).<br>❌ <b>Đáp án 4 (Sai):</b> Chưa thể phán đoán cho đến khi xác nhận ý muốn của nhân viên xem có chịu giảm lương để tăng ngày nghỉ không — Thiếu chính xác và thu hẹp quá mức; tác giả không chỉ đặt câu hỏi về phía nhân viên mà còn xem các công ty sẽ vận hành lương và giờ làm ra sao."
+          "explanation": "<b>Dịch tóm tắt đoạn văn:</b><br>Chính phủ sẽ thúc đẩy \"chế độ nghỉ 3 ngày/tuần tự chọn\", tức làm việc 4 ngày/tuần. Tuy nhiên, điều này không đơn thuần là thời gian làm việc ngắn lại (không phải cứ 8 tiếng/ngày × 5 ngày = 40 tiếng sẽ giảm thành 4 ngày = 32 tiếng). Có công ty sẽ cho làm 10 tiếng/ngày × 4 ngày; cũng có công ty giảm xuống 32 tiếng/tuần nhưng cắt giảm lương tương ứng. Liệu có ai muốn giảm lương để nghỉ nhiều hơn hay không, và liệu có xuất hiện công ty lý tưởng vừa tăng ngày nghỉ vừa tăng lương cho nhân viên hay không, chúng ta cần phải theo dõi thêm.<br><br><b>❓ Dịch câu hỏi:</b> Tác giả nghĩ như thế nào về \"chế độ nghỉ 3 ngày/tuần tự chọn\"?<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. <i>Vì đồng nghĩa với việc thời gian làm việc ngắn đi nên cần đánh giá cao.</i> → <b>Sai</b> (Trái ý bài: tác giả nêu rõ <i>\"không đơn thuần là thời gian làm việc ngắn lại\"</i> và cũng không kêu gọi đánh giá cao ngay).<br>• 2. <i>Kết quả của việc rút ngắn giờ làm là bị giảm lương nên cần phải phản đối.</i> → <b>Sai</b> (Suy diễn quá mức & trái ý bài: giảm lương chỉ là một khả năng có thể xảy ra ở một số công ty, tác giả không hề chủ trương phản đối).<br>• 3. <i>Vì mối quan hệ giữa thời gian làm việc và tiền lương chưa rõ ràng nên chưa thể phán đoán ngay lúc này.</i> → <b>(Đúng)</b> Căn cứ vào câu cuối <i>\"見守る必要があるだろう\"</i> (cần phải theo dõi thêm xem nhân viên có chấp nhận giảm lương để nghỉ nhiều không, hay có công ty vừa tăng ngày nghỉ vừa tăng lương không) cho thấy tác giả chưa vội kết luận mà cần quan sát thực tế.<br>• 4. <i>Chưa thể phán đoán cho đến khi xác nhận ý muốn của nhân viên xem có tăng ngày nghỉ dù bị giảm lương hay không.</i> → <b>Sai</b> (Không đề cập: bài chỉ đặt câu hỏi tu từ mang tính quan sát xã hội chứ không yêu cầu phải khảo sát hay xác nhận ý muốn nhân viên mới phán đoán)."
         },
         {
           "id": 250,
@@ -3462,7 +3462,7 @@ window.JLPT_DATA[8] = {
             "請求書の内容を訂正して至急に送ってほしい。"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>❓ Câu hỏi:</b> Mục đích/yêu cầu chính của email này là gì?<br><b>📌 Dữ kiện bài đọc:</b> Công ty gửi mail đã đặt 50 suất cơm hộp rồi báo sửa còn 35 suất và nhận đúng 35 suất, nhưng hóa đơn giao hàng vẫn ghi 50 suất. Đã yêu cầu xuất lại hóa đơn nhưng qua 1 tuần vẫn chưa nhận được. Câu chốt cuối mail: 「至急調査の上、改めて請求書の送付をお願いいたします」 (Xin hãy khẩn trương kiểm tra và gửi lại hóa đơn).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì người tham gia giảm nên nhờ thay đổi số lượng cơm hộp đặt mua — Sai thời điểm: việc đổi từ 50 sang 35 suất đã thực hiện từ hôm trước ngày giao và hàng đã được giao xong rồi.<br>❌ <b>Đáp án 2 (Sai):</b> Nhờ điều tra số lượng cơm hộp thực tế đã giao — Chưa đủ mục đích chính; việc kiểm tra hồ sơ giao hàng chỉ là bước trung gian để chỉnh sửa và gửi lại hóa đơn.<br>❌ <b>Đáp án 3 (Sai):</b> Nhờ xác nhận xem thủ tục thay đổi đã được thực hiện chính xác chưa — Lệch trọng tâm: công ty đã biết hóa đơn bị sai số lượng và mục tiêu cuối cùng là cần nhận hóa đơn đã sửa.<br>✅ <b>Đáp án 4 (Đúng):</b> Nhờ chỉnh sửa nội dung hóa đơn và gửi gấp — Khớp hoàn toàn với yêu cầu cuối thư: kiểm tra gấp và gửi lại hóa đơn đúng (35 suất) để kịp xử lý kế toán."
+          "explanation": "<b>Dịch tóm tắt đoạn văn (Email công việc):</b><br>Kính gửi ông Nakayama (Phòng Kế toán, Công ty Thực phẩm Yamada). Trước đây công ty tôi đã đặt 50 hộp cơm giao tận nơi cho sự kiện nội bộ, hẹn nhận hóa đơn khi giao hàng và thanh toán cuối tháng. Do thời tiết xấu khiến số người tham gia biến động mạnh, hôm trước ngày giao tôi đã liên hệ sửa xuống 35 hộp và được bên anh đồng ý, đồng thời đã nhận đủ 35 hộp vào ngày hôm đó. Tuy nhiên, hóa đơn nhân viên giao hàng mang theo vẫn chưa đổi từ số lượng ban đầu (50 hộp). Khi tôi nhờ phát hành lại thì được hẹn hôm sau quay lại, nhưng đã 1 tuần trôi qua vẫn chưa nhận được. Vì số lượng thực nhận khớp với số đã sửa nên bên anh kiểm tra hồ sơ giao hàng sẽ xác nhận được. Do yêu cầu xử lý kế toán không thể để tình trạng này kéo dài, mong anh khẩn trương kiểm tra và gửi lại hóa đơn mới.<br><br><b>❓ Dịch câu hỏi:</b> Mục đích chính (yêu cầu) của email này là gì?<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. <i>Vì số người tham gia giảm nên muốn thay đổi số lượng đặt cơm hộp.</i> → <b>Sai</b> (Sai thời điểm: việc thay đổi số lượng xuống 35 hộp đã được liên hệ, chấp nhận từ hôm trước ngày giao và hàng đã giao xong).<br>• 2. <i>Muốn điều tra số lượng cơm hộp thực tế đã được giao.</i> → <b>Sai</b> (Không phải mục đích cuối cùng: việc kiểm tra hồ sơ giao hàng chỉ là bước để bên bán đối chiếu xác minh, không phải yêu cầu trọng tâm).<br>• 3. <i>Muốn xác nhận xem thủ tục thay đổi đã được xử lý chính xác chưa.</i> → <b>Sai</b> (Lệch trọng tâm: người gửi biết chắc hóa đơn chưa được sửa nên mới đề nghị phát hành lại từ 1 tuần trước, mục đích của email này là giục gửi hóa đơn).<br>• 4. <i>Muốn chỉnh sửa nội dung hóa đơn và gửi lại gấp.</i> → <b>(Đúng)</b> Căn cứ vào câu chốt yêu cầu ở cuối email: <i>\"至急調査の上、改めて請求書の送付をお願いいたします\"</i> (mong khẩn trương kiểm tra và gửi lại hóa đơn đã chỉnh đúng với số lượng 35 hộp)."
         },
         {
           "id": 251,
@@ -3477,7 +3477,7 @@ window.JLPT_DATA[8] = {
             "スポーツ選手や心理学者にとっても有効である。"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>❓ Câu hỏi:</b> Ý nào phù hợp với suy nghĩ của tác giả về 「マインドフルネス」 (chánh niệm)?<br><b>📌 Dữ kiện bài đọc:</b> Bài viết định nghĩa chánh niệm là quan sát, nhận thức và chấp nhận trạng thái tâm lý, cơ thể ngay hiện tại, đồng thời nêu rõ hiệu quả: 「これによってストレスとなる外部からの圧迫を減らし、目の前のことに集中することができます」 (nhờ đó giảm áp lực gây stress từ bên ngoài và có thể tập trung vào việc trước mắt).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Có thể nâng cao năng suất của tất cả các doanh nghiệp — Sai vì nói quá (「すべての企業」); bài đọc chỉ nói ngày càng có nhiều doanh nghiệp đưa vào đào tạo để hướng tới tăng năng suất.<br>✅ <b>Đáp án 2 (Đúng):</b> Có hiệu quả giúp giải tỏa căng thẳng để tập trung vào công việc v.v. — Khớp trực tiếp với câu 「ストレスとなる外部からの圧迫を減らし、目の前のことに集中することができます」.<br>❌ <b>Đáp án 3 (Sai):</b> Nên chứng minh hiệu quả bằng khoa học não bộ — Sai thực tế bài đọc: khoa học não bộ vốn đã công nhận hiệu quả của hoạt động này rồi (「脳科学からも…有効とされており」), không phải chưa chứng minh.<br>❌ <b>Đáp án 4 (Sai):</b> Cũng có hiệu quả đối với vận động viên thể thao và nhà tâm lý học — Sai chi tiết: bài đọc chỉ nhắc đến việc xem video do vận động viên thể thao hoặc nhà tâm lý học sản xuất, không nói về hiệu quả đối với họ."
+          "explanation": "<b>Dịch tóm tắt đoạn văn:</b><br>Mindfulness (Chánh niệm) là hoạt động quan sát, tự nhận thức và chấp nhận cảm xúc, trạng thái tâm trí, cơ bắp hay hơi thở của bản thân ngay tại khoảnh khắc hiện tại. Nhờ đó, có thể giảm bớt áp lực gây căng thẳng từ bên ngoài và tập trung vào việc trước mắt. Ngày càng nhiều doanh nghiệp đưa mindfulness vào đào tạo nhân viên để giúp nâng cao năng suất; trong khóa học, nhân viên xem video do vận động viên thể thao hay nhà tâm lý học sản xuất để nhận diện trạng thái thân tâm của mình. Lý do các công ty tích cực áp dụng là vì dưới góc độ khoa học não bộ, hoạt động này cũng được đánh giá là có hiệu quả giúp phát huy tối đa năng lực vốn có của thân thể và tâm trí, đồng thời mang lại hiệu quả rõ rệt.<br><br><b>❓ Dịch câu hỏi:</b> Điều nào phù hợp với suy nghĩ của tác giả về \"Mindfulness\"?<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. <i>Có thể nâng cao năng suất của tất cả các doanh nghiệp.</i> → <b>Sai</b> (Suy diễn quá mức: bài chỉ nói ngày càng nhiều doanh nghiệp áp dụng để nâng cao năng suất <i>\"生産性の向上につなげる企業も増えています\"</i>, không khẳng định đúng với \"tất cả\" doanh nghiệp).<br>• 2. <i>Có hiệu quả giúp giải tỏa khỏi căng thẳng để có thể tập trung vào công việc, v.v.</i> → <b>(Đúng)</b> Căn cứ trực tiếp ở câu thứ 2: <i>\"これによってストレスとなる外部からの圧迫を減らし、目の前のことに集中することができます\"</i> (nhờ đó giảm bớt áp lực gây stress từ bên ngoài và tập trung vào việc trước mắt).<br>• 3. <i>Nên chứng minh hiệu quả bằng khoa học não bộ.</i> → <b>Sai</b> (Trái ý bài: bài nêu khoa học não bộ vốn đã công nhận hiệu quả của phương pháp này rồi <i>\"脳科学からも…有効とされており\"</i>, không phải tác giả khuyên cần đi chứng minh thêm).<br>• 4. <i>Cũng có hiệu quả đối với vận động viên thể thao và nhà tâm lý học.</i> → <b>Sai</b> (Sai đối tượng / Không đề cập: trong bài, vận động viên và nhà tâm lý học được nhắc đến với vai trò là người làm video hướng dẫn, bài không bàn về hiệu quả đối với riêng họ)."
         },
         {
           "id": 252,
@@ -3492,7 +3492,7 @@ window.JLPT_DATA[8] = {
             "工場の機械が止まってから5月中旬まで出荷できない予定だが、再開が早まる可能性はない。"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>❓ Câu hỏi:</b> Thông báo này muốn truyền đạt điều gì?<br><b>📌 Dữ kiện bài đọc:</b> Do máy móc nhà máy gặp trục trặc không sản xuất được nên phải tạm ngừng xuất hàng loại phân bón 「不思議」. Thời điểm ngừng xuất hàng: khi hết hàng tồn (製品がなくなり次第). Dự kiến mở lại: giữa tháng 5 (5月中旬), nhưng có thể thay đổi tùy tình hình khôi phục nhà máy (変動する可能性がございます).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Dự kiến sẽ không thể xuất hàng từ lúc hết sản phẩm cho đến giữa tháng 5, nhưng cũng có khả năng hoãn thời điểm mở lại — Khớp chính xác cả 3 ý: bắt đầu ngừng khi hết hàng (製品がなくなり次第), dự kiến giữa tháng 5, và có thể biến động/hoãn lại.<br>❌ <b>Đáp án 2 (Sai):</b> Dự kiến không thể xuất hàng từ ngay bây giờ đến giữa tháng 5... — Sai thời điểm bắt đầu ngừng xuất hàng: không phải từ hiện tại (現在から) mà là từ khi hết sản phẩm tồn kho (製品がなくなり次第).<br>❌ <b>Đáp án 3 (Sai):</b> Không thể xuất hàng từ khi máy móc nhà máy dừng đến giữa tháng 5, có khả năng mở lại sớm hơn — Sai thời điểm ngừng xuất hàng (không phải từ lúc máy dừng mà là từ lúc hết hàng tồn).<br>❌ <b>Đáp án 4 (Sai):</b> Không thể xuất hàng từ khi máy móc dừng đến giữa tháng 5, và không có khả năng mở lại sớm hơn — Sai cả thời điểm ngừng xuất hàng lẫn chi tiết phủ định khả năng biến động (bài chỉ nói 「変動する可能性」 tức có thể sớm hơn hoặc muộn hơn)."
+          "explanation": "<b>Dịch tóm tắt đoạn văn (Thông báo):</b><br>Kính gửi Quý đối tác. Loại phân bón cây cảnh \"Fushigi\" do công ty chúng tôi sản xuất hiện không thể tiếp tục sản xuất do sự cố máy móc tại nhà máy. Do đó, chúng tôi xin phép tạm ngừng xuất hàng sản phẩm này. Thời điểm ngừng xuất hàng sẽ bắt đầu ngay khi hết hàng tồn kho (製品がなくなり次第), và thời điểm xuất hàng trở lại dự kiến là giữa tháng 5. Tuy nhiên, tùy theo tình hình khôi phục của nhà máy mà thời gian có thể thay đổi, khi đó chúng tôi sẽ liên hệ lại sau.<br><br><b>❓ Dịch câu hỏi:</b> Điều thông báo này muốn truyền đạt là gì?<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. <i>Dự kiến không thể xuất hàng từ sau khi hết sản phẩm đến giữa tháng 5, nhưng cũng có khả năng hoãn việc mở lại.</i> → <b>(Đúng)</b> Khớp hoàn toàn 3 thông tin trong thông báo: thời điểm ngừng xuất hàng là <i>\"製品がなくなり次第\"</i> (khi hết hàng), dự kiến nối lại vào <i>\"5月中旬\"</i> (giữa tháng 5), và <i>\"変動する可能性\"</i> (có khả năng thay đổi, bao gồm cả khả năng bị lùi/hoãn).<br>• 2. <i>Dự kiến không thể xuất hàng từ hiện tại đến giữa tháng 5, nhưng cũng có khả năng hoãn việc mở lại.</i> → <b>Sai</b> (Sai mốc thời gian: \"hiện tại\" là ngừng sản xuất <i>\"現在製造ができなくなっております\"</i>, còn xuất hàng chỉ dừng khi hết lượng hàng đang có chứ không dừng ngay từ hiện tại).<br>• 3. <i>Dự kiến không thể xuất hàng từ khi máy móc nhà máy ngừng hoạt động đến giữa tháng 5, nhưng có khả năng mở lại sớm hơn.</i> → <b>Sai</b> (Sai mốc bắt đầu ngừng xuất hàng: mốc dừng xuất là khi hết hàng tồn kho chứ không phải ngay lúc máy hỏng).<br>• 4. <i>Dự kiến không thể xuất hàng từ khi máy móc nhà máy ngừng hoạt động đến giữa tháng 5, và không có khả năng mở lại sớm hơn.</i> → <b>Sai</b> (Sai cả mốc dừng xuất hàng lẫn suy diễn về thời gian mở lại: từ <i>\"変動する可能性\"</i> nghĩa là có thể biến động sớm hơn hoặc muộn hơn tùy tiến độ sửa máy)."
         },
         {
           "id": 253,
@@ -3507,7 +3507,7 @@ window.JLPT_DATA[8] = {
             "コミュニケーション能力が意味するのは、実際の半分だけである。"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>❓ Câu hỏi:</b> Ý nào phù hợp với suy nghĩ của tác giả?<br><b>📌 Dữ kiện bài đọc:</b> Tác giả cho rằng chỉ nghe và hiểu ý định đối phương mới là một nửa của giao tiếp. Trên thực tế, có những lúc ta không hiểu ý đối phương hoặc đối phương không hiểu ý ta; tác giả nhấn mạnh: 「その時に、どうコミュニケーションするか、その能力こそが求められているといえるだろう」 (chính năng lực giao tiếp ra sao trong những lúc không hiểu nhau đó mới là điều được đòi hỏi).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Năng lực giao tiếp không thể nói là năng lực thực sự có ích — Trái ngược hoàn toàn bài đọc; tác giả khẳng định năng lực giao tiếp là rất cần thiết.<br>✅ <b>Đáp án 2 (Đúng):</b> Chính những lúc không thể hiểu nhau thì năng lực giao tiếp mới quan trọng — Khớp chính xác với câu kết 「その時に、どうコミュニケーションするか、その能力こそが求められている」.<br>❌ <b>Đáp án 3 (Sai):</b> Năng lực giao tiếp là năng lực thấu hiểu đối phương — Chưa đầy đủ theo quan điểm tác giả; bài viết nói rõ việc hiểu đối phương mới chỉ chiếm một nửa (半分しか意味しない).<br>❌ <b>Đáp án 4 (Sai):</b> Điều mà năng lực giao tiếp biểu thị chỉ là một nửa trên thực tế — Hiểu nhầm chủ ngữ của bài đọc; cái 「半分しか意味しない」 là việc chỉ lắng nghe và hiểu ý đối phương, chứ không phải bản thân năng lực giao tiếp."
+          "explanation": "<b>Dịch tóm tắt đoạn văn:</b><br>Trong xã hội hiện đại người ta thường nói cần năng lực giao tiếp, nhưng đó không đơn thuần chỉ là năng lực ngoại ngữ, và cũng không phải chỉ là năng lực lắng nghe người khác nói. Đúng là việc lắng nghe và hiểu được ý đồ của đối phương rất quan trọng. Thế nhưng, chỉ bấy nhiêu thôi mới chỉ mang một nửa ý nghĩa của giao tiếp. Bởi trên thực tế, có trường hợp ta không thể hiểu được ý đồ của đối phương, và cũng có trường hợp đối phương không hiểu được ý đồ của ta. Chính vào lúc đó, việc giao tiếp như thế nào — năng lực đó mới thực sự là điều đang được đòi hỏi.<br><br><b>❓ Dịch câu hỏi:</b> Điều nào phù hợp với suy nghĩ của tác giả?<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. <i>Không thể nói năng lực giao tiếp là năng lực thực sự có ích.</i> → <b>Sai</b> (Trái ý bài: tác giả khẳng định năng lực giao tiếp thực chất là điều rất được xã hội đòi hỏi <i>\"求められている\"</i>, không hề phủ nhận tính hữu ích của nó).<br>• 2. <i>Chính lúc không thể hiểu nhau mới là lúc năng lực giao tiếp quan trọng.</i> → <b>(Đúng)</b> Căn cứ ở hai câu cuối: khi đôi bên không hiểu ý đồ của nhau thì <i>\"その時に、どうコミュニケーションするか、その能力こそが求められている\"</i> (chính năng lực xoay xở giao tiếp vào lúc đó mới là điều cần thiết nhất).<br>• 3. <i>Năng lực giao tiếp chính là năng lực thấu hiểu đối phương.</i> → <b>Sai</b> (Thiếu ý / bị bác bỏ trong bài: tác giả nêu rõ việc nghe và hiểu ý đối phương chỉ là một nửa của giao tiếp <i>\"それだけではコミュニケーションの半分しか意味しない\"</i>).<br>• 4. <i>Ý nghĩa của năng lực giao tiếp chỉ bằng một nửa thực tế.</i> → <b>Sai</b> (Hiểu sai cấu trúc câu: bài nói \"việc lắng nghe và hiểu đối phương\" mới chiếm một nửa ý nghĩa của giao tiếp, chứ không phải bản thân \"năng lực giao tiếp\" chỉ có giá trị một nửa)."
         }
       ]
     },
@@ -3531,50 +3531,7 @@ window.JLPT_DATA[8] = {
             "イ　ウ　エ"
           ],
           "correctAnswer": 2,
-          "explanation": `<b>❓ Dịch câu hỏi:</b> Cậu bé sau đây sẽ cho những món đồ nào vào trong cặp/túi xách?<br><br>
-<b>📝 Dịch chi tiết 4 đáp án:</b><br>
-1. ア　イ　ウ: Thuốc, điện thoại di động, sạc pin<br>
-2. ア　イ　エ: Thuốc, điện thoại di động, máy ảnh<br>
-3. ア　ウ　エ: Thuốc, sạc pin, máy ảnh<br>
-4. イ　ウ　エ: Điện thoại di động, sạc pin, máy ảnh<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-母親と中学生の男の子が、明日の旅行の準備について話しています。男の子はこのあとカバンに何を入れますか。<br>
-F：もう明日の準備は終わった？忘れ物しないように、よく確認するのよ。薬は入れた？<br>
-M：うん、2種類入れたよ。<br>
-F：あっそう。乗り物酔いの薬も？<br>
-M：それは持って行かなくても大丈夫だよ。<br>
-F：本当にいいの？<br>
-M：<b>じゃあ、念のため。</b><br>
-F：そうね。あら、携帯。机の上なんかに置いとくと忘れちゃうわよ。<b>今日入れなさい。</b><br>
-M：<b>うん。</b><br>
-F：充電器は持って行かないの？<br>
-M：2泊3日だからね。<br>
-F：そう。あら、ここにカメラが出てるけど。<br>
-M：<b>あ、明日持って行こうと思って、お父さんから借りてきたの忘れてた。</b><br>
-F：もう、しっかりしなさい。<br>
-男の子はこのあとカバンに何を入れますか。<br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-Người mẹ và cậu con trai học cấp 2 đang nói chuyện chuẩn bị đồ cho chuyến du lịch ngày mai. Cậu bé sau đây sẽ cho những món đồ nào vào cặp?<br>
-Mẹ: "Chuẩn bị cho ngày mai xong chưa con? Kiểm tra thật kỹ kẻo quên đồ đấy nhé. Thuốc đã cho vào chưa?"<br>
-Con: "Dạ, con cho 2 loại vào rồi ạ."<br>
-Mẹ: "Thế à. Cả thuốc chống say xe nữa chứ?"<br>
-Con: "Cái đó không mang chắc cũng không sao đâu mẹ."<br>
-Mẹ: "Thật không đấy con?"<br>
-Con: "<b>Vậy để chắc ăn con mang thêm thuốc say xe nhé (Thêm thuốc: ア)</b>."<br>
-Mẹ: "Ừ. Kìa, điện thoại kìa. Để trên mặt bàn thế kia thể nào cũng quên cho xem. <b>Cho vào cặp ngay hôm nay đi con</b>."<br>
-Con: "<b>Dạ vâng (Thêm điện thoại: イ)</b>."<br>
-Mẹ: "Sạc pin không mang theo à con?"<br>
-Con: "Chuyến đi 2 ngày 3 đêm mà mẹ (đã sạc đầy hoặc không mang theo/để ở nhà)."<br>
-Mẹ: "Ừ."<br>
-Mẹ: "Kìa, có máy ảnh để ở đây này."<br>
-Con: "<b>A, con định mai mang đi nên mượn của bố mà suýt quên mất (Thêm máy ảnh: エ)</b>."<br>
-Mẹ: "Thật là, chú ý vào chứ con!"<br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- Thuốc chống say xe (ア: 薬): Sau khi mẹ nhắc thì cậu bé quyết định mang phòng hờ &rarr; Cho vào cặp.<br>
-- Điện thoại (イ: 携帯電話): Mẹ bảo cất vào cặp ngay kẻo quên &rarr; Cho vào cặp.<br>
-- Sạc pin (ウ: 充電器): Cậu bé không cho vào cặp.<br>
-- Máy ảnh (エ: カメラ): Cậu mượn của bố và cất vào cặp ngay &rarr; Cho vào cặp.<br>
-- Như vậy các món đồ cậu bé cho vào cặp sau cuộc nói chuyện là <b>ア (Thuốc), イ (Điện thoại), エ (Máy ảnh)</b> &rarr; <b>Đáp án đúng là 2</b>.`
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Cậu bé sau đây sẽ cho những món đồ nào vào trong cặp/túi xách?<br><br>\n<b>📝 Dịch chi tiết 4 đáp án:</b><br>\n1. ア　イ　ウ: Thuốc, điện thoại di động, sạc pin<br>\n2. ア　イ　エ: Thuốc, điện thoại di động, máy ảnh<br>\n3. ア　ウ　エ: Thuốc, sạc pin, máy ảnh<br>\n4. イ　ウ　エ: Điện thoại di động, sạc pin, máy ảnh<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\n母親と中学生の男の子が、明日の旅行の準備について話しています。男の子はこのあとカバンに何を入れますか。<br>\nF：もう明日の準備は終わった？忘れ物しないように、よく確認するのよ。薬は入れた？<br>\nM：うん、2種類入れたよ。<br>\nF：あっそう。乗り物酔いの薬も？<br>\nM：それは持って行かなくても大丈夫だよ。<br>\nF：本当にいいの？<br>\nM：<b>じゃあ、念のため。</b><br>\nF：そうね。あら、携帯。机の上なんかに置いとくと忘れちゃうわよ。<b>今日入れなさい。</b><br>\nM：<b>うん。</b><br>\nF：充電器は持って行かないの？<br>\nM：2泊3日だからね。<br>\nF：そう。あら、ここにカメラが出てるけど。<br>\nM：<b>あ、明日持って行こうと思って、お父さんから借りてきたの忘れてた。</b><br>\nF：もう、しっかりしなさい。<br>\n男の子はこのあとカバンに何を入れますか。<br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\nNgười mẹ và cậu con trai học cấp 2 đang nói chuyện chuẩn bị đồ cho chuyến du lịch ngày mai. Cậu bé sau đây sẽ cho những món đồ nào vào cặp?<br>\nMẹ: \"Chuẩn bị cho ngày mai xong chưa con? Kiểm tra thật kỹ kẻo quên đồ đấy nhé. Thuốc đã cho vào chưa?\"<br>\nCon: \"Dạ, con cho 2 loại vào rồi ạ.\"<br>\nMẹ: \"Thế à. Cả thuốc chống say xe nữa chứ?\"<br>\nCon: \"Cái đó không mang chắc cũng không sao đâu mẹ.\"<br>\nMẹ: \"Thật không đấy con?\"<br>\nCon: \"<b>Vậy để chắc ăn con mang thêm thuốc say xe nhé (Thêm thuốc: ア)</b>.\"<br>\nMẹ: \"Ừ. Kìa, điện thoại kìa. Để trên mặt bàn thế kia thể nào cũng quên cho xem. <b>Cho vào cặp ngay hôm nay đi con</b>.\"<br>\nCon: \"<b>Dạ vâng (Thêm điện thoại: イ)</b>.\"<br>\nMẹ: \"Sạc pin không mang theo à con?\"<br>\nCon: \"Chuyến đi 2 ngày 3 đêm mà mẹ (đã sạc đầy hoặc không mang theo/để ở nhà).\"<br>\nMẹ: \"Ừ.\"<br>\nMẹ: \"Kìa, có máy ảnh để ở đây này.\"<br>\nCon: \"<b>A, con định mai mang đi nên mượn của bố mà suýt quên mất (Thêm máy ảnh: エ)</b>.\"<br>\nMẹ: \"Thật là, chú ý vào chứ con!\"<br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- Thuốc chống say xe (ア: 薬): Sau khi mẹ nhắc thì cậu bé quyết định mang phòng hờ &rarr; Cho vào cặp.<br>\n- Điện thoại (イ: 携帯電話): Mẹ bảo cất vào cặp ngay kẻo quên &rarr; Cho vào cặp.<br>\n- Sạc pin (ウ: 充電器): Cậu bé không cho vào cặp.<br>\n- Máy ảnh (エ: カメラ): Cậu mượn của bố và cất vào cặp ngay &rarr; Cho vào cặp.<br>\n- Như vậy các món đồ cậu bé cho vào cặp sau cuộc nói chuyện là <b>ア (Thuốc), イ (Điện thoại), エ (Máy ảnh)</b> &rarr; <b>Đáp án đúng là 2</b>."
         },
         {
           "id": 126,
@@ -3609,51 +3566,7 @@ Mẹ: "Thật là, chú ý vào chứ con!"<br><br>
             "イ　エ"
           ],
           "correctAnswer": 1,
-          "explanation": `<b>❓ Dịch câu hỏi:</b> Người đàn ông phải mua những nguyên liệu nào?<br><br>
-<b>📝 Dịch chi tiết 4 đáp án:</b><br>
-1. ア　オ: Bánh mì (パン) và Phô mai (チーズ)<br>
-2. ア　イ　オ: Bánh mì, bơ, phô mai<br>
-3. ア　ウ　エ: Bánh mì, trứng, rau<br>
-4. イ　エ: Bơ và rau<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-男の人と女の人が話しています。男の人は何を買わなければなりませんか。<br>
-M：明日の弁当、サンドイッチ作るんだよね。何買ってくればいい？<br>
-F：ええと、パンは8枚あるからいいでしょう？<br>
-M：え？でも4人分でしょう？足りる？<br>
-F：半分に切ればいいかなって思ったけど、<b>じゃ、念のため追加しようか。</b>それから、バターはあるし……。<br>
-M：あ、俺、今朝バター使ったよ。もうあまり残ってなかったけど。<br>
-F：そう。じゃ、必要だね。それから、卵は3つあるからいいよね。<br>
-M：うん。ねえ、野菜は何も入れないの？<br>
-F：うーん、そうだね。なんか緑の物が入ると、見た目がよくなるね。じゃ、入れようか。確か冷蔵庫にあったと思う。<br>
-M：そう。<br>
-F：<b>ねえ、野菜を入れるなら、バターの代わりにチーズ入れたいんだけど。</b><br>
-M：いいよ。<br>
-F：<b>じゃ、バターはいいから、チーズお願い。</b><br>
-M：わかった。<br>
-男の人は何を買わなければなりませんか。<br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-Người đàn ông và người phụ nữ đang nói chuyện. Người đàn ông phải mua những nguyên liệu nào?<br>
-Nam: "Cơm hộp ngày mai là làm bánh mì kẹp sandwich nhỉ. Anh cần mua những gì về đây?"<br>
-Nữ: "Để xem nào, bánh mì gối có 8 lát rồi nên chắc đủ nhỉ?"<br>
-Nam: "Ủa? Nhưng phần cho 4 người cơ mà? Có đủ không đấy?"<br>
-Nữ: "Em định cắt đôi lát bánh ra, nhưng <b>thôi để chắc ăn anh mua thêm bánh mì nhé (Mua bánh mì: ア)</b>. Với lại bơ thì có rồi..."<br>
-Nam: "À, sáng nay anh vừa dùng bơ xong, trong hộp chẳng còn lại mấy đâu."<br>
-Nữ: "Thế à. Vậy thì phải mua rồi. Còn trứng thì có 3 quả rồi nên thôi nhé."<br>
-Nam: "Ừ."<br>
-Nam: "Này, không cho rau vào à em?"<br>
-Nữ: "Ừm, đúng rồi nhỉ. Có chút màu xanh vào trông sẽ đẹp mắt hơn. Thế cho rau vào nhé. Hình như trong tủ lạnh vẫn còn đấy."<br>
-Nam: "Ừ."<br>
-Nữ: "<b>Này, nếu cho rau thì thay vì phết bơ, em muốn kẹp phô mai cơ</b>."<br>
-Nam: "Được thôi."<br>
-Nữ: "<b>Vậy thì không cần mua bơ nữa, anh mua phô mai giúp em nhé (Mua phô mai: オ)</b>."<br>
-Nam: "Được rồi."<br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- Bánh mì (ア: パン): Ban đầu tưởng đủ nhưng làm cho 4 người nên quyết định mua bổ sung &rarr; Phải mua (ア).<br>
-- Bơ (イ: バター): Ban đầu định mua vì hết, nhưng sau đó đổi ý không dùng bơ nữa mà dùng phô mai &rarr; Không mua.<br>
-- Trứng (ウ: 卵): Trong tủ lạnh còn 3 quả &rarr; Không mua.<br>
-- Rau (エ: 野菜): Trong tủ lạnh có sẵn &rarr; Không mua.<br>
-- Phô mai (オ: チーズ): Quyết định kẹp thay cho bơ &rarr; Phải mua (オ).<br>
-- Vậy những thứ cần mua là <b>ア (Bánh mì) và オ (Phô mai)</b> &rarr; <b>Đáp án đúng là 1</b>.`
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Người đàn ông phải mua những nguyên liệu nào?<br><br>\n<b>📝 Dịch chi tiết 4 đáp án:</b><br>\n1. ア　オ: Bánh mì (パン) và Phô mai (チーズ)<br>\n2. ア　イ　オ: Bánh mì, bơ, phô mai<br>\n3. ア　ウ　エ: Bánh mì, trứng, rau<br>\n4. イ　エ: Bơ và rau<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\n男の人と女の人が話しています。男の人は何を買わなければなりませんか。<br>\nM：明日の弁当、サンドイッチ作るんだよね。何買ってくればいい？<br>\nF：ええと、パンは8枚あるからいいでしょう？<br>\nM：え？でも4人分でしょう？足りる？<br>\nF：半分に切ればいいかなって思ったけど、<b>じゃ、念のため追加しようか。</b>それから、バターはあるし……。<br>\nM：あ、俺、今朝バター使ったよ。もうあまり残ってなかったけど。<br>\nF：そう。じゃ、必要だね。それから、卵は3つあるからいいよね。<br>\nM：うん。ねえ、野菜は何も入れないの？<br>\nF：うーん、そうだね。なんか緑の物が入ると、見た目がよくなるね。じゃ、入れようか。確か冷蔵庫にあったと思う。<br>\nM：そう。<br>\nF：<b>ねえ、野菜を入れるなら、バターの代わりにチーズ入れたいんだけど。</b><br>\nM：いいよ。<br>\nF：<b>じゃ、バターはいいから、チーズお願い。</b><br>\nM：わかった。<br>\n男の人は何を買わなければなりませんか。<br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\nNgười đàn ông và người phụ nữ đang nói chuyện. Người đàn ông phải mua những nguyên liệu nào?<br>\nNam: \"Cơm hộp ngày mai là làm bánh mì kẹp sandwich nhỉ. Anh cần mua những gì về đây?\"<br>\nNữ: \"Để xem nào, bánh mì gối có 8 lát rồi nên chắc đủ nhỉ?\"<br>\nNam: \"Ủa? Nhưng phần cho 4 người cơ mà? Có đủ không đấy?\"<br>\nNữ: \"Em định cắt đôi lát bánh ra, nhưng <b>thôi để chắc ăn anh mua thêm bánh mì nhé (Mua bánh mì: ア)</b>. Với lại bơ thì có rồi...\"<br>\nNam: \"À, sáng nay anh vừa dùng bơ xong, trong hộp chẳng còn lại mấy đâu.\"<br>\nNữ: \"Thế à. Vậy thì phải mua rồi. Còn trứng thì có 3 quả rồi nên thôi nhé.\"<br>\nNam: \"Ừ.\"<br>\nNam: \"Này, không cho rau vào à em?\"<br>\nNữ: \"Ừm, đúng rồi nhỉ. Có chút màu xanh vào trông sẽ đẹp mắt hơn. Thế cho rau vào nhé. Hình như trong tủ lạnh vẫn còn đấy.\"<br>\nNam: \"Ừ.\"<br>\nNữ: \"<b>Này, nếu cho rau thì thay vì phết bơ, em muốn kẹp phô mai cơ</b>.\"<br>\nNam: \"Được thôi.\"<br>\nNữ: \"<b>Vậy thì không cần mua bơ nữa, anh mua phô mai giúp em nhé (Mua phô mai: オ)</b>.\"<br>\nNam: \"Được rồi.\"<br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- Bánh mì (ア: パン): Ban đầu tưởng đủ nhưng làm cho 4 người nên quyết định mua bổ sung &rarr; Phải mua (ア).<br>\n- Bơ (イ: バター): Ban đầu định mua vì hết, nhưng sau đó đổi ý không dùng bơ nữa mà dùng phô mai &rarr; Không mua.<br>\n- Trứng (ウ: 卵): Trong tủ lạnh còn 3 quả &rarr; Không mua.<br>\n- Rau (エ: 野菜): Trong tủ lạnh có sẵn &rarr; Không mua.<br>\n- Phô mai (オ: チーズ): Quyết định kẹp thay cho bơ &rarr; Phải mua (オ).<br>\n- Vậy những thứ cần mua là <b>ア (Bánh mì) và オ (Phô mai)</b> &rarr; <b>Đáp án đúng là 1</b>."
         },
         {
           "id": 128,
@@ -3670,46 +3583,7 @@ Nam: "Được rồi."<br><br>
             "行動マニュアルを配る"
           ],
           "correctAnswer": 3,
-          "explanation": `<b>❓ Dịch câu hỏi:</b> Người đàn ông ngay sau đây trước tiên sẽ làm gì?<br><br>
-<b>📝 Dịch chi tiết 4 đáp án:</b><br>
-1. 備蓄品を買う: Mua sắm đồ dự trữ ứng phó thảm họa<br>
-2. 会議の議案をまとめる: Tổng hợp nghị án cho cuộc họp<br>
-3. 資料を取り寄せる: Đặt / lấy tài liệu hướng dẫn mới nhất về<br>
-4. 行動マニュアルを配る: Phát sổ tay hướng dẫn hành động cho mọi người<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-女の人と男の人が会社の地震対策について話しています。男の人はこのあとまず何をしますか。<br>
-F：ねえ、田中さん、この間お願いした地震対策なんだけど、水や薬はまだ買ってないよね？<br>
-M：ええ、備蓄品の購入については、予算案を作成したところです。<br>
-F：よかった。備蓄品は会議で承認されてから購入することになってるから、会議の議案に入れといてくれる？<br>
-M：はい、それも入れてまとめておきます。<br>
-F：あと、地震が発生したあとの行動マニュアルだけど、どこまで進んでる？<br>
-M：はい、区が作成した資料をもとに、今、案を練っています。<br>
-F：そう。ちょっとその資料を見せてくれる？<br>
-M：これですけど。<br>
-F：あら、これ、5年前に発行されたものじゃない。<b>もっと最近のがあるはずだから、それに従わないと。</b><br>
-M：<b>はい、すぐ手配します。</b><br>
-F：マニュアルは来週の会議で検討しなきゃいけないんだから、まとまったら会議の前に配布しといてくれる？議案はそのあとでいいから。<br>
-M：はい。<br>
-男の人はこのあとまず何をしますか。<br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-Người phụ nữ và người đàn ông đang thảo luận về phương án đối phó động đất của công ty. Người đàn ông ngay sau đây trước tiên sẽ làm gì?<br>
-Nữ: "Này anh Tanaka, kế hoạch đối phó động đất tôi nhờ hôm nọ ấy, nước và thuốc men anh vẫn chưa mua đúng không?"<br>
-Nam: "Vâng, về việc mua đồ dự trữ thì tôi vừa mới lập xong bản dự toán ngân sách thôi ạ."<br>
-Nữ: "Tốt quá. Đồ dự trữ phải chờ cuộc họp thông qua phê duyệt mới được mua, nên anh hãy đưa vào nghị án cuộc họp nhé."<br>
-Nam: "Vâng, tôi sẽ đưa vào và tổng hợp lại ạ."<br>
-Nữ: "Còn cuốn sổ tay hướng dẫn hành vi khi xảy ra động đất thì tiến hành đến đâu rồi?"<br>
-Nam: "Dạ, tôi đang dựa trên tài liệu do ủy ban quận phát hành để lên phương án ạ."<br>
-Nữ: "Thế à, cho tôi xem tập tài liệu đó một chút được không?"<br>
-Nam: "Dạ đây ạ."<br>
-Nữ: "Ơ kìa, tài liệu này phát hành từ 5 năm trước rồi còn gì. <b>Chắc chắn phải có bản mới gần đây hơn chứ, mình phải làm theo bản mới nhất</b>."<br>
-Nam: "<b>Vâng, tôi sẽ liên hệ lấy tài liệu mới về ngay ạ</b>."<br>
-Nữ: "Cuốn sổ tay hướng dẫn phải được thảo luận trong cuộc họp tuần tới, nên khi tổng hợp xong anh phát trước cuộc họp giúp tôi nhé. Còn nghị án thì để sau đó cũng được."<br>
-Nam: "Vâng."<br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- Mua đồ dự trữ (備蓄品を買う) phải chờ cuộc họp duyệt mới mua &rarr; Chưa làm ngay.<br>
-- Phát sổ tay (行動マニュアルを配る) phải đợi soạn thảo xong mới phát trước cuộc họp tuần tới.<br>
-- Nghị án (会議の議案をまとめる) được người phụ nữ dặn "そのあとでいいから" (để sau cũng được).<br>
-- Người phụ nữ phát hiện tài liệu quận đang dùng đã cũ từ 5 năm trước và yêu cầu lấy bản mới nhất. Người nam nhận lệnh làm ngay: "はい、すぐ手配します" (Vâng, tôi sẽ liên hệ lấy tài liệu mới ngay) &rarr; Việc làm ngay trước tiên là <b>資料を取り寄せる (Đặt/lấy tài liệu mới về)</b> &rarr; <b>Đáp án đúng là 3</b>.`
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Người đàn ông ngay sau đây trước tiên sẽ làm gì?<br><br>\n<b>📝 Dịch chi tiết 4 đáp án:</b><br>\n1. 備蓄品を買う: Mua sắm đồ dự trữ ứng phó thảm họa<br>\n2. 会議の議案をまとめる: Tổng hợp nghị án cho cuộc họp<br>\n3. 資料を取り寄せる: Đặt / lấy tài liệu hướng dẫn mới nhất về<br>\n4. 行動マニュアルを配る: Phát sổ tay hướng dẫn hành động cho mọi người<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\n女の人と男の人が会社の地震対策について話しています。男の人はこのあとまず何をしますか。<br>\nF：ねえ、田中さん、この間お願いした地震対策なんだけど、水や薬はまだ買ってないよね？<br>\nM：ええ、備蓄品の購入については、予算案を作成したところです。<br>\nF：よかった。備蓄品は会議で承認されてから購入することになってるから、会議の議案に入れといてくれる？<br>\nM：はい、それも入れてまとめておきます。<br>\nF：あと、地震が発生したあとの行動マニュアルだけど、どこまで進んでる？<br>\nM：はい、区が作成した資料をもとに、今、案を練っています。<br>\nF：そう。ちょっとその資料を見せてくれる？<br>\nM：これですけど。<br>\nF：あら、これ、5年前に発行されたものじゃない。<b>もっと最近のがあるはずだから、それに従わないと。</b><br>\nM：<b>はい、すぐ手配します。</b><br>\nF：マニュアルは来週の会議で検討しなきゃいけないんだから、まとまったら会議の前に配布しといてくれる？議案はそのあとでいいから。<br>\nM：はい。<br>\n男の人はこのあとまず何をしますか。<br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\nNgười phụ nữ và người đàn ông đang thảo luận về phương án đối phó động đất của công ty. Người đàn ông ngay sau đây trước tiên sẽ làm gì?<br>\nNữ: \"Này anh Tanaka, kế hoạch đối phó động đất tôi nhờ hôm nọ ấy, nước và thuốc men anh vẫn chưa mua đúng không?\"<br>\nNam: \"Vâng, về việc mua đồ dự trữ thì tôi vừa mới lập xong bản dự toán ngân sách thôi ạ.\"<br>\nNữ: \"Tốt quá. Đồ dự trữ phải chờ cuộc họp thông qua phê duyệt mới được mua, nên anh hãy đưa vào nghị án cuộc họp nhé.\"<br>\nNam: \"Vâng, tôi sẽ đưa vào và tổng hợp lại ạ.\"<br>\nNữ: \"Còn cuốn sổ tay hướng dẫn hành vi khi xảy ra động đất thì tiến hành đến đâu rồi?\"<br>\nNam: \"Dạ, tôi đang dựa trên tài liệu do ủy ban quận phát hành để lên phương án ạ.\"<br>\nNữ: \"Thế à, cho tôi xem tập tài liệu đó một chút được không?\"<br>\nNam: \"Dạ đây ạ.\"<br>\nNữ: \"Ơ kìa, tài liệu này phát hành từ 5 năm trước rồi còn gì. <b>Chắc chắn phải có bản mới gần đây hơn chứ, mình phải làm theo bản mới nhất</b>.\"<br>\nNam: \"<b>Vâng, tôi sẽ liên hệ lấy tài liệu mới về ngay ạ</b>.\"<br>\nNữ: \"Cuốn sổ tay hướng dẫn phải được thảo luận trong cuộc họp tuần tới, nên khi tổng hợp xong anh phát trước cuộc họp giúp tôi nhé. Còn nghị án thì để sau đó cũng được.\"<br>\nNam: \"Vâng.\"<br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- Mua đồ dự trữ (備蓄品を買う) phải chờ cuộc họp duyệt mới mua &rarr; Chưa làm ngay.<br>\n- Phát sổ tay (行動マニュアルを配る) phải đợi soạn thảo xong mới phát trước cuộc họp tuần tới.<br>\n- Nghị án (会議の議案をまとめる) được người phụ nữ dặn \"そのあとでいいから\" (để sau cũng được).<br>\n- Người phụ nữ phát hiện tài liệu quận đang dùng đã cũ từ 5 năm trước và yêu cầu lấy bản mới nhất. Người nam nhận lệnh làm ngay: \"はい、すぐ手配します\" (Vâng, tôi sẽ liên hệ lấy tài liệu mới ngay) &rarr; Việc làm ngay trước tiên là <b>資料を取り寄せる (Đặt/lấy tài liệu mới về)</b> &rarr; <b>Đáp án đúng là 3</b>."
         },
         {
           "id": 129,
@@ -3727,50 +3601,7 @@ Nam: "Vâng."<br><br>
             "イ　オ"
           ],
           "correctAnswer": 1,
-          "explanation": `<b>❓ Dịch câu hỏi:</b> Cậu học sinh từ bây giờ sẽ phải chuẩn bị lại/làm những giấy tờ nào?<br><br>
-<b>📝 Dịch chi tiết 4 đáp án:</b><br>
-1. ア　ウ　エ: Đơn nhập học, Giấy chứng nhận điểm số, Bản trình bày nguyện vọng<br>
-2. ア　エ: Đơn nhập học, Bản trình bày nguyện vọng<br>
-3. イ　ウ　オ: Giấy chứng nhận tốt nghiệp (dự kiến), Giấy chứng nhận điểm số, Giấy khám sức khỏe<br>
-4. イ　オ: Giấy chứng nhận tốt nghiệp (dự kiến), Giấy khám sức khỏe<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-高校生の男の子と先生が、大学の入学試験に必要な書類について話しています。男の子はこれからどの書類を準備しなければなりませんか。<br>
-M：先生、すみません。大学に提出する書類の確認を一緒にしていただきますか。<br>
-F：じゃあ、ちょっと見せて。まず、入学願書は？<br>
-M：これです。<br>
-F：<b>あら、書き間違いが随分多いね。もう一度きれいに書き直して。</b>あと、卒業見込み証明書、準備できてる？<br>
-M：はい、ここにあります。<br>
-F：うん、いいね。それから、成績証明書。これは封筒に入っている書類だけど……あ、封筒開けちゃったの？<b>こういうのは開けたら書類としての効果がなくなっちゃうんだよ。もう一回作ってもらわなきゃ。</b><br>
-M：えっ、そうだったんですか。<br>
-F：<b>志望理由書は、卒業後の計画のところをもっと具体的に考えて書き直したほうがいいね。</b><br>
-M：分かりました。<br>
-F：健康診断書は病院で作ってもらって……。<br>
-M：はい、それは昨日行ってきました。<br>
-F：そう、それなら問題ないね。じゃ、必要なものをすぐに準備してね。<br>
-M：はい。<br>
-男の子はこれからどの書類を準備しなければなりませんか。<br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-Một bạn nam sinh cấp 3 và cô giáo đang trao đổi về các giấy tờ cần thiết cho kỳ thi tuyển sinh đại học. Bạn nam sinh từ bây giờ sẽ phải chuẩn bị lại những giấy tờ nào?<br>
-Nam: "Thưa cô, cô kiểm tra giúp em các giấy tờ nộp cho trường đại học với ạ."<br>
-Cô: "Được rồi, đưa cô xem nào. Trước hết, đơn đăng ký dự thi đâu em?"<br>
-Nam: "Dạ đây ạ."<br>
-Cô: "<b>Trời ơi, viết sai nhiều chỗ thế này em. Phải viết lại sạch đẹp lần nữa nhé (Đơn đăng ký: ア)</b>. Tiếp theo, giấy chứng nhận tốt nghiệp tạm thời chuẩn bị xong chưa em?"<br>
-Nam: "Dạ có ở đây rồi ạ."<br>
-Cô: "Ừ, được rồi. Tiếp đến là bảng điểm. Bảng điểm để trong phong bì niêm phong mà... Ơ, em bóc phong bì ra rồi à? <b>Những giấy tờ niêm phong thế này bóc ra là mất giá trị hiệu lực đấy em. Phải xin cấp lại lần nữa rồi (Bảng điểm: ウ)</b>."<br>
-Nam: "Hả, thế ạ cô?"<br>
-Cô: "<b>Còn bài trình bày lý do nguyện vọng, phần kế hoạch sau khi tốt nghiệp em cần suy nghĩ cụ thể hơn rồi viết lại nhé (Lý do nguyện vọng: エ)</b>."<br>
-Nam: "Dạ em hiểu rồi ạ."<br>
-Cô: "Giấy khám sức khỏe thì đi bệnh viện khám..."<br>
-Nam: "Dạ cái đó hôm qua em đi khám xong rồi ạ."<br>
-Cô: "Thế thì ổn rồi. Giờ em mau chuẩn bị lại những giấy tờ cần thiết nhé."<br>
-Nam: "Vâng ạ."<br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- Giấy chứng nhận tốt nghiệp tạm thời (イ) và Giấy khám sức khỏe (オ) đã đạt yêu cầu &rarr; Không cần làm lại.<br>
-- Các giấy tờ bắt buộc phải chuẩn bị lại:<br>
-  + <b>ア (入学願書 - Đơn dự thi)</b>: Viết sai nhiều, cô bảo viết lại.<br>
-  + <b>ウ (成績証明書 - Bảng điểm)</b>: Đã lỡ bóc niêm phong phong bì nên mất hiệu lực, phải xin cấp lại.<br>
-  + <b>エ (志望理由書 - Bản lý do nguyện vọng)</b>: Chưa đủ cụ thể, cô bảo viết lại.<br>
-- Do đó các giấy tờ cần chuẩn bị lại là <b>ア, ウ, エ</b> &rarr; <b>Đáp án đúng là 1</b>.`
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Cậu học sinh từ bây giờ sẽ phải chuẩn bị lại/làm những giấy tờ nào?<br><br>\n<b>📝 Dịch chi tiết 4 đáp án:</b><br>\n1. ア　ウ　エ: Đơn nhập học, Giấy chứng nhận điểm số, Bản trình bày nguyện vọng<br>\n2. ア　エ: Đơn nhập học, Bản trình bày nguyện vọng<br>\n3. イ　ウ　オ: Giấy chứng nhận tốt nghiệp (dự kiến), Giấy chứng nhận điểm số, Giấy khám sức khỏe<br>\n4. イ　オ: Giấy chứng nhận tốt nghiệp (dự kiến), Giấy khám sức khỏe<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\n高校生の男の子と先生が、大学の入学試験に必要な書類について話しています。男の子はこれからどの書類を準備しなければなりませんか。<br>\nM：先生、すみません。大学に提出する書類の確認を一緒にしていただきますか。<br>\nF：じゃあ、ちょっと見せて。まず、入学願書は？<br>\nM：これです。<br>\nF：<b>あら、書き間違いが随分多いね。もう一度きれいに書き直して。</b>あと、卒業見込み証明書、準備できてる？<br>\nM：はい、ここにあります。<br>\nF：うん、いいね。それから、成績証明書。これは封筒に入っている書類だけど……あ、封筒開けちゃったの？<b>こういうのは開けたら書類としての効果がなくなっちゃうんだよ。もう一回作ってもらわなきゃ。</b><br>\nM：えっ、そうだったんですか。<br>\nF：<b>志望理由書は、卒業後の計画のところをもっと具体的に考えて書き直したほうがいいね。</b><br>\nM：分かりました。<br>\nF：健康診断書は病院で作ってもらって……。<br>\nM：はい、それは昨日行ってきました。<br>\nF：そう、それなら問題ないね。じゃ、必要なものをすぐに準備してね。<br>\nM：はい。<br>\n男の子はこれからどの書類を準備しなければなりませんか。<br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\nMột bạn nam sinh cấp 3 và cô giáo đang trao đổi về các giấy tờ cần thiết cho kỳ thi tuyển sinh đại học. Bạn nam sinh từ bây giờ sẽ phải chuẩn bị lại những giấy tờ nào?<br>\nNam: \"Thưa cô, cô kiểm tra giúp em các giấy tờ nộp cho trường đại học với ạ.\"<br>\nCô: \"Được rồi, đưa cô xem nào. Trước hết, đơn đăng ký dự thi đâu em?\"<br>\nNam: \"Dạ đây ạ.\"<br>\nCô: \"<b>Trời ơi, viết sai nhiều chỗ thế này em. Phải viết lại sạch đẹp lần nữa nhé (Đơn đăng ký: ア)</b>. Tiếp theo, giấy chứng nhận tốt nghiệp tạm thời chuẩn bị xong chưa em?\"<br>\nNam: \"Dạ có ở đây rồi ạ.\"<br>\nCô: \"Ừ, được rồi. Tiếp đến là bảng điểm. Bảng điểm để trong phong bì niêm phong mà... Ơ, em bóc phong bì ra rồi à? <b>Những giấy tờ niêm phong thế này bóc ra là mất giá trị hiệu lực đấy em. Phải xin cấp lại lần nữa rồi (Bảng điểm: ウ)</b>.\"<br>\nNam: \"Hả, thế ạ cô?\"<br>\nCô: \"<b>Còn bài trình bày lý do nguyện vọng, phần kế hoạch sau khi tốt nghiệp em cần suy nghĩ cụ thể hơn rồi viết lại nhé (Lý do nguyện vọng: エ)</b>.\"<br>\nNam: \"Dạ em hiểu rồi ạ.\"<br>\nCô: \"Giấy khám sức khỏe thì đi bệnh viện khám...\"<br>\nNam: \"Dạ cái đó hôm qua em đi khám xong rồi ạ.\"<br>\nCô: \"Thế thì ổn rồi. Giờ em mau chuẩn bị lại những giấy tờ cần thiết nhé.\"<br>\nNam: \"Vâng ạ.\"<br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- Giấy chứng nhận tốt nghiệp tạm thời (イ) và Giấy khám sức khỏe (オ) đã đạt yêu cầu &rarr; Không cần làm lại.<br>\n- Các giấy tờ bắt buộc phải chuẩn bị lại:<br>\n  + <b>ア (入学願書 - Đơn dự thi)</b>: Viết sai nhiều, cô bảo viết lại.<br>\n  + <b>ウ (成績証明書 - Bảng điểm)</b>: Đã lỡ bóc niêm phong phong bì nên mất hiệu lực, phải xin cấp lại.<br>\n  + <b>エ (志望理由書 - Bản lý do nguyện vọng)</b>: Chưa đủ cụ thể, cô bảo viết lại.<br>\n- Do đó các giấy tờ cần chuẩn bị lại là <b>ア, ウ, エ</b> &rarr; <b>Đáp án đúng là 1</b>."
         },
         {
           "id": 130,
@@ -3890,22 +3721,7 @@ Nam: "Vâng ạ."<br><br>
             "事務所や店の経営方針の変化"
           ],
           "correctAnswer": 2,
-          "explanation": `<b>❓ Dịch câu hỏi:</b> Nhà bình luận đang nói về điều gì?<br><br>
-<b>📝 Dịch chi tiết 4 đáp án:</b><br>
-1. 他人との関係の変化: Sự thay đổi trong mối quan hệ với người khác<br>
-2. 物を持つことに対する考え方の変化: Sự thay đổi trong suy nghĩ về việc sở hữu đồ vật<br>
-3. 人気がある車の種類の変化: Sự thay đổi loại xe ô tô được ưa chuộng<br>
-4. 事務所や店の経営方針の変化: Sự thay đổi phương châm kinh doanh của văn phòng/cửa hàng<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-評論家が話しています。<br>
-以前は自分のものを持つということが目標となったり、自分のものを持つことで満足したりすることもありました。<b>しかし最近は意識が変化してきているようです。</b>例えば個人で車を買うのではなく、複数の人と共同で借りて、それぞれが必要な時に使用するという方法が広がってきています。<b>これは自分が使うものが自分だけのものである必要はないという意識の現れではないでしょうか。</b>また車だけでなく事務所や店などにも同じような傾向が見られます。このような傾向はこれからますます広がっていくのではないかと考えられます。<br>
-評論家は何について話していますか。<br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-Nhà bình luận đang nói chuyện.<br>
-"Trước đây, việc sở hữu đồ đạc của riêng mình từng trở thành mục tiêu phấn đấu, hoặc người ta cảm thấy thỏa mãn khi sở hữu món đồ của riêng mình. <b>Tuy nhiên gần đây nhận thức đó dường như đang dần thay đổi.</b> Ví dụ, thay vì cá nhân tự mua xe ô tô, phương thức nhiều người cùng thuê chung một chiếc xe rồi ai cần lúc nào thì sử dụng lúc đó đang ngày càng lan rộng. <b>Chẳng phải đây chính là biểu hiện của nhận thức rằng thứ mình sử dụng không nhất thiết phải thuộc sở hữu của riêng mình hay sao.</b> Hơn nữa, không chỉ xe cộ mà ngay cả văn phòng hay cửa hàng cũng xuất hiện xu hướng tương tự. Người ta cho rằng xu hướng này từ nay về sau sẽ ngày càng lan rộng hơn nữa."<br>
-Nhà bình luận đang nói về điều gì?<br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- Chủ đề chính là sự thay đổi nhận thức đối với việc sở hữu đồ vật &rarr; <b>Đáp án đúng là 2</b>.`
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Nhà bình luận đang nói về điều gì?<br><br>\n<b>📝 Dịch chi tiết 4 đáp án:</b><br>\n1. 他人との関係の変化: Sự thay đổi trong mối quan hệ với người khác<br>\n2. 物を持つことに対する考え方の変化: Sự thay đổi trong suy nghĩ về việc sở hữu đồ vật<br>\n3. 人気がある車の種類の変化: Sự thay đổi loại xe ô tô được ưa chuộng<br>\n4. 事務所や店の経営方針の変化: Sự thay đổi phương châm kinh doanh của văn phòng/cửa hàng<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\n評論家が話しています。<br>\n以前は自分のものを持つということが目標となったり、自分のものを持つことで満足したりすることもありました。<b>しかし最近は意識が変化してきているようです。</b>例えば個人で車を買うのではなく、複数の人と共同で借りて、それぞれが必要な時に使用するという方法が広がってきています。<b>これは自分が使うものが自分だけのものである必要はないという意識の現れではないでしょうか。</b>また車だけでなく事務所や店などにも同じような傾向が見られます。このような傾向はこれからますます広がっていくのではないかと考えられます。<br>\n評論家は何について話していますか。<br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\nNhà bình luận đang nói chuyện.<br>\n\"Trước đây, việc sở hữu đồ đạc của riêng mình từng trở thành mục tiêu phấn đấu, hoặc người ta cảm thấy thỏa mãn khi sở hữu món đồ của riêng mình. <b>Tuy nhiên gần đây nhận thức đó dường như đang dần thay đổi.</b> Ví dụ, thay vì cá nhân tự mua xe ô tô, phương thức nhiều người cùng thuê chung một chiếc xe rồi ai cần lúc nào thì sử dụng lúc đó đang ngày càng lan rộng. <b>Chẳng phải đây chính là biểu hiện của nhận thức rằng thứ mình sử dụng không nhất thiết phải thuộc sở hữu của riêng mình hay sao.</b> Hơn nữa, không chỉ xe cộ mà ngay cả văn phòng hay cửa hàng cũng xuất hiện xu hướng tương tự. Người ta cho rằng xu hướng này từ nay về sau sẽ ngày càng lan rộng hơn nữa.\"<br>\nNhà bình luận đang nói về điều gì?<br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- Chủ đề chính là sự thay đổi nhận thức đối với việc sở hữu đồ vật &rarr; <b>Đáp án đúng là 2</b>."
         },
         {
           "id": 137,
@@ -3923,22 +3739,7 @@ Nhà bình luận đang nói về điều gì?<br><br>
             "売れている商品の安さ"
           ],
           "correctAnswer": 2,
-          "explanation": `<b>❓ Dịch câu hỏi:</b> Đây là kết quả khảo sát về điều gì của siêu thị?<br><br>
-<b>📝 Dịch chi tiết 4 đáp án:</b><br>
-1. 客の多い時間帯: Khung giờ đông khách<br>
-2. 売れている商品の種類: Chủng loại mặt hàng đang bán chạy<br>
-3. 商品の種類の多さ: Sự đa dạng của các loại mặt hàng<br>
-4. 売れている商品の安さ: Độ rẻ của các mặt hàng bán chạy<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-学生が授業でスーパーに関する調査の結果を発表しています。<br>
-私は駅前にあるスーパーについて調査しました。まず桜スーパーですが、ここは食料品に力を入れています。特に魚は新鮮で安いため人気があります。<b>夕方から夜にかけて行った調査では魚を買っていく人が多かったです。</b>次にスーパー富士ですが、ここは電気製品から洋服、食料品まで何でも揃っていて、どれもそんなに高くないのが特徴です。<b>夕方から夜の時間帯に客が買っていくものは肉、野菜から靴下、電球、トイレットペーパーまで様々でした。</b><br>
-スーパーの何についての調査の結果ですか。<br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-Sinh viên đang thuyết trình trong giờ học về kết quả khảo sát liên quan đến các siêu thị.<br>
-"Em đã tiến hành khảo sát về các siêu thị ở trước nhà ga. Trước hết là siêu thị Sakura, nơi này tập trung mạnh vào mặt hàng thực phẩm. Đặc biệt cá ở đây vừa tươi vừa rẻ nên rất được ưa chuộng. <b>Trong cuộc khảo sát thực hiện từ chiều tối đến đêm, có rất nhiều người mua cá mang về.</b> Tiếp theo là siêu thị Fuji, đặc trưng của nơi này là có đầy đủ mọi thứ từ đồ điện gia dụng, quần áo cho đến thực phẩm, và món nào giá cũng không đắt lắm. <b>Trong khung giờ từ chiều tối đến đêm, những mặt hàng khách mua mang về vô cùng đa dạng, từ thịt, rau củ cho đến tất, bóng đèn, giấy vệ sinh.</b>"<br>
-Đây là kết quả khảo sát về điều gì của siêu thị?<br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- Khảo sát tập trung vào các loại mặt hàng khách mua (đang bán chạy) ở mỗi siêu thị &rarr; <b>Đáp án đúng là 2</b>.`
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Đây là kết quả khảo sát về điều gì của siêu thị?<br><br>\n<b>📝 Dịch chi tiết 4 đáp án:</b><br>\n1. 客の多い時間帯: Khung giờ đông khách<br>\n2. 売れている商品の種類: Chủng loại mặt hàng đang bán chạy<br>\n3. 商品の種類の多さ: Sự đa dạng của các loại mặt hàng<br>\n4. 売れている商品の安さ: Độ rẻ của các mặt hàng bán chạy<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\n学生が授業でスーパーに関する調査の結果を発表しています。<br>\n私は駅前にあるスーパーについて調査しました。まず桜スーパーですが、ここは食料品に力を入れています。特に魚は新鮮で安いため人気があります。<b>夕方から夜にかけて行った調査では魚を買っていく人が多かったです。</b>次にスーパー富士ですが、ここは電気製品から洋服、食料品まで何でも揃っていて、どれもそんなに高くないのが特徴です。<b>夕方から夜の時間帯に客が買っていくものは肉、野菜から靴下、電球、トイレットペーパーまで様々でした。</b><br>\nスーパーの何についての調査の結果ですか。<br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\nSinh viên đang thuyết trình trong giờ học về kết quả khảo sát liên quan đến các siêu thị.<br>\n\"Em đã tiến hành khảo sát về các siêu thị ở trước nhà ga. Trước hết là siêu thị Sakura, nơi này tập trung mạnh vào mặt hàng thực phẩm. Đặc biệt cá ở đây vừa tươi vừa rẻ nên rất được ưa chuộng. <b>Trong cuộc khảo sát thực hiện từ chiều tối đến đêm, có rất nhiều người mua cá mang về.</b> Tiếp theo là siêu thị Fuji, đặc trưng của nơi này là có đầy đủ mọi thứ từ đồ điện gia dụng, quần áo cho đến thực phẩm, và món nào giá cũng không đắt lắm. <b>Trong khung giờ từ chiều tối đến đêm, những mặt hàng khách mua mang về vô cùng đa dạng, từ thịt, rau củ cho đến tất, bóng đèn, giấy vệ sinh.</b>\"<br>\nĐây là kết quả khảo sát về điều gì của siêu thị?<br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- Khảo sát tập trung vào các loại mặt hàng khách mua (đang bán chạy) ở mỗi siêu thị &rarr; <b>Đáp án đúng là 2</b>."
         },
         {
           "id": 138,
@@ -3956,22 +3757,7 @@ Sinh viên đang thuyết trình trong giờ học về kết quả khảo sát 
             "長い傘の短所"
           ],
           "correctAnswer": 3,
-          "explanation": `<b>❓ Dịch câu hỏi:</b> Nhân viên cửa hàng đang giải thích về điều gì?<br><br>
-<b>📝 Dịch chi tiết 4 đáp án:</b><br>
-1. 小さく畳める傘の長所: Ưu điểm của ô gấp gọn<br>
-2. 小さく畳める傘の短所: Nhược điểm của ô gấp gọn<br>
-3. 長い傘の長所: Ưu điểm của chiếc ô dáng dài<br>
-4. 長い傘の短所: Nhược điểm của chiếc ô dáng dài<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-傘売り場で店員が説明しています。<br>
-軽い傘をお探しのお客様、軽いものというと小さく畳める傘を選ばれる方が多いですが、<b>当店のおすすめはこちらの傘です。長い傘で小さく畳むことはできませんが、ちょっと持ってみてください。とても軽いんです。長くても小さく畳めるものとほとんど変わらない200グラムなんです。</b>軽すぎてすぐ壊れるのではと思われるかもしれませんが、<b>骨がしっかりしていてとても丈夫なので長く使えます。重さの面からも品質の面からもおすすめできる商品です。</b><br>
-店員は何について説明していますか。<br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-Tại quầy bán ô dù, nhân viên bán hàng đang giới thiệu.<br>
-"Thưa quý khách đang tìm kiếm một chiếc ô nhẹ, nhắc đến ô nhẹ thì nhiều người thường chọn loại ô gấp gọn, nhưng <b>sản phẩm cửa hàng chúng tôi khuyên dùng là chiếc ô này ạ. Tuy là ô cán dài không thể gấp nhỏ lại được, nhưng xin quý khách hãy thử cầm lên xem. Nó nhẹ lắm ạ. Dù là ô dài nhưng trọng lượng chỉ 200 gram, hầu như không khác gì so với ô gấp gọn.</b> Có thể quý khách sẽ lo rằng nhẹ quá thì dễ gãy hỏng, nhưng <b>khung xương ô rất chắc chắn và vô cùng bền bỉ nên có thể sử dụng lâu dài. Xét cả về mặt trọng lượng lẫn chất lượng thì đây đều là sản phẩm rất đáng khuyên dùng ạ.</b>"<br>
-Nhân viên bán hàng đang giải thích về điều gì?<br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- Bài giới thiệu nêu bật các ưu điểm (nhẹ, bền) của chiếc ô dài &rarr; <b>Đáp án đúng là 3</b>.`
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Nhân viên cửa hàng đang giải thích về điều gì?<br><br>\n<b>📝 Dịch chi tiết 4 đáp án:</b><br>\n1. 小さく畳める傘の長所: Ưu điểm của ô gấp gọn<br>\n2. 小さく畳める傘の短所: Nhược điểm của ô gấp gọn<br>\n3. 長い傘の長所: Ưu điểm của chiếc ô dáng dài<br>\n4. 長い傘の短所: Nhược điểm của chiếc ô dáng dài<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\n傘売り場で店員が説明しています。<br>\n軽い傘をお探しのお客様、軽いものというと小さく畳める傘を選ばれる方が多いですが、<b>当店のおすすめはこちらの傘です。長い傘で小さく畳むことはできませんが、ちょっと持ってみてください。とても軽いんです。長くても小さく畳めるものとほとんど変わらない200グラムなんです。</b>軽すぎてすぐ壊れるのではと思われるかもしれませんが、<b>骨がしっかりしていてとても丈夫なので長く使えます。重さの面からも品質の面からもおすすめできる商品です。</b><br>\n店員は何について説明していますか。<br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\nTại quầy bán ô dù, nhân viên bán hàng đang giới thiệu.<br>\n\"Thưa quý khách đang tìm kiếm một chiếc ô nhẹ, nhắc đến ô nhẹ thì nhiều người thường chọn loại ô gấp gọn, nhưng <b>sản phẩm cửa hàng chúng tôi khuyên dùng là chiếc ô này ạ. Tuy là ô cán dài không thể gấp nhỏ lại được, nhưng xin quý khách hãy thử cầm lên xem. Nó nhẹ lắm ạ. Dù là ô dài nhưng trọng lượng chỉ 200 gram, hầu như không khác gì so với ô gấp gọn.</b> Có thể quý khách sẽ lo rằng nhẹ quá thì dễ gãy hỏng, nhưng <b>khung xương ô rất chắc chắn và vô cùng bền bỉ nên có thể sử dụng lâu dài. Xét cả về mặt trọng lượng lẫn chất lượng thì đây đều là sản phẩm rất đáng khuyên dùng ạ.</b>\"<br>\nNhân viên bán hàng đang giải thích về điều gì?<br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- Bài giới thiệu nêu bật các ưu điểm (nhẹ, bền) của chiếc ô dài &rarr; <b>Đáp án đúng là 3</b>."
         },
         {
           "id": 139,
@@ -3989,22 +3775,7 @@ Nhân viên bán hàng đang giải thích về điều gì?<br><br>
             "気持ちを伝える方法"
           ],
           "correctAnswer": 4,
-          "explanation": `<b>❓ Dịch câu hỏi:</b> Chủ đề câu chuyện của người đàn ông là gì?<br><br>
-<b>📝 Dịch chi tiết 4 đáp án:</b><br>
-1. 謝ることの難しさ: Sự khó khăn của việc xin lỗi<br>
-2. 子供の頃困った経験: Trải nghiệm khó xử hồi nhỏ<br>
-3. 上手な手紙の書き方: Cách viết thư hay<br>
-4. 気持ちを伝える方法: Phương pháp truyền đạt tâm ý/cảm xúc<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-男の人が話しています。<br>
-<b>私は気持ちというものは心を込めて書くことで相手の心に届くものだと思っています。</b>子供の頃、友達と喧嘩をして、いくら口で謝っても許してもらえなかったことがありました。それで困って、悪かったという気持ちを手紙に書いて渡してみたんです。上手な文章ではなかったはずですが、友達は許してくれたんです。その時、口で謝るより書いたもののほうが思いが伝わったことに驚きました。<b>それ以来、私は思っていることを相手に分かってもらいたい時は、紙に書いて渡すことにしています。</b><br>
-男の人の話のテーマは何ですか。<br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-Người đàn ông đang nói chuyện.<br>
-"<b>Tôi cho rằng tình cảm, tấm lòng là thứ sẽ chạm được tới trái tim đối phương khi ta đặt trọn tâm huyết để viết ra.</b> Hồi còn nhỏ, có lần tôi cãi nhau với bạn, dù có mở lời xin lỗi bao nhiêu lần đi nữa cũng không được bạn tha thứ. Bí quá, tôi đành viết tâm tư hối lỗi của mình ra một bức thư rồi đưa cho bạn. Chắc chắn lời văn khi ấy chẳng hay ho gì, thế nhưng người bạn đó đã tha lỗi cho tôi. Lúc ấy tôi đã rất ngạc nhiên khi thấy những điều viết ra giấy lại truyền tải được tâm ý tốt hơn là nói lời xin lỗi bằng miệng. <b>Kể từ đó trở đi, mỗi khi muốn đối phương thấu hiểu những điều mình suy nghĩ, tôi đều viết ra giấy rồi trao cho họ.</b>"<br>
-Chủ đề câu chuyện của người đàn ông là gì?<br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- Toàn bài nói về cách thức truyền đạt tâm ý hiệu quả (viết ra giấy) &rarr; <b>Đáp án đúng là 4</b>.`
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Chủ đề câu chuyện của người đàn ông là gì?<br><br>\n<b>📝 Dịch chi tiết 4 đáp án:</b><br>\n1. 謝ることの難しさ: Sự khó khăn của việc xin lỗi<br>\n2. 子供の頃困った経験: Trải nghiệm khó xử hồi nhỏ<br>\n3. 上手な手紙の書き方: Cách viết thư hay<br>\n4. 気持ちを伝える方法: Phương pháp truyền đạt tâm ý/cảm xúc<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\n男の人が話しています。<br>\n<b>私は気持ちというものは心を込めて書くことで相手の心に届くものだと思っています。</b>子供の頃、友達と喧嘩をして、いくら口で謝っても許してもらえなかったことがありました。それで困って、悪かったという気持ちを手紙に書いて渡してみたんです。上手な文章ではなかったはずですが、友達は許してくれたんです。その時、口で謝るより書いたもののほうが思いが伝わったことに驚きました。<b>それ以来、私は思っていることを相手に分かってもらいたい時は、紙に書いて渡すことにしています。</b><br>\n男の人の話のテーマは何ですか。<br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\nNgười đàn ông đang nói chuyện.<br>\n\"<b>Tôi cho rằng tình cảm, tấm lòng là thứ sẽ chạm được tới trái tim đối phương khi ta đặt trọn tâm huyết để viết ra.</b> Hồi còn nhỏ, có lần tôi cãi nhau với bạn, dù có mở lời xin lỗi bao nhiêu lần đi nữa cũng không được bạn tha thứ. Bí quá, tôi đành viết tâm tư hối lỗi của mình ra một bức thư rồi đưa cho bạn. Chắc chắn lời văn khi ấy chẳng hay ho gì, thế nhưng người bạn đó đã tha lỗi cho tôi. Lúc ấy tôi đã rất ngạc nhiên khi thấy những điều viết ra giấy lại truyền tải được tâm ý tốt hơn là nói lời xin lỗi bằng miệng. <b>Kể từ đó trở đi, mỗi khi muốn đối phương thấu hiểu những điều mình suy nghĩ, tôi đều viết ra giấy rồi trao cho họ.</b>\"<br>\nChủ đề câu chuyện của người đàn ông là gì?<br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- Toàn bài nói về cách thức truyền đạt tâm ý hiệu quả (viết ra giấy) &rarr; <b>Đáp án đúng là 4</b>."
         },
         {
           "id": 140,
@@ -4022,22 +3793,7 @@ Chủ đề câu chuyện của người đàn ông là gì?<br><br>
             "天気に関することわざは信じるべきではない"
           ],
           "correctAnswer": 3,
-          "explanation": `<b>❓ Dịch câu hỏi:</b> Giáo sư đại học nói gì về các câu tục ngữ?<br><br>
-<b>📝 Dịch chi tiết 4 đáp án:</b><br>
-1. 雨に関することわざには根拠がない: Tục ngữ về mưa không có căn cứ<br>
-2. 雨に関することわざは信じるべきだ: Tục ngữ về mưa nên tin theo<br>
-3. 天気に関することわざには根拠がある: Tục ngữ về thời tiết đều có căn cứ khoa học<br>
-4. 天気に関することわざは信じるべきではない: Tục ngữ về thời tiết không nên tin<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-大学の先生がことわざについて話しています。<br>
-皆さんは「ツバメが低く飛ぶと雨が降る」ということわざを聞いたことがあると思います。こういった天気のことわざは本当でしょうか。<b>実はちゃんと科学的な理由があるんです。</b>雨が近づき風が強くなると、ツバメの餌である小さい虫が高く飛べなくなります。そうするとツバメも低く飛ぶというわけです。また「猫が顔を洗うと雨が降る」ということわざもあります。これも雨が近づくと湿気でひげがベタつくために手入れをしていると考えられています。<br>
-大学の先生はことわざについて何と言っていますか。<br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-Giảng viên đại học đang nói về các câu tục ngữ.<br>
-"Chắc hẳn các bạn đã từng nghe câu tục ngữ 'Chim én bay thấp thì trời mưa'. Những câu tục ngữ về thời tiết như thế này liệu có đúng sự thật không? <b>Thực ra chúng đều có lý do khoa học đàng hoàng cả đấy.</b> Khi cơn mưa kéo đến gần và gió mạnh lên, các loài côn trùng nhỏ làm thức ăn của chim én không thể bay cao được nữa. Khi đó chim én cũng sẽ bay sát mặt đất để bắt mồi. Ngoài ra còn có câu tục ngữ 'Mèo rửa mặt thì trời mưa'. Hiện tượng này cũng được lý giải là do khi trời sắp mưa, độ ẩm tăng cao làm ria mèo bị bết dính nên chúng dùng chân vuốt mặt để chải chuốt lại ria."<br>
-Giảng viên đại học nói gì về các câu tục ngữ?<br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- Tục ngữ thời tiết đều có cơ sở khoa học (科学的理由/根拠がある) &rarr; <b>Đáp án đúng là 3</b>.`
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Giáo sư đại học nói gì về các câu tục ngữ?<br><br>\n<b>📝 Dịch chi tiết 4 đáp án:</b><br>\n1. 雨に関することわざには根拠がない: Tục ngữ về mưa không có căn cứ<br>\n2. 雨に関することわざは信じるべきだ: Tục ngữ về mưa nên tin theo<br>\n3. 天気に関することわざには根拠がある: Tục ngữ về thời tiết đều có căn cứ khoa học<br>\n4. 天気に関することわざは信じるべきではない: Tục ngữ về thời tiết không nên tin<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\n大学の先生がことわざについて話しています。<br>\n皆さんは「ツバメが低く飛ぶと雨が降る」ということわざを聞いたことがあると思います。こういった天気のことわざは本当でしょうか。<b>実はちゃんと科学的な理由があるんです。</b>雨が近づき風が強くなると、ツバメの餌である小さい虫が高く飛べなくなります。そうするとツバメも低く飛ぶというわけです。また「猫が顔を洗うと雨が降る」ということわざもあります。これも雨が近づくと湿気でひげがベタつくために手入れをしていると考えられています。<br>\n大学の先生はことわざについて何と言っていますか。<br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\nGiảng viên đại học đang nói về các câu tục ngữ.<br>\n\"Chắc hẳn các bạn đã từng nghe câu tục ngữ 'Chim én bay thấp thì trời mưa'. Những câu tục ngữ về thời tiết như thế này liệu có đúng sự thật không? <b>Thực ra chúng đều có lý do khoa học đàng hoàng cả đấy.</b> Khi cơn mưa kéo đến gần và gió mạnh lên, các loài côn trùng nhỏ làm thức ăn của chim én không thể bay cao được nữa. Khi đó chim én cũng sẽ bay sát mặt đất để bắt mồi. Ngoài ra còn có câu tục ngữ 'Mèo rửa mặt thì trời mưa'. Hiện tượng này cũng được lý giải là do khi trời sắp mưa, độ ẩm tăng cao làm ria mèo bị bết dính nên chúng dùng chân vuốt mặt để chải chuốt lại ria.\"<br>\nGiảng viên đại học nói gì về các câu tục ngữ?<br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- Tục ngữ thời tiết đều có cơ sở khoa học (科学的理由/根拠がある) &rarr; <b>Đáp án đúng là 3</b>."
         },
         {
           "id": 141,
@@ -4054,23 +3810,7 @@ Giảng viên đại học nói gì về các câu tục ngữ?<br><br>
             "ええ、さっき使わせてもらいましたよ。"
           ],
           "correctAnswer": 2,
-          "explanation": `<b>❓ Dịch câu thoại dẫn:</b> "Cho phép tôi sử dụng phòng bên cạnh để họp bàn được không ạ?"<br><br>
-<b>📝 Dịch chi tiết 3 đáp án:</b><br>
-1. いいえ、今使いませんよ。: Không, giờ tôi không dùng - dùng 「いいえ」 trước ý cho phép là sai.<br>
-2. ええ、構いませんよ。: Vâng, không sao đâu / Cứ dùng tự nhiên ạ.<br>
-3. ええ、さっき使わせてもらいましたよ。: Vâng, lúc nãy tôi đã được dùng rồi.<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-隣の部屋、打ち合わせで使わせていただけませんか。<br>
-1. いいえ、今使いませんよ。<br>
-<b>2. ええ、構いませんよ。</b><br>
-3. ええ、さっき使わせてもらいましたよ。<br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-"Cho phép tôi sử dụng phòng bên cạnh để họp bàn được không ạ?"<br>
-1. Không, giờ tôi không dùng - dùng 「いいえ」 trước ý cho phép là sai.<br>
-<b>2. Vâng, không sao đâu / Cứ dùng tự nhiên ạ.</b><br>
-3. Vâng, lúc nãy tôi đã được dùng rồi.<br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- 「～させていただけませんか」 là xin phép lịch sự, đồng ý bằng 「ええ、構いませんよ」 &rarr; <b>Đáp án đúng là 2</b>.`
+          "explanation": "<b>❓ Dịch câu thoại dẫn:</b> \"Cho phép tôi sử dụng phòng bên cạnh để họp bàn được không ạ?\"<br><br>\n<b>📝 Dịch chi tiết 3 đáp án:</b><br>\n1. いいえ、今使いませんよ。: Không, giờ tôi không dùng - dùng 「いいえ」 trước ý cho phép là sai.<br>\n2. ええ、構いませんよ。: Vâng, không sao đâu / Cứ dùng tự nhiên ạ.<br>\n3. ええ、さっき使わせてもらいましたよ。: Vâng, lúc nãy tôi đã được dùng rồi.<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\n隣の部屋、打ち合わせで使わせていただけませんか。<br>\n1. いいえ、今使いませんよ。<br>\n<b>2. ええ、構いませんよ。</b><br>\n3. ええ、さっき使わせてもらいましたよ。<br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\n\"Cho phép tôi sử dụng phòng bên cạnh để họp bàn được không ạ?\"<br>\n1. Không, giờ tôi không dùng - dùng 「いいえ」 trước ý cho phép là sai.<br>\n<b>2. Vâng, không sao đâu / Cứ dùng tự nhiên ạ.</b><br>\n3. Vâng, lúc nãy tôi đã được dùng rồi.<br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- 「～させていただけませんか」 là xin phép lịch sự, đồng ý bằng 「ええ、構いませんよ」 &rarr; <b>Đáp án đúng là 2</b>."
         },
         {
           "id": 142,
@@ -4087,23 +3827,7 @@ Giảng viên đại học nói gì về các câu tục ngữ?<br><br>
             "はい、持っていきます。"
           ],
           "correctAnswer": 1,
-          "explanation": `<b>❓ Dịch câu thoại dẫn:</b> "Tối nay cậu gọi điện lại cho tớ lần nữa thì tốt quá."<br><br>
-<b>📝 Dịch chi tiết 3 đáp án:</b><br>
-1. 分かりました、電話します。: Tớ hiểu rồi, tối tớ sẽ gọi.<br>
-2. そうですか、ありがとうございます。: Vậy à, cảm ơn nhé.<br>
-3. はい、持っていきます。: Vâng, tôi sẽ mang đi.<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-夜にもう一度電話をもらえると嬉しいんだけど。<br>
-<b>1. 分かりました、電話します。</b><br>
-2. そうですか、ありがとうございます。<br>
-3. はい、持っていきます。<br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-"Tối nay cậu gọi điện lại cho tớ lần nữa thì tốt quá."<br>
-<b>1. Tớ hiểu rồi, tối tớ sẽ gọi.</b><br>
-2. Vậy à, cảm ơn nhé.<br>
-3. Vâng, tôi sẽ mang đi.<br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- Người nói nhờ gọi lại (電話をもらえると嬉しい), người nghe nhận lời sẽ gọi &rarr; <b>Đáp án đúng là 1</b>.`
+          "explanation": "<b>❓ Dịch câu thoại dẫn:</b> \"Tối nay cậu gọi điện lại cho tớ lần nữa thì tốt quá.\"<br><br>\n<b>📝 Dịch chi tiết 3 đáp án:</b><br>\n1. 分かりました、電話します。: Tớ hiểu rồi, tối tớ sẽ gọi.<br>\n2. そうですか、ありがとうございます。: Vậy à, cảm ơn nhé.<br>\n3. はい、持っていきます。: Vâng, tôi sẽ mang đi.<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\n夜にもう一度電話をもらえると嬉しいんだけど。<br>\n<b>1. 分かりました、電話します。</b><br>\n2. そうですか、ありがとうございます。<br>\n3. はい、持っていきます。<br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\n\"Tối nay cậu gọi điện lại cho tớ lần nữa thì tốt quá.\"<br>\n<b>1. Tớ hiểu rồi, tối tớ sẽ gọi.</b><br>\n2. Vậy à, cảm ơn nhé.<br>\n3. Vâng, tôi sẽ mang đi.<br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- Người nói nhờ gọi lại (電話をもらえると嬉しい), người nghe nhận lời sẽ gọi &rarr; <b>Đáp án đúng là 1</b>."
         },
         {
           "id": 143,
@@ -4120,23 +3844,7 @@ Giảng viên đại học nói gì về các câu tục ngữ?<br><br>
             "席ならもう誰か取ってったよ。"
           ],
           "correctAnswer": 2,
-          "explanation": `<b>❓ Dịch câu thoại dẫn:</b> "Cậu vào lớp trước giữ luôn chỗ cho tớ với được không?"<br><br>
-<b>📝 Dịch chi tiết 3 đáp án:</b><br>
-1. それぐらい自分で取っててよ。: Từng đó tự mà giữ đi<br>
-2. しょうがないな、取っておくよ。: Chịu cậu thật đấy, để tớ giữ chỗ cho.<br>
-3. 席ならもう誰か取ってったよ。: Chỗ thì ai đó lấy mất rồi<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-先に教室に行って俺の席も取っておいてくんない？<br>
-1. それぐらい自分で取っててよ。<br>
-<b>2. しょうがないな、取っておくよ。</b><br>
-3. 席ならもう誰か取ってったよ。<br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-"Cậu vào lớp trước giữ luôn chỗ cho tớ với được không?"<br>
-1. Từng đó tự mà giữ đi<br>
-<b>2. Chịu cậu thật đấy, để tớ giữ chỗ cho.</b><br>
-3. Chỗ thì ai đó lấy mất rồi<br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- 「～ておいてくれない？」 là nhờ vả thân mật, đồng ý bằng 「取っておくよ」 &rarr; <b>Đáp án đúng là 2</b>.`
+          "explanation": "<b>❓ Dịch câu thoại dẫn:</b> \"Cậu vào lớp trước giữ luôn chỗ cho tớ với được không?\"<br><br>\n<b>📝 Dịch chi tiết 3 đáp án:</b><br>\n1. それぐらい自分で取っててよ。: Từng đó tự mà giữ đi<br>\n2. しょうがないな、取っておくよ。: Chịu cậu thật đấy, để tớ giữ chỗ cho.<br>\n3. 席ならもう誰か取ってったよ。: Chỗ thì ai đó lấy mất rồi<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\n先に教室に行って俺の席も取っておいてくんない？<br>\n1. それぐらい自分で取っててよ。<br>\n<b>2. しょうがないな、取っておくよ。</b><br>\n3. 席ならもう誰か取ってったよ。<br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\n\"Cậu vào lớp trước giữ luôn chỗ cho tớ với được không?\"<br>\n1. Từng đó tự mà giữ đi<br>\n<b>2. Chịu cậu thật đấy, để tớ giữ chỗ cho.</b><br>\n3. Chỗ thì ai đó lấy mất rồi<br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- 「～ておいてくれない？」 là nhờ vả thân mật, đồng ý bằng 「取っておくよ」 &rarr; <b>Đáp án đúng là 2</b>."
         },
         {
           "id": 144,
@@ -4153,23 +3861,7 @@ Giảng viên đại học nói gì về các câu tục ngữ?<br><br>
             "うん、サービスがあんまりね。"
           ],
           "correctAnswer": 3,
-          "explanation": `<b>❓ Dịch câu thoại dẫn:</b> "Nhà hàng trước ga ấy, so với giá tiền thì hơi..."<br><br>
-<b>📝 Dịch chi tiết 3 đáp án:</b><br>
-1. うん、ちょっとおいしいよね。: Ừ, hơi ngon nhỉ<br>
-2. うん、今度また行こうか。: Ừ, lần sau lại đi nhé<br>
-3. うん、サービスがあんまりね。: Ừ, dịch vụ cũng chẳng ra sao nhỉ.<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-駅前のレストランって、値段の割にはちょっとねえ……。<br>
-1. うん、ちょっとおいしいよね。<br>
-2. うん、今度また行こうか。<br>
-<b>3. うん、サービスがあんまりね。</b><br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-"Nhà hàng trước ga ấy, so với giá tiền thì hơi..."<br>
-1. Ừ, hơi ngon nhỉ<br>
-2. Ừ, lần sau lại đi nhé<br>
-<b>3. Ừ, dịch vụ cũng chẳng ra sao nhỉ.</b><br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- 「ちょっとねえ…」 là cách nói lửng mang ý chê bai; đồng tình bằng ý chê tương tự (あんまりね = không tốt lắm) &rarr; <b>Đáp án đúng là 3</b>.`
+          "explanation": "<b>❓ Dịch câu thoại dẫn:</b> \"Nhà hàng trước ga ấy, so với giá tiền thì hơi...\"<br><br>\n<b>📝 Dịch chi tiết 3 đáp án:</b><br>\n1. うん、ちょっとおいしいよね。: Ừ, hơi ngon nhỉ<br>\n2. うん、今度また行こうか。: Ừ, lần sau lại đi nhé<br>\n3. うん、サービスがあんまりね。: Ừ, dịch vụ cũng chẳng ra sao nhỉ.<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\n駅前のレストランって、値段の割にはちょっとねえ……。<br>\n1. うん、ちょっとおいしいよね。<br>\n2. うん、今度また行こうか。<br>\n<b>3. うん、サービスがあんまりね。</b><br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\n\"Nhà hàng trước ga ấy, so với giá tiền thì hơi...\"<br>\n1. Ừ, hơi ngon nhỉ<br>\n2. Ừ, lần sau lại đi nhé<br>\n<b>3. Ừ, dịch vụ cũng chẳng ra sao nhỉ.</b><br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- 「ちょっとねえ…」 là cách nói lửng mang ý chê bai; đồng tình bằng ý chê tương tự (あんまりね = không tốt lắm) &rarr; <b>Đáp án đúng là 3</b>."
         },
         {
           "id": 145,
@@ -4186,23 +3878,7 @@ Giảng viên đại học nói gì về các câu tục ngữ?<br><br>
             "え、場所決まってたんですか。すみません。"
           ],
           "correctAnswer": 3,
-          "explanation": `<b>❓ Dịch câu thoại dẫn:</b> "Này cậu, xe đạp không đỗ đúng nơi quy định là phiền lắm đấy nhé."<br><br>
-<b>📝 Dịch chi tiết 3 đáp án:</b><br>
-1. いいえ、ここに止めとくんで大丈夫です。: Không, cứ để đây cũng ổn<br>
-2. そうなんですよ、勝手に決められて困ってるんです。: Đúng đấy, tự ý quy định làm tôi khổ sở.<br>
-3. え、場所決まってたんですか。すみません。: Ủa, có quy định chỗ đỗ ạ? Cháu xin lỗi.<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-ちょっと君、自転車は決められた場所に止めてくんないと困るよ。<br>
-1. いいえ、ここに止めとくんで大丈夫です。<br>
-2. そうなんですよ、勝手に決められて困ってるんです。<br>
-<b>3. え、場所決まってたんですか。すみません。</b><br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-"Này cậu, xe đạp không đỗ đúng nơi quy định là phiền lắm đấy nhé."<br>
-1. Không, cứ để đây cũng ổn<br>
-2. Đúng đấy, tự ý quy định làm tôi khổ sở.<br>
-<b>3. Ủa, có quy định chỗ đỗ ạ? Cháu xin lỗi.</b><br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- Bị nhắc nhở đỗ xe sai chỗ, phản ứng lịch sự là xin lỗi &rarr; <b>Đáp án đúng là 3</b>.`
+          "explanation": "<b>❓ Dịch câu thoại dẫn:</b> \"Này cậu, xe đạp không đỗ đúng nơi quy định là phiền lắm đấy nhé.\"<br><br>\n<b>📝 Dịch chi tiết 3 đáp án:</b><br>\n1. いいえ、ここに止めとくんで大丈夫です。: Không, cứ để đây cũng ổn<br>\n2. そうなんですよ、勝手に決められて困ってるんです。: Đúng đấy, tự ý quy định làm tôi khổ sở.<br>\n3. え、場所決まってたんですか。すみません。: Ủa, có quy định chỗ đỗ ạ? Cháu xin lỗi.<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\nちょっと君、自転車は決められた場所に止めてくんないと困るよ。<br>\n1. いいえ、ここに止めとくんで大丈夫です。<br>\n2. そうなんですよ、勝手に決められて困ってるんです。<br>\n<b>3. え、場所決まってたんですか。すみません。</b><br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\n\"Này cậu, xe đạp không đỗ đúng nơi quy định là phiền lắm đấy nhé.\"<br>\n1. Không, cứ để đây cũng ổn<br>\n2. Đúng đấy, tự ý quy định làm tôi khổ sở.<br>\n<b>3. Ủa, có quy định chỗ đỗ ạ? Cháu xin lỗi.</b><br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- Bị nhắc nhở đỗ xe sai chỗ, phản ứng lịch sự là xin lỗi &rarr; <b>Đáp án đúng là 3</b>."
         },
         {
           "id": 146,
@@ -4219,23 +3895,7 @@ Giảng viên đại học nói gì về các câu tục ngữ?<br><br>
             "そうですか、じゃあまだ時間がありますね。"
           ],
           "correctAnswer": 2,
-          "explanation": `<b>❓ Dịch câu thoại dẫn:</b> "Cuộc họp tới là vào tháng sau phải không nhỉ?"<br><br>
-<b>📝 Dịch chi tiết 3 đáp án:</b><br>
-1. そうですか、分かりました。: Vậy à, tôi hiểu rồi.<br>
-2. そうですよ、来月ですよ。: Đúng rồi đấy, tháng sau đấy.<br>
-3. そうですか、じゃあまだ時間がありますね。: Vậy à, thế vẫn còn thời gian nhỉ.<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-次の会議は来月でしたっけ。<br>
-1. そうですか、分かりました。<br>
-<b>2. そうですよ、来月ですよ。</b><br>
-3. そうですか、じゃあまだ時間がありますね。<br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-"Cuộc họp tới là vào tháng sau phải không nhỉ?"<br>
-1. Vậy à, tôi hiểu rồi.<br>
-<b>2. Đúng rồi đấy, tháng sau đấy.</b><br>
-3. Vậy à, thế vẫn còn thời gian nhỉ.<br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- 「～でしたっけ」 dùng để hỏi xác nhận lại thông tin mình nhớ mang máng &rarr; <b>Đáp án đúng là 2</b>.`
+          "explanation": "<b>❓ Dịch câu thoại dẫn:</b> \"Cuộc họp tới là vào tháng sau phải không nhỉ?\"<br><br>\n<b>📝 Dịch chi tiết 3 đáp án:</b><br>\n1. そうですか、分かりました。: Vậy à, tôi hiểu rồi.<br>\n2. そうですよ、来月ですよ。: Đúng rồi đấy, tháng sau đấy.<br>\n3. そうですか、じゃあまだ時間がありますね。: Vậy à, thế vẫn còn thời gian nhỉ.<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\n次の会議は来月でしたっけ。<br>\n1. そうですか、分かりました。<br>\n<b>2. そうですよ、来月ですよ。</b><br>\n3. そうですか、じゃあまだ時間がありますね。<br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\n\"Cuộc họp tới là vào tháng sau phải không nhỉ?\"<br>\n1. Vậy à, tôi hiểu rồi.<br>\n<b>2. Đúng rồi đấy, tháng sau đấy.</b><br>\n3. Vậy à, thế vẫn còn thời gian nhỉ.<br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- 「～でしたっけ」 dùng để hỏi xác nhận lại thông tin mình nhớ mang máng &rarr; <b>Đáp án đúng là 2</b>."
         },
         {
           "id": 147,
@@ -4252,23 +3912,7 @@ Giảng viên đại học nói gì về các câu tục ngữ?<br><br>
             "あ、そうか、明日と間違えちゃった。"
           ],
           "correctAnswer": 3,
-          "explanation": `<b>❓ Dịch câu thoại dẫn:</b> "Ủa, hôm nay chẳng phải không phải ngày đổ rác cháy được sao?"<br><br>
-<b>📝 Dịch chi tiết 3 đáp án:</b><br>
-1. あ、そうか、燃えるごみの日か。: À, ra là ngày rác cháy được à<br>
-2. あ、そうそう、さっき出せばよかったよ。: À đúng rồi, lúc nãy đem vứt thì tốt.<br>
-3. あ、そうか、明日と間違えちゃった。: À chết, tớ nhầm với ngày mai rồi.<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-あれ、今日は燃えるごみの日じゃないんじゃなかった？<br>
-1. あ、そうか、燃えるごみの日か。<br>
-2. あ、そうそう、さっき出せばよかったよ。<br>
-<b>3. あ、そうか、明日と間違えちゃった。</b><br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-"Ủa, hôm nay chẳng phải không phải ngày đổ rác cháy được sao?"<br>
-1. À, ra là ngày rác cháy được à<br>
-2. À đúng rồi, lúc nãy đem vứt thì tốt.<br>
-<b>3. À chết, tớ nhầm với ngày mai rồi.</b><br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- Khi được nhắc hôm nay không phải ngày đổ rác cháy được, nhận ra mình đã nhớ nhầm sang ngày mai &rarr; <b>Đáp án đúng là 3</b>.`
+          "explanation": "<b>❓ Dịch câu thoại dẫn:</b> \"Ủa, hôm nay chẳng phải không phải ngày đổ rác cháy được sao?\"<br><br>\n<b>📝 Dịch chi tiết 3 đáp án:</b><br>\n1. あ、そうか、燃えるごみの日か。: À, ra là ngày rác cháy được à<br>\n2. あ、そうそう、さっき出せばよかったよ。: À đúng rồi, lúc nãy đem vứt thì tốt.<br>\n3. あ、そうか、明日と間違えちゃった。: À chết, tớ nhầm với ngày mai rồi.<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\nあれ、今日は燃えるごみの日じゃないんじゃなかった？<br>\n1. あ、そうか、燃えるごみの日か。<br>\n2. あ、そうそう、さっき出せばよかったよ。<br>\n<b>3. あ、そうか、明日と間違えちゃった。</b><br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\n\"Ủa, hôm nay chẳng phải không phải ngày đổ rác cháy được sao?\"<br>\n1. À, ra là ngày rác cháy được à<br>\n2. À đúng rồi, lúc nãy đem vứt thì tốt.<br>\n<b>3. À chết, tớ nhầm với ngày mai rồi.</b><br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- Khi được nhắc hôm nay không phải ngày đổ rác cháy được, nhận ra mình đã nhớ nhầm sang ngày mai &rarr; <b>Đáp án đúng là 3</b>."
         },
         {
           "id": 148,
@@ -4285,23 +3929,7 @@ Giảng viên đại học nói gì về các câu tục ngữ?<br><br>
             "いや、こちらこそ失礼します。"
           ],
           "correctAnswer": 2,
-          "explanation": `<b>❓ Dịch câu thoại dẫn:</b> "Xin lỗi, cho phép tôi đi ngang qua phía trước một chút ạ."<br><br>
-<b>📝 Dịch chi tiết 3 đáp án:</b><br>
-1. お疲れ様でした。: Anh đã vất vả rồi.<br>
-2. あ、どうぞ。: À, xin mời anh/chị đi qua ạ.<br>
-3. いや、こちらこそ失礼します。: Không, chính tôi mới thất lễ.<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-すみません、ちょっと前を失礼します。<br>
-1. お疲れ様でした。<br>
-<b>2. あ、どうぞ。</b><br>
-3. いや、こちらこそ失礼します。<br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-"Xin lỗi, cho phép tôi đi ngang qua phía trước một chút ạ."<br>
-1. Anh đã vất vả rồi.<br>
-<b>2. À, xin mời anh/chị đi qua ạ.</b><br>
-3. Không, chính tôi mới thất lễ.<br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- Khi có người xin phép đi ngang qua trước mặt, nhường đường và nói 「どうぞ」 &rarr; <b>Đáp án đúng là 2</b>.`
+          "explanation": "<b>❓ Dịch câu thoại dẫn:</b> \"Xin lỗi, cho phép tôi đi ngang qua phía trước một chút ạ.\"<br><br>\n<b>📝 Dịch chi tiết 3 đáp án:</b><br>\n1. お疲れ様でした。: Anh đã vất vả rồi.<br>\n2. あ、どうぞ。: À, xin mời anh/chị đi qua ạ.<br>\n3. いや、こちらこそ失礼します。: Không, chính tôi mới thất lễ.<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\nすみません、ちょっと前を失礼します。<br>\n1. お疲れ様でした。<br>\n<b>2. あ、どうぞ。</b><br>\n3. いや、こちらこそ失礼します。<br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\n\"Xin lỗi, cho phép tôi đi ngang qua phía trước một chút ạ.\"<br>\n1. Anh đã vất vả rồi.<br>\n<b>2. À, xin mời anh/chị đi qua ạ.</b><br>\n3. Không, chính tôi mới thất lễ.<br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- Khi có người xin phép đi ngang qua trước mặt, nhường đường và nói 「どうぞ」 &rarr; <b>Đáp án đúng là 2</b>."
         },
         {
           "id": 149,
@@ -4318,23 +3946,7 @@ Giảng viên đại học nói gì về các câu tục ngữ?<br><br>
             "気にしないでください、一人でできますから。"
           ],
           "correctAnswer": 3,
-          "explanation": `<b>❓ Dịch câu thoại dẫn:</b> "Công việc đó, nếu mà tôi giúp được thì tôi cũng muốn giúp cậu lắm, nhưng mà..."<br><br>
-<b>📝 Dịch chi tiết 3 đáp án:</b><br>
-1. そうですか、もらえないんですか。: Vậy à, không nhận được ạ?<br>
-2. 私、手伝えられますよ。: Tôi có thể giúp đấy.<br>
-3. 気にしないでください、一人でできますから。: Đừng bận tâm ạ, tôi tự làm một mình được mà.<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-その仕事、私が手伝ってあげられるものならそうしてあげたいけど……。<br>
-1. そうですか、もらえないんですか。<br>
-2. 私、手伝えられますよ。<br>
-<b>3. 気にしないでください、一人でできますから。</b><br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-"Công việc đó, nếu mà tôi giúp được thì tôi cũng muốn giúp cậu lắm, nhưng mà..."<br>
-1. Vậy à, không nhận được ạ?<br>
-2. Tôi có thể giúp đấy.<br>
-<b>3. Đừng bận tâm ạ, tôi tự làm một mình được mà.</b><br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- 「～られるものなら」 diễn tả mong muốn giúp nhưng thực tế không giúp được; đáp lại lịch sự để người kia đỡ áy náy &rarr; <b>Đáp án đúng là 3</b>.`
+          "explanation": "<b>❓ Dịch câu thoại dẫn:</b> \"Công việc đó, nếu mà tôi giúp được thì tôi cũng muốn giúp cậu lắm, nhưng mà...\"<br><br>\n<b>📝 Dịch chi tiết 3 đáp án:</b><br>\n1. そうですか、もらえないんですか。: Vậy à, không nhận được ạ?<br>\n2. 私、手伝えられますよ。: Tôi có thể giúp đấy.<br>\n3. 気にしないでください、一人でできますから。: Đừng bận tâm ạ, tôi tự làm một mình được mà.<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\nその仕事、私が手伝ってあげられるものならそうしてあげたいけど……。<br>\n1. そうですか、もらえないんですか。<br>\n2. 私、手伝えられますよ。<br>\n<b>3. 気にしないでください、一人でできますから。</b><br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\n\"Công việc đó, nếu mà tôi giúp được thì tôi cũng muốn giúp cậu lắm, nhưng mà...\"<br>\n1. Vậy à, không nhận được ạ?<br>\n2. Tôi có thể giúp đấy.<br>\n<b>3. Đừng bận tâm ạ, tôi tự làm một mình được mà.</b><br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- 「～られるものなら」 diễn tả mong muốn giúp nhưng thực tế không giúp được; đáp lại lịch sự để người kia đỡ áy náy &rarr; <b>Đáp án đúng là 3</b>."
         },
         {
           "id": 150,
@@ -4351,23 +3963,7 @@ Giảng viên đại học nói gì về các câu tục ngữ?<br><br>
             "はい、頑張ってください。"
           ],
           "correctAnswer": 2,
-          "explanation": `<b>❓ Dịch câu thoại dẫn:</b> "Vậy về việc này, tôi giao phó lại cho anh/chị nhé."<br><br>
-<b>📝 Dịch chi tiết 3 đáp án:</b><br>
-1. はい、お任せいたします。: Vâng, tôi xin giao cho anh<br>
-2. はい、承知しました。: Vâng, tôi đã rõ / xin nhận nhiệm vụ ạ.<br>
-3. はい、頑張ってください。: Vâng, anh cố gắng lên nhé.<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-では、この件についてはあなたにお任せします。<br>
-1. はい、お任せいたします。<br>
-<b>2. はい、承知しました。</b><br>
-3. はい、頑張ってください。<br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-"Vậy về việc này, tôi giao phó lại cho anh/chị nhé."<br>
-1. Vâng, tôi xin giao cho anh<br>
-<b>2. Vâng, tôi đã rõ / xin nhận nhiệm vụ ạ.</b><br>
-3. Vâng, anh cố gắng lên nhé.<br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- Khi được cấp trên giao phó công việc, đáp lại trang trọng bằng 「承知しました」 &rarr; <b>Đáp án đúng là 2</b>.`
+          "explanation": "<b>❓ Dịch câu thoại dẫn:</b> \"Vậy về việc này, tôi giao phó lại cho anh/chị nhé.\"<br><br>\n<b>📝 Dịch chi tiết 3 đáp án:</b><br>\n1. はい、お任せいたします。: Vâng, tôi xin giao cho anh<br>\n2. はい、承知しました。: Vâng, tôi đã rõ / xin nhận nhiệm vụ ạ.<br>\n3. はい、頑張ってください。: Vâng, anh cố gắng lên nhé.<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\nでは、この件についてはあなたにお任せします。<br>\n1. はい、お任せいたします。<br>\n<b>2. はい、承知しました。</b><br>\n3. はい、頑張ってください。<br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\n\"Vậy về việc này, tôi giao phó lại cho anh/chị nhé.\"<br>\n1. Vâng, tôi xin giao cho anh<br>\n<b>2. Vâng, tôi đã rõ / xin nhận nhiệm vụ ạ.</b><br>\n3. Vâng, anh cố gắng lên nhé.<br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- Khi được cấp trên giao phó công việc, đáp lại trang trọng bằng 「承知しました」 &rarr; <b>Đáp án đúng là 2</b>."
         },
         {
           "id": 151,
@@ -4384,23 +3980,7 @@ Giảng viên đại học nói gì về các câu tục ngữ?<br><br>
             "申し訳ありません、すぐにお持ちします。"
           ],
           "correctAnswer": 3,
-          "explanation": `<b>❓ Dịch câu thoại dẫn:</b> "Này, lúc nãy tôi gọi cà phê rồi, rốt cuộc tôi phải đợi đến bao giờ nữa đây?"<br><br>
-<b>📝 Dịch chi tiết 3 đáp án:</b><br>
-1. では、そちらで少々お待ちください。: Vậy xin quý khách đợi thêm một chút ở phía đó ạ. (Đổ thêm dầu vào lửa.)<br>
-2. はい、あと10分ほど待たされます。: Vâng, còn bị bắt đợi 10 phút nữa - dùng sai 「待たされる」.<br>
-3. 申し訳ありません、すぐにお持ちします。: Thành thật xin lỗi quý khách, tôi xin mang ra ngay lập tức ạ.<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-あの、さっきコーヒーを注文したんだけど、一体どれだけ待たされなきゃいけないわけ？<br>
-1. では、そちらで少々お待ちください。<br>
-2. はい、あと10分ほど待たされます。<br>
-<b>3. 申し訳ありません、すぐにお持ちします。</b><br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-"Này, lúc nãy tôi gọi cà phê rồi, rốt cuộc tôi phải đợi đến bao giờ nữa đây?"<br>
-1. では、そちらで少々お待ちください。 (Vậy xin đợi thêm chút - đổ thêm dầu vào lửa.)<br>
-2. Vâng, còn bị bắt đợi 10 phút nữa - dùng sai 「待たされる」.<br>
-<b>3. Thành thật xin lỗi quý khách, tôi xin mang ra ngay lập tức ạ.</b><br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- Khách hàng phàn nàn vì chờ quá lâu, nhân viên xin lỗi và hứa mang ra ngay &rarr; <b>Đáp án đúng là 3</b>.`
+          "explanation": "<b>❓ Dịch câu thoại dẫn:</b> \"Này, lúc nãy tôi gọi cà phê rồi, rốt cuộc tôi phải đợi đến bao giờ nữa đây?\"<br><br>\n<b>📝 Dịch chi tiết 3 đáp án:</b><br>\n1. では、そちらで少々お待ちください。: Vậy xin quý khách đợi thêm một chút ở phía đó ạ. (Đổ thêm dầu vào lửa.)<br>\n2. はい、あと10分ほど待たされます。: Vâng, còn bị bắt đợi 10 phút nữa - dùng sai 「待たされる」.<br>\n3. 申し訳ありません、すぐにお持ちします。: Thành thật xin lỗi quý khách, tôi xin mang ra ngay lập tức ạ.<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\nあの、さっきコーヒーを注文したんだけど、一体どれだけ待たされなきゃいけないわけ？<br>\n1. では、そちらで少々お待ちください。<br>\n2. はい、あと10分ほど待たされます。<br>\n<b>3. 申し訳ありません、すぐにお持ちします。</b><br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\n\"Này, lúc nãy tôi gọi cà phê rồi, rốt cuộc tôi phải đợi đến bao giờ nữa đây?\"<br>\n1. では、そちらで少々お待ちください。 (Vậy xin đợi thêm chút - đổ thêm dầu vào lửa.)<br>\n2. Vâng, còn bị bắt đợi 10 phút nữa - dùng sai 「待たされる」.<br>\n<b>3. Thành thật xin lỗi quý khách, tôi xin mang ra ngay lập tức ạ.</b><br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- Khách hàng phàn nàn vì chờ quá lâu, nhân viên xin lỗi và hứa mang ra ngay &rarr; <b>Đáp án đúng là 3</b>."
         },
         {
           "id": 152,
@@ -4417,23 +3997,7 @@ Giảng viên đại học nói gì về các câu tục ngữ?<br><br>
             "引っ越しするの良かったねー。"
           ],
           "correctAnswer": 1,
-          "explanation": `<b>❓ Dịch câu thoại dẫn:</b> "Haiz, có lẽ thà đừng chuyển nhà thì hơn rồi."<br><br>
-<b>📝 Dịch chi tiết 3 đáp án:</b><br>
-1. どうしたの、何か問題でも？: Sao thế, có vấn đề gì à?<br>
-2. そうだねー、引っ越したいよねー。: Đúng nhỉ, muốn chuyển nhà nhỉ.<br>
-3. 引っ越しするの良かったねー。: Chuyển nhà thích nhỉ.<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-ああ、引っ越しなんてしなかった方が良かったかもしんないな。<br>
-<b>1. どうしたの、何か問題でも？</b><br>
-2. そうだねー、引っ越したいよねー。<br>
-3. 引っ越しするの良かったねー。<br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-"Haiz, có lẽ thà đừng chuyển nhà thì hơn rồi."<br>
-<b>1. Sao thế, có vấn đề gì à?</b><br>
-2. Đúng nhỉ, muốn chuyển nhà nhỉ.<br>
-3. Chuyển nhà thích nhỉ.<br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- Thấy bạn than thở hối hận vì đã chuyển nhà, hỏi thăm nguyên nhân 「どうしたの」 &rarr; <b>Đáp án đúng là 1</b>.`
+          "explanation": "<b>❓ Dịch câu thoại dẫn:</b> \"Haiz, có lẽ thà đừng chuyển nhà thì hơn rồi.\"<br><br>\n<b>📝 Dịch chi tiết 3 đáp án:</b><br>\n1. どうしたの、何か問題でも？: Sao thế, có vấn đề gì à?<br>\n2. そうだねー、引っ越したいよねー。: Đúng nhỉ, muốn chuyển nhà nhỉ.<br>\n3. 引っ越しするの良かったねー。: Chuyển nhà thích nhỉ.<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\nああ、引っ越しなんてしなかった方が良かったかもしんないな。<br>\n<b>1. どうしたの、何か問題でも？</b><br>\n2. そうだねー、引っ越したいよねー。<br>\n3. 引っ越しするの良かったねー。<br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\n\"Haiz, có lẽ thà đừng chuyển nhà thì hơn rồi.\"<br>\n<b>1. Sao thế, có vấn đề gì à?</b><br>\n2. Đúng nhỉ, muốn chuyển nhà nhỉ.<br>\n3. Chuyển nhà thích nhỉ.<br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- Thấy bạn than thở hối hận vì đã chuyển nhà, hỏi thăm nguyên nhân 「どうしたの」 &rarr; <b>Đáp án đúng là 1</b>."
         },
         {
           "id": 153,
@@ -4451,40 +4015,7 @@ Giảng viên đại học nói gì về các câu tục ngữ?<br><br>
             "クリアマの辞書"
           ],
           "correctAnswer": 3,
-          "explanation": `<b>❓ Dịch câu hỏi:</b> Người phụ nữ sẽ mua kim từ điển của hãng nào?<br><br>
-<b>📝 Dịch chi tiết 4 đáp án:</b><br>
-1. エコーの辞書 (Hãng Echo: có màu hồng nhưng giá 32.000 yên -> vượt ngân sách 30.000 yên)<br>
-2. 加藤の辞書 (Hãng Kato: nhiều từ điển nhưng chỉ có màu trắng, giá 27.000 yên)<br>
-3. PLCの辞書 (Hãng PLC: có màu hồng, giá rẻ 25.000 yên, ít từ điển hơn nhưng vừa đủ dùng)<br>
-4. クリアマの辞書 (Hãng Kuriama: có màu hồng, nhiều chức năng phụ, giá 28.000 yên)<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-女の人と男の人が、店の人と話しています。<br>
-女：電子辞書を買いたいんですが、できるだけいろんなことが調べられる辞書で、色はピンクで。それで予算は3万円までなんですが、どんなのがありますか？<br>
-店員：えー、色々な色があって人気があるのは、エコーの辞書ですね。価格が3万2000円になってしまうんですが、もともと3万9000円の商品ですから、お買い得ですよ。こちらです。<br>
-女：あ、このピンク可愛い。でも予算内じゃないと。<br>
-男：そうだね。<br>
-店員：では、こちらの加藤のはいかがでしょうか。色は白だけですが、入っている辞書が多いので、いろいろなことが調べられます。それに、辞書を入れるケースがおまけについて、2万7000円です。ケースを別に買うと2000円はしますからお得です。<b>それから、PLCの辞書。これはピンクのがありますね。入っている辞書は多くはないんですが、2万5000円とお安くなっています。</b><br>
-女：へー。<br>
-店員：あとは、クリアマの辞書です。こちらもピンクのがあります。単語帳など便利な機能がたくさんついているので、人気があるんですよ。ただいまキャンペーン中で2万8000円となっています。<br>
-女：いいですね。<b>でも、機能が多くても使いこなせないから、もう少し安いのでもいいかな。</b><br>
-男：そうだね。機能は必要ないね。いろいろ調べられるから、ケース付きのはどう？<br>
-女：<b>うーん。でも、やっぱりピンクがいいから、これにします。</b><br>
-女の人はどの会社の電子辞書を買いますか。<br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-Người phụ nữ và người đàn ông đang nói chuyện với nhân viên cửa hàng.<br>
-Nữ: "Tôi muốn mua một chiếc kim từ điển, loại nào tra cứu được càng nhiều thứ càng tốt, màu hồng, và ngân sách tối đa là 30.000 yên. Cửa hàng có những mẫu nào ạ?"<br>
-Nhân viên: "À, có nhiều màu sắc và được ưa chuộng hiện nay là kim từ điển của hãng Echo ạ. Giá của nó là 32.000 yên, nhưng vốn là sản phẩm giá 39.000 yên nên rất hời đấy ạ. Là mẫu này đây."<br>
-Nữ: "Ồ, màu hồng này xinh quá. Nhưng phải nằm trong ngân sách 30.000 yên cơ."<br>
-Nam: "Đúng thế."<br>
-Nhân viên: "Vậy mẫu này của hãng Kato thì sao ạ? Tuy chỉ có màu trắng nhưng được tích hợp rất nhiều bộ từ điển nên tra cứu được đủ thứ. Hơn nữa còn được tặng kèm bao đựng từ điển với giá 27.000 yên. Mua lẻ bao đựng bên ngoài cũng mất 2.000 yên nên rất lợi ạ. <b>Tiếp theo là kim từ điển của hãng PLC. Mẫu này có màu hồng ạ. Số lượng từ điển tích hợp bên trong tuy không nhiều lắm, nhưng giá rất rẻ chỉ 25.000 yên.</b>"<br>
-Nữ: "Ồ..."<br>
-Nhân viên: "Còn lại là kim từ điển của hãng Kuriama. Mẫu này cũng có màu hồng ạ. Vì được trang bị nhiều tính năng tiện lợi như sổ từ vựng nên rất được yêu thích. Hiện đang trong đợt khuyến mãi nên có giá 28.000 yên."<br>
-Nữ: "Hay quá nhỉ. <b>Nhưng nhiều tính năng quá tôi cũng chẳng dùng hết được, nên chắc lấy loại rẻ hơn một chút cũng được.</b>"<br>
-Nam: "Ừ nhỉ. Tính năng phụ không cần thiết đâu. Hay lấy loại tặng kèm bao đựng vì tra cứu được nhiều thứ?"<br>
-Nữ: "<b>Ừm... Nhưng tôi vẫn thích màu hồng hơn, nên tôi sẽ lấy chiếc này (PLC).</b>"<br>
-Người phụ nữ sẽ mua kim từ điển của hãng nào?<br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- Kim từ điển màu hồng giá 25.000 yên là của hãng PLC &rarr; <b>Đáp án đúng là 3</b>.`
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Người phụ nữ sẽ mua kim từ điển của hãng nào?<br><br>\n<b>📝 Dịch chi tiết 4 đáp án:</b><br>\n1. エコーの辞書 (Hãng Echo: có màu hồng nhưng giá 32.000 yên -> vượt ngân sách 30.000 yên)<br>\n2. 加藤の辞書 (Hãng Kato: nhiều từ điển nhưng chỉ có màu trắng, giá 27.000 yên)<br>\n3. PLCの辞書 (Hãng PLC: có màu hồng, giá rẻ 25.000 yên, ít từ điển hơn nhưng vừa đủ dùng)<br>\n4. クリアマの辞書 (Hãng Kuriama: có màu hồng, nhiều chức năng phụ, giá 28.000 yên)<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\n女の人と男の人が、店の人と話しています。<br>\n女：電子辞書を買いたいんですが、できるだけいろんなことが調べられる辞書で、色はピンクで。それで予算は3万円までなんですが、どんなのがありますか？<br>\n店員：えー、色々な色があって人気があるのは、エコーの辞書ですね。価格が3万2000円になってしまうんですが、もともと3万9000円の商品ですから、お買い得ですよ。こちらです。<br>\n女：あ、このピンク可愛い。でも予算内じゃないと。<br>\n男：そうだね。<br>\n店員：では、こちらの加藤のはいかがでしょうか。色は白だけですが、入っている辞書が多いので、いろいろなことが調べられます。それに、辞書を入れるケースがおまけについて、2万7000円です。ケースを別に買うと2000円はしますからお得です。<b>それから、PLCの辞書。これはピンクのがありますね。入っている辞書は多くはないんですが、2万5000円とお安くなっています。</b><br>\n女：へー。<br>\n店員：あとは、クリアマの辞書です。こちらもピンクのがあります。単語帳など便利な機能がたくさんついているので、人気があるんですよ。ただいまキャンペーン中で2万8000円となっています。<br>\n女：いいですね。<b>でも、機能が多くても使いこなせないから、もう少し安いのでもいいかな。</b><br>\n男：そうだね。機能は必要ないね。いろいろ調べられるから、ケース付きのはどう？<br>\n女：<b>うーん。でも、やっぱりピンクがいいから、これにします。</b><br>\n女の人はどの会社の電子辞書を買いますか。<br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\nNgười phụ nữ và người đàn ông đang nói chuyện với nhân viên cửa hàng.<br>\nNữ: \"Tôi muốn mua một chiếc kim từ điển, loại nào tra cứu được càng nhiều thứ càng tốt, màu hồng, và ngân sách tối đa là 30.000 yên. Cửa hàng có những mẫu nào ạ?\"<br>\nNhân viên: \"À, có nhiều màu sắc và được ưa chuộng hiện nay là kim từ điển của hãng Echo ạ. Giá của nó là 32.000 yên, nhưng vốn là sản phẩm giá 39.000 yên nên rất hời đấy ạ. Là mẫu này đây.\"<br>\nNữ: \"Ồ, màu hồng này xinh quá. Nhưng phải nằm trong ngân sách 30.000 yên cơ.\"<br>\nNam: \"Đúng thế.\"<br>\nNhân viên: \"Vậy mẫu này của hãng Kato thì sao ạ? Tuy chỉ có màu trắng nhưng được tích hợp rất nhiều bộ từ điển nên tra cứu được đủ thứ. Hơn nữa còn được tặng kèm bao đựng từ điển với giá 27.000 yên. Mua lẻ bao đựng bên ngoài cũng mất 2.000 yên nên rất lợi ạ. <b>Tiếp theo là kim từ điển của hãng PLC. Mẫu này có màu hồng ạ. Số lượng từ điển tích hợp bên trong tuy không nhiều lắm, nhưng giá rất rẻ chỉ 25.000 yên.</b>\"<br>\nNữ: \"Ồ...\"<br>\nNhân viên: \"Còn lại là kim từ điển của hãng Kuriama. Mẫu này cũng có màu hồng ạ. Vì được trang bị nhiều tính năng tiện lợi như sổ từ vựng nên rất được yêu thích. Hiện đang trong đợt khuyến mãi nên có giá 28.000 yên.\"<br>\nNữ: \"Hay quá nhỉ. <b>Nhưng nhiều tính năng quá tôi cũng chẳng dùng hết được, nên chắc lấy loại rẻ hơn một chút cũng được.</b>\"<br>\nNam: \"Ừ nhỉ. Tính năng phụ không cần thiết đâu. Hay lấy loại tặng kèm bao đựng vì tra cứu được nhiều thứ?\"<br>\nNữ: \"<b>Ừm... Nhưng tôi vẫn thích màu hồng hơn, nên tôi sẽ lấy chiếc này (PLC).</b>\"<br>\nNgười phụ nữ sẽ mua kim từ điển của hãng nào?<br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- Kim từ điển màu hồng giá 25.000 yên là của hãng PLC &rarr; <b>Đáp án đúng là 3</b>."
         },
         {
           "id": 154,
@@ -4502,44 +4033,7 @@ Người phụ nữ sẽ mua kim từ điển của hãng nào?<br><br>
             "隣のうちの人が新しい車を買ったから"
           ],
           "correctAnswer": 3,
-          "explanation": `<b>❓ Dịch câu hỏi:</b> Lý do chính khiến gia đình đổi xe ngay trong năm nay là gì?<br><br>
-<b>📝 Dịch chi tiết 4 đáp án:</b><br>
-1. 今乗っている車が古くなったから: Vì xe đang đi đã cũ<br>
-2. 環境にいい車が発売されるから: Vì sắp ra mắt xe thân thiện môi trường (ra mắt vào mùa hè năm sau)<br>
-3. 制度を利用して車を買うことができるから: Vì có thể tận dụng chế độ trợ cấp để mua xe<br>
-4. 隣のうちの人が新しい車を買ったから: Vì nhà hàng xóm đã mua xe mới<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-家族3人が車の買い替え時期について話しています。<br>
-母：お父さん、そろそろ車買い替えませんか？<br>
-父：車？<br>
-母：ええ、今年でもう15年になりますよ。<br>
-父：いや、来年の夏に今乗ってる車が新しいモデルになるんだよ。今より環境にいい車になるそうだから、買い替えるのはその頃にしようと思ってるんだ。<br>
-母：でもこの間だってしばらくエンジンがかからないことがあったし。<br>
-父：それ以外のところは問題ないよ。<br>
-娘：ねえ、環境にいい車を買ったら税金が安くなるよ。<b>それに今なら補助金がもらえるよ。来年じゃなくて今年買ったら？</b><br>
-父：なんだ、その補助金っていうのは？<br>
-娘：<b>13年以上乗った車を廃車にして環境にいい車を買うと、いくらかお金がもらえるんだって。この制度が使えるのは今年だけって聞いたけど。</b><br>
-母：それでお隣さんも急いで車を買ったのね。補助金がもらえるうちにって言ってたから。<br>
-父：<b>そうか。どうせ買い替えるなら、その制度が利用できるうちの方がいいよな。</b><br>
-母：<b>そうね。じゃあ今年買いましょう。</b><br>
-家族が今年車を買い替える一番の理由は何ですか。<br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-Ba người trong gia đình đang nói chuyện về thời điểm đổi xe ô tô.<br>
-Mẹ: "Mình ơi, chẳng phải đã đến lúc đổi xe ô tô mới rồi sao?"<br>
-Bố: "Xe ô tô á?"<br>
-Mẹ: "Vâng, tính đến năm nay là đã đi được 15 năm rồi đấy."<br>
-Bố: "Không, mùa hè năm sau dòng xe nhà mình đang đi sẽ ra mẫu mới. Nghe nói sẽ là mẫu xe thân thiện với môi trường hơn hiện tại, nên tôi định đợi đến tầm đó mới đổi."<br>
-Mẹ: "Nhưng mới hôm trước cũng có lúc đề máy mãi không nổ còn gì."<br>
-Bố: "Ngoài chỗ đó ra thì các bộ phận khác vẫn chẳng có vấn đề gì cả."<br>
-Con gái: "Bố ơi, nếu mua xe thân thiện với môi trường thì sẽ được giảm thuế đấy ạ. <b>Hơn nữa mua ngay bây giờ còn được nhận tiền trợ cấp nữa. Hay là mình mua trong năm nay luôn chứ đừng đợi năm sau?</b>"<br>
-Bố: "Tiền trợ cấp đó là sao hả con?"<br>
-Con gái: "<b>Nghe nói nếu hủy bỏ xe cũ đã đi trên 13 năm để mua xe thân thiện với môi trường thì sẽ được nhà nước hỗ trợ một khoản tiền. Con nghe bảo chế độ này chỉ áp dụng trong năm nay thôi đấy.</b>"<br>
-Mẹ: "Thảo nào bác hàng xóm cũng vội vàng đi mua xe mới. Bác ấy bảo phải mua ngay trong lúc còn được nhận trợ cấp."<br>
-Bố: "<b>Ra thế. Đằng nào cũng đổi xe thì đổi ngay trong lúc còn tận dụng được chế độ đó vẫn hơn nhỉ.</b>"<br>
-Mẹ: "<b>Đúng đấy. Vậy nhà mình mua trong năm nay luôn đi.</b>"<br>
-Lý do lớn nhất khiến gia đình quyết định đổi xe ngay trong năm nay là gì?<br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- Lý do quyết định đổi xe ngay năm nay là để tận dụng chế độ trợ cấp &rarr; <b>Đáp án đúng là 3</b>.`
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Lý do chính khiến gia đình đổi xe ngay trong năm nay là gì?<br><br>\n<b>📝 Dịch chi tiết 4 đáp án:</b><br>\n1. 今乗っている車が古くなったから: Vì xe đang đi đã cũ<br>\n2. 環境にいい車が発売されるから: Vì sắp ra mắt xe thân thiện môi trường (ra mắt vào mùa hè năm sau)<br>\n3. 制度を利用して車を買うことができるから: Vì có thể tận dụng chế độ trợ cấp để mua xe<br>\n4. 隣のうちの人が新しい車を買ったから: Vì nhà hàng xóm đã mua xe mới<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\n家族3人が車の買い替え時期について話しています。<br>\n母：お父さん、そろそろ車買い替えませんか？<br>\n父：車？<br>\n母：ええ、今年でもう15年になりますよ。<br>\n父：いや、来年の夏に今乗ってる車が新しいモデルになるんだよ。今より環境にいい車になるそうだから、買い替えるのはその頃にしようと思ってるんだ。<br>\n母：でもこの間だってしばらくエンジンがかからないことがあったし。<br>\n父：それ以外のところは問題ないよ。<br>\n娘：ねえ、環境にいい車を買ったら税金が安くなるよ。<b>それに今なら補助金がもらえるよ。来年じゃなくて今年買ったら？</b><br>\n父：なんだ、その補助金っていうのは？<br>\n娘：<b>13年以上乗った車を廃車にして環境にいい車を買うと、いくらかお金がもらえるんだって。この制度が使えるのは今年だけって聞いたけど。</b><br>\n母：それでお隣さんも急いで車を買ったのね。補助金がもらえるうちにって言ってたから。<br>\n父：<b>そうか。どうせ買い替えるなら、その制度が利用できるうちの方がいいよな。</b><br>\n母：<b>そうね。じゃあ今年買いましょう。</b><br>\n家族が今年車を買い替える一番の理由は何ですか。<br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\nBa người trong gia đình đang nói chuyện về thời điểm đổi xe ô tô.<br>\nMẹ: \"Mình ơi, chẳng phải đã đến lúc đổi xe ô tô mới rồi sao?\"<br>\nBố: \"Xe ô tô á?\"<br>\nMẹ: \"Vâng, tính đến năm nay là đã đi được 15 năm rồi đấy.\"<br>\nBố: \"Không, mùa hè năm sau dòng xe nhà mình đang đi sẽ ra mẫu mới. Nghe nói sẽ là mẫu xe thân thiện với môi trường hơn hiện tại, nên tôi định đợi đến tầm đó mới đổi.\"<br>\nMẹ: \"Nhưng mới hôm trước cũng có lúc đề máy mãi không nổ còn gì.\"<br>\nBố: \"Ngoài chỗ đó ra thì các bộ phận khác vẫn chẳng có vấn đề gì cả.\"<br>\nCon gái: \"Bố ơi, nếu mua xe thân thiện với môi trường thì sẽ được giảm thuế đấy ạ. <b>Hơn nữa mua ngay bây giờ còn được nhận tiền trợ cấp nữa. Hay là mình mua trong năm nay luôn chứ đừng đợi năm sau?</b>\"<br>\nBố: \"Tiền trợ cấp đó là sao hả con?\"<br>\nCon gái: \"<b>Nghe nói nếu hủy bỏ xe cũ đã đi trên 13 năm để mua xe thân thiện với môi trường thì sẽ được nhà nước hỗ trợ một khoản tiền. Con nghe bảo chế độ này chỉ áp dụng trong năm nay thôi đấy.</b>\"<br>\nMẹ: \"Thảo nào bác hàng xóm cũng vội vàng đi mua xe mới. Bác ấy bảo phải mua ngay trong lúc còn được nhận trợ cấp.\"<br>\nBố: \"<b>Ra thế. Đằng nào cũng đổi xe thì đổi ngay trong lúc còn tận dụng được chế độ đó vẫn hơn nhỉ.</b>\"<br>\nMẹ: \"<b>Đúng đấy. Vậy nhà mình mua trong năm nay luôn đi.</b>\"<br>\nLý do lớn nhất khiến gia đình quyết định đổi xe ngay trong năm nay là gì?<br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- Lý do quyết định đổi xe ngay năm nay là để tận dụng chế độ trợ cấp &rarr; <b>Đáp án đúng là 3</b>."
         },
         {
           "id": 155,
@@ -4557,34 +4051,7 @@ Lý do lớn nhất khiến gia đình quyết định đổi xe ngay trong năm
             "花の絵"
           ],
           "correctAnswer": 3,
-          "explanation": `<b>❓ Dịch câu hỏi:</b> Câu hỏi 1: Người đàn ông chọn bức tranh nào?<br><br>
-<b>📝 Dịch chi tiết 4 đáp án:</b><br>
-1. 果物の絵 (Tranh hoa quả: mang lại tình yêu)<br>
-2. 海の絵 (Tranh biển: tăng tài lộc, tiết kiệm tiền)<br>
-3. 山の絵 (Tranh núi: tăng khả năng quyết đoán)<br>
-4. 花の絵 (Tranh hoa: kiểm soát cảm xúc, giảm stress)<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-テレビ番組で女の人が絵の紹介をしています。<br>
-アナウンサー：本日はお部屋に飾るだけで幸運がやってくる絵をご紹介します。果物、海、山、花の4種類の絵があります。まず若い女性の間で人気となっておりますのが果物の絵。深い愛情で満たされたい、恋愛を成就させたい、そんな方におすすめです。次に、最近出費がかさんで困る、お金がなかなか貯まらなくてというお悩みをお持ちの方には海の絵。これを飾るようになってから貯蓄が増えたなんていうお声をよく聞きますよ。<b>それから決断力アップには山の絵のパワーが効きますよ。進学先や就職、結婚など将来を決めかねている方にはぴったり。</b>また勉強や仕事におけるストレスを感じている方も多いでしょう。感情のコントロールや精神安定にはこちらの花の絵がいいですよ。ついつい周りの人に怒りをぶつけてしまうなんていうあなた、いかがですか。<br>
-女：へえ、面白いね。最近仕事のストレスで不安になったりイライラしたりするし、あの絵がいいかも。<br>
-男：うん、お前がイライラすると俺たち家族も迷惑だからな。でもそれより、お前には恋人ができるのがいいよ。<br>
-女：うん、確かにそれも魅力的。その絵にしようかな。お兄ちゃんの願いはやっぱり金運アップ、それとも仕事のストレスからの解放？<br>
-男：<b>俺は何をするにも迷ってばかりでなかなか決められないだろ？それを何とかしたいな。</b><br>
-女：そっか。うーん、やっぱり私はあの絵。周りに不快な思いをさせたくないからね。<br>
-男：お前はいつも恋愛は後回しだよな。<br>
-質問1：この男の人はどの絵を選びますか。<br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-Trong chương trình truyền hình, người phụ nữ đang giới thiệu về các bức tranh.<br>
-Phát thanh viên: "Hôm nay chúng tôi xin giới thiệu những bức tranh chỉ cần treo trong phòng là sẽ mang lại may mắn. Có 4 loại tranh: Hoa quả, Biển, Núi và Hoa. Trước hết, được ưa chuộng trong giới nữ trẻ tuổi là tranh Hoa quả. Rất khuyên dùng cho những ai muốn được lấp đầy bởi tình yêu sâu sắc hay muốn chuyện tình cảm đơm hoa kết trái. Tiếp theo, với những ai đang đau đầu vì gần đây chi tiêu tốn kém, mãi không tiết kiệm được tiền thì hãy chọn tranh Biển. Chúng tôi thường xuyên nghe phản hồi rằng từ khi treo tranh này tiền tiết kiệm đã tăng lên. <b>Tiếp nữa, để nâng cao khả năng quyết đoán thì sức mạnh của bức tranh Núi cực kỳ hiệu nghiệm. Rất phù hợp với những ai đang phân vân chưa quyết định được tương lai như chọn trường học, việc làm hay kết hôn.</b> Ngoài ra, chắc hẳn cũng có nhiều người đang cảm thấy căng thẳng trong học tập và công việc. Để kiểm soát cảm xúc và ổn định tinh thần thì bức tranh Hoa này rất tốt. Những ai hay lỡ trút giận lên người xung quanh thì thấy sao ạ?"<br>
-Em gái: "Ồ, thú vị thật đấy. Gần đây em hay bất an và cáu gắt vì áp lực công việc, có lẽ bức tranh kia hợp với em."<br>
-Anh trai: "Ừ, em mà cứ cáu kỉnh thì gia đình mình cũng khổ lây. Nhưng hơn thế thì anh thấy em nên có người yêu đi thì hơn."<br>
-Em gái: "Ừm, đúng là điều đó cũng hấp dẫn thật. Hay là chọn bức tranh đó nhỉ. Thế còn điều ước của anh chắc là tăng vận tài lộc, hay là giải tỏa áp lực công việc?"<br>
-Anh trai: "<b>Anh thì làm việc gì cũng cứ do dự phân vân mãi chẳng quyết định được đúng không? Anh muốn khắc phục tính đó.</b>"<br>
-Em gái: "Ra vậy. Ừm, thôi em vẫn quyết định chọn bức tranh lúc nãy. Vì em không muốn làm những người xung quanh phải khó chịu."<br>
-Anh trai: "Em lúc nào cũng gác chuyện yêu đương ra sau cùng nhỉ."<br>
-Câu hỏi 1: Người đàn ông này chọn bức tranh nào?<br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- Bức tranh tăng khả năng quyết đoán là 山の絵 &rarr; <b>Đáp án đúng là 3</b>.`
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Câu hỏi 1: Người đàn ông chọn bức tranh nào?<br><br>\n<b>📝 Dịch chi tiết 4 đáp án:</b><br>\n1. 果物の絵 (Tranh hoa quả: mang lại tình yêu)<br>\n2. 海の絵 (Tranh biển: tăng tài lộc, tiết kiệm tiền)<br>\n3. 山の絵 (Tranh núi: tăng khả năng quyết đoán)<br>\n4. 花の絵 (Tranh hoa: kiểm soát cảm xúc, giảm stress)<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\nテレビ番組で女の人が絵の紹介をしています。<br>\nアナウンサー：本日はお部屋に飾るだけで幸運がやってくる絵をご紹介します。果物、海、山、花の4種類の絵があります。まず若い女性の間で人気となっておりますのが果物の絵。深い愛情で満たされたい、恋愛を成就させたい、そんな方におすすめです。次に、最近出費がかさんで困る、お金がなかなか貯まらなくてというお悩みをお持ちの方には海の絵。これを飾るようになってから貯蓄が増えたなんていうお声をよく聞きますよ。<b>それから決断力アップには山の絵のパワーが効きますよ。進学先や就職、結婚など将来を決めかねている方にはぴったり。</b>また勉強や仕事におけるストレスを感じている方も多いでしょう。感情のコントロールや精神安定にはこちらの花の絵がいいですよ。ついつい周りの人に怒りをぶつけてしまうなんていうあなた、いかがですか。<br>\n女：へえ、面白いね。最近仕事のストレスで不安になったりイライラしたりするし、あの絵がいいかも。<br>\n男：うん、お前がイライラすると俺たち家族も迷惑だからな。でもそれより、お前には恋人ができるのがいいよ。<br>\n女：うん、確かにそれも魅力的。その絵にしようかな。お兄ちゃんの願いはやっぱり金運アップ、それとも仕事のストレスからの解放？<br>\n男：<b>俺は何をするにも迷ってばかりでなかなか決められないだろ？それを何とかしたいな。</b><br>\n女：そっか。うーん、やっぱり私はあの絵。周りに不快な思いをさせたくないからね。<br>\n男：お前はいつも恋愛は後回しだよな。<br>\n質問1：この男の人はどの絵を選びますか。<br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\nTrong chương trình truyền hình, người phụ nữ đang giới thiệu về các bức tranh.<br>\nPhát thanh viên: \"Hôm nay chúng tôi xin giới thiệu những bức tranh chỉ cần treo trong phòng là sẽ mang lại may mắn. Có 4 loại tranh: Hoa quả, Biển, Núi và Hoa. Trước hết, được ưa chuộng trong giới nữ trẻ tuổi là tranh Hoa quả. Rất khuyên dùng cho những ai muốn được lấp đầy bởi tình yêu sâu sắc hay muốn chuyện tình cảm đơm hoa kết trái. Tiếp theo, với những ai đang đau đầu vì gần đây chi tiêu tốn kém, mãi không tiết kiệm được tiền thì hãy chọn tranh Biển. Chúng tôi thường xuyên nghe phản hồi rằng từ khi treo tranh này tiền tiết kiệm đã tăng lên. <b>Tiếp nữa, để nâng cao khả năng quyết đoán thì sức mạnh của bức tranh Núi cực kỳ hiệu nghiệm. Rất phù hợp với những ai đang phân vân chưa quyết định được tương lai như chọn trường học, việc làm hay kết hôn.</b> Ngoài ra, chắc hẳn cũng có nhiều người đang cảm thấy căng thẳng trong học tập và công việc. Để kiểm soát cảm xúc và ổn định tinh thần thì bức tranh Hoa này rất tốt. Những ai hay lỡ trút giận lên người xung quanh thì thấy sao ạ?\"<br>\nEm gái: \"Ồ, thú vị thật đấy. Gần đây em hay bất an và cáu gắt vì áp lực công việc, có lẽ bức tranh kia hợp với em.\"<br>\nAnh trai: \"Ừ, em mà cứ cáu kỉnh thì gia đình mình cũng khổ lây. Nhưng hơn thế thì anh thấy em nên có người yêu đi thì hơn.\"<br>\nEm gái: \"Ừm, đúng là điều đó cũng hấp dẫn thật. Hay là chọn bức tranh đó nhỉ. Thế còn điều ước của anh chắc là tăng vận tài lộc, hay là giải tỏa áp lực công việc?\"<br>\nAnh trai: \"<b>Anh thì làm việc gì cũng cứ do dự phân vân mãi chẳng quyết định được đúng không? Anh muốn khắc phục tính đó.</b>\"<br>\nEm gái: \"Ra vậy. Ừm, thôi em vẫn quyết định chọn bức tranh lúc nãy. Vì em không muốn làm những người xung quanh phải khó chịu.\"<br>\nAnh trai: \"Em lúc nào cũng gác chuyện yêu đương ra sau cùng nhỉ.\"<br>\nCâu hỏi 1: Người đàn ông này chọn bức tranh nào?<br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- Bức tranh tăng khả năng quyết đoán là 山の絵 &rarr; <b>Đáp án đúng là 3</b>."
         },
         {
           "id": 156,
@@ -4602,34 +4069,7 @@ Câu hỏi 1: Người đàn ông này chọn bức tranh nào?<br><br>
             "花の絵"
           ],
           "correctAnswer": 4,
-          "explanation": `<b>❓ Dịch câu hỏi:</b> Câu hỏi 2: Người phụ nữ chọn bức tranh nào?<br><br>
-<b>📝 Dịch chi tiết 4 đáp án:</b><br>
-1. 果物の絵<br>
-2. 海の絵<br>
-3. 山の絵<br>
-4. 花の絵<br><br>
-<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>
-テレビ番組で女の人が絵の紹介をしています。<br>
-アナウンサー：本日はお部屋に飾るだけで幸運がやってくる絵をご紹介します。果物、海、山、花の4種類の絵があります。まず若い女性の間で人気となっておりますのが果物の絵。深い愛情で満たされたい、恋愛を成就させたい、そんな方におすすめです。次に、最近出費がかさんで困る、お金がなかなか貯まらなくてというお悩みをお持ちの方には海の絵。これを飾るようになってから貯蓄が増えたなんていうお声をよく聞きますよ。それから決断力アップには山の絵のパワーが効きますよ。進学先や就職、結婚など将来を決めかねている方にはぴったり。<b>また勉強や仕事におけるストレスを感じている方も多いでしょう。感情のコントロールや精神安定にはこちらの花の絵がいいですよ。ついつい周りの人に怒りをぶつけてしまうなんていうあなた、いかがですか。</b><br>
-女：<b>へえ、面白いね。最近仕事のストレスで不安になったりイライラしたりするし、あの絵がいいかも。</b><br>
-男：うん、お前がイライラすると俺たち家族も迷惑だからな。でもそれより、お前には恋人ができるのがいいよ。<br>
-女：うん、確かにそれも魅力的。その絵にしようかな。お兄ちゃんの願いはやっぱり金運アップ、それとも仕事のストレスからの解放？<br>
-男：俺は何をするにも迷ってばかりでなかなか決められないだろ？それを何とかしたいな。<br>
-女：<b>そっか。うーん、やっぱり私はあの絵。周りに不快な思いをさせたくないからね。</b><br>
-男：お前はいつも恋愛は後回しだよな。<br>
-質問2：この女の人はどの絵を選びますか。<br><br>
-<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>
-Trong chương trình truyền hình, người phụ nữ đang giới thiệu về các bức tranh.<br>
-Phát thanh viên: "Hôm nay chúng tôi xin giới thiệu những bức tranh chỉ cần treo trong phòng là sẽ mang lại may mắn. Có 4 loại tranh: Hoa quả, Biển, Núi và Hoa. Trước hết, được ưa chuộng trong giới nữ trẻ tuổi là tranh Hoa quả. Rất khuyên dùng cho những ai muốn được lấp đầy bởi tình yêu sâu sắc hay muốn chuyện tình cảm đơm hoa kết trái. Tiếp theo, với những ai đang đau đầu vì gần đây chi tiêu tốn kém, mãi không tiết kiệm được tiền thì hãy chọn tranh Biển. Chúng tôi thường xuyên nghe phản hồi rằng từ khi treo tranh này tiền tiết kiệm đã tăng lên. Tiếp nữa, để nâng cao khả năng quyết đoán thì sức mạnh của bức tranh Núi cực kỳ hiệu nghiệm. Rất phù hợp với những ai đang phân vân chưa quyết định được tương lai như chọn trường học, việc làm hay kết hôn. <b>Ngoài ra, chắc hẳn cũng có nhiều người đang cảm thấy căng thẳng trong học tập và công việc. Để kiểm soát cảm xúc và ổn định tinh thần thì bức tranh Hoa này rất tốt. Những ai hay lỡ trút giận lên người xung quanh thì thấy sao ạ?</b>"<br>
-Em gái: "<b>Ồ, thú vị thật đấy. Gần đây em hay bất an và cáu gắt vì áp lực công việc, có lẽ bức tranh kia hợp với em.</b>"<br>
-Anh trai: "Ừ, em mà cứ cáu kỉnh thì gia đình mình cũng khổ lây. Nhưng hơn thế thì anh thấy em nên có người yêu đi thì hơn."<br>
-Em gái: "Ừm, đúng là điều đó cũng hấp dẫn thật. Hay là chọn bức tranh đó nhỉ. Thế còn điều ước của anh chắc là tăng vận tài lộc, hay là giải tỏa áp lực công việc?"<br>
-Anh trai: "Anh thì làm việc gì cũng cứ do dự phân vân mãi chẳng quyết định được đúng không? Anh muốn khắc phục tính đó."<br>
-Em gái: "<b>Ra vậy. Ừm, thôi em vẫn quyết định chọn bức tranh lúc nãy. Vì em không muốn làm những người xung quanh phải khó chịu.</b>"<br>
-Anh trai: "Em lúc nào cũng gác chuyện yêu đương ra sau cùng nhỉ."<br>
-Câu hỏi 2: Người phụ nữ này chọn bức tranh nào?<br><br>
-<b>💡 Phân tích chọn đáp án:</b><br>
-- Bức tranh giúp kiểm soát cảm xúc và giảm stress là 花の絵 &rarr; <b>Đáp án đúng là 4</b>.`
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Câu hỏi 2: Người phụ nữ chọn bức tranh nào?<br><br>\n<b>📝 Dịch chi tiết 4 đáp án:</b><br>\n1. 果物の絵<br>\n2. 海の絵<br>\n3. 山の絵<br>\n4. 花の絵<br><br>\n<b>🎧 Nội dung bài nghe (Script tiếng Nhật):</b><br>\nテレビ番組で女の人が絵の紹介をしています。<br>\nアナウンサー：本日はお部屋に飾るだけで幸運がやってくる絵をご紹介します。果物、海、山、花の4種類の絵があります。まず若い女性の間で人気となっておりますのが果物の絵。深い愛情で満たされたい、恋愛を成就させたい、そんな方におすすめです。次に、最近出費がかさんで困る、お金がなかなか貯まらなくてというお悩みをお持ちの方には海の絵。これを飾るようになってから貯蓄が増えたなんていうお声をよく聞きますよ。それから決断力アップには山の絵のパワーが効きますよ。進学先や就職、結婚など将来を決めかねている方にはぴったり。<b>また勉強や仕事におけるストレスを感じている方も多いでしょう。感情のコントロールや精神安定にはこちらの花の絵がいいですよ。ついつい周りの人に怒りをぶつけてしまうなんていうあなた、いかがですか。</b><br>\n女：<b>へえ、面白いね。最近仕事のストレスで不安になったりイライラしたりするし、あの絵がいいかも。</b><br>\n男：うん、お前がイライラすると俺たち家族も迷惑だからな。でもそれより、お前には恋人ができるのがいいよ。<br>\n女：うん、確かにそれも魅力的。その絵にしようかな。お兄ちゃんの願いはやっぱり金運アップ、それとも仕事のストレスからの解放？<br>\n男：俺は何をするにも迷ってばかりでなかなか決められないだろ？それを何とかしたいな。<br>\n女：<b>そっか。うーん、やっぱり私はあの絵。周りに不快な思いをさせたくないからね。</b><br>\n男：お前はいつも恋愛は後回しだよな。<br>\n質問2：この女の人はどの絵を選びますか。<br><br>\n<b>🇻🇳 Dịch nghĩa toàn bộ đoạn hội thoại:</b><br>\nTrong chương trình truyền hình, người phụ nữ đang giới thiệu về các bức tranh.<br>\nPhát thanh viên: \"Hôm nay chúng tôi xin giới thiệu những bức tranh chỉ cần treo trong phòng là sẽ mang lại may mắn. Có 4 loại tranh: Hoa quả, Biển, Núi và Hoa. Trước hết, được ưa chuộng trong giới nữ trẻ tuổi là tranh Hoa quả. Rất khuyên dùng cho những ai muốn được lấp đầy bởi tình yêu sâu sắc hay muốn chuyện tình cảm đơm hoa kết trái. Tiếp theo, với những ai đang đau đầu vì gần đây chi tiêu tốn kém, mãi không tiết kiệm được tiền thì hãy chọn tranh Biển. Chúng tôi thường xuyên nghe phản hồi rằng từ khi treo tranh này tiền tiết kiệm đã tăng lên. Tiếp nữa, để nâng cao khả năng quyết đoán thì sức mạnh của bức tranh Núi cực kỳ hiệu nghiệm. Rất phù hợp với những ai đang phân vân chưa quyết định được tương lai như chọn trường học, việc làm hay kết hôn. <b>Ngoài ra, chắc hẳn cũng có nhiều người đang cảm thấy căng thẳng trong học tập và công việc. Để kiểm soát cảm xúc và ổn định tinh thần thì bức tranh Hoa này rất tốt. Những ai hay lỡ trút giận lên người xung quanh thì thấy sao ạ?</b>\"<br>\nEm gái: \"<b>Ồ, thú vị thật đấy. Gần đây em hay bất an và cáu gắt vì áp lực công việc, có lẽ bức tranh kia hợp với em.</b>\"<br>\nAnh trai: \"Ừ, em mà cứ cáu kỉnh thì gia đình mình cũng khổ lây. Nhưng hơn thế thì anh thấy em nên có người yêu đi thì hơn.\"<br>\nEm gái: \"Ừm, đúng là điều đó cũng hấp dẫn thật. Hay là chọn bức tranh đó nhỉ. Thế còn điều ước của anh chắc là tăng vận tài lộc, hay là giải tỏa áp lực công việc?\"<br>\nAnh trai: \"Anh thì làm việc gì cũng cứ do dự phân vân mãi chẳng quyết định được đúng không? Anh muốn khắc phục tính đó.\"<br>\nEm gái: \"<b>Ra vậy. Ừm, thôi em vẫn quyết định chọn bức tranh lúc nãy. Vì em không muốn làm những người xung quanh phải khó chịu.</b>\"<br>\nAnh trai: \"Em lúc nào cũng gác chuyện yêu đương ra sau cùng nhỉ.\"<br>\nCâu hỏi 2: Người phụ nữ này chọn bức tranh nào?<br><br>\n<b>💡 Phân tích chọn đáp án:</b><br>\n- Bức tranh giúp kiểm soát cảm xúc và giảm stress là 花の絵 &rarr; <b>Đáp án đúng là 4</b>."
         }
       ]
     }

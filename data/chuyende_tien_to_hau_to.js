@@ -1014,7 +1014,7 @@ window.JLPT_DATA["drill_tien_to_hau_to"] = {
             "青"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>🧩 Từ ghép chính xác:</b> <b>真っ白（まっしろ）: Trắng toát, trắng phau, trắng xóa</b><br>\n<b>🇻🇳 Dịch nghĩa câu văn:</b> Sáng sớm thức dậy tuyết trắng xóa đã tích tụ phủ kín mặt đất.<br><br>\n<b>💡 Phân tích cấu trúc sư phạm:</b><br>\nTiền tố nhấn mạnh 「真～」 (まっ) đi với màu sắc (真っ白, 真っ黒, 真っ赤, 真っ青)."
+          "explanation": "<b>🧩 Từ ghép chính xác:</b> <b>真っ白（まっしろ）: Trắng toát, trắng tinh, trắng xóa</b><br><b>Dịch nghĩa câu văn:</b> Sáng sớm thức dậy, tôi thấy tuyết trắng xóa đã chất đầy phủ kín mặt đất.<br><br><b>Phân tích cấu tạo từ:</b> Tiền tố nhấn mạnh <b>「真～」</b> (khi đứng trước các từ chỉ màu sắc thường biến âm thành <b>真っ～</b>) có nghĩa là \"hoàn toàn..., ...tinh, ...toát\", nhằm nhấn mạnh sắc thái thuần khiết hoặc cực độ của màu sắc.<br><br><i>Phân tích chi tiết 4 phương án:</i><br>• 1. 白: <b>(Đúng)</b> Ghép thành <b>真っ白（まっしろ）</b> nghĩa là \"trắng toát, trắng xóa\", phù hợp hoàn toàn để miêu tả màu của tuyết (雪).<br>• 2. 黒: Ghép thành <b>真っ黒（まっくろ）</b> nghĩa là \"đen kịt, đen thui\" (ví dụ: 真っ黒な髪 - mái tóc đen tuyền, 真っ黒な空 - bầu trời đen kịt). Sai nghĩa vì tuyết có màu trắng.<br>• 3. 赤: Ghép thành <b>真っ赤（まっか）</b> nghĩa là \"đỏ rực, đỏ chót\" (ví dụ: 真っ赤な顔 - mặt đỏ bừng, 真っ赤なりんご - quả táo đỏ au). Sai nghĩa với tuyết.<br>• 4. 青: Ghép thành <b>真っ青（まっさお）</b> nghĩa là \"xanh ngắt, xanh lè, tái mét\" (ví dụ: 真っ青な海 - biển xanh thẳm, 顔が真っ青 - mặt tái mét). Sai nghĩa với tuyết."
         },
         {
           "id": 68,
