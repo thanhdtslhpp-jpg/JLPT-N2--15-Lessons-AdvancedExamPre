@@ -69,7 +69,7 @@
 
   - Với phần ngữ pháp: Nêu rõ cấu trúc `～...`, ý nghĩa và ngữ cảnh sử dụng.
 
-  - Với phần đọc hiểu: Nêu rõ vị trí thông tin trong bài khoanh vùng đáp án.
+  - Với phần đọc hiểu (Mondai 10–14): Nêu rõ dẫn chứng / vị trí thông tin trong bài khoanh vùng đáp án, và **bắt buộc giải thích đầy đủ cả 4 phương án (1 đáp án đúng `✅` và đầy đủ 3 đáp án sai `❌` kèm lý do cụ thể vì sao sai: sai chi tiết nào, trái ngược ý bài đọc ở đâu, hay bài không đề cập / suy diễn quá mức)**.
 
 
 

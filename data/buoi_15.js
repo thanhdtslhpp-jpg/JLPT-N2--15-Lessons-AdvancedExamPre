@@ -6094,7 +6094,7 @@ window.JLPT_DATA[15] = {
             "自分のアイデアを提案したいと思い、夜遅くまで企画書を作るとき"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>Phân tích:</b> 自分のために、強いられずにやる残業 (làm thêm vì bản thân, không bị ép buộc) -> Đáp án 4 (tự muốn đề xuất ý tưởng của mình nên làm khuya).",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Thời điểm làm \"tăng ca không mệt mỏi\" (「疲れない残業」) mà tác giả nhắc đến là khi nào?<br><b>📌 Dẫn chứng:</b> Tác giả viết: 「人間というものは、自分のために働く時に生き生きしてくる…強いられずにやる残業は疲れないし、楽しい。自分のためにやっているから残業だという実感もない。」 (Con người trở nên tràn đầy sức sống khi làm việc vì chính mình… Việc làm thêm mà không bị ép buộc thì không mệt mà còn vui, vì làm cho bản thân nên chẳng có cảm giác là tăng ca).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Tăng ca để giúp việc cho đồng nghiệp trước hạn chót theo mệnh lệnh của cấp trên — Sai vì đây là tăng ca do bị ép buộc (「上司の命令で」 = 強いられて行う残業), điều tác giả cho là hủy hoại bản thân.<br>❌ <b>Đáp án 2 (Sai):</b> Về muộn vì bất đắc dĩ phải làm thay việc cho đồng nghiệp nghỉ làm — Sai vì làm một cách miễn cưỡng, bất đắc dĩ (「仕方なく」), không xuất phát từ mong muốn tự nguyện vì bản thân.<br>❌ <b>Đáp án 3 (Sai):</b> Ở lại công ty dù đã xong việc vì ngại về trước cấp trên — Sai vì mang tâm lý gượng ép, giữ ý với cấp trên chứ không phải làm việc vì mục tiêu hay niềm vui của chính mình.<br>✅ <b>Đáp án 4 (Đúng):</b> Làm bản đề xuất đến khuya vì muốn đề đạt ý tưởng của riêng mình — Đúng vì đây là việc hoàn toàn tự nguyện, làm cho chính bản thân mình (「自分のために、強いられずにやる残業」), đúng với tinh thần bài viết.",
           "id": 376
         },
         {
@@ -6109,7 +6109,7 @@ window.JLPT_DATA[15] = {
             "テレビの回収を頼む場合は、10月4日午前8時に、テレビとこのチラシを外に出しておく。"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>Phân tích:</b> パソコン là đồ thu có phí nên cần gọi điện trước ngày thu (trước ngày 4/10, tức là 3/10). Máy hút bụi và lò vi sóng miễn phí (không cần gọi, nhưng phải kèm tờ rơi). Tivi nằm trong danh sách ngoại lệ không thu miễn phí. Đáp án 1 đúng.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Khi muốn nhờ thu gom đồ không dùng nữa, cách làm nào sau đây là đúng?<br><b>📌 Dẫn chứng:</b> Thông báo ghi: thu gom vào ngày 4/10 (Thứ Năm). Đồ miễn phí (đồ điện gia dụng trừ điều hòa, tủ lạnh, máy giặt, tivi + đồ kim loại như chảo, nồi) đặt ra chỗ nhìn thấy từ đường trước 8:30 sáng ngày 4/10 <b>kèm theo tờ rơi này</b>. Đồ có phí (máy tính cá nhân, đồ nội thất, xe đạp) sẽ có người đến tận nhà lấy vào ngày thu gom nên phải <b>liên hệ trước 1 ngày</b> (tức muộn nhất ngày 3/10) theo số điện thoại Yリサイクル.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Khi nhờ thu gom máy tính (パソコン), gọi điện cho Yリサイクル vào ngày 3/10 — Đúng vì máy tính thuộc diện thu gom có phí (有料) và ngày 3/10 là trước ngày thu gom 4/10 (前日まで).<br>❌ <b>Đáp án 2 (Sai):</b> Khi nhờ thu gom máy hút bụi (掃除機), gọi điện cho Yリサイクル vào ngày 3/10 — Sai vì máy hút bụi là đồ điện gia dụng nằm ngoài danh sách ngoại lệ nên được thu gom <b>miễn phí</b>, chỉ cần đặt ra ngoài kèm tờ rơi chứ không cần gọi điện hẹn trước.<br>❌ <b>Đáp án 3 (Sai):</b> Khi nhờ thu gom lò vi sóng (電子レンジ), chỉ đặt mỗi lò vi sóng ra ngoài lúc 8 giờ sáng ngày 4/10 — Sai vì thông báo yêu cầu bắt buộc phải đặt <b>kèm theo tờ rơi này</b> (「このチラシとともに」), chỉ đặt mỗi lò vi sóng (電子レンジのみ) là thiếu điều kiện.<br>❌ <b>Đáp án 4 (Sai):</b> Khi nhờ thu gom tivi (テレビ), đặt tivi và tờ rơi ra ngoài lúc 8 giờ sáng ngày 4/10 — Sai vì tivi nằm trong danh sách 4 thiết bị ngoại lệ (エアコン、冷蔵庫、洗濯機、テレビ以外の家電製品) nên <b>không</b> được thu gom miễn phí theo cách này.",
           "id": 377
         },
         {
@@ -6124,7 +6124,7 @@ window.JLPT_DATA[15] = {
             "神や仏を信じることで、生きる力が生まれるから"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>Phân tích:</b> Trong tuyệt vọng sinh ra sức sống và làm kích hoạt khả năng tự chữa lành (自然治癒力が活発になってくる). Đáp án 2 đúng.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Theo tác giả, tại sao có trường hợp bệnh nhân bị bác sĩ bó tay lại trở nên khỏe mạnh?<br><b>📌 Dẫn chứng:</b> Đoạn 3 nêu rõ: 「絶望のなかでこそ人のはからいの外のものにすがる素直で純な心が生まれ、心の絶望に光がさし、生きようとする活力が生まれます。人間に眠っていた自然治癒力が活発になってくるのです。」 (Chính trong tuyệt vọng mới nảy sinh tấm lòng thuần khiết, nguồn sinh lực muốn sống, và khả năng tự chữa lành vốn ngủ yên trong con người trở nên hoạt động mạnh mẽ).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì lời cầu nguyện tha thiết gửi tới thần Phật đã thấu đến trời cao — Sai vì ở đoạn 2 tác giả phản bác cách nghĩ đơn giản/ngắn gọn rằng bệnh nhân được cứu nhờ phép màu của thần linh (「信心したから霊験で救われたと短絡して考えるのはどうでしょう」).<br>✅ <b>Đáp án 2 (Đúng):</b> Vì sự tuyệt vọng đã làm kích hoạt khả năng tự chữa lành (自然治癒力) — Đúng vì khớp trực tiếp với chuỗi nhân quả ở đoạn 3: tuyệt vọng → sinh ra tâm hồn thuần khiết và khát khao sống → kích hoạt khả năng tự chữa lành vốn ngủ yên.<br>❌ <b>Đáp án 3 (Sai):</b> Vì trở nên ngoan ngoãn lắng nghe lời người khác nói — Sai vì từ 「素直」 trong bài dùng để chỉ tấm lòng thuần khiết hướng tới điều vượt ngoài toan tính con người (「人のはからいの外のものにすがる素直で純な心」), không phải nghe lời người khác.<br>❌ <b>Đáp án 4 (Sai):</b> Vì nhờ tin vào thần Phật mà nảy sinh sức mạnh để sống — Sai vì tác giả không quy nguyên nhân trực tiếp về việc \"tin thần Phật\" (đoạn 2 đặt dấu hỏi về cách nghĩ đó), mà nhấn mạnh cốt lõi là trạng thái tuyệt vọng đánh thức khả năng tự chữa lành bên trong con người.",
           "id": 378
         },
         {
@@ -6139,7 +6139,7 @@ window.JLPT_DATA[15] = {
             "紙の使用量を減らすこと"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>Phân tích:</b> Mục đích lớn nhất được nêu ngay đầu: 経費削減のため (để cắt giảm chi phí = コストをおさえること).",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Mục đích lớn nhất khi viết văn bản này là gì?<br><b>📌 Dẫn chứng:</b> Ngay câu mở đầu của thông báo ghi rõ: 「次年度を迎えるにあたって、<b>経費削減のため</b>、毎週金曜日はノー残業デーとし…」 (Nhân dịp đón năm tài chính mới, <b>để cắt giảm chi phí</b>, thứ Sáu hằng tuần sẽ là ngày không tăng ca…). Cả việc giảm tăng ca (đỡ tiền làm thêm/điện nước) lẫn việc không dùng giấy (ペーパーレス化) đều là biện pháp phục vụ mục tiêu chung là cắt giảm chi phí.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Cắt giảm chi phí (コストをおさえること) — Đúng vì đồng nghĩa trực tiếp với 「経費削減のため」 và bao trùm cả hai biện pháp được nêu trong văn bản (ngày không tăng ca và giảm in ấn giấy tờ).<br>❌ <b>Đáp án 2 (Sai):</b> Giảm thời gian tăng ca của nhân viên — Sai vì đây chỉ là <b>một trong các biện pháp</b> (phần đầu văn bản) nhằm đạt mục tiêu cắt giảm chi phí, không bao gồm phần ペーパーレス化 ở sau.<br>❌ <b>Đáp án 3 (Sai):</b> Bắt nhân viên sử dụng máy tính — Sai vì dùng máy tính để chia sẻ/xem tài liệu chỉ là cách thức thực hiện số hóa tài liệu nhằm giảm in ấn, không phải mục đích lớn nhất.<br>❌ <b>Đáp án 4 (Sai):</b> Giảm lượng giấy sử dụng — Sai vì giống đáp án 2, đây chỉ là một biện pháp phụ đi kèm (「また、ペーパーレス化を徹底するため…」) để phục vụ mục đích tổng thể là cắt giảm chi phí.",
           "id": 379
         },
         {
@@ -6154,7 +6154,7 @@ window.JLPT_DATA[15] = {
             "10人から500円ずつ集めて、5000円の贈り物を買う。"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>Phân tích:</b> Đứng một mình (không có mối quan hệ với người/vật khác) thì không có giá trị -> Giải đấu mà ngoài mình ra không có ai tham gia (chức vô địch đó không có giá trị). Đáp án 1 đúng.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Ví dụ nào sau đây thích hợp để minh họa cho việc đồ vật hay sự việc 「単独で価値をもつわけではない」 (không có giá trị khi đứng một mình)?<br><b>📌 Dẫn chứng:</b> Tác giả giải thích rằng giá trị (tính hiện thực) của một sự vật không tồn tại độc lập mà chỉ được quyết định thông qua <b>mối quan hệ với các sự vật/con người khác</b> (「他のモノやコトとの関係性の方が重要」「数えきれないほどのモノやコトとの関係で決まってくる」).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Giành chức vô địch trong một giải đấu mà ngoài mình ra không có người tham gia nào khác — Đúng vì nếu chỉ có một mình (không có đối thủ/người tham gia khác để so sánh, cạnh tranh), danh hiệu \"vô địch\" hoàn toàn mất đi ý nghĩa và giá trị thật.<br>❌ <b>Đáp án 2 (Sai):</b> Người trúng cử trong cuộc bầu cử trở thành thị trưởng — Sai vì đây là ví dụ về việc có mối quan hệ với người khác (cử tri bầu chọn) nên <b>có giá trị</b>, chứ không minh họa cho việc đứng một mình thì vô giá trị.<br>❌ <b>Đáp án 3 (Sai):</b> Một mình ăn món ăn do chính mình nấu — Sai vì món ăn tự nấu vẫn có giá trị dinh dưỡng và vị ngon với bản thân người ăn, không chứng minh được rằng đứng một mình thì không có giá trị.<br>❌ <b>Đáp án 4 (Sai):</b> Thu mỗi người 500 yên từ 10 người để mua món quà 5.000 yên — Sai vì đây chỉ là hành động góp tiền chung của nhiều người, không nói lên việc một vật/sự việc đứng riêng lẻ sẽ không mang giá trị.",
           "id": 380
         },
         {
@@ -6169,7 +6169,7 @@ window.JLPT_DATA[15] = {
             "分厚い本を出版するために、翻訳し続けていること"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>Phân tích:</b> Một mình miệt mài dịch cuốn sách khó như công việc cả đời (一人で難易度の高い翻訳に取り組むこと). Đáp án 3.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> 「①そのような孤独のひととき」 (khoảng thời gian cô độc như thế) chỉ điều gì?<br><b>📌 Dẫn chứng:</b> Đoạn 1 kể về người quen dành nhiều năm dịch một cuốn sách dày và khó để xuất bản; trong thời gian đó anh chỉ dự tăng 1 rồi từ chối tăng 2, tăng 3 để xem việc dịch thuật như sự nghiệp cả đời (ライフワーク). Ngay sau đó viết: 「年齢的にはもう五十の坂を超えた彼が、なお生きがいとして①そのような孤独のひとときを大切にしていた…」.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Chỉ tham gia tăng 1 rồi về nhà ở tăng 2, tăng 3 — Sai vì đây chỉ là hành động cắt bớt tiệc tùng để <b>tạo ra</b> thời gian rảnh, không phải bản chất của \"khoảng thời gian cô độc\" mà anh trân trọng như lẽ sống.<br>❌ <b>Đáp án 2 (Sai):</b> Bị người xung quanh nghĩ là người hơi kém giao du — Sai vì đây chỉ là đánh giá bên ngoài của người khác đối với thái độ từ chối tiệc tùng của anh, không phải điều anh coi là lẽ sống (生きがい).<br>✅ <b>Đáp án 3 (Đúng):</b> Một mình miệt mài thực hiện công việc dịch thuật có độ khó cao — Đúng vì đó chính là công việc cả đời (ライフワーク) và thế giới chỉ có thể tận hưởng khi ở một mình mà anh coi là lẽ sống.<br>❌ <b>Đáp án 4 (Sai):</b> Tiếp tục dịch mãi chỉ để xuất bản một cuốn sách dày — Sai sắc thái vì bài nhấn mạnh anh coi quá trình dịch thuật đó là <b>lẽ sống/công việc cả đời</b> (ライフワーク・生きがい), không phải làm chỉ vì mục đích xuất bản sách dày.",
           "id": 381
         },
         {
@@ -6184,7 +6184,7 @@ window.JLPT_DATA[15] = {
             "四十代、五十代、六十代と年齢を重ねても、若いときと同じように孤独だったから"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>Phân tích:</b> Dù đã qua tuổi 50, người quen vẫn có những ngày tháng viên mãn khi ở một mình với lẽ sống riêng. Đáp án 2.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Bài viết có câu 「②私は素直に感動した」 (tôi đã thực sự xúc động), vì sao lại như vậy?<br><b>📌 Dẫn chứng:</b> Ngay trước câu gạch chân viết: 「年齢的にはもう五十の坂を超えた彼が、なお生きがいとして①そのような孤独のひとときを大切にしていたことを知ったとき、②私は素直に感動した。」 (Khi biết rằng người đã vượt ngưỡng tuổi 50 như anh ấy vẫn trân trọng khoảng thời gian cô độc ấy như một lẽ sống, tôi đã thực sự xúc động). Đoạn 2 tiếp nối ý này: tận hưởng được thế giới khi ở một mình sẽ mang lại những ngày tháng viên mãn ở tuổi 40, 50, 60.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì biết rằng để dịch và xuất bản sách thì qua tuổi 50 vẫn phải tiếp tục làm — Sai vì tác giả xúc động trước cách sống trân trọng thời gian một mình của người quen, không phải vì điều kiện xuất bản sách.<br>✅ <b>Đáp án 2 (Đúng):</b> Vì hiểu ra rằng người quen dù đã có tuổi vẫn đang sống những ngày tháng viên mãn khi ở một mình — Đúng vì khớp trọn vẹn với ý 「五十の坂を超えた彼が、なお生きがいとして…大切にしていた」 và 「年齢を重ねたときにも充実した日々」.<br>❌ <b>Đáp án 3 (Sai):</b> Vì trước đây tưởng là người kém giao du nhưng hóa ra lại có được sự nghiệp dịch thuật cả đời — Sai vì tác giả không hề nói bản thân mình trước đây nghĩ anh là người kém giao du (bài chỉ dùng bị động chung chung 「思われていた」), và trọng tâm sự xúc động nằm ở việc dù qua 50 tuổi anh vẫn coi khoảng thời gian cô độc là lẽ sống.<br>❌ <b>Đáp án 4 (Sai):</b> Vì dù bước sang tuổi 40, 50, 60 vẫn cô độc giống hệt như hồi còn trẻ — Sai vì bài không nói người quen cô độc từ trẻ theo nghĩa tiêu cực, mà nói nhờ biết tận hưởng thời gian một mình nên có cuộc sống phong phú, viên mãn khi lớn tuổi.",
           "id": 382
         },
         {
@@ -6199,7 +6199,7 @@ window.JLPT_DATA[15] = {
             "仲間と一緒に時間を過ごせば、何も言わずにお互いを理解できるようになり、孤独とは無縁の生活を送ることができる。"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>Phân tích:</b> Cô độc không phải điều buồn bã, mà chủ động tạo thời gian một mình sẽ giúp cuộc sống phong phú. Đáp án 1.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Tác giả phát biểu như thế nào về sự cô độc (孤独)?<br><b>📌 Dẫn chứng:</b> Đoạn 2 và 3 khẳng định: 「一人きりの時間を利用して、一人でしかできない世界を楽しむ。これができれば…充実した日々が待っている」「ある程度若いうちに孤独になる癖、つまり孤独の技を身につけておかないと、できないことなのだ。」 Ngược lại, người chỉ tụ tập bạn bè rồi đi quán nhậu sẽ rơi vào niềm vui không có tính phát triển.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Cô độc không phải điều buồn bã, mà ngược lại, chủ động tạo thời gian ở một mình có thể làm cho cuộc sống thêm viên mãn — Đúng vì phản ánh chính xác quan điểm tích cực của tác giả về việc rèn luyện \"kỹ năng cô độc\" để tận hưởng thế giới riêng.<br>❌ <b>Đáp án 2 (Sai):</b> Bất cứ ai miễn biết tận hưởng thời gian một mình thì dù già đi cũng rèn được thói quen cô độc — Sai vì tác giả nhấn mạnh phải rèn thói quen cô độc <b>ngay từ khi còn tương đối trẻ</b> (「ある程度若いうちに…身につけておかないと、できない」), chứ không phải già rồi mới tập được.<br>❌ <b>Đáp án 3 (Sai):</b> So giữa người quen cô độc và người không quen, người không quen cô độc có cuộc sống giàu tính phát triển hơn — Sai ngược hoàn toàn; đoạn 3 nói người không quen cô độc chỉ tìm niềm vui ở quán nhậu, là 「発展性のない楽しみ」 (niềm vui không có tính phát triển).<br>❌ <b>Đáp án 4 (Sai):</b> Nếu dành thời gian cùng bạn bè thì không cần nói cũng hiểu nhau và có thể sống không chút cô độc — Sai vì tác giả nhắc tới cảnh khách quen quán nhậu nói 「いつものやつ」 là để <b>phê phán</b> lối sống thiếu chiều sâu, khó để lại cảm giác \"đã sống trọn vẹn\" (「私は十分に生きたという手応えが残るだろうか」).",
           "id": 383
         },
         {
@@ -6214,7 +6214,7 @@ window.JLPT_DATA[15] = {
             "働いてお金を稼ぎ、家族のために使うこと"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>Phân tích:</b> Con người trưởng thành nhất là qua công việc: chịu đựng cả những việc không thích trong xã hội và tiếp tục nỗ lực. Đáp án 1.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Theo tác giả, điều cần thiết nhất để con người trưởng thành là gì?<br><b>📌 Dẫn chứng:</b> Ngay hai câu đầu đoạn 1: 「人間が成長するのは、なんといっても仕事だと思うんです。仕事とは、イヤなことも我慢して、他人と折り合いをつけながら自己主張していくことでもある。ずっとその試練に立ち向かい続けている人は、人間としての強さも確実に身につけていきます。」 (Điều giúp con người trưởng thành nhất định phải là công việc. Công việc là việc chịu đựng cả những điều khó chịu, dung hòa với người khác mà vẫn giữ chính kiến…).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Tiếp tục nỗ lực trong xã hội trong khi chịu đựng cả những điều mình không thích — Đúng vì diễn đạt lại chính xác định nghĩa về \"công việc\" (仕事) ở đoạn 1 là yếu tố quan trọng nhất giúp con người trưởng thành.<br>❌ <b>Đáp án 2 (Sai):</b> Hiểu được những chuyện không như ý muốn thông qua việc nuôi dạy con cái — Sai vì đoạn 2 nói rõ sự trưởng thành từ việc nuôi con 「仕事での成長の比ではない」 (không thể sánh bằng sự trưởng thành trong công việc).<br>❌ <b>Đáp án 3 (Sai):</b> Nỗ lực vì gia đình trong đời sống gia đình — Sai vì tương tự đáp án 2, tác giả không phủ nhận gia đình giúp trưởng thành nhưng khẳng định công việc mới là quan trọng nhất.<br>❌ <b>Đáp án 4 (Sai):</b> Làm việc kiếm tiền và chi tiêu cho gia đình — Sai vì đoạn 3 tác giả nói về việc tự kiếm tiền để mua thứ <b>mình muốn</b> và độc lập kinh tế (「自分の欲しい物を、自分の稼いだお金で買える」), không phải kiếm tiền tiêu cho gia đình để trưởng thành.",
           "id": 384
         },
         {
@@ -6229,7 +6229,7 @@ window.JLPT_DATA[15] = {
             "妻が家庭を守り、夫が仕事に集中してお金を稼ぐこと"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>Phân tích:</b> Tình yêu vợ chồng được kiểm chứng trong hoàn cảnh kinh tế mà nếu chán nhau có thể ly hôn bất cứ lúc nào. Đáp án 3.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Tình yêu vợ chồng (夫婦の愛情) theo suy nghĩ của tác giả là thứ như thế nào?<br><b>📌 Dẫn chứng:</b> Câu cuối cùng của bài viết: 「自分の食い扶持は自分で稼ぎ、もしも、夫といるのがイヤになったらすぐに離婚できる経済状況の中で結婚生活を続けているからこそ確認できる、夫婦の愛情ってあると思うんです。」 (Tôi nghĩ có một thứ tình yêu vợ chồng chỉ có thể kiểm chứng được khi mình tự kiếm tiền nuôi bản thân và tiếp tục đời sống hôn nhân trong hoàn cảnh kinh tế mà nếu chán chồng là có thể ly hôn ngay lập tức).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Việc cả vợ lẫn chồng đều độc lập kinh tế và tự kiếm tiền mình cần — Sai vì đây chỉ là <b>điều kiện tiền đề</b>, không phải bản thân định nghĩa về \"tình yêu vợ chồng\" được kiểm chứng.<br>❌ <b>Đáp án 2 (Sai):</b> Thứ chỉ nảy sinh nhờ có người chồng nuôi dưỡng mình — Sai trái ngược hoàn toàn với quan điểm của tác giả (tác giả nói bản thân khó hình dung việc sống dựa vào tiền người khác kiếm).<br>✅ <b>Đáp án 3 (Đúng):</b> Thứ được xác nhận trong cảm giác căng thẳng rằng bất cứ lúc nào cũng có thể ly hôn — Đúng vì khớp sát với ý 「すぐに離婚できる経済状況の中で結婚生活を続けているからこそ確認できる」 (vẫn chọn ở bên nhau dù có đủ điều kiện kinh tế để ly hôn ngay).<br>❌ <b>Đáp án 4 (Sai):</b> Việc vợ giữ gìn gia đình còn chồng tập trung làm việc kiếm tiền — Sai vì đây là quan điểm của nhóm người khác mà tác giả trích dẫn để đối chiếu (「…と考える人がたくさんいるのも知っています」), không phải quan điểm riêng của tác giả về tình yêu vợ chồng.",
           "id": 385
         },
         {
@@ -6244,7 +6244,7 @@ window.JLPT_DATA[15] = {
             "主婦として夫を支えることが、人間的な成長につながる。"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>Phân tích:</b> Sức chịu đựng rèn luyện được trong công việc xã hội cũng có ích cho việc nuôi dạy con. Đáp án 3.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Điều nào sau đây phù hợp với suy nghĩ của tác giả?<br><b>📌 Dẫn chứng:</b> Đoạn 2 viết rõ: 「仕事でイヤなことにも堪えていく胆力を鍛えていれば、子どもが泣いたくらいでうろたえない人間力は自然に身についているのです。」 (Nếu đã rèn luyện được bản lĩnh chịu đựng những chuyện khó chịu trong công việc thì tự nhiên sẽ có bản lĩnh không luống cuống chỉ vì con khóc).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Làm theo ý kiến không hợp với suy nghĩ của mình sẽ cản trở sự trưởng thành — Sai vì đoạn 1 nói công việc là vừa chịu đựng điều không thích vừa 「他人と折り合いをつけながら自己主張していく」 (dung hòa/thỏa hiệp với người khác), chính thử thách đó mới giúp trưởng thành.<br>❌ <b>Đáp án 2 (Sai):</b> Người trưởng thành qua việc nuôi con sẽ chịu đựng được điều khó chịu trong công việc — Sai vì bị <b>đảo ngược chiều nhân quả</b>: bài nói rèn bản lĩnh từ công việc sẽ giúp ích cho việc nuôi con, không phải ngược lại.<br>✅ <b>Đáp án 3 (Đúng):</b> Sức chịu đựng rèn luyện được trong xã hội cũng có ích cho việc nuôi dạy con cái — Đúng vì khớp hoàn toàn với câu ở đoạn 2 (rèn bản lĩnh chịu đựng trong công việc sẽ không luống cuống khi chăm con).<br>❌ <b>Đáp án 4 (Sai):</b> Làm nội trợ hỗ trợ chồng sẽ dẫn đến sự trưởng thành về mặt nhân cách — Sai vì tác giả nhấn mạnh phụ nữ nên tiếp tục đi làm để trưởng thành và độc lập kinh tế, chứ không đề cao vai trò nội trợ như con đường chính dẫn đến trưởng thành.",
           "id": 386
         },
         {
@@ -6259,7 +6259,7 @@ window.JLPT_DATA[15] = {
             "子供だからといって、甘やかしてしてはいけない"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>Phân tích:</b> Tôn trọng trẻ em như một cá nhân độc lập và đối xử bình đẳng. Đáp án 1.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Điều nào sau đây phù hợp với quan điểm của nhà trẻ này?<br><b>📌 Dẫn chứng:</b> Hai câu đầu đoạn 1: 「子供たちを「〜ちゃん」や「〜君」ではなく…「〜さん」と呼ぶ保育園がある。そこには、子供たちを一人の個人として尊重し、互いに対等な立場で接したいという方針があるのだそうだ。」 (Có nhà trẻ gọi các em là \"-san\" thay vì \"-chan\" hay \"-kun\". Phương châm của họ là tôn trọng trẻ như một cá nhân độc lập và muốn cư xử với nhau trên lập trường bình đẳng). Ngay cả hiệu trưởng cũng đề nghị trẻ gọi mình là \"-san\".<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Muốn đối xử với cả trẻ em lẫn người lớn như nhau với tư cách là một con người độc lập — Đúng vì khớp chính xác với 「一人の個人として尊重し、互いに対等な立場で接したい」 và việc cô hiệu trưởng cũng muốn được gọi là 「〜さん」.<br>❌ <b>Đáp án 2 (Sai):</b> Muốn trẻ em cứ giữ đúng vẻ trẻ con của mình — Sai vì nhà trẻ cố ý bỏ cách gọi 「〜ちゃん」「〜君」 (vốn khiến trẻ hành xử theo khuôn mẫu \"trẻ con\") để chuyển sang gọi 「〜さん」.<br>❌ <b>Đáp án 3 (Sai):</b> Muốn trẻ em cũng hành động giống như người lớn — Sai vì mục đích của nhà trẻ là tôn trọng và đối xử bình đẳng (対等), không phải ép trẻ phải cư xử già dặn như người lớn.<br>❌ <b>Đáp án 4 (Sai):</b> Không được nuông chiều trẻ chỉ vì chúng là trẻ con — Sai vì bài không hề đề cập đến việc nuông chiều (甘やかす) hay kỷ luật nghiêm khắc.",
           "id": 387
         },
         {
@@ -6274,7 +6274,7 @@ window.JLPT_DATA[15] = {
             "患者が、自分の方がえらくなったように感じたから"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>Phân tích:</b> Được gọi là 「〜さま」 khiến bệnh nhân vô thức cảm thấy mình bề trên/oai hơn. Đáp án 4.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Có thể cho rằng vì sao một số bệnh nhân trở nên bạo lực sau khi bắt đầu được gọi là 「〜さま」?<br><b>📌 Dẫn chứng:</b> Cuối đoạn 1 nêu quy luật: 「呼ばれる方は知らず知らずのうちに、その呼ばれ方のイメージに合わせて行動するのではないだろうか。」 (Người được gọi sẽ vô thức hành động theo hình ảnh của cách gọi đó). Đoạn 2 đưa ví dụ bệnh viện đổi sang gọi bệnh nhân là 「〜さま」 (cách gọi tôn kính rất cao, như thượng khách) khiến một số người trở nên 「横柄で暴力的」 (hống hách, thô bạo).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì bệnh viện tự ý thay đổi cách gọi — Sai vì nếu giận do bị tự ý đổi cách gọi thì khi đổi lại thành 「〜さん」 thái độ sẽ không tự nhiên trở lại bình thường.<br>❌ <b>Đáp án 2 (Sai):</b> Vì bệnh viện cung cấp dịch vụ vượt quá mức cần thiết cho bệnh nhân — Sai vì bài chỉ nhắc đến việc thay đổi <b>cách xưng hô</b> (呼び方), hoàn toàn không đề cập đến dịch vụ y tế.<br>❌ <b>Đáp án 3 (Sai):</b> Vì bệnh nhân bắt đầu nghi ngờ bệnh viện — Sai vì thông tin này không hề xuất hiện trong bài đọc.<br>✅ <b>Đáp án 4 (Đúng):</b> Vì bệnh nhân cảm thấy bản thân mình có vẻ bề trên/oai hơn — Đúng vì hậu tố 「〜さま」 mang hình ảnh tôn kính cao, khiến người nghe vô thức nhập vai người ở vị thế cao hơn và trở nên hống hách (横柄), bạo lực.",
           "id": 388
         },
         {
@@ -6289,7 +6289,7 @@ window.JLPT_DATA[15] = {
             "言葉の使い方を、人間が変化させているということ"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>Phân tích:</b> Ngôn từ cũng tác động ngược lại đến tính cách và hành động của con người. Đáp án 2.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Câu 「人間自身が言葉に使われている」 (chính bản thân con người đang bị ngôn từ sai khiến/sử dụng) có nghĩa là gì?<br><b>📌 Dẫn chứng:</b> Xuyên suốt bài đọc là hai ví dụ: trẻ em bị gọi 「〜ちゃん」「〜君」 sẽ hành xử như trẻ con, bệnh nhân bị gọi 「〜さま」 trở nên hống hách và đổi lại 「〜さん」 thì hết. Tác giả kết luận: tuy con người là chủ thể dùng ngôn từ, nhưng mặt khác con người cũng bị chính cách gọi/ngôn từ chi phối hành động.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Con người không thể sống thiếu ngôn ngữ — Sai vì bài không bàn về sự thiết yếu của ngôn ngữ trong đời sống sinh tồn.<br>✅ <b>Đáp án 2 (Đúng):</b> Ngôn từ tác động ngược lại đến tính cách và hành động của con người — Đúng vì tóm gọn chính xác ý 「その呼ばれ方のイメージに合わせて行動する」 (vô thức hành động theo hình ảnh của cách gọi).<br>❌ <b>Đáp án 3 (Sai):</b> Con người bị buộc phải chọn cách dùng từ tùy theo đối phương — Sai vì đây chỉ là mô tả việc con người chủ động chọn cách xưng hô theo hoàn cảnh (đoạn 1: 「時と場合…に応じていろいろな呼び方をする」), tức là con người đang sử dụng ngôn từ, chưa phải vế ngược lại \"bị ngôn từ sử dụng\".<br>❌ <b>Đáp án 4 (Sai):</b> Con người đang làm thay đổi cách sử dụng ngôn từ — Sai vì chủ thể tác động ở đây là con người làm thay đổi ngôn từ, trái ngược với vế bị động 「言葉に使われている」.",
           "id": 389
         },
         {
@@ -6304,7 +6304,7 @@ window.JLPT_DATA[15] = {
             "AもBも、豊かな人生のために必要な選択だと述べている。"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>Phân tích:</b> A thấy buồn/đáng tiếc (寂しい気がする), B cho là lựa chọn khôn ngoan/hợp lý (賢い選択). Đáp án 2.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Về việc giới trẻ không muốn mua ô tô, A và B phát biểu như thế nào?<br><b>📌 Dẫn chứng:</b> Bài A kết luận: việc giới trẻ không còn muốn nỗ lực kiếm tiền để mua chiếc xe mơ ước mà chỉ cần đủ tiền tối thiểu khiến xã hội như mất đi sức sống, 「寂しい気がする」 (thấy thật buồn/đáng tiếc). Bài B kết luận: thay vì mua xe tốn kém, dùng tiền cho trải nghiệm cùng gia đình, bạn bè, sở thích, học tập có thể giúp đời sống phong phú hơn, nên không sở hữu xe là 「賢い選択」 (lựa chọn khôn ngoan/hợp lý).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> A nói là điều tốt, còn B nói là điều đáng tiếc — Sai vì bị đảo ngược hoàn toàn thái độ của A và B.<br>✅ <b>Đáp án 2 (Đúng):</b> A nói là điều đáng tiếc, còn B nói là điều hợp lý — Đúng vì khớp hoàn toàn với 「寂しい気がする」 (A) và 「賢い選択」 (B).<br>❌ <b>Đáp án 3 (Sai):</b> Cả A và B đều nói rằng sẽ làm mất đi sức sống/động lực làm việc — Sai vì chỉ có A nói xã hội mất đi sức sống (「社会から活気がなくなっていくようで」); B tuy công nhận ham muốn vật chất là động lực làm việc nhưng vẫn ủng hộ việc giới trẻ không mua xe.<br>❌ <b>Đáp án 4 (Sai):</b> Cả A và B đều nói đó là lựa chọn cần thiết cho một cuộc sống phong phú — Sai vì đây chỉ là quan điểm của bài B, bài A không hề cho rằng đó là lựa chọn giúp cuộc sống phong phú.",
           "id": 390
         },
         {
@@ -6319,7 +6319,7 @@ window.JLPT_DATA[15] = {
             "AもBも、働く意欲につながると述べている。"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>Phân tích:</b> Cả A và B đều thừa nhận ham muốn vật chất là động lực để làm việc (働く原動力 / 活気). Đáp án 4.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Về ham muốn vật chất (物欲), A và B phát biểu như thế nào?<br><b>📌 Dẫn chứng:</b> Bài A nhắc đến việc trước đây giới trẻ 「自分の憧れの車を買うために、一生懸命働いて、お金を稼ごうと考える」 (chăm chỉ làm việc kiếm tiền để mua chiếc xe mơ ước). Bài B cũng thừa nhận rõ ràng: 「確かに、物欲は働く原動力になるだろう。」 (Đúng là ham muốn vật chất trở thành động lực để làm việc).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> A nói là thứ không cần thiết, còn B nói là cần thiết cho công việc — Sai vì A tiếc nuối khi giới trẻ giảm ham muốn mua xe (chứng tỏ A coi trọng nó), chứ không nói nó không cần thiết.<br>❌ <b>Đáp án 2 (Sai):</b> A nói là tốn tiền, còn B nói là cách tiêu tiền hiệu quả — Sai vì bài A nói \"sở hữu xe\" tốn tiền chứ không nói \"ham muốn vật chất\" tốn tiền; còn B nói tiêu tiền cho <b>trải nghiệm</b> thay vì chạy theo vật chất mới là hiệu quả.<br>❌ <b>Đáp án 3 (Sai):</b> Cả A và B đều nói đó là thứ làm phong phú cuộc sống — Sai vì bài B nói ngược lại: không quá câu nệ việc sở hữu vật chất mà chi tiền cho trải nghiệm mới giúp cuộc sống phong phú (「物を持つことばかりにこだわらずに…豊かな人生を送れる」).<br>✅ <b>Đáp án 4 (Đúng):</b> Cả A và B đều nói rằng nó gắn liền với động lực/ý chí làm việc — Đúng vì A nêu ví dụ làm việc chăm chỉ để mua xe mơ ước và B khẳng định trực tiếp 「物欲は働く原動力になる」.",
           "id": 391
         },
         {
@@ -6334,7 +6334,7 @@ window.JLPT_DATA[15] = {
             "余裕が生まれて、相手のことを客観的に見られるようになる。"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>Phân tích:</b> Khi gần gũi hơn, người ta chỉ chú trọng điểm mình thích và ảo tưởng rằng mình hiểu hết về đối phương. Đáp án 3.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Theo tác giả, khi khoảng cách với người khác trở nên gần gũi hơn, con người sẽ như thế nào?<br><b>📌 Dẫn chứng:</b> Đoạn 1 viết: 「しだいに互いの付き合いの距離が近くなるにつれ、自分の気に入るところに重点を置き、許容できない部分はあえて目に入れず、全面的に気が合っているという錯覚を持ち始める。」 (Khi khoảng cách giao tiếp dần gần hơn, ta tập trung vào điểm mình thích, cố tình lờ đi phần không chấp nhận được và bắt đầu mang ảo tưởng rằng hai bên hoàn toàn hợp nhau). Đoạn sau bổ sung: 「他人のすべてを知ったつもりになってはいけない」 (tưởng rằng mình biết tất cả về đối phương).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Trở nên hiểu rõ chỗ giống mình và chỗ khác mình — Sai vì điều này chỉ xảy ra ở <b>giai đoạn mới quen</b> (「付き合い始めた最初の頃こそ…」), không phải khi đã trở nên thân thiết.<br>❌ <b>Đáp án 2 (Sai):</b> Điểm ưng ý tăng lên và trở nên chấp nhận được mọi thứ — Sai vì bài viết nói người ta <b>cố tình nhắm mắt làm ngơ</b> phần không thể chấp nhận (「許容できない部分はあえて目に入れず」), chứ không phải chấp nhận được mọi thứ (bằng chứng là khi bạn vượt giới hạn thì liền can thiệp).<br>✅ <b>Đáp án 3 (Đúng):</b> Trở nên nghĩ như thể mình hiểu rõ mọi điều về đối phương — Đúng vì khớp với tâm lý ảo tưởng hoàn toàn hợp nhau và ảo giác \"tưởng mình hiểu hết về người khác\" (「他人のすべてを知ったつもりになる」).<br>❌ <b>Đáp án 4 (Sai):</b> Nảy sinh sự thong thả/dư dả và nhìn nhận đối phương một cách khách quan hơn — Sai vì sự khách quan (「客観的に解釈する余裕」) chỉ có ở <b>thời gian đầu mới quen</b>, khi thân thiết rồi thì mất dần.",
           "id": 392
         },
         {
@@ -6349,7 +6349,7 @@ window.JLPT_DATA[15] = {
             "自分が知らない自分を、他人が知っているから"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>Phân tích:</b> Không muốn người khác tự ý phán xét/quyết định thế nào mới là 'giống mình' (勝手に決めつけないで). Đáp án 1.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Tại sao người bị khuyên bảo bằng câu 「あなたらしくない」 (không giống cậu chút nào) lại cảm thấy phật ý/bất mãn (心外)?<br><b>📌 Dẫn chứng:</b> Lời phản bác của Maruko ở đoạn 5 nói rõ: 「いったいあなたがどれほど私のことを知っているというの？…私は彼らといるときのほうが…はるかに自分らしいと思っているの。勝手に決めつけないで」 (Rốt cuộc cậu hiểu tớ đến mức nào chứ? Tớ thấy ở bên họ còn giống bản thân tớ hơn nhiều. Đừng tự ý áp đặt/phán xét).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Vì không muốn bị người khác tự ý quyết định/phán xét thế nào mới là \"giống mình\" — Đúng vì khớp trực tiếp với lời Maruko 「勝手に決めつけないで」 và câu kết của tác giả 「それがその人『らしい』か『らしくない』かは、所詮、他人にはわかりゃしない」.<br>❌ <b>Đáp án 2 (Sai):</b> Vì ngay cả bản thân cũng không hiểu \"chất riêng của mình\" là gì — Sai vì Maruko khẳng định rõ mình thấy ở bên nhóm bạn kia \"giống bản thân mình hơn nhiều\" (「はるかに自分らしいと思っている」); ý \"ngay cả bản thân cũng không tự hiểu hết\" là nhận xét chung của tác giả ở đoạn 6, không phải lý do Maruko tức giận.<br>❌ <b>Đáp án 3 (Sai):</b> Vì bị sốc khi người thân thiết hiểu lầm mình — Sai trọng tâm; Maruko không phải \"bị sốc vì hiểu lầm\" mà tức giận, phật ý vì đối phương tỏ vẻ biết tuốt và tự ý áp đặt khuôn mẫu lên mình.<br>❌ <b>Đáp án 4 (Sai):</b> Vì người khác biết về một con người của mình mà chính mình không biết — Sai ngược hoàn toàn với bài đọc (người bạn không hề hiểu con người thật của Maruko).",
           "id": 393
         },
         {
@@ -6364,7 +6364,7 @@ window.JLPT_DATA[15] = {
             "相手には、自分の知らない部分もあるということを心においておくこと"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>Phân tích:</b> Không thể hiểu 100% người khác, nên luôn phải nhớ rằng đối phương có những phần mình không biết. Đáp án 4.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Theo tác giả, khi đưa ra lời khuyên cho người khác cần phải lưu ý điều gì?<br><b>📌 Dẫn chứng:</b> Đoạn 6 và 8 viết: 「他人が他人のことを百パーセント理解するなんて、不可能ということです。自分のことすら理解できないのに、他人のすべてを知ったつもりになってはいけないと思うのです。」 (Việc người này hiểu 100% người kia là bất khả thi. Đừng bao giờ tưởng rằng mình biết hết về người khác). Nếu lo lắng, hãy nói thẳng cảm xúc của mình thay vì dùng lời lẽ tự cao như 「あなたらしくない」.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Kìm nén cảm xúc của bản thân, chỉ phán đoán theo sự thật để khuyên bảo — Sai trái ngược với đoạn 8: tác giả khuyên nên <b>truyền đạt thẳng cảm xúc lo lắng của bản thân</b> (「『気をつけてね。私、心配してるのよ』と自分の気持をストレートに伝えるほうがいい」).<br>❌ <b>Đáp án 2 (Sai):</b> Nói rõ ràng tất cả những gì mình cho là đúng — Sai vì dù lời khuyên là đúng (「正しい助言だったかもしれません」), việc áp đặt bằng câu 「あなたらしくない」 vẫn gây ấn tượng tự cao và khiến đối phương phật ý.<br>❌ <b>Đáp án 3 (Sai):</b> Chỉ khuyên bảo sau khi đã hiểu hoàn toàn về đối phương — Sai vì tác giả khẳng định ngay đoạn 6 rằng hiểu 100% người khác là <b>bất khả thi</b> (「不可能」).<br>✅ <b>Đáp án 4 (Đúng):</b> Luôn ghi nhớ trong lòng rằng đối phương có những khía cạnh mà mình không biết — Đúng vì khớp hoàn toàn với thông điệp cốt lõi: không thể hiểu hết 100% người khác và không được tự cho là mình biết tất cả về họ.",
           "id": 394
         },
         {
@@ -6379,7 +6379,7 @@ window.JLPT_DATA[15] = {
             "市の健康センター"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>Phân tích:</b> Ngày thường buổi chiều có 黒木町 (12:30-14:30) và 緑町 (14:00-16:00), nhưng 黒木町 không khám ung thư dạ dày (胃ガン検査). Vậy phải chọn 緑町健康センター (3).",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Anh Yoshida muốn khám sức khỏe và khám ung thư dạ dày (胃ガン検査) vào buổi chiều ngày thường (平日の午後). Anh ấy nên đặt lịch ở đâu?<br><b>📌 Dẫn chứng:</b> Thông báo ghi mục khám ngày thường tại các trung tâm sức khỏe phường (平日のみ各町の健康センター): 青木町 (9:00〜11:00), 黒木町 (12:30〜14:30), 緑町 (14:00〜16:00). Lưu ý: 「※黒木町では胃ガン検査を実施しておりません。」 (Phường Kuroki không thực hiện khám ung thư dạ dày).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Trung tâm sức khỏe phường Aoki (青木町健康センター) — Sai vì chỉ khám buổi sáng (9:00〜11:00), không đáp ứng yêu cầu \"buổi chiều\".<br>❌ <b>Đáp án 2 (Sai):</b> Trung tâm sức khỏe phường Kuroki (黒木町健康センター) — Sai vì tuy khám buổi chiều (12:30〜14:30) nhưng <b>không thực hiện khám ung thư dạ dày</b>.<br>✅ <b>Đáp án 3 (Đúng):</b> Trung tâm sức khỏe phường Midori (緑町健康センター) — Đúng vì đáp ứng đủ cả 3 điều kiện: ngày thường, buổi chiều (14:00〜16:00), và có thực hiện khám ung thư dạ dày.<br>❌ <b>Đáp án 4 (Sai):</b> Trung tâm sức khỏe thành phố (市の健康センター / 市の健診センター) — Sai vì trung tâm thành phố chỉ tiếp nhận khám vào Thứ Bảy và Chủ Nhật, không khám ngày thường.",
           "id": 395
         },
         {
@@ -6394,7 +6394,7 @@ window.JLPT_DATA[15] = {
             "4月末に市の健診センターに、ホームページから申し込む。"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>Phân tích:</b> 市の健診センター vào Thứ Bảy chỉ khám buổi sáng (9:00〜12:00). Các trung tâm phường chỉ khám ngày thường. Vậy muốn khám chiều Thứ Bảy tháng 6 phải xem danh sách bệnh viện trên trang chủ thành phố rồi liên hệ trực tiếp bệnh viện (2).",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Anh Hirao muốn khám sức khỏe vào buổi chiều Thứ Bảy trong tháng 6 (6月の土曜日、午後) thì nên làm thế nào?<br><b>📌 Dẫn chứng:</b> Kiểm tra các địa điểm khám: (1) Trung tâm sức khỏe các phường chỉ khám ngày thường (平日のみ). (2) Trung tâm khám sức khỏe thành phố (市の健診センター) có khám Thứ Bảy nhưng chỉ khám <b>buổi sáng</b> (9:00〜12:00). (3) Do đó, chỉ còn cách đến các cơ sở y tế/bệnh viện (各医療機関): xem danh sách trên trang chủ thành phố (「受診可能な医療機関は市のホームページで確認できます」) và liên hệ đăng ký trực tiếp với cơ sở y tế đó (「受診を希望する医療機関に直接お申込みください」).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Đăng ký qua email tới trung tâm sức khỏe phường Midori trong tháng 4 — Sai vì trung tâm các phường chỉ khám <b>ngày thường</b> (không khám Thứ Bảy) và đăng ký bằng điện thoại chứ không phải email.<br>✅ <b>Đáp án 2 (Đúng):</b> Kiểm tra bệnh viện trên trang chủ của thành phố rồi liên hệ trực tiếp với bệnh viện — Đúng vì đây là lựa chọn duy nhất có thể đáp ứng khung giờ chiều Thứ Bảy, khớp chính xác hướng dẫn mục 受診方法 và 受診場所.<br>❌ <b>Đáp án 3 (Sai):</b> Gọi điện đăng ký tới trung tâm khám sức khỏe thành phố trong tháng 5 — Sai vì trung tâm khám sức khỏe thành phố vào Thứ Bảy chỉ khám buổi sáng (9:00〜12:00), không khám buổi chiều.<br>❌ <b>Đáp án 4 (Sai):</b> Đăng ký qua trang chủ tới trung tâm khám sức khỏe thành phố vào cuối tháng 4 — Sai cùng lý do với đáp án 3: trung tâm thành phố không có lịch khám vào chiều Thứ Bảy.",
           "id": 396
         }
       ]

@@ -2918,7 +2918,7 @@ window.JLPT_DATA[9] = {
             "ロボットの研究は他の分野の人にとって分かりやすいから"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>Phân tích:</b> Đoạn văn nêu rõ 'しかしロボットがいいのは、分かりやすい形で、自分の研究成果を世の中に出せることである' (Điểm hay của robot là có thể đưa thành quả nghiên cứu của mình ra xã hội dưới hình thức dễ hiểu / trực quan). Đáp án đúng là <b>1</b>.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Điều nào đúng về lý do tác giả cho rằng mình khá may mắn khi được tham gia vào nghiên cứu robot?<br><b>📌 Căn cứ bài đọc:</b> Tác giả viết: 「しかしロボットがいいのは、分かりやすい形で、自分の研究成果を世の中に出せることである」(Tuy nhiên, điểm hay của robot là có thể đưa thành quả nghiên cứu của mình ra xã hội dưới một hình thức dễ hiểu / trực quan).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Vì có thể đưa thành quả nghiên cứu ra xã hội dưới hình thức nhìn thấy trực quan — Khớp với ý 「分かりやすい形で、自分の研究成果を世の中に出せることである」 trong bài đọc.<br>❌ <b>Đáp án 2 (Sai):</b> Vì ở các công việc khác hoàn toàn không thể nghiên cứu về sự thấu hiểu con người — Trái ngược với bài đọc; tác giả nói rõ 「他の仕事に就いていても、人間理解を基本問題にすえた活動をしていた可能性は非常に高い」(dù làm nghề khác thì khả năng rất cao vẫn làm hoạt động lấy việc hiểu con người làm vấn đề cốt lõi).<br>❌ <b>Đáp án 3 (Sai):</b> Vì cảm thấy có động lực/ý nghĩa trong việc hóa giải hiểu lầm — Bài đọc chỉ thừa nhận sự dễ hiểu đôi khi gây ra hiểu lầm (誤解を生むこともあるが), hoàn toàn không nói tác giả thấy vui hay có động lực khi giải tỏa hiểu lầm.<br>❌ <b>Đáp án 4 (Sai):</b> Vì nghiên cứu robot dễ hiểu đối với người ở lĩnh vực khác — Sai đối tượng; bài đọc nói có thể đưa thành quả nghiên cứu ra xã hội (世の中に出せる) dưới hình thức dễ hiểu, không đề cập đến việc dễ hiểu đối với người thuộc lĩnh vực chuyên môn khác.",
           "id": 209
         },
         {
@@ -2933,7 +2933,7 @@ window.JLPT_DATA[9] = {
             "子どもの時から大人に英語をきちんと学ぶこと"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>Phân tích:</b> Ngay trước cụm 「劇場効果」, tác giả viết: '熟練した人々が、目の前で流暢な会話を交わしているところを、ライヴで見るのがよい' (Nên xem trực tiếp cảnh những người thành thạo trò chuyện lưu loát ngay trước mắt). Khớp với phương án <b>2</b>.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Trong bài có cụm 「劇場効果」(hiệu ứng nhà hát), phương pháp học tập đó là như thế nào?<br><b>📌 Căn cứ bài đọc:</b> Ngay trước cụm 「劇場効果」, tác giả viết: 「熟練した人々が、目の前で流暢な会話を交わしているところを、ライヴで見るのがよい」(Nên xem trực tiếp cảnh những người thành thạo đang trò chuyện lưu loát ngay trước mắt).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Ra nước ngoài và tích cực sử dụng tiếng Anh để nói thử — Trái với lập luận của tác giả, vì tác giả cho rằng nếu ngay từ đầu tự mình cố nói (最初から自分でしゃべろうとすると) sẽ nói ấp úng rồi đâm ra ngại.<br>✅ <b>Đáp án 2 (Đúng):</b> Xem trực tiếp tại chỗ cảnh những người giỏi tiếng Anh trò chuyện với nhau — Diễn đạt tương đương với 「熟練した人々が、目の前で流暢な会話を交わしているところを、ライヴで見る」.<br>❌ <b>Đáp án 3 (Sai):</b> Học bằng cách xem phim truyền hình hoặc điện ảnh tiếng Anh — Hiểu nhầm từ 「ドラマ」; tác giả dùng ẩn dụ 「大人たちの交わす言葉のドラマ」(vở kịch ngôn từ do người lớn trao đổi) khi nhắc tới cách trẻ học tiếng mẹ đẻ, không khuyên xem phim/drama tiếng Anh.<br>❌ <b>Đáp án 4 (Sai):</b> Học tiếng Anh bài bản từ người lớn ngay từ khi còn nhỏ — Sai nội dung; ví dụ về việc nghe người lớn nói chuyện từ nhỏ là cách chúng ta học tiếng mẹ đẻ (母国語), không phải học tiếng Anh.",
           "id": 210
         },
         {
@@ -2948,7 +2948,7 @@ window.JLPT_DATA[9] = {
             "以前と比べるとユニークな発想を持つ会社が増えてきた。"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>Phân tích:</b> Tác giả cho rằng cần tạo cho khách hàng cảm giác 'hơi khác biệt so với chỗ khác' và 'ý tưởng mang giá trị độc đáo' mới thắng được -> làm giống người khác thì không thu hút được khách hàng (<b>3</b>).",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Ý nào phù hợp với suy nghĩ của tác giả?<br><b>📌 Căn cứ bài đọc:</b> Đoạn cuối tác giả khẳng định nếu không mang lại sự ngạc nhiên hay cảm động kiểu 「他とちょっと違うな」(hơi khác với chỗ khác) thì không thể chiến thắng, và thắng bại được quyết định bởi khả năng nghĩ ra ý tưởng mang giá trị độc đáo (ユニークな価値を持つ発想).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì hiện nay là thời đại tràn ngập thông tin nên con mắt nhận định đâu là sự thật rất quan trọng — Bài đọc không bàn về việc phân biệt thông tin thật hay giả.<br>❌ <b>Đáp án 2 (Sai):</b> Đang quá phụ thuộc vào mạng internet để lấy thông tin, không có mạng thì không làm được gì — Suy diễn quá mức; bài đọc chỉ lấy ví dụ xem tỉ số bóng chày qua điện thoại có mạng để minh họa thời đại tràn ngập thông tin, không phê phán sự phụ thuộc vào internet.<br>✅ <b>Đáp án 3 (Đúng):</b> Nếu chỉ làm giống người khác thì không thể thu hút sự chú ý của khách hàng — Khớp với lập luận của tác giả rằng phải tạo ra sự khác biệt 「他とちょっと違うな」 và ý tưởng độc đáo mới có thể tồn tại và chiến thắng.<br>❌ <b>Đáp án 4 (Sai):</b> So với trước đây, số công ty có ý tưởng độc đáo đã tăng lên — Không được đề cập; bài đọc chỉ nói ngưỡng cạnh tranh trong kinh doanh (ビジネスのハードル) cao hơn trước chứ không nói số công ty có ý tưởng độc đáo tăng lên.",
           "id": 211
         },
         {
@@ -2963,7 +2963,7 @@ window.JLPT_DATA[9] = {
             "動かないものを動かそうとしてつついたりすると、魚が嫌がると知ったから"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>Phân tích:</b> Sau khi đọc bài báo khoa học nói cá có cảm giác đau (痛覚がある), tác giả không còn thấy món cá sống ikizukuri ngon nữa -> đáp án <b>3</b>.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Tại sao tác giả lại nghĩ rằng giá như mình đừng đọc tờ tạp chí của Anh thì hơn?<br><b>📌 Căn cứ bài đọc:</b> Tác giả viết: 「魚には痛覚があるという論文が発表された。以来、私は、生け作りがおいしいと思えなくなってしまった」(Một bài báo công bố cá có cảm giác đau. Kể từ đó, tôi không còn cảm thấy món cá sống ikizukuri ngon nữa).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì trong tạp chí viết rằng việc 'tươi nên ngon' không có căn cứ — Sai chi tiết; nhận xét 「論理にならない論理」(logic phi lý) về việc tươi nên ngon là lời bình luận của tác giả ở đoạn 1, không phải nội dung bài báo khoa học của Anh.<br>❌ <b>Đáp án 2 (Sai):</b> Vì nhận ra rằng chỉ nhìn con cá đang cử động mà thấy ngon là sự nhầm lẫn — Không phải nội dung bài báo khoa học; bài báo chỉ nói về việc cá có cảm giác đau (痛覚).<br>✅ <b>Đáp án 3 (Đúng):</b> Vì biết được cá có cảm giác đau nên không còn cảm thấy món ikizukuri ngon nữa — Khớp chính xác nguyên nhân và kết quả nêu ở đoạn 2.<br>❌ <b>Đáp án 4 (Sai):</b> Vì biết rằng cá sẽ ghét nếu bị chọc để ép cử động — Bài báo không nói cụ thể về việc chọc cá thì cá ghét, mà nói khoa học rằng cá có cảm giác đau (痛覚), khiến tác giả mất cảm giác ngon miệng.",
           "id": 212
         },
         {
@@ -2978,7 +2978,7 @@ window.JLPT_DATA[9] = {
             "総務の石田さんにメールする。"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>Phân tích:</b> Mục 2 ghi: '立入りの必要がある場合には、あらかじめ各課の課長の許可を得て入場許可証を受領し、総務部長に提出してください' -> Trước tiên phải xin phép trưởng phòng (<b>1</b>).",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Nhân viên muốn vào nhà máy trong kỳ nghỉ trước tiên phải làm gì?<br><b>📌 Căn cứ bài đọc:</b> Mục 2 ghi rõ: 「立入りの必要がある場合には、あらかじめ各課の課長の許可を得て入場許可証を受領し、総務部長に提出してください」(Trường hợp cần ra vào, hãy xin phép trưởng phòng của từng bộ phận trước, nhận giấy phép ra vào rồi nộp cho trưởng ban Tổng vụ).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Xin phép trưởng phòng (課長) về việc ra vào — Đây chính là bước đầu tiên (あらかじめ各課の課長の許可を得て) theo trình tự trong thông báo.<br>❌ <b>Đáp án 2 (Sai):</b> Nộp giấy phép ra vào cho trưởng ban Tổng vụ — Sai thứ tự; đây là bước làm sau khi đã xin phép trưởng phòng và nhận giấy phép ra vào.<br>❌ <b>Đáp án 3 (Sai):</b> Thực hiện việc dọn dẹp vệ sinh, v.v. — Đây là việc mọi nhân viên cần làm trước kỳ nghỉ để ngày 18/8 làm việc lại suôn sẻ, không phải thủ tục để vào nhà máy trong kỳ nghỉ.<br>❌ <b>Đáp án 4 (Sai):</b> Gửi email cho anh/chị Ishida ở phòng Tổng vụ — Chỉ gửi email cho Ishida khi có câu hỏi/thắc mắc về thông báo này (ご質問のある場合), không phải để xin vào nhà máy.",
           "id": 213
         }
       ]
@@ -3000,7 +3000,7 @@ window.JLPT_DATA[9] = {
             "与えられた時間の中でいかに勤勉に過ごすかを考える。"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>Phân tích:</b> Đoạn 2 viết: '余った時間をどう使おうかと悩む。そう、我々がいる社会は、「時間消費社会」である' (Băn khoăn xem nên dùng thời gian dư thừa như thế nào) và 'ヒマを埋め合わせる' -> suy nghĩ làm thế nào để lấp đầy thời gian rảnh (<b>3</b>).",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Trong 「時間消費社会」(xã hội tiêu thụ thời gian) mà tác giả nói đến ở ①, người ta phải suy nghĩ về điều gì?<br><b>📌 Căn cứ bài đọc:</b> Đoạn 2 và 3 nêu: 「余った時間をどう使おうかと悩む。そう、我々がいる社会は、『時間消費社会』である」(Trăn trở xem nên sử dụng thời gian dư thừa như thế nào. Đúng vậy, xã hội chúng ta đang sống là 'xã hội tiêu thụ thời gian') và 「生まれたヒマを埋め合わせるためのものを求めてきた」(tìm kiếm thứ để lấp đầy thời gian rảnh sinh ra).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Suy nghĩ cách tiến hành mọi việc thật hiệu quả trong thời gian ngắn — Trái ngược với bài đọc; tác giả nhấn mạnh xã hội hiện đại bị dư thừa thời gian (時間が余って仕方がない), không phải thiếu thời gian.<br>❌ <b>Đáp án 2 (Sai):</b> Suy nghĩ cách sử dụng những thứ mới mẻ và kích thích — Sai trọng tâm; cái mới mẻ và kích thích chỉ là công cụ để giết thời gian, điều con người trăn trở là cách lấp đầy quỹ thời gian rảnh.<br>✅ <b>Đáp án 3 (Đúng):</b> Suy nghĩ cách lấp đầy khoảng thời gian rảnh rỗi — Khớp hoàn toàn với 「余った時間をどう使おうかと悩む」 và 「ヒマを埋め合わせる」.<br>❌ <b>Đáp án 4 (Sai):</b> Suy nghĩ cách sống chăm chỉ trong khoảng thời gian được giao — Trái với tinh thần 「時間消費社会」; bài đọc nói những người coi trọng sự cần cù (勤勉) có thể thấy khái niệm này thiếu nghiêm túc.",
           "id": 214
         },
         {
@@ -3015,7 +3015,7 @@ window.JLPT_DATA[9] = {
             "ヒマを埋め合わせられ、あくなき個人の欲求に合うものを作らないといけないから"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>Phân tích:</b> Đoạn 5 giải thích: người ta tìm kiếm thứ để giết thời gian, mau chán, và doanh nghiệp phải cung cấp những thứ đáp ứng dục vọng không ngừng (あくなき個人の欲求) của mỗi cá nhân -> <b>4</b>.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Ở ② có viết 「本当に高いレベルが求められている」(đòi hỏi trình độ thực sự cao), tại sao lại như vậy? Hãy chọn đáp án đúng.<br><b>📌 Căn cứ bài đọc:</b> Đoạn 5 giải thích: mọi người tìm kiếm công cụ giết thời gian (時間つぶしの材料), sở thích mỗi người mỗi khác, dù mới đến đâu rồi cũng chán, và doanh nghiệp phải liên tục đáp ứng dục vọng không bao giờ thỏa mãn của từng cá nhân (あくなき個人の欲求に応えつづけるのは本当に難しい).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì phải bán ra những thứ giúp giảm tối đa thời gian trăn trở — Sai mục đích; doanh nghiệp cung cấp thứ giúp lấp đầy thời gian rảnh (時間つぶし), không phải trực tiếp cắt giảm thời gian lo âu.<br>❌ <b>Đáp án 2 (Sai):</b> Vì phải tạo ra những thứ mà bất kỳ ai cũng tuyệt đối không bao giờ chán — Trái với nhận định trong bài rằng 「どんなに新しくてもそのうち飽きられる」(dù mới đến đâu rồi cũng sẽ bị chán).<br>❌ <b>Đáp án 3 (Sai):</b> Vì phải nghĩ và sản xuất ra thứ khiến tất cả người tiêu dùng đều theo đuổi được sự thư thả và hài lòng — Sai nội dung; sự thư thả (余裕/ヒマ) vốn đã được lịch sử nhân loại tạo ra rồi, doanh nghiệp không tạo ra sự thư thả mà tạo ra thứ để lấp đầy sự rảnh rỗi đó.<br>✅ <b>Đáp án 4 (Đúng):</b> Vì phải tạo ra những thứ có thể lấp đầy thời gian rảnh và đáp ứng được dục vọng không ngừng của từng cá nhân — Khớp sát với hai ý 「ヒマを埋め合わせる / 時間つぶしの材料」 và 「あくなき個人の欲求に応えつづける」.",
           "id": 215
         },
         {
@@ -3030,7 +3030,7 @@ window.JLPT_DATA[9] = {
             "現代人は刺激的で楽しい時間を求めつづけることに飽きてきた。"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>Phân tích:</b> Đoạn 5 viết rõ: 'あくなき個人の欲求に応えつづけるのは本当に難しい' (Thật sự rất khó để tiếp tục đáp ứng nhu cầu không ngừng của cá nhân đang tìm thứ giết thời gian) -> <b>2</b>.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Điều nào phù hợp với nội dung bài đọc?<br><b>📌 Căn cứ bài đọc:</b> Đoạn 5 viết rõ: 「その時間つぶしの材料は、企業が提供している。そして、あくなき個人の欲求に応えつづけるのは本当に難しい」(Công cụ giết thời gian đó do doanh nghiệp cung cấp. Và việc tiếp tục đáp ứng dục vọng không ngừng của cá nhân thực sự rất khó).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Theo thời gian, 'xã hội tiêu thụ thời gian' sẽ bị cho là thiếu đứng đắn — Sai ý; bài đọc chỉ nói nó có thể nghe thiếu đứng đắn đối với những người mang hệ giá trị coi trọng cần cù, kỷ luật, chứ không dự đoán xu hướng tương lai sẽ bị coi như vậy.<br>✅ <b>Đáp án 2 (Đúng):</b> Việc doanh nghiệp đáp ứng những người đang tìm kiếm công cụ giết thời gian là rất khó khăn — Khớp chính xác với nội dung đoạn 5 và 6.<br>❌ <b>Đáp án 3 (Sai):</b> Dù thời đại thay đổi, những việc làm trong thời gian rảnh vẫn không thay đổi — Trái với bài đọc; con người nhanh quen với kích thích và liên tục đòi hỏi những thứ mới mẻ hơn (さらに新しいものを求めていく).<br>❌ <b>Đáp án 4 (Sai):</b> Người hiện đại đã bắt đầu chán việc liên tục tìm kiếm thời gian thú vị và kích thích — Sai ý; người ta chán từng sản phẩm/kích thích cụ thể sau một thời gian, chứ không chán bản thân việc tìm kiếm sự thú vị, ngược lại vẫn không ngừng tìm cái mới.",
           "id": 216
         },
         {
@@ -3045,7 +3045,7 @@ window.JLPT_DATA[9] = {
             "目的にまっすぐ向かったほうが望みが叶いやすいから"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>Phân tích:</b> Đoạn đầu nêu rõ nếu ý thức quá mức sẽ bị căng thẳng quá độ (過度の緊張感) dẫn đến không phát huy được thực lực vốn có -> <b>3</b>.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Ở ① có viết 「あまり意識過剰にならないほうがいい」(không nên quá bận tâm/ý thức thái quá), tại sao?<br><b>📌 Căn cứ bài đọc:</b> Đoạn đầu nêu rõ: 「このような意識が過剰になってしまうと、過度の緊張感や意気込みでガチガチに凝り固まって柔軟な発想や行動ができなくなり、かえって自分が持っている実力を発揮できなくなってしまう」(Nếu ý thức trở nên thái quá, sự căng thẳng và quyết tâm quá độ sẽ làm ta cứng nhắc, không thể suy nghĩ hay hành động linh hoạt, ngược lại không phát huy được thực lực vốn có).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì công việc bận rộn sẽ khiến tâm trạng đau khổ — Sai nguyên nhân; bài đọc nói tâm trạng thấy khổ sở (心が苦しくなってきた) là do quá gồng mình trước mục tiêu, không phải do công việc bận rộn.<br>❌ <b>Đáp án 2 (Sai):</b> Vì không để tâm lắm thì sẽ thắng được đối thủ — Không được đề cập và bóp méo ý; tác giả nói rõ không phải là 「意識しない」(không ý thức), và mục tiêu là phát huy thực lực bản thân chứ không hứa hẹn thắng đối thủ nhờ thờ ơ.<br>✅ <b>Đáp án 3 (Đúng):</b> Vì nếu căng thẳng thì sẽ không thể phát huy được năng lực của bản thân — Khớp chính xác với 「過度の緊張感...かえって自分が持っている実力を発揮できなくなってしまう」.<br>❌ <b>Đáp án 4 (Sai):</b> Vì hướng thẳng tới mục đích thì mong muốn sẽ dễ thành hiện thực hơn — Trái với ý tác giả khuyên không nên gồng cứng hay bị trói buộc quá mức vào mục tiêu, mà hãy sống tự nhiên, tận hưởng từng ngày.",
           "id": 217
         },
         {
@@ -3060,7 +3060,7 @@ window.JLPT_DATA[9] = {
             "柔軟な発想"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>Phân tích:</b> Câu trước đó nói '叶えたいことに対して、あまり意識過剰にならないほうがいい' (Đối với điều muốn đạt được/mục tiêu, đừng quá bận tâm thái quá; không phải không ý thức, mà chỉ là ngừng việc để đầu óc chứa đầy 'điều đó' = <b>目標</b>).",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> ② 「そのこと」(điều đó) chỉ cái gì?<br><b>📌 Căn cứ bài đọc:</b> Đọc mạch câu ngay trước đó: 「叶えたいことに対して、あまり意識過剰にならないほうがいいでしょう。『意識しない』ということではありません。ただ、そのことで頭をいっぱいにするのをやめるということです」(Đối với điều muốn thực hiện [mục tiêu], đừng nên quá ý thức thái quá. Không phải là 'không ý thức'. Chỉ là ngừng việc để 'điều đó' chiếm kín đầu óc).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Mục tiêu (目標) — 「そのこと」 thay thế trực tiếp cho 「叶えたいこと」(điều muốn đạt được = mục tiêu như thành công, thắng đối thủ).<br>❌ <b>Đáp án 2 (Sai):</b> Tâm thế bình thản (平常心) — Đây là trạng thái tích cực tác giả khuyên nên giữ ở đoạn sau, không phải thứ cần ngừng nghĩ tới.<br>❌ <b>Đáp án 3 (Sai):</b> Nỗi lo lắng (悩み) — Từ 「悩み」 không xuất hiện trong mạch câu trước đó làm tiền đề cho đại từ 「そのこと」.<br>❌ <b>Đáp án 4 (Sai):</b> Tư duy linh hoạt (柔軟な発想) — Đây là khả năng bị mất đi khi quá căng thẳng, không phải thứ chiếm đầy đầu óc cần loại bỏ.",
           "id": 218
         },
         {
@@ -3075,7 +3075,7 @@ window.JLPT_DATA[9] = {
             "「自然に」と意識しすぎると、かえって緊張してしまう。"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>Phân tích:</b> Tác giả khuyên đừng quá gồng mình (肩に力が入りすぎている), giữ tâm bình thản tự nhiên sẽ phát huy được sức mạnh thực sự -> thả lỏng vai (肩の力をぬいたとき) sẽ phát huy được thực lực (<b>3</b>).",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Ý nào phù hợp với suy nghĩ của tác giả?<br><b>📌 Căn cứ bài đọc:</b> Tác giả nhấn mạnh việc giữ tâm bình thản, thả lỏng không gồng sức (気張りすぎず / 肩に力が入りすぎているときは自然な気持ちで) sẽ giúp phát huy trọn vẹn năng lực vốn có.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Chỉ 'vui vẻ' thôi thì không thể thành công — Trái với tinh thần bài viết; tác giả khuyến khích 「今日も仕事を心から楽しもう」 và 「目の前の日々を楽しむことが大切です」.<br>❌ <b>Đáp án 2 (Sai):</b> Có đối thủ sẽ giúp tiến gần hơn đến việc đạt mục tiêu — Không đúng ý bài đọc; việc cứ bận tâm đối thủ đang làm gì bị tác giả lấy làm ví dụ tiêu cực khiến tâm trí bất an (気ぜわしく日々を過ごす).<br>✅ <b>Đáp án 3 (Đúng):</b> Khi thả lỏng vai (không gồng mình), ta mới có thể phát huy được năng lực thực sự — Khớp hoàn toàn với ý không để vai gồng cứng (肩に力が入りすぎている) và giữ tâm bình thản (平常心) để phát huy thực lực.<br>❌ <b>Đáp án 4 (Sai):</b> Nếu quá ý thức chuyện phải 'tự nhiên' thì ngược lại sẽ bị căng thẳng — Không được đề cập; tác giả khuyên hãy ý thức 「自然に、ありのままに」 và tự nhủ hãy làm một cách tự nhiên.",
           "id": 219
         },
         {
@@ -3090,7 +3090,7 @@ window.JLPT_DATA[9] = {
             "気軽に鑑賞するためにテクノロジーを利用する。"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>Phân tích:</b> Đoạn 1 viết: tác phẩm thường ghi 'Xin đừng chạm tay', khán giả chỉ được phép ngoan ngoãn nhìn hoặc nghe -> <b>3</b>.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Về ① 「作品を鑑賞するときの身体」(cơ thể khi thưởng thức tác phẩm), bài đọc nói ở các bảo tàng mỹ thuật hiện đại phải làm thế nào?<br><b>📌 Căn cứ bài đọc:</b> Đoạn 1 viết: 「多くの場合、作品には『お手を触れないでください』という注意書きが付され...観客は大人しく見る、あるいは聞くということしか許されていません」(Phần lớn tác phẩm đều gắn biển 'Xin đừng chạm tay'... khán giả chỉ được phép ngoan ngoãn nhìn hoặc nghe).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Làm sao để thể hiện sự tồn tại của bản thân — Trái ngược hoàn toàn; bài đọc nói cơ thể bị đối xử như thể không tồn tại ở đó (まるでそこに存在しないものであるかのように扱われています).<br>❌ <b>Đáp án 2 (Sai):</b> Cảm nhận tác phẩm bằng toàn bộ cơ thể — Đây chỉ là thử nghiệm tiên phong của một bộ phận nhỏ nghệ sĩ (一部のアーティスト), không phải quy tắc chung ở các bảo tàng hiện đại.<br>✅ <b>Đáp án 3 (Đúng):</b> Không chạm vào tác phẩm mà chỉ nhìn hoặc nghe — Khớp nguyên văn với đoạn 1 về việc cấm chạm tay và chỉ được phép nhìn/nghe.<br>❌ <b>Đáp án 4 (Sai):</b> Sử dụng công nghệ để thưởng thức một cách thoải mái — Công nghệ (máy cắt laser, máy in 3D) được nhắc ở đoạn cuối là công cụ hỗ trợ việc sáng tạo/làm ra tác phẩm xúc giác, không phải cách thưởng thức ở bảo tàng hiện đại.",
           "id": 220
         },
         {
@@ -3105,7 +3105,7 @@ window.JLPT_DATA[9] = {
             "触れる作品をつくること"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>Phân tích:</b> Câu trước đó viết: '触れることを主軸としたアートが生まれるのも、もうまもなくのことではないか。それをサポートする...' -> 'それ' chỉ việc tạo ra nghệ thuật/tác phẩm lấy việc chạm làm trục chính (<b>4</b>).",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> ② 「それ」(điều đó) là gì?<br><b>📌 Căn cứ bài đọc:</b> Câu ngay trước đó viết: 「触れることを主軸としたアートが生まれるのも、もうまもなくのことではないかと私たちは思っています。それをサポートする、触覚を表現するためのテクノロジーがいよいよ普及してきたからです」(Chúng tôi cho rằng ngày nghệ thuật lấy việc chạm làm trục chính ra đời cũng sắp đến rồi. Bởi vì công nghệ biểu đạt xúc giác hỗ trợ cho 'điều đó' cuối cùng cũng đã phổ biến).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Tạo ra cơ thể có thể thưởng thức tác phẩm — Sai đối tượng; công nghệ không tạo ra cơ thể người.<br>❌ <b>Đáp án 2 (Sai):</b> Tạo ra 'không gian' có thể thưởng thức tác phẩm — Đây là ý ở đoạn 2 về các nghệ sĩ tiên phong trước đây, không phải chủ thể ngay trước từ 「それ」 ở đoạn 3.<br>❌ <b>Đáp án 3 (Sai):</b> Tạo ra môi trường có thể chạm vào — Chưa chính xác bằng đáp án 4; câu trước nói về sự ra đời của nghệ thuật/tác phẩm lấy việc chạm làm trung tâm (触れることを主軸としたアート) và câu sau minh họa bằng việc chế tạo sản phẩm (ものづくり).<br>✅ <b>Đáp án 4 (Đúng):</b> Tạo ra tác phẩm có thể chạm vào — Khớp chính xác với ngữ cảnh 「触れることを主軸としたアートが生まれる」 và việc sử dụng máy cắt laser, máy in 3D để chế tác (ものづくり).",
           "id": 221
         },
         {
@@ -3120,7 +3120,7 @@ window.JLPT_DATA[9] = {
             "テクノロジーの進化によって「触れるアート」が身近になりつつある。"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>Phân tích:</b> Nhờ công nghệ biểu đạt xúc giác (laser cutter, máy in 3D giá rẻ) phổ cập nên nghệ thuật chạm (触れるアート) sắp ra đời và trở nên gần gũi với mọi người -> <b>4</b>.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Điều tác giả muốn nói trong bài viết này là gì?<br><b>📌 Căn cứ bài đọc:</b> Tác giả nhận định hiện tại chưa có 'nghệ thuật xúc giác' đúng nghĩa, nhưng nhờ sự phổ biến của công nghệ giá rẻ như máy cắt laser, máy in 3D giúp ai cũng có thể dễ dàng chế tạo, 'nghệ thuật chạm' sắp sửa ra đời.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Việc thưởng thức tác phẩm và trình diễn một cách thoải mái sẽ trở nên khó khăn — Không được đề cập và trái tinh thần lạc quan của bài viết.<br>❌ <b>Đáp án 2 (Sai):</b> Bất kỳ ai cũng đã có thể dễ dàng sử dụng công nghệ mới — Chỉ là một chi tiết phụ làm luận cứ, chưa nêu được chủ đề chính của toàn bài là 「触れるアート」(nghệ thuật xúc giác).<br>❌ <b>Đáp án 3 (Sai):</b> Đã có thể mua được 'nghệ thuật chạm' với giá rẻ — Sai chi tiết; thứ có giá tương đối rẻ (比較的廉価) là máy cắt laser và máy in 3D dùng để tạo tác phẩm, không phải bản thân tác phẩm nghệ thuật đã được bán rẻ.<br>✅ <b>Đáp án 4 (Đúng):</b> Nhờ sự phát triển của công nghệ, 'nghệ thuật chạm' đang dần trở nên gần gũi — Khái quát chính xác trọng tâm của bài: công nghệ biểu đạt xúc giác phổ biến giúp nghệ thuật chạm sắp ra đời và ai cũng có thể tiếp cận việc sáng tạo nó.",
           "id": 222
         }
       ]

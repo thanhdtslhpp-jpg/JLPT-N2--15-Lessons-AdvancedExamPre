@@ -1043,7 +1043,7 @@ window.JLPT_DATA[5] = {
             "絵の中から意味を見つけようとする。"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>Phân tích:</b> Đoạn 2 viết: 「絵の中に意味をさぐろうとする心の働きを強めてくれます」 (tăng cường hoạt động tâm trí cố gắng tìm kiếm ý nghĩa bên trong bức tranh) &rarr; <b>Đáp án 4</b>."
+          "explanation": "<b>Dịch câu hỏi:</b> Theo tác giả, nếu không đọc chữ mà chỉ xem tranh khi xem sách tranh thì sẽ như thế nào?<br><b>Căn cứ bài đọc:</b> Đoạn 2 viết: <i>「字にたよらず絵だけ見ることは、わたしたちの心を、必然的に、単純で具体的な考え方のレベルにとどめてくれますし、当然のことながら、絵の中に意味をさぐろうとする心の働きを強めてくれます。」</i> (Chỉ xem tranh không dựa vào chữ giúp tăng cường hoạt động tâm trí cố gắng tìm kiếm ý nghĩa bên trong bức tranh).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Có thể cảm động hơn so với đọc chữ — Sai vì bài không hề so sánh mức độ cảm động giữa xem tranh và đọc chữ.<br>❌ <b>Đáp án 2 (Sai):</b> Hiểu câu chuyện rõ hơn so với đọc chữ — Sai vì tác giả chỉ nói sẽ nhận ra nhiều điều về chất lượng cuốn sách tranh (tranh có tự kể chuyện được không), không khẳng định hiểu cốt truyện rõ hơn đọc chữ.<br>❌ <b>Đáp án 3 (Sai):</b> Nhìn tranh để tự do sáng tác ra câu chuyện — Sai vì bài nói tìm kiếm ý nghĩa vốn có bên trong bức tranh (絵の中に意味をさぐろうとする), không phải tự bịa/sáng tác câu chuyện mới.<br>✅ <b>Đáp án 4 (Đúng):</b> Cố gắng tìm ra ý nghĩa từ trong bức tranh — Diễn đạt tương đương chính xác cụm 「絵の中に意味をさぐろうとする」."
         },
         {
           "id": 444,
@@ -1058,7 +1058,7 @@ window.JLPT_DATA[5] = {
             "絵と文を一緒に見ても、面白くないもの"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>Phân tích:</b> Câu trước đó viết: 「絵が何かを語りかけてくれないものは、ほんとうの意味では絵本とはいえない」 (Những cuốn mà tranh không truyền tải được điều gì thì không thể gọi là sách tranh thực sự) &rarr; <b>Đáp án 1</b>."
+          "explanation": "<b>Dịch câu hỏi:</b> ①「絵本とは呼べないもの」(những cuốn không thể gọi là sách tranh) là loại sách như thế nào?<br><b>Căn cứ bài đọc:</b> Ngay trước phần gạch chân có câu: <i>「絵が何かを語りかけてくれないものは、ほんとうの意味では絵本とはいえないので、こうして見ていくと、体裁は絵本でも、絵本とは呼べないものが少なくないことがわかってきます。」</i> (Những cuốn mà bức tranh không tự truyền tải/gợi mở điều gì thì thực chất không thể gọi là sách tranh).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Những cuốn mà chỉ xem tranh thôi thì không truyền tải được điều gì — Khớp chính xác câu 「絵が何かを語りかけてくれないもの」 (tranh chỉ mang tính trang trí, phải đọc chữ mới có nghĩa).<br>❌ <b>Đáp án 2 (Sai):</b> Những cuốn không có tranh thì không hiểu nghĩa của lời văn — Sai ngược hẳn với bài; bài nói đến trường hợp phải đọc lời văn mới hiểu nghĩa của tranh (文を読んでからでなければ何の意味ももたない).<br>❌ <b>Đáp án 3 (Sai):</b> Những cuốn ý nghĩa của tranh và lời văn không khớp nhau — Sai vị trí thông tin vì việc tranh và lời không khớp được nhắc ở đoạn cuối là 「大きな欠点」, không phải định nghĩa của ①.<br>❌ <b>Đáp án 4 (Sai):</b> Những cuốn xem cả tranh lẫn chữ cũng không thấy thú vị — Sai vì bài không dùng tiêu chí \"thú vị hay không\" để định nghĩa cụm từ này."
         },
         {
           "id": 445,
@@ -1073,7 +1073,7 @@ window.JLPT_DATA[5] = {
             "物語としてあまり感動を与えられないこと"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>Phân tích:</b> Câu cuối bài viết: 「絵全体の調子やムードが、物語のそれと合わないのは、絵本としては、大きな欠点です」 (Tông điệu và bầu không khí của toàn bộ tranh không hợp với câu chuyện) &rarr; <b>Đáp án 3</b>."
+          "explanation": "<b>Dịch câu hỏi:</b> ②「大きな欠点」(khuyết điểm lớn) là gì?<br><b>Căn cứ bài đọc:</b> Câu cuối bài nêu trực tiếp: <i>「絵全体の調子やムードが、物語のそれと合わないのは、絵本としては、大きな欠点です。」</i> (Tông điệu và bầu không khí của toàn bộ bức tranh không phù hợp với tông điệu/bầu không khí của câu chuyện là một khuyết điểm lớn đối với sách tranh).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Khó nắm bắt bầu không khí và tông điệu của bức tranh — Sai vì bài không nói tranh khó hiểu tông điệu, mà nói tông điệu của tranh không hợp với câu chuyện.<br>❌ <b>Đáp án 2 (Sai):</b> Các chi tiết cụ thể trong tranh không khớp với tổng thể bức tranh — Sai đối tượng so sánh; bài nói chi tiết cụ thể (trang phục, bối cảnh) không khớp giữa lời văn và tranh (文と絵で違っている), còn khuyết điểm lớn là sự lệch tông giữa tranh và câu chuyện.<br>✅ <b>Đáp án 3 (Đúng):</b> Bầu không khí và tông điệu của tranh khác với câu chuyện — Khớp hoàn toàn với 「絵全体の調子やムードが、物語のそれと合わない」.<br>❌ <b>Đáp án 4 (Sai):</b> Xét về mặt câu chuyện thì không mang lại nhiều cảm động — Sai vì bài không đề cập đến mức độ cảm động của câu chuyện."
         },
         {
           "id": 446,
@@ -1088,7 +1088,7 @@ window.JLPT_DATA[5] = {
             "「しわ」に役割がないわけではない。"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>Phân tích:</b> Trước đó tác giả nghĩ nếp nhăn ở ngón tay 「何の役割もない」(không có vai trò gì), nhưng đọc bài báo nói rằng 「そうではない... 滑り止めの役割を果たしている」(không phải vậy, nó có vai trò chống trơn trượt) &rarr; <b>Đáp án 4</b>."
+          "explanation": "<b>Dịch câu hỏi:</b> Trong bài có cụm ①「そうではない」(không phải như vậy), điều đó có nghĩa là gì?<br><b>Căn cứ bài đọc:</b> Câu liền trước viết: <i>「私はこれまで、このしわは単に皮膚が水分を吸収し膨らんでできたもので、何の役割もないと思っていた。ところで、そうではないという記事を読んだ。滑り止めの役割を果たしているというのだ。」</i> (Trước giờ tôi cứ nghĩ nếp nhăn đó chẳng có vai trò gì, nhưng tôi đọc được bài báo nói không phải vậy — nó đóng vai trò chống trơn trượt).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Không phải ở lâu trong nước thì mới nổi nếp nhăn — Sai vì đây là sự thật hiển nhiên mở đầu bài, không phải điều bị phủ định bởi 「そうではない」.<br>❌ <b>Đáp án 2 (Sai):</b> Không phải ai cũng có thể nổi nếp nhăn — Sai vì tác giả nói ai cũng từng thấy nếp nhăn này và bài báo không phủ định điều đó.<br>❌ <b>Đáp án 3 (Sai):</b> Không phải nếp nhăn có vai trò chống trơn trượt — Sai ngược nghĩa vì bài báo khẳng định nếp nhăn CÓ vai trò chống trơn trượt.<br>✅ <b>Đáp án 4 (Đúng):</b> Không phải nếp nhăn không có vai trò gì — Khớp chính xác việc phủ định suy nghĩ trước đây của tác giả (何の役割もない)."
         },
         {
           "id": 447,
@@ -1103,7 +1103,7 @@ window.JLPT_DATA[5] = {
             "容器に水がなく、「しわ」がない場合"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>Phân tích:</b> Không có nước nhanh hơn có nước (tức có nước chậm hơn). Khi có nước thì tay có nếp nhăn nhanh hơn. Suy ra chậm nhất (tốn thời gian nhất) là trường hợp có nước và tay không có nếp nhăn &rarr; <b>Đáp án 2</b>."
+          "explanation": "<b>Dịch câu hỏi:</b> Trong ②「実験」(thí nghiệm), trường hợp nào tốn nhiều thời gian nhất?<br><b>Căn cứ bài đọc:</b> Đoạn 3 phân tích kết quả: (1) Lấy bi từ bình không có nước nhanh hơn bình có nước ⇒ bình có nước chậm hơn. (2) Trong bình có nước, tay có nếp nhăn nhanh hơn tay không có nếp nhăn ⇒ tay không có nếp nhăn chậm hơn. Ghép 2 điều kiện lại, chậm nhất (tốn thời gian nhất) là bình có nước và tay không có nếp nhăn.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Bình có nước và tay có nếp nhăn — Sai vì trong điều kiện có nước, tay có nếp nhăn chuyển bi nhanh hơn tay không có nếp nhăn.<br>✅ <b>Đáp án 2 (Đúng):</b> Bình có nước và tay không có nếp nhăn — Đúng suy luận logic từ cả hai kết quả so sánh trong bài.<br>❌ <b>Đáp án 3 (Sai):</b> Bình không có nước và tay có nếp nhăn — Sai vì điều kiện không có nước luôn nhanh hơn điều kiện có nước.<br>❌ <b>Đáp án 4 (Sai):</b> Bình không có nước và tay không có nếp nhăn — Sai vì không có nước nhanh hơn có nước (và khi không có nước thì có hay không có nếp nhăn đều không chênh lệch mấy)."
         },
         {
           "id": 448,
@@ -1118,7 +1118,7 @@ window.JLPT_DATA[5] = {
             "「しわ」があると滑りにくいので、滑り止めである可能性が高いだろう。"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>Phân tích:</b> Đoạn cuối tác giả nghi ngờ: nếu để chống trượt thì đáng lẽ nhúng nước phải nhăn ngay lập tức chứ (đằng này phải ngâm lâu mới nhăn), nên cần chờ thí nghiệm mới để kết luận &rarr; <b>Đáp án 1</b>."
+          "explanation": "<b>Dịch câu hỏi:</b> Sau khi đọc bài báo, tác giả suy nghĩ như thế nào?<br><b>Căn cứ bài đọc:</b> Đoạn cuối viết: <i>「しかし、どうなのだろうか。滑り止めのためであれば、水に入れたらすぐにしわができないとおかしいのではないだろうか。しわの役割を知るためには、新たな実験を待たなければならない。」</i> (Nếu để chống trượt thì đáng lẽ nhúng nước phải nhăn ngay lập tức chứ. Để biết vai trò của nếp nhăn cần phải chờ thí nghiệm mới).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Vì mất thời gian mới nổi nếp nhăn nên còn quá sớm để khẳng định đó là cơ chế chống trơn trượt — Khớp hoàn toàn với sự hoài nghi của tác giả ở đoạn cuối.<br>❌ <b>Đáp án 2 (Sai):</b> Dù mất thời gian mới nổi nếp nhăn nhưng khả năng cao là để chống trượt — Sai vì tác giả đang nghi ngờ giả thuyết này và nói phải chờ thí nghiệm mới, chứ không đồng tình khả năng cao.<br>❌ <b>Đáp án 3 (Sai):</b> Vì có nếp nhăn vẫn bị trượt nên còn quá sớm để kết luận — Sai lý do vì bài không hề nói \"có nếp nhăn vẫn bị trượt\"; lý do tác giả nghi ngờ là thời gian tạo nếp nhăn quá lâu (không xuất hiện ngay khi vào nước).<br>❌ <b>Đáp án 4 (Sai):</b> Vì có nếp nhăn thì khó trượt nên khả năng cao là để chống trượt — Sai vì đây là nhận định của người làm thí nghiệm (実験者), không phải kết luận của tác giả."
         },
         {
           "id": 449,
@@ -1133,7 +1133,7 @@ window.JLPT_DATA[5] = {
             "社員が会社を辞めたいと思うようになるから"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>Phân tích:</b> Cách ép buộc sẽ làm mất đi sức lao động tinh thần — tức năng lực sáng tạo ý tưởng (創意工夫する能力), khiến nhân viên không nảy ra ý tưởng mới &rarr; <b>Đáp án 1</b>."
+          "explanation": "<b>Dịch câu hỏi:</b> Tại sao tác giả cho rằng ①「そういうやり方が間違っている」(cách làm như vậy là sai lầm)?<br><b>Căn cứ bài đọc:</b> Đoạn 1–2 giải thích: <i>「そのかわり精神面での労働力を捨てることになるからだ。精神面での労働力というのは、たとえば創意工夫する能力だ。強制的に仕事をさせるやり方では、人の創意工夫の能力を引き出すことはできないのだ。」</i> (Cách ép buộc sẽ đánh mất sức lao động tinh thần — cụ thể là năng lực sáng tạo ý tưởng mới của nhân viên).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Vì nhân viên sẽ không thể nảy sinh ra ý tưởng mới — Khớp chính xác ý không khơi gợi được năng lực 「創意工夫」(sáng tạo ý tưởng) khi bị ép buộc.<br>❌ <b>Đáp án 2 (Sai):</b> Vì ý tưởng của nhân viên không được công ty áp dụng — Sai vì vấn đề là nhân viên không nghĩ ra được ý tưởng ngay từ đầu chứ không phải nghĩ ra rồi bị từ chối.<br>❌ <b>Đáp án 3 (Sai):</b> Vì sức lao động thể chất (vật lý) của nhân viên bị lãng phí — Sai trái ngược với bài; tác giả thừa nhận cách đó có thể khai thác 100% sức lao động vật lý, thứ bị đánh mất là sức lao động tinh thần.<br>❌ <b>Đáp án 4 (Sai):</b> Vì nhân viên sẽ nảy sinh ý định nghỉ việc — Sai vì bài không đề cập đến việc nhân viên nghỉ việc."
         },
         {
           "id": 450,
@@ -1148,7 +1148,7 @@ window.JLPT_DATA[5] = {
             "世界一の会社になる方法"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>Phân tích:</b> Ngay trước 「そういうこと」 là: 「どうすれば不良品を減らせるか、どうすれば作業効率を上げられるか」 (làm sao giảm hàng lỗi, làm sao tăng hiệu suất công việc) = cách làm việc tốt hơn &rarr; <b>Đáp án 2</b>."
+          "explanation": "<b>Dịch câu hỏi:</b> ②「そういうこと」(những điều như vậy) chỉ điều gì?<br><b>Căn cứ bài đọc:</b> Câu liền trước viết: <i>「どうすれば不良品を減らせるか、どうすれば作業効率を上げられるか。たとえばQC活動を通して、作業する人が自分たちでそういうことを積極的に考えるようになる...」</i> (Làm thế nào để giảm sản phẩm lỗi, làm thế nào để tăng hiệu suất công việc — tức cách thức làm việc tốt hơn).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Cách tận hưởng công việc — Sai vì 2 ví dụ ngay trước đó nói về giảm hàng lỗi và nâng cao hiệu suất, không nói cách giải trí/tận hưởng.<br>✅ <b>Đáp án 2 (Đúng):</b> Cách làm việc tốt hơn (hiệu quả, chất lượng hơn) — Bao quát chính xác hai nội dung giảm hàng lỗi (不良品を減らす) và nâng cao hiệu suất (作業効率を上げる).<br>❌ <b>Đáp án 3 (Sai):</b> Phương pháp giảm bớt các thao tác đơn giản — Sai vì bài không nói giảm bỏ việc đơn giản (như vặn ốc), mà ngay cả trong việc đơn giản vẫn tìm cách cải tiến chất lượng và tốc độ.<br>❌ <b>Đáp án 4 (Sai):</b> Phương pháp trở thành công ty số một thế giới — Sai vì việc ngành chế tạo Nhật Bản đứng đầu thế giới là kết quả sau đó, không phải nội dung mà công nhân suy nghĩ trong cụm 「そういうこと」."
         },
         {
           "id": 451,
@@ -1163,7 +1163,7 @@ window.JLPT_DATA[5] = {
             "社員自身が働き続けたいと思える環境にすること"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>Phân tích:</b> Tác giả nhấn mạnh cần tạo môi trường mà ở đó việc làm việc thực sự mang lại lợi ích/hạnh phúc cho chính bản thân nhân viên, khi đó họ sẽ tự hào và muốn cống hiến lâu dài từ tận đáy lòng &rarr; <b>Đáp án 4</b>."
+          "explanation": "<b>Dịch câu hỏi:</b> Theo tác giả, để người quản lý khơi dậy được năng lực của nhân viên thì điều cần thiết là gì?<br><b>Căn cứ bài đọc:</b> Hai đoạn cuối nêu rõ: <i>「従業員にとって、そこで働くことが本当の意味で自分のためになるという環境を作ることが欠かせない。本人の幸せと会社の業績が一致すれば...強制なんかしなくても、従業員はプライドを持って心から会社のために働こうと思う。」</i> (Cần tạo môi trường mà việc làm việc ở đó thực sự có ích/mang lại hạnh phúc cho chính nhân viên, để họ tự nguyện muốn gắn bó và cống hiến từ tận đáy lòng).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Dạy cho nhân viên phương pháp nâng cao năng lực bản thân — Sai vì bài nhấn mạnh việc tạo dựng môi trường làm việc chứ không phải đào tạo/dạy phương pháp.<br>❌ <b>Đáp án 2 (Sai):</b> Dạy cho nhân viên tầm quan trọng của niềm tự hào với công việc — Sai vì tác giả nói niềm tự hào và tinh thần yêu công ty sẽ tự nhiên hình thành (自然に育つ) khi môi trường tốt, không phải do dạy bảo.<br>❌ <b>Đáp án 3 (Sai):</b> Tạo môi trường để nhân viên có thể tập trung vào công việc — Sai vì bài nhấn mạnh môi trường tự do, vui vẻ và đem lại hạnh phúc cho chính nhân viên, không phải chỉ là sự tập trung.<br>✅ <b>Đáp án 4 (Đúng):</b> Tạo nên môi trường mà chính nhân viên cảm thấy muốn tiếp tục làm việc — Khớp sát tinh thần hai đoạn cuối: làm việc ở đó thực sự vì bản thân mình và hạnh phúc của mình khớp với thành tích công ty."
         },
         {
           "id": 452,
@@ -1178,7 +1178,7 @@ window.JLPT_DATA[5] = {
             "人間の欲はそれぞれ異なるので、幸福についての考え方も異なると考えたから"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>Phân tích:</b> Đoạn 2 viết: 「彼は人間の欲望というのは無限に続くものであるから、幸福感まではなかなか到達しないのではないかというのだ」 (Vì dục vọng con người tiếp diễn vô hạn nên mãi không chạm tới được cảm giác hạnh phúc) &rarr; <b>Đáp án 3</b>."
+          "explanation": "<b>Dịch câu hỏi:</b> Tại sao người thanh niên trẻ lại hỏi \"Liệu hạnh phúc có tồn tại không?\"?<br><b>Căn cứ bài đọc:</b> Đoạn 2 nêu rõ: <i>「彼は人間の欲望というのは無限に続くものであるから、幸福感まではなかなか到達しないのではないかというのだ。」</i> (Cậu ấy nói rằng vì dục vọng của con người tiếp diễn vô hạn nên e là khó mà chạm tới được cảm giác hạnh phúc).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì từ trước đến nay làm gì cũng không đạt được cảm giác hạnh phúc — Sai vì bài không nhắc đến trải nghiệm cá nhân thất bại nào của người thanh niên.<br>❌ <b>Đáp án 2 (Sai):</b> Vì có nhiều quan niệm khác nhau về hạnh phúc nên không biết hạnh phúc là gì — Sai vì việc mỗi người có quan niệm khác nhau là ý kiến của tác giả ở đoạn 3, không phải lý do của người thanh niên.<br>✅ <b>Đáp án 3 (Đúng):</b> Vì cậu ấy nghĩ lòng tham/dục vọng của con người không bao giờ dứt nên mãi không có được cảm giác hạnh phúc — Khớp hoàn toàn với 「人間の欲望というのは無限に続くものであるから、幸福感まではなかなか到達しない」.<br>❌ <b>Đáp án 4 (Sai):</b> Vì cậu ấy nghĩ dục vọng mỗi người khác nhau nên quan niệm hạnh phúc cũng khác nhau — Sai vì người thanh niên nói dục vọng là vô hạn (無限に続く), không nói dục vọng mỗi người khác nhau."
         },
         {
           "id": 453,
@@ -1193,7 +1193,7 @@ window.JLPT_DATA[5] = {
             "「心の豊かな人」になることを目指せばいい。"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>Phân tích:</b> Đoạn 4–5: Mỗi người có quan điểm hạnh phúc riêng, miễn không làm phiền người khác thì người đó cảm thấy hạnh phúc là được rồi, ở giai đoạn khởi đầu như vậy là ổn &rarr; <b>Đáp án 1</b>."
+          "explanation": "<b>Dịch câu hỏi:</b> Tác giả nói rằng ở giai đoạn khởi đầu thì nên làm thế nào?<br><b>Căn cứ bài đọc:</b> Đoạn 4–5 viết: Dù người khác nói thế nào, miễn không làm phiền người khác thì người đó cảm thấy hạnh phúc theo cách của mình là được rồi (<i>「他人に迷惑さえかけなければこれでもいいのである。しかし、私はスタートの段階ではそれでもいいが...」</i>).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Cứ làm điều mà bản thân cảm thấy là hạnh phúc là được — Khớp chính xác quan điểm của tác giả: ban đầu mỗi người cứ theo đuổi điều khiến bản thân thấy hạnh phúc (miễn không gây phiền hà cho người khác).<br>❌ <b>Đáp án 2 (Sai):</b> Nên hướng tới mức độ hạnh phúc giống như người khác — Sai trái ngược với bài vì tác giả cho rằng quan niệm hạnh phúc mỗi người mỗi khác (差があってもいい).<br>❌ <b>Đáp án 3 (Sai):</b> Nên làm những việc được xã hội đánh giá cao — Sai vì tác giả nói dù bị người khác chê là ích kỷ/tham lam (他人になんといわれようと) thì ở giai đoạn đầu vẫn ổn miễn không gây hại cho ai.<br>❌ <b>Đáp án 4 (Sai):</b> Nên hướng tới trở thành \"người có tâm hồn phong phú\" — Sai vì đây chỉ là một ví dụ trong số nhiều quan niệm hạnh phúc khác nhau mà tác giả liệt kê ở đoạn 4, không phải yêu cầu bắt buộc ở giai đoạn khởi đầu."
         },
         {
           "id": 454,
@@ -1208,7 +1208,7 @@ window.JLPT_DATA[5] = {
             "会社でも家庭でも楽しく過ごし、その姿が周りの人も楽しませる。"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>Phân tích:</b> Đoạn cuối: 「会社での仕事も楽しく、家庭での生活も楽しい...」 và 「自分の幸福な状態が『他人の目にも楽しく、心も楽しませる』ものでありたい」 &rarr; <b>Đáp án 4</b>."
+          "explanation": "<b>Dịch câu hỏi:</b> Hạnh phúc mà tác giả đang hướng tới là hạnh phúc như thế nào?<br><b>Căn cứ bài đọc:</b> Đoạn cuối tác giả nêu rõ 2 vế: (1) <i>「会社での仕事も楽しく、家庭での生活も楽しい、つまり一日二十四時間を楽しく過ごすこと」</i> (Công việc ở công ty cũng vui, cuộc sống gia đình cũng vui — tức sống vui vẻ suốt 24 giờ mỗi ngày) và (2) <i>「自分の幸福な状態が『他人の目にも楽しく、心も楽しませる』ものでありたい」</i> (Trạng thái hạnh phúc của mình cũng khiến người xung quanh nhìn vào thấy vui và vui lây trong lòng).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Ưu tiên toàn xã hội hơn công ty và gia đình — Sai vì tác giả đề cao niềm vui trong cả công việc ở công ty lẫn cuộc sống gia đình, không nói hy sinh hay đặt xã hội lên trên.<br>❌ <b>Đáp án 2 (Sai):</b> Sử dụng trân trọng 24 giờ mỗi ngày cho bản thân và gia đình — Sai vì thiếu mất vế niềm vui ở công ty và đặc biệt là vế lan tỏa niềm vui cho người xung quanh.<br>❌ <b>Đáp án 3 (Sai):</b> Luôn sống vui vẻ và được mọi người xung quanh công nhận lối sống đó — Sai chi tiết \"được công nhận\" (認めてもらう); tác giả muốn trạng thái hạnh phúc của mình làm người khác cũng thấy vui (心も楽しませる), chứ không phải tìm kiếm sự công nhận.<br>✅ <b>Đáp án 4 (Đúng):</b> Sống vui vẻ cả ở công ty lẫn gia đình, và hình ảnh đó cũng mang lại niềm vui cho người xung quanh — Bao quát trọn vẹn và chính xác cả hai vế ở đoạn cuối."
         }
       ]
     },

@@ -4953,7 +4953,7 @@ window.JLPT_DATA[10] = {
             "温める際は注意事項を確認し、適切に温めるべきだ。"
           ],
           "correctAnswer": 4,
-          "explanation": "Đoạn văn khuyên nên kiểm tra chú ý trên sản phẩm khi hâm nóng và vệ sinh định kỳ -> <b>4</b>.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Khi sử dụng lò vi sóng có những điều gì cần lưu ý?<br><b>📌 Căn cứ bài đọc:</b> Đoạn văn nêu nguyên nhân cháy lò vi sóng là do dùng sai cách (hâm khoai lang/bánh bao quá lâu, hâm cả bao bì) hoặc lò bị bẩn, nên khuyên: 「商品の注意書きを確認するようにしたい。そして定期的な掃除も忘れずにしていきたい」(nên kiểm tra hướng dẫn lưu ý trên sản phẩm và đừng quên vệ sinh định kỳ).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Khoai lang cứng nên hâm trong lò vi sóng thời gian dài sẽ tốt hơn — Trái ngược hoàn toàn với bài đọc; bài nêu việc hâm khoai lang quá lâu (長時間加熱) là một ví dụ về cách dùng sai dễ gây cháy.<br>❌ <b>Đáp án 2 (Sai):</b> Chỉ cần vệ sinh định kỳ thì sẽ không xảy ra tai nạn nên việc vệ sinh rất quan trọng — Sai ở chỗ khẳng định tuyệt đối; bài đọc nói dùng sai cách cũng gây tai nạn, vệ sinh chỉ phòng tránh nguyên nhân do vết bẩn.<br>❌ <b>Đáp án 3 (Sai):</b> Lò vi sóng cho gì vào cũng được nên không cần bận tâm — Trái ngược trực tiếp với câu 「便利だからといって何でも電子レンジに入れるのではなく」(đừng vì tiện mà cho bất cứ thứ gì vào lò).<br>✅ <b>Đáp án 4 (Đúng):</b> Khi hâm nóng cần kiểm tra kỹ các lưu ý và hâm nóng đúng cách — Khớp chính xác với lời khuyên kiểm tra 「商品の注意書き」 và tránh dùng sai cách trong bài.",
           "id": 343
         },
         {
@@ -4968,7 +4968,7 @@ window.JLPT_DATA[10] = {
             "カレンダーがいらない人はバザー当日に商品を持ってきてもいい。"
           ],
           "correctAnswer": 3,
-          "explanation": "Thông báo ghi: 'バザーでの売上金は例年通り全額寄付させていただきます' -> Mục đích là quyên góp toàn bộ tiền bán hàng (<b>3</b>).",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Điều nào phù hợp với nội dung thông báo này?<br><b>📌 Căn cứ bài đọc:</b> Thông báo ghi rõ: 「バザーでの売上金は例年通り全額寄付させていただきます」(Toàn bộ số tiền bán được tại hội chợ sẽ được quyên góp như mọi năm).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Cần mang đồ đã dùng ở gia đình và không dùng nữa đến hội trường trước 5 giờ chiều hôm trước — Sai chi tiết quan trọng; thông báo kêu gọi đồ <b>chưa qua sử dụng</b> (未使用の日用品や服), không phải đồ đã sử dụng.<br>❌ <b>Đáp án 2 (Sai):</b> Nếu muốn nhận lịch kỷ niệm thì phải mang đồ đến nộp càng sớm càng tốt — Không được đề cập; thông báo tặng lịch cho tất cả mọi người hợp tác góp hàng (ご協力してくださるすべての皆さま) miễn là nộp trước hạn 5 giờ chiều hôm trước, không yêu cầu nộp sớm nhất.<br>✅ <b>Đáp án 3 (Đúng):</b> Mục đích của hội chợ này là quyên góp số tiền bán hàng — Khớp với nội dung toàn bộ doanh thu hội chợ được quyên góp từ thiện (全額寄付).<br>❌ <b>Đáp án 4 (Sai):</b> Người không cần lịch thì mang hàng đến ngay trong ngày diễn ra hội chợ cũng được — Sai quy định; thông báo yêu cầu tất cả người mang hàng quyên góp phải đem tới trước 5 giờ chiều ngày hôm trước (前日午後5時まで), không có ngoại lệ cho người không lấy lịch.",
           "id": 344
         },
         {
@@ -4983,7 +4983,7 @@ window.JLPT_DATA[10] = {
             "足元が気になって他のことが考えられなかったから。"
           ],
           "correctAnswer": 1,
-          "explanation": "Tác giả cảm phục tinh thần phục vụ quan tâm đến tình huống của khách hàng trước tiên của nhân viên ('おけがはありませんでしたか') -> <b>1</b>.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Tại sao tác giả lại có cảm giác nể phục (頭が下がる思いがした)?<br><b>📌 Căn cứ bài đọc:</b> Tác giả viết: 「靴売り場の店員の最初の一言は『おけがはありませんでしたか』だった。私は急に気が抜けると同時に、まずは相手の状況を思いやるサービス精神に頭が下がる思いがした」(Câu đầu tiên của nhân viên quầy giày là 'Quý khách có bị thương không ạ?'. Tôi bỗng thấy nhẹ nhõm và đồng thời nể phục tinh thần phục vụ quan tâm trước hết đến tình huống của đối phương).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Vì nhân viên quầy giày đã hiểu được tình huống của khách và thể hiện sự quan tâm — Khớp chính xác với 「相手の状況を思いやるサービス精神」.<br>❌ <b>Đáp án 2 (Sai):</b> Vì nhân viên quầy giày không thèm chào hỏi dù khách đến cửa hàng — Trái ngược hoàn toàn với bài đọc; nhân viên rất chu đáo khi hỏi thăm khách có bị thương không ngay câu đầu tiên.<br>❌ <b>Đáp án 3 (Sai):</b> Vì đầu óc đầy sự xấu hổ nên cứ cúi gằm mặt xuống — Hiểu sai thành ngữ 「頭が下がる」(cúi đầu nể phục/khâm phục) thành nghĩa đen là cúi đầu xuống đất.<br>❌ <b>Đáp án 4 (Sai):</b> Vì quá bận tâm đến bàn chân nên không nghĩ được việc gì khác — Không phải lý do khiến tác giả cảm phục nhân viên bán hàng.",
           "id": 345
         },
         {
@@ -4998,7 +4998,7 @@ window.JLPT_DATA[10] = {
             "健康診断についての注意"
           ],
           "correctAnswer": 4,
-          "explanation": "Nội dung nêu các lưu ý trong ngày đi khám sức khỏe (xét nghiệm nước tiểu, nhịn ăn, uống thuốc...) -> Tiêu đề phù hợp là <b>4</b>.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Đâu là tiêu đề phù hợp cho văn bản này?<br><b>📌 Căn cứ bài đọc:</b> Văn bản của Phòng khám nội khoa Konan gửi người đến khám, liệt kê các lưu ý trong ngày khám (当日の注意事項): nhịn đi vệ sinh trước khi xét nghiệm nước tiểu, nhịn ăn uống 6 tiếng trước giờ hẹn, lưu ý về nước lọc/trà và thuốc tiểu đường khi xét nghiệm máu.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Cách thức đặt lịch khám sức khỏe — Văn bản không hề hướng dẫn cách đặt lịch (予約方法), mà dành cho người đã có giờ hẹn.<br>❌ <b>Đáp án 2 (Sai):</b> Lưu ý về việc uống thuốc — Quá hẹp, chỉ bao quát được một phần nhỏ ở cuối văn bản, bỏ sót phần xét nghiệm nước tiểu và nhịn ăn.<br>❌ <b>Đáp án 3 (Sai):</b> Xét nghiệm máu của bệnh nhân tiểu đường — Quá hẹp, thuốc tiểu đường chỉ là một mục lưu ý nhỏ trong toàn bộ thông báo.<br>✅ <b>Đáp án 4 (Đúng):</b> Các lưu ý về việc khám sức khỏe — Bao quát đầy đủ nội dung toàn văn bản gồm các hạng mục chuẩn bị trước khi khám (当日の注意事項).",
           "id": 346
         },
         {
@@ -5013,7 +5013,7 @@ window.JLPT_DATA[10] = {
             "メールを見たらまず電話をしてほしい。"
           ],
           "correctAnswer": 4,
-          "explanation": "Câu kết trọng tâm: 'このメールをご覧になったら取り急ぎ、私宛にお電話ください' -> Muốn đối phương gọi điện ngay sau khi xem mail (<b>4</b>).",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Điều văn bản này muốn truyền đạt nhất là gì?<br><b>📌 Căn cứ bài đọc:</b> Người viết email báo chưa nhận được khoản thanh toán hóa đơn tháng 3 dù đã quá hạn cuối tháng 5 và kết luận trọng tâm: 「今一度お確かめの上、このメールをご覧になったら取り急ぎ、私宛にお電話ください」(Xin vui lòng kiểm tra lại một lần nữa và ngay khi xem email này hãy gọi điện gấp cho tôi).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Muốn đối phương kiểm tra tờ hóa đơn đã gửi ngày 20/3 — Việc kiểm tra lại chỉ là bước chuẩn bị, yêu cầu hành động khẩn thiết nhất mà người gửi nhấn mạnh là gọi điện ngay.<br>❌ <b>Đáp án 2 (Sai):</b> Muốn đối phương chuyển khoản tiền hàng ngay lập tức — Không đúng; người viết chưa quy kết lỗi mà lịch sự nêu khả năng có sự nhầm lẫn/trục trặc (何か行き違いがあるのではないでしょうか) nên yêu cầu liên lạc xác nhận trước.<br>❌ <b>Đáp án 3 (Sai):</b> Muốn đối phương làm rõ lý do chậm chuyển tiền — Quá nặng nề và không đúng yêu cầu trực tiếp; email chỉ đề nghị xác nhận lại và gọi điện gấp cho người gửi.<br>✅ <b>Đáp án 4 (Đúng):</b> Sau khi xem email thì trước hết hãy gọi điện — Khớp trực tiếp với câu chốt 「このメールをご覧になったら取り急ぎ、私宛にお電話ください」.",
           "id": 347
         },
         {
@@ -5028,7 +5028,7 @@ window.JLPT_DATA[10] = {
             "世界では食べ物がなく苦しむ人が多いが、「食品ロス」が深刻化している国もある。"
           ],
           "correctAnswer": 1,
-          "explanation": "Bài viết nói nguyên nhân là sản xuất nhiều hơn lượng thực sự cần thiết, nên câu 1 nói 'không sản xuất đủ' là sai -> <b>1</b>.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Điều nào <b>không đúng</b> về 「食品ロス」(lãng phí thực phẩm)?<br><b>📌 Căn cứ bài đọc:</b> Đoạn 2 viết rõ: 「要するに本当に必要な量より大量の食品が生産され売られていることが問題なのです」(Tóm lại, vấn đề nằm ở việc lượng thực phẩm được sản xuất và bán ra nhiều hơn mức thực sự cần thiết).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Nguyên nhân của 'lãng phí thực phẩm' là do không sản xuất đủ lượng lương thực cần thiết — Câu này <b>sai sự thật</b> so với bài đọc (trái ngược hoàn toàn với việc sản xuất dư thừa), nên là đáp án đúng cho câu hỏi tìm phát biểu sai.<br>❌ <b>Đáp án 2 (Sai):</b> Thực phẩm vẫn ăn được nhưng bị vứt bỏ gọi là 'lãng phí thực phẩm' — Đúng theo định nghĩa ở đoạn 1 (食べることができるのに捨てられてしまう食品のこと), nên loại.<br>❌ <b>Đáp án 3 (Sai):</b> Thức ăn thừa ở nhà hoặc khi ăn ngoài dẫn đến 'lãng phí thực phẩm' — Đúng theo nguyên nhân nêu ở đoạn 2 (家庭内や外食での食べ残し), nên loại.<br>❌ <b>Đáp án 4 (Sai):</b> Trên thế giới có nhiều người khổ vì thiếu ăn nhưng cũng có nước tình trạng lãng phí thực phẩm nghiêm trọng — Đúng theo đoạn 1 (về sự tương phản giữa nơi đói kém và các nước như Mỹ, Nhật), nên loại.",
           "id": 348
         },
         {
@@ -5042,7 +5042,7 @@ window.JLPT_DATA[10] = {
             "「食品ロス」が続くと全世界の人たちが食べ物に困るようになる。"
           ],
           "correctAnswer": 2,
-          "explanation": "Đoạn 3 nêu rõ: 'ごみを処理するコストが膨大にかかります' (chi phí xử lý rác tăng khổng lồ) -> <b>2</b>.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Điều nào đúng về vấn đề phát sinh do 「食品ロス」(lãng phí thực phẩm)?<br><b>📌 Căn cứ bài đọc:</b> Đoạn 3 nêu rõ hai hệ lụy: 「ごみを処理するコストが膨大にかかります」(tốn chi phí khổng lồ để xử lý rác) và đốt rác thải nhiều CO2 gây nóng lên toàn cầu.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Giá thực phẩm tăng cao, ảnh hưởng đến đời sống — Không được đề cập trong bài đọc.<br>✅ <b>Đáp án 2 (Đúng):</b> Chi phí xử lý rác thải thực phẩm sẽ bị đội lên cao — Khớp chính xác với ý 「ごみを処理するコストが膨大にかかります」.<br>❌ <b>Đáp án 3 (Sai):</b> Thức ăn không đến được tay những người đang chịu nạn đói — Bài đọc chỉ nêu thực tế song song ở đoạn 1 rằng có nơi thiếu ăn và nơi vứt bỏ đồ ăn, không nói đây là hệ quả trực tiếp của 「食品ロス」 ở đoạn 3.<br>❌ <b>Đáp án 4 (Sai):</b> Nếu lãng phí thực phẩm tiếp diễn thì người dân toàn thế giới sẽ lâm vào cảnh thiếu ăn — Suy diễn quá mức, không có trong bài đọc.",
           "id": 349
         },
         {
@@ -5056,7 +5056,7 @@ window.JLPT_DATA[10] = {
             "余った食材を捨てずに使い切る。"
           ],
           "correctAnswer": 3,
-          "explanation": "Bài viết khuyên khi đi ăn ngoài thì gọi lượng vừa đủ ăn hết, chứ không nói 'tuyệt đối không đi ăn ngoài' -> <b>3</b>.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Điều nào <b>không phù hợp</b> làm biện pháp mà cá nhân có thể thực hiện?<br><b>📌 Căn cứ bài đọc:</b> Đoạn 4 liệt kê các biện pháp cá nhân: mua vừa đủ ăn, nấu vừa đủ ăn, dùng hết nguyên liệu thừa, bảo quản đúng cách để ăn hết, và 「外食する際、食べきれる分だけ注文する」(khi đi ăn ngoài chỉ gọi lượng vừa đủ ăn hết).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Khi đi mua sắm không mua những thực phẩm không cần thiết — Phù hợp với 「食べきれる分だけ買う」, nên loại.<br>❌ <b>Đáp án 2 (Sai):</b> Không vứt đồ ăn thừa hôm trước mà ăn vào hôm sau — Phù hợp với 「正しい方法で食品を保存し食べきる」, nên loại.<br>✅ <b>Đáp án 3 (Đúng):</b> Tuyệt đối không đi ăn ngoài — Bài viết không hề cấm đi ăn ngoài mà chỉ khuyên khi đi ăn ngoài hãy gọi phần vừa đủ ăn hết, nên đây là phương án không phù hợp cần chọn.<br>❌ <b>Đáp án 4 (Sai):</b> Dùng hết nguyên liệu còn thừa chứ không vứt đi — Khớp nguyên văn với 「余った食材を使い切る」, nên loại.",
           "id": 350
         },
         {
@@ -5071,7 +5071,7 @@ window.JLPT_DATA[10] = {
             "日本には多数の火山が存在し、位置的にも大気の影響を受けやすいから。"
           ],
           "correctAnswer": 4,
-          "explanation": "Đoạn 2 giải thích Nhật Bản dễ đón bão do ảnh hưởng khí quyển và có nhiều núi lửa gây động đất -> <b>4</b>.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Lý do thiên tai xảy ra nhiều ở Nhật Bản là gì?<br><b>📌 Căn cứ bài đọc:</b> Đoạn 2 giải thích Nhật Bản nằm ở vĩ độ trung bình, dễ hút bão do ảnh hưởng khí quyển (大気の影響で台風を呼び込みやすい) và có nhiều núi lửa gây động đất (多数の火山があり...地震も起きやすい).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì băng ở Bắc Cực tan do nóng lên toàn cầu chảy vào Nhật Bản — Không hề được đề cập trong bài.<br>❌ <b>Đáp án 2 (Sai):</b> Vì ở vị trí dễ chịu ảnh hưởng từ thiên tai xảy ra ở các nước láng giềng — Không có thông tin nào về các nước láng giềng trong bài đọc.<br>❌ <b>Đáp án 3 (Sai):</b> Vì dân số tăng khiến việc khai thác đất đai bất hợp lý bị đẩy mạnh — Không được đề cập trong bài.<br>✅ <b>Đáp án 4 (Đúng):</b> Vì Nhật Bản có nhiều núi lửa và về mặt vị trí cũng dễ chịu ảnh hưởng của khí quyển — Tổng hợp chính xác hai nguyên nhân địa lý nêu ở đoạn 2.",
           "id": 351
         },
         {
@@ -5085,7 +5085,7 @@ window.JLPT_DATA[10] = {
             "温暖化による災害は減りつつあるが、地理上の問題で起こる自然災害は依然として多いこと"
           ],
           "correctAnswer": 1,
-          "explanation": "Câu cuối đoạn 2: '加えて最近は、温暖化による異常気象も多発している' -> <b>1</b>.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Điểm khác biệt giữa thiên tai trước đây và gần đây là gì?<br><b>📌 Căn cứ bài đọc:</b> Sau khi kể các thiên tai do địa lý từ trước đến nay, câu cuối đoạn 2 nêu: 「加えて最近は、温暖化による異常気象も多発している」(Thêm vào đó, gần đây hiện tượng thời tiết cực đoan do biến đổi khí hậu/nóng lên toàn cầu cũng xảy ra liên tiếp).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Không chỉ thiên tai do vấn đề địa lý, gần đây thiên tai do sự nóng lên toàn cầu cũng tăng lên — Khớp chính xác với câu 「加えて最近は、温暖化による異常気象も多発している」.<br>❌ <b>Đáp án 2 (Sai):</b> Trước đây động đất đứng đầu về số nạn nhân nhưng gần đây bão đứng thứ nhất — Bài đọc không hề so sánh xếp hạng số nạn nhân giữa động đất và bão.<br>❌ <b>Đáp án 3 (Sai):</b> Thảm họa núi lửa không còn xảy ra nhưng hạn hán và mưa lớn do nóng lên toàn cầu xảy ra nhiều — Sai sự thật; bài không nói thảm họa núi lửa biến mất và cũng không nhắc tới hạn hán.<br>❌ <b>Đáp án 4 (Sai):</b> Thiên tai do nóng lên toàn cầu đang giảm dần nhưng thiên tai do địa lý vẫn nhiều — Trái ngược hoàn toàn với bài đọc (gần đây thời tiết cực đoan do nóng lên toàn cầu đang xảy ra nhiều - 多発している).",
           "id": 352
         },
         {
@@ -5099,7 +5099,7 @@ window.JLPT_DATA[10] = {
             "自然災害に対する恐怖心を煽り、他国への移動を呼びかけること"
           ],
           "correctAnswer": 1,
-          "explanation": "Câu cuối đoạn 3 chỉ rõ việc xác nhận kiến thức và các biện pháp đối phó dựa trên dự báo thiệt hại là định mệnh của Nhật Bản -> <b>1</b>.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> 「日本の定め」(định mệnh của Nhật Bản) là gì?<br><b>📌 Căn cứ bài đọc:</b> Câu cuối đoạn 3 nêu rõ: 「今後も、被害想定に基づく対策や災害についての知識の確認、防災意識の向上がさらに必要になることは、日本の定めなのだ」(Việc trong tương lai tiếp tục cần hơn nữa các biện pháp dựa trên dự báo thiệt hại, xác nhận kiến thức về thiên tai và nâng cao ý thức phòng chống thiên tai chính là định mệnh của Nhật Bản).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Việc cần phải xác nhận kiến thức về thiên tai và đảm bảo các công trình phòng chống thiên tai — Khớp với đoạn 3 về các biện pháp như tăng cường độ chống động đất cho công trình, siêu đê điều và xác nhận kiến thức thiên tai.<br>❌ <b>Đáp án 2 (Sai):</b> Tổ chức diễn tập phòng chống thiên tai mỗi ngày để phòng khi thiên tai xảy ra — Không được đề cập trong bài.<br>❌ <b>Đáp án 3 (Sai):</b> Hạn chế số lượng đồ đạc, nội thất để giảm thiểu thiệt hại do thiên tai — Không có trong bài đọc.<br>❌ <b>Đáp án 4 (Sai):</b> Khơi dậy nỗi sợ hãi về thiên tai và kêu gọi di cư sang nước khác — Hoàn toàn không được đề cập và trái ngược với tinh thần chủ động phòng chống thiên tai của bài.",
           "id": 353
         },
         {
@@ -5114,7 +5114,7 @@ window.JLPT_DATA[10] = {
             "マミコさんが先に話してくれるのを待っていたから。"
           ],
           "correctAnswer": 1,
-          "explanation": "Đoạn 2 giải thích việc xin phép bố của bạn gái đòi hỏi nhiều dũng khí -> <b>1</b>.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Lý do của ① 「ずっと黙って下を向いたまま」(cứ im lặng cúi gằm mặt suốt) là gì?<br><b>📌 Căn cứ bài đọc:</b> Đoạn 2 kể anh Kenta im lặng cúi đầu trước bố chị Mamiko, đến khi ông bố gợi lời mới đỏ mặt xin cưới, và tác giả bình luận: 「男性にとって女性の父親に結婚の許しをもらうことは、プロポーズと同じかそれ以上に勇気のいることなのかもしれない」(Với đàn ông, việc xin bố của bạn gái cho phép kết hôn có lẽ cần nhiều dũng khí ngang bằng hoặc hơn cả lời cầu hôn).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Vì cần rất nhiều dũng khí để xin phép kết hôn — Khớp chính xác với lời giải thích ngay sau tình huống ở đoạn 2.<br>❌ <b>Đáp án 2 (Sai):</b> Vì mọi người đều im lặng nên mất hứng nói — Sai nguyên nhân; chính vì anh Kenta im lặng quá lâu mới khiến không khí trở nên ngượng ngùng (気まずくなった).<br>❌ <b>Đáp án 3 (Sai):</b> Vì bị chất vấn 'đến đây làm gì' nên thấy sợ — Sai thứ tự và ngữ điệu; ông bố chỉ nói câu đó để phá vỡ sự im lặng sau khi anh Kenta đã cúi đầu im lặng từ trước.<br>❌ <b>Đáp án 4 (Sai):</b> Vì đang chờ chị Mamiko mở lời trước — Không có thông tin nào trong bài nói anh Kenta chờ bạn gái nói trước.",
           "id": 354
         },
         {
@@ -5128,7 +5128,7 @@ window.JLPT_DATA[10] = {
             "不自由をかけて育てた"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>手塩にかける：</b> Tự tay chăm bẵm, nuôi nấng nâng niu (= 大切に育てた).",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Nghĩa đúng của ② 「手塩にかけた」 là gì?<br><b>📌 Căn cứ bài đọc:</b> Thành ngữ 「手塩にかける」 mang nghĩa tự tay chăm chút, nuôi nấng nâng niu bằng cả tấm lòng (ở đây chỉ người cha đã hết lòng nuôi dạy con gái khôn lớn).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Nuôi dạy nghiêm khắc (厳しく育てた) — Không đúng sắc thái của 「手塩にかける」, thành ngữ này nhấn mạnh sự yêu thương, chăm bẵm tỉ mỉ.<br>✅ <b>Đáp án 2 (Đúng):</b> Nuôi nấng nâng niu, hết lòng chăm sóc (大切に育てた) — Chính xác hoàn toàn nghĩa của thành ngữ 「手塩にかける」.<br>❌ <b>Đáp án 3 (Sai):</b> Nuôi dạy phô trương/xa hoa (派手に育てた) — Sai nghĩa.<br>❌ <b>Đáp án 4 (Sai):</b> Nuôi dạy trong cảnh thiếu thốn/bất tiện (不自由をかけて育てた) — Sai nghĩa.",
           "id": 355
         },
         {
@@ -5142,7 +5142,7 @@ window.JLPT_DATA[10] = {
             "彼と父親の覚悟を認めることは結婚生活にも影響を与える。"
           ],
           "correctAnswer": 3,
-          "explanation": "Đoạn cuối khẳng định lời chào hỏi đầu tiên rất quan trọng, ảnh hưởng lớn đến cuộc sống hôn nhân sau này nên cần tạo cơ hội để hai bên hiểu nhau -> <b>3</b>.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Điều nào phù hợp với suy nghĩ của tác giả?<br><b>📌 Căn cứ bài đọc:</b> Đoạn cuối khẳng định: 「最初の挨拶はその後の結婚生活にも思いのほか大きな影響を与える大切なものなので、それぞれの覚悟を認めた上で、パートナーと自分の家族が互いに理解できるような場を作ることが必要だ」(Lời chào hỏi đầu tiên là điều quan trọng có ảnh hưởng lớn ngoài sức tưởng tượng đến cuộc sống hôn nhân sau này, nên cần tạo cơ hội để bạn đời và gia đình mình thấu hiểu lẫn nhau).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Để câu chuyện suôn sẻ thì người phụ nữ nên chủ động dẫn dắt cuộc trò chuyện — Không hề được đề cập trong bài.<br>❌ <b>Đáp án 2 (Sai):</b> Ngày càng nhiều người nghĩ không cần chào hỏi cũng được nên không phải căng thẳng — Sai ý; bài chỉ nói nhiều người muốn làm qua loa/giản lược (略式で済ませよう) và tác giả không đồng tình với cách làm đó.<br>✅ <b>Đáp án 3 (Đúng):</b> Nên coi trọng buổi chào hỏi đầu tiên khi gia đình và bạn đời gặp gỡ nhau — Khớp hoàn toàn với thông điệp trọng tâm ở đoạn cuối.<br>❌ <b>Đáp án 4 (Sai):</b> Việc công nhận quyết tâm của bạn trai và người cha cũng ảnh hưởng đến đời sống hôn nhân — Sai chủ thể của hành động ảnh hưởng; bài nói chính 「最初の挨拶」(buổi chào hỏi đầu tiên) mới ảnh hưởng lớn đến cuộc sống hôn nhân.",
           "id": 356
         },
         {
@@ -5157,7 +5157,7 @@ window.JLPT_DATA[10] = {
             "AもBも、眠る時には電灯をつけるのが良いと考えている。"
           ],
           "correctAnswer": 1,
-          "explanation": "A muốn tắt TV dùng đèn chân; B muốn bỏ thói quen tối đen để đổi rèm -> Cả hai đều đang nghĩ đến việc thay đổi thói quen trước nay (<b>1</b>).",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Điểm chung trong ý kiến của A và B là gì?<br><b>📌 Căn cứ bài đọc:</b> Cuối bài A viết muốn thử đổi thói quen vì sức khỏe (tắt TV, dùng đèn chân: 習慣を変えてみたい). Cuối bài B viết muốn bỏ việc để phòng tối đen và thử đổi rèm cửa (真っ暗はやめてカーテンを換えるなどしてみようと思います).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Cả A và B đều đang nghĩ đến việc thử thay đổi thói quen từ trước đến nay — Khớp hoàn toàn với câu kết của cả hai đoạn văn.<br>❌ <b>Đáp án 2 (Sai):</b> Cả A và B đều nghĩ cứ giữ nguyên như trước cũng chẳng có vấn đề gì — Trái ngược hoàn toàn; cả hai đều nhận thấy bất cập (A sợ ảnh hưởng sức khỏe/tăng cân, B từng va vào góc bàn và muốn đón ánh nắng sáng) nên quyết định thay đổi.<br>❌ <b>Đáp án 3 (Sai):</b> Cả A và B đều cho rằng thói quen khi ngủ có sự khác biệt tùy từng người — Bài B có nhắc tới bạn không thích tối đen và sự khác biệt, nhưng bài A chỉ nói về thói quen của bản thân và kết quả nghiên cứu ở Mỹ, không đề cập đến sự khác biệt cá nhân.<br>❌ <b>Đáp án 4 (Sai):</b> Cả A và B đều cho rằng khi ngủ nên bật đèn — Sai với B; B vốn thích ngủ tối đen và chỉ định đổi rèm để đón ánh nắng tự nhiên buổi sáng chứ không bảo nên bật đèn khi ngủ.",
           "id": 357
         },
         {
@@ -5171,7 +5171,7 @@ window.JLPT_DATA[10] = {
             "朝は太陽の光を浴びる方がいいらしい。"
           ],
           "correctAnswer": 2,
-          "explanation": "A nói dùng smartphone trước khi ngủ không tốt, B nói ngủ tối đen dễ mơ ác mộng, không bài nào nói 'dùng smartphone trước khi ngủ thì dễ mơ ác mộng' -> <b>2</b>.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Điểm nào <b>không được đề cập</b> trong cả hai bài văn A và B?<br><b>📌 Căn cứ bài đọc:</b> Bài A nói dùng smartphone trước khi ngủ không tốt (giảm melatonin, rối loạn nhịp sinh học). Bài B nói ngủ trong bóng tối hoàn toàn dễ mơ ác mộng (悪い夢を見やすいとも言われています). Không bài nào kết nối việc dùng smartphone với việc gặp ác mộng.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Nghe nói ngủ ở nơi sáng sẽ dễ tăng cân — Có đề cập trong bài A (nguy cơ tăng trên 5kg cao hơn 17%, nguy cơ béo phì cao hơn 33%), nên loại.<br>✅ <b>Đáp án 2 (Đúng):</b> Nghe nói chạm vào điện thoại sát giờ ngủ sẽ mơ thấy ác mộng — Đây là sự ghép nối sai lệch giữa hai bài, hoàn toàn không xuất hiện trong cả A và B.<br>❌ <b>Đáp án 3 (Sai):</b> Nghe nói việc cảm thấy bất an trong bóng tối hoàn toàn là tập tính của loài người — Có đề cập trong bài B (xưa con người đốt lửa, ngủ dưới ánh trăng sao để đảm bảo an toàn nên tối đen dễ bất an), nên loại.<br>❌ <b>Đáp án 4 (Sai):</b> Nghe nói buổi sáng nên tắm/đón ánh nắng mặt trời thì tốt hơn — Có đề cập trong bài B (朝は自然な目覚めのためには日の光が入った方がいいそうです), nên loại.",
           "id": 358
         },
         {
@@ -5186,7 +5186,7 @@ window.JLPT_DATA[10] = {
             "植物を育てる理由は一つだけだ。"
           ],
           "correctAnswer": 2,
-          "explanation": "Đoạn 1 và 3 đều nói trồng cây giúp ổn định tinh thần, thư giãn (気持ちが安定する -> 気持ちが落ち着く) -> <b>2</b>.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Điều nào đúng về thực vật?<br><b>📌 Căn cứ bài đọc:</b> Đoạn 1 và 3 đều khẳng định việc trồng cây giúp mang lại cảm giác an tâm, thư giãn, ổn định tâm trạng (気持ちを安定させたい / より心が安定します).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Trồng cây rất khó và không vui — Sai ý; bài chỉ nói trồng cây không đơn giản và tốn công sức (簡単なことではない / 手間はかかります) nhưng hoàn toàn xứng đáng (それだけの価値はある), không hề nói 'không vui'.<br>✅ <b>Đáp án 2 (Đúng):</b> Trồng cây giúp tâm trạng trở nên bình tĩnh/ổn định — Khớp với 「気持ちが安定する / より心が安定します」.<br>❌ <b>Đáp án 3 (Sai):</b> Trồng cây giúp vết thương mau lành — Không được đề cập trong bài; bài chỉ nói cây có tác động tốt cho tâm và thân, giúp xua tan mệt mỏi.<br>❌ <b>Đáp án 4 (Sai):</b> Chỉ có một lý do duy nhất để trồng cây — Trái ngược trực tiếp với câu 「植物を育てる理由は色々ありますが」(có nhiều lý do khác nhau để trồng cây).",
           "id": 359
         },
         {
@@ -5200,7 +5200,7 @@ window.JLPT_DATA[10] = {
             "みんな植物を育てているため。"
           ],
           "correctAnswer": 2,
-          "explanation": "Đoạn 4 viết: '現代社会では一人でいることをさびしいと感じる人が増えています。植物を置くことで、普段の暮らしに明るい光がさすかもしれません' -> <b>2</b>.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Điều nào có thể coi là lý do khiến con người trồng cây?<br><b>📌 Căn cứ bài đọc:</b> Đoạn 4 viết: 「現代社会では一人でいることをさびしいと感じる人が増えています。植物を置くことで、普段の暮らしに明るい光がさすかもしれません」(Trong xã hội hiện đại ngày càng nhiều người cảm thấy cô đơn khi ở một mình. Việc đặt cây xanh có thể sẽ mang lại ánh sáng tươi mới cho cuộc sống thường nhật).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì ăn thực vật sẽ mang lại cảm giác an tâm — Sai hẳn nội dung; bài nói về việc trồng và ngắm màu xanh của cây (植物の緑), không phải ăn thực vật.<br>✅ <b>Đáp án 2 (Đúng):</b> Vì ở một mình cảm thấy cô đơn — Khớp với thực trạng nêu ở đoạn 4 về những người thấy cô đơn khi ở một mình tìm đến cây xanh.<br>❌ <b>Đáp án 3 (Sai):</b> Vì trong nhà tối — Hiểu sai nghĩa bóng của cụm 「暮らしに明るい光がさす」(mang lại niềm vui/sức sống tươi sáng cho cuộc sống) thành nghĩa đen là nhà thiếu ánh sáng.<br>❌ <b>Đáp án 4 (Sai):</b> Vì mọi người đều đang trồng cây — Không có thông tin nào nói con người trồng cây theo phong trào vì thấy ai cũng trồng.",
           "id": 360
         },
         {
@@ -5214,7 +5214,7 @@ window.JLPT_DATA[10] = {
             "人間は植物から癒しを得ることができる。"
           ],
           "correctAnswer": 4,
-          "explanation": "Đoạn 3: 'このように植物の存在は人間に癒しを与えてくれます' -> <b>4</b>.",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Điều nào phù hợp với nội dung bài văn này?<br><b>📌 Căn cứ bài đọc:</b> Đoạn 3 khẳng định rõ: 「このように植物の存在は人間に癒しを与えてくれます」(Như vậy, sự tồn tại của thực vật mang lại sự chữa lành/thư giãn cho con người).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Để có được sự thư giãn thì nhất định phải đi lên núi hoặc vào rừng — Sai; bài chỉ lấy ví dụ nhiều người từng được thư giãn khi ngắm màu xanh núi rừng, nhưng trồng cây ngay trong nhà cũng mang lại sự chữa lành.<br>❌ <b>Đáp án 2 (Sai):</b> Trồng cây là việc rất đơn giản và vui vẻ — Trái ngược với đoạn cuối nhấn mạnh 「植物を育てることは簡単なことではない」(trồng cây không phải là chuyện đơn giản).<br>❌ <b>Đáp án 3 (Sai):</b> Việc bắt đầu trồng cây chỉ mới có từ thời cận đại — Không được đề cập trong bài.<br>✅ <b>Đáp án 4 (Đúng):</b> Con người có thể nhận được sự chữa lành/thư giãn từ thực vật — Khớp nguyên văn với câu 「植物の存在は人間に癒しを与えてくれます」 ở đoạn 3.",
           "id": 361
         },
         {
@@ -5229,7 +5229,7 @@ window.JLPT_DATA[10] = {
             "子どもは２名までなら参加できる。"
           ],
           "correctAnswer": 4,
-          "explanation": "Mục ②③: 1 nhóm tối đa 3 người gồm bố HOẶC mẹ (1 phụ huynh) và con -> tối đa 2 trẻ em (<b>4</b>).",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Điều nào đúng về điều kiện tham gia sự kiện?<br><b>📌 Căn cứ bài đọc:</b> Mục ② ghi 「1組3名様まで」(tối đa 3 người/nhóm) và mục ③ ghi 「小学2～5年生のお子様と、お父様またはお母様」(trẻ lớp 2~5 tiểu học và bố HOẶC mẹ = 1 phụ huynh). Do đó trong 1 nhóm tối đa 3 người, trừ 1 phụ huynh thì có tối đa 2 trẻ em.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Phụ huynh có thể tham gia từ 2 người trở lên — Sai; mục ③ quy định rõ 「お父様またはお母様」(bố <b>hoặc</b> mẹ, tức chỉ 1 phụ huynh).<br>❌ <b>Đáp án 2 (Sai):</b> Phí tham gia đóng theo số người — Sai; mục ⑥ ghi 「ご家庭1組につき500円」(500 yên cho mỗi nhóm gia đình, không tính theo đầu người).<br>❌ <b>Đáp án 3 (Sai):</b> Chỉ có thể đăng ký qua email — Sai; mục ⑦ cho phép đăng ký bằng cả email lẫn điện thoại/FAX.<br>✅ <b>Đáp án 4 (Đúng):</b> Trẻ em thì tối đa 2 bé có thể tham gia — Chính xác vì 1 nhóm tối đa 3 người gồm 1 phụ huynh (bố hoặc mẹ) nên còn lại tối đa 2 trẻ em.",
           "id": 362
         },
         {
@@ -5243,7 +5243,7 @@ window.JLPT_DATA[10] = {
             "参加することは可能だが食べることはできない。"
           ],
           "correctAnswer": 2,
-          "explanation": "Dòng cuối ghi rõ: '小麦粉アレルギーをお持ちの方は申し訳ございませんがご遠慮いただきますようお願い申し上げます' -> Không thể tham gia lớp này (<b>2</b>).",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Người bị dị ứng bột mì làm thế nào để có thể tham gia lớp làm bánh này?<br><b>📌 Căn cứ bài đọc:</b> Dòng chú thích cuối cùng ghi rõ: 「小麦粉アレルギーをお持ちの方は申し訳ございませんがご遠慮いただきますようお願い申し上げます。10月開催予定の米粉ベーカリー教室への参加をご検討ください」(Xin lỗi nhưng những ai bị dị ứng bột mì vui lòng không tham gia lớp này. Xin hãy cân nhắc tham gia lớp làm bánh bằng bột gạo dự kiến tổ chức vào tháng 10).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Báo trước cho giáo viên khi đặt chỗ để đổi sang nguyên liệu khác — Sai; việc báo trước khi đặt chỗ chỉ áp dụng cho người dị ứng trứng hoặc sữa (卵や牛乳のアレルギー).<br>✅ <b>Đáp án 2 (Đúng):</b> Không thể tham gia — Khớp trực tiếp với cách nói lịch sự từ chối 「ご遠慮いただきますようお願い申し上げます」.<br>❌ <b>Đáp án 3 (Sai):</b> Chuyển sang lớp làm bánh bằng bột gạo diễn ra song song cùng ngày — Sai thời gian; lớp làm bánh bằng bột gạo dự kiến tổ chức vào tháng 10 (10月開催予定), không phải ngày 18/9.<br>❌ <b>Đáp án 4 (Sai):</b> Có thể tham gia nhưng không được ăn — Không được đề cập và trái với thông báo từ chối người dị ứng bột mì.",
           "id": 363
         }
       ]

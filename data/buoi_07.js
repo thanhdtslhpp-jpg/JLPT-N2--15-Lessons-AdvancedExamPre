@@ -1052,7 +1052,7 @@ window.JLPT_DATA[7] = {
             "共感を覚える感じ"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>Phân tích đoạn văn:</b><br>• Ngay sau câu「座った瞬間に、ふと違和感を感じました。<u>いつもと明らかに違う感覚</u>でした。私はさっそくその気持ちを素直にぶつけてみました」, tác giả đã nói thẳng cảm giác đó với bác tài xế: <b>「このタクシー、とても心地よく感じました」</b> (Chiếc taxi này khiến tôi cảm thấy thật dễ chịu/thoải mái).<br>• Chú thích（注3）cũng giải thích: <b>心地よく：気持ちよく</b> (dễ chịu, tâm trạng thoải mái).<br>&rarr; Đáp án đúng: <b>2. なんとなく気分がよい感じ</b>.",
+          "explanation": "<b>❓ Câu hỏi:</b> 「いつもと明らかに違う感覚」 (cảm giác khác hẳn mọi khi) là cảm giác như thế nào?<br><b>📌 Dữ kiện bài đọc:</b> Ngay sau câu 「座った瞬間に、ふと違和感を感じました。いつもと明らかに違う感覚でした。私はさっそくその気持ちを素直にぶつけてみました」, tác giả đã nói thẳng cảm giác đó với bác tài: <b>「このタクシー、とても心地よく感じました」</b> (Chiếc taxi này khiến tôi cảm thấy thật dễ chịu). Chú thích (注3) giải thích: 心地よく＝気持ちよく (tâm trạng thoải mái, dễ chịu).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Cảm giác mong chờ, háo hức — Đây là tâm trạng tác giả luôn có <i>trước khi</i> lên bất kỳ chiếc taxi nào (いつもワクワクしている), không phải cảm giác khác lạ bất chợt khi vừa ngồi vào xe.<br>✅ <b>Đáp án 2 (Đúng):</b> Cảm giác tâm trạng dễ chịu, thoải mái một cách tự nhiên — Khớp trực tiếp với lời tác giả nói ra ngay sau đó là 「とても心地よく感じました」 (気持ちよく).<br>❌ <b>Đáp án 3 (Sai):</b> Cảm giác bồn chồn, không yên — Sai nghĩa từ 「違和感」 trong ngữ cảnh này; tuy 違和感 thường có sắc thái lạ lẫm nhưng ở đây tác giả làm rõ đó là cảm giác dễ chịu bất ngờ chứ không phải bất an.<br>❌ <b>Đáp án 4 (Sai):</b> Cảm giác đồng cảm — Cảm giác đồng cảm (共感を覚えた) chỉ xuất hiện ở cuối bài <i>sau khi</i> trò chuyện và nghe câu chuyện của bác tài, không phải lúc vừa ngồi lên xe.",
           "id": 60
         },
         {
@@ -1068,7 +1068,7 @@ window.JLPT_DATA[7] = {
             "車の運転を仕事にすることが、昔からの夢だったから。"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>Phân tích đoạn văn:</b><br>• Đoạn cuối nêu rõ:「ある会社を経営していたそうですが、<b>タクシーの運転手が天職だと思い、思いきって転職をした</b>とのこと」.<br>• Theo chú thích（注4）: <b>天職：性質や才能にもっとも合った職業</b> (công việc phù hợp nhất với tính cách và năng lực của bản thân).<br>&rarr; Đáp án đúng: <b>1. 自分に最も合った仕事はその仕事だと思ったから。</b>",
+          "explanation": "<b>❓ Câu hỏi:</b> Lý do bác tài xế taxi chuyển việc là gì?<br><b>📌 Dữ kiện bài đọc:</b> Đoạn cuối nêu rõ: 「ある会社を経営していたそうですが、<b>タクシーの運転手が天職だと思い、思いきって転職をした</b>とのこと」 (Trước đây bác từng điều hành một công ty, nhưng nghĩ rằng lái taxi là thiên chức của mình nên đã quyết đoán chuyển nghề). Chú thích (注4): 天職＝性質や才能にもっとも合った職業 (nghề phù hợp nhất với tính cách và năng lực).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Vì nghĩ rằng đó là công việc phù hợp nhất với bản thân mình — Diễn đạt tương đương chính xác cụm 「天職だと思い」 theo chú thích (注4).<br>❌ <b>Đáp án 2 (Sai):</b> Vì muốn làm cho mọi người trên thế gian được hạnh phúc — Suy diễn quá mức; bài chỉ nói bác thích làm người khác vui (人を喜ばせることが大好き) chứ không nói mục tiêu to lớn là làm cả thế gian hạnh phúc.<br>❌ <b>Đáp án 3 (Sai):</b> Vì chán ghét việc kinh doanh công ty và muốn làm điều mình thích — Sai chi tiết không có trong bài; bài chỉ nhắc bác từng kinh doanh một công ty chứ không hề nói bác chán ghét công việc đó.<br>❌ <b>Đáp án 4 (Sai):</b> Vì làm nghề lái xe là ước mơ từ xưa — Bóp méo thông tin; bài chỉ nói bác thích lái xe từ xưa (昔から運転が好き), không nói làm tài xế là ước mơ từ thuở nhỏ.",
           "id": 61
         },
         {
@@ -1084,7 +1084,7 @@ window.JLPT_DATA[7] = {
             "初めて会ったタクシー運転手に自分の気持ちを素直にぶつけられたこと"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>Phân tích đoạn văn:</b><br>• Câu cuối bài kết luận lý do cuộc gặp gỡ này là trải nghiệm quý giá:「その運転手の口から放たれる言葉に、とても共感を覚えたと同時に、<b>あぁ、この人は表現者だなと確信したのです</b>」 (Tôi vô cùng đồng cảm với những lời nói phát ra từ bác tài xế, đồng thời tin chắc rằng: À, người này đích thực là một người thể hiện bản thân qua công việc lái taxi).<br>&rarr; Đáp án đúng: <b>2. タクシーを使って自分を表現しているタクシー運転手と出会えたこと</b>.",
+          "explanation": "<b>❓ Câu hỏi:</b> Trong 「貴重な体験」 (trải nghiệm quý giá) mà tác giả giới thiệu ở đây, điều gì là quý giá?<br><b>📌 Dữ kiện bài đọc:</b> Câu kết bài đúc kết giá trị của cuộc gặp gỡ này: 「その運転手の口から放たれる言葉に、とても共感を覚えたと同時に、<b>あぁ、この人は表現者だなと確信したのです</b>」 (Tôi vô cùng đồng cảm với những lời bác tài nói ra, đồng thời tin chắc rằng: À, người này chính là một người thể hiện bản thân/nghệ sĩ biểu đạt qua công việc taxi).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Nghe được những câu chuyện trải nghiệm và giá trị quan hiếm có từ tài xế taxi — Chưa đúng trọng tâm; việc hỏi chuyện trải nghiệm, giá trị quan là thói quen tác giả hay làm hằng ngày chứ không phải điểm quý giá đặc biệt nhất lần này.<br>✅ <b>Đáp án 2 (Đúng):</b> Gặp được một người tài xế biết dùng chính chiếc taxi để thể hiện bản thân mình — Khớp hoàn toàn với câu kết nhấn mạnh tác giả nhận ra bác tài là một 「表現者」 (người biểu đạt).<br>❌ <b>Đáp án 3 (Sai):</b> Nghe được câu chuyện vì thích lái xe nên đã chuyển nghề sang lái taxi — Đây chỉ là một chi tiết tiểu sử của bác tài, chưa phản ánh chiều sâu khiến tác giả gọi đây là trải nghiệm quý giá.<br>❌ <b>Đáp án 4 (Sai):</b> Có thể nói thẳng cảm xúc thật của mình với một tài xế lần đầu gặp mặt — Chỉ là hành động mở đầu cuộc trò chuyện của tác giả, không phải lý do cốt lõi tạo nên sự quý giá của trải nghiệm.",
           "id": 62
         },
         {
@@ -1100,7 +1100,7 @@ window.JLPT_DATA[7] = {
             "暮らしの中のあらゆるものがIT機器でできていること"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>Phân tích đoạn văn:</b><br>• Đoạn 1 & 2 nêu rõ:「最大の一つは、<b>『小さな平面を見ている時間が長くなった』</b>ということだと思います。一日の生活を振り返ってみてください。一体どれだけ、<b>テレビやパソコンの画面、携帯電話のモニターを見ている時間があるでしょうか？</b>」.<br>&rarr; Điều thay đổi lớn nhất là thời gian nhìn vào màn hình các thiết bị IT tăng lên thường xuyên. Đáp án đúng: <b>2. IT機器の画面を頻繁に眺めるようになったこと</b>.",
+          "explanation": "<b>❓ Câu hỏi:</b> Tác giả nêu rằng giữa 10 năm trước và hiện tại, điều gì đã thay đổi nhiều nhất?<br><b>📌 Dữ kiện bài đọc:</b> Đoạn 1–2 viết rõ: 「最大の一つは、<b>『小さな平面を見ている時間が長くなった』</b>ということだと思います。一日の生活を振り返ってみてください。一体どれだけ、<b>テレビやパソコンの画面、携帯電話のモニターを見ている時間があるでしょうか？</b>」 (Một trong những thay đổi lớn nhất là thời gian nhìn vào các mặt phẳng nhỏ — tức màn hình TV, máy tính, điện thoại, máy chơi game — đã dài hơn).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Trở nên sử dụng TV và máy tính mỗi ngày — Chưa đủ và sai trọng tâm; TV hay máy tính 10 năm trước cũng đã dùng, điểm thay đổi lớn nhất là thời gian nhìn chằm chằm vào màn hình thiết bị IT tăng lên.<br>✅ <b>Đáp án 2 (Đúng):</b> Trở nên thường xuyên nhìn ngắm màn hình của các thiết bị IT — Diễn đạt đồng nghĩa chính xác với 「小さな平面を見ている時間が長くなった」 qua các ví dụ màn hình máy tính, điện thoại, màn hình trên tàu.<br>❌ <b>Đáp án 3 (Sai):</b> Hay bắt gặp các thiết bị IT trong đời sống — Lệch ý; bài nói về việc con người dành nhiều thời gian <i>nhìn vào màn hình</i> chứ không chỉ là việc nhìn thấy thiết bị xuất hiện xung quanh.<br>❌ <b>Đáp án 4 (Sai):</b> Mọi thứ trong cuộc sống đều được làm từ thiết bị IT — Suy diễn quá mức, không hề được đề cập trong bài đọc.",
           "id": 63
         },
         {
@@ -1116,7 +1116,7 @@ window.JLPT_DATA[7] = {
             "ITの利用が人間の思考能力に与える影響"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>Phân tích đoạn văn:</b><br>• Đoạn 3 viết:「ITの普及が人間の脳にもたらしている影響は… この『小さな平面を見ている時間が長くなった』という一面に関しては、どう考えてもよくないことです。<b>最近、思考の働きが鈍くなった、人から話しかけられたときにパッと反応できないことが多くなった……などと考えている人は、まず<u>この影響</u>を疑ってみる必要があるかもしれません</b>」.<br>• Như vậy「この影響」chỉ sự ảnh hưởng của việc sử dụng IT (nhìn màn hình nhiều) đối với năng lực tư duy và phản xạ của não bộ con người.<br>&rarr; Đáp án đúng: <b>4. ITの利用が人間の思考能力に与える影響</b>.",
+          "explanation": "<b>❓ Câu hỏi:</b> Cụm 「この影響」 (ảnh hưởng này) chỉ ảnh hưởng của điều gì?<br><b>📌 Dữ kiện bài đọc:</b> Đoạn 3 viết: 「ITの普及が人間の脳にもたらしている影響は、功罪両面があると私は考えていますが、この『小さな平面を見ている時間が長くなった』という一面に関しては、どう考えてもよくないことです。最近、<b>思考の働きが鈍くなった、人から話しかけられたときにパッと反応できないことが多くなった</b>……などと考えている人は、まず<u>この影響</u>を疑ってみる必要があるかもしれません」 (Ảnh hưởng của việc sử dụng IT/nhìn màn hình nhỏ quá lâu khiến hoạt động tư duy chậm chạp, phản xạ kém đi).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Ảnh hưởng lên cơ thể người khi lạm dụng thiết bị IT — Quá rộng (cơ thể nói chung), trong khi bài đọc tập trung cụ thể vào não bộ và năng lực tư duy.<br>❌ <b>Đáp án 2 (Sai):</b> Ảnh hưởng của màn hình quá nhỏ của thiết bị IT lên não bộ — Bẫy sai nguyên nhân: vấn đề không phải do màn hình \"quá nhỏ\" mà là do <i>thời gian nhìn màn hình phẳng kéo dài</i> khi dùng thiết bị IT.<br>❌ <b>Đáp án 3 (Sai):</b> Ảnh hưởng của sự phổ biến IT lên đời sống của chúng ta — Quá chung chung, không nhấn vào đối tượng chịu tác động là não bộ và tư duy.<br>✅ <b>Đáp án 4 (Đúng):</b> Ảnh hưởng của việc sử dụng IT lên năng lực tư duy của con người — Khớp trực tiếp với câu trước đó nhắc đến não bộ và tình trạng 「思考の働きが鈍くなった」 (tư duy bị trì trệ).",
           "id": 64
         },
         {
@@ -1132,7 +1132,7 @@ window.JLPT_DATA[7] = {
             "ITは今後も活用していくべきだが、その短所を把握しておく必要がある。"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>Phân tích đoạn văn:</b><br>• Đoạn cuối tác giả khẳng định:「本章で申し上げたいのは、『だからITを使うのはやめよう』ということではありません。<b>これからもっと積極的にITを活用していくべき時代だからこそ、この問題点にも気づき、対策を知ってくださいということです</b>」.<br>&rarr; Khớp hoàn toàn với phương án 4: Cần tiếp tục tích cực tận dụng IT trong tương lai nhưng phải nắm rõ nhược điểm/vấn đề của nó để có biện pháp đối phó. Đáp án đúng: <b>4</b>.",
+          "explanation": "<b>❓ Câu hỏi:</b> Ý nào phù hợp với suy nghĩ của tác giả đối với IT?<br><b>📌 Dữ kiện bài đọc:</b> Đoạn cuối tác giả khẳng định: 「『だからITを使うのはやめよう』ということではありません。<b>これからもっと積極的にITを活用していくべき時代だからこそ、この問題点にも気づき、対策を知ってください</b>」 (Không phải bảo hãy ngừng dùng IT; chính vì đây là thời đại cần tích cực tận dụng IT hơn nữa nên hãy nhận ra mặt hạn chế này và biết cách đối phó).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì IT có khả năng gây hại cho cơ thể nên hạn chế sử dụng thì hơn — Trái ngược ý tác giả; tác giả nói rõ không kêu gọi ngừng/hạn chế mà cần tích cực tận dụng (積極的に活用していくべき).<br>❌ <b>Đáp án 2 (Sai):</b> Vì IT không thể thiếu trong đời sống nên phải nhắm mắt bỏ qua vài khuyết điểm — Trái ngược với lời khuyên phải nhận thức vấn đề và có biện pháp khắc phục (問題点にも気づき、対策を知ってください).<br>❌ <b>Đáp án 3 (Sai):</b> IT tiện lợi nhưng có vấn đề nên phải không ngừng cải tiến — Lệch hướng; tác giả khuyên <i>người dùng</i> nhận ra vấn đề và biết biện pháp đối phó cho não bộ, không bàn về việc cải tiến kỹ thuật thiết bị IT.<br>✅ <b>Đáp án 4 (Đúng):</b> Thời gian tới vẫn nên tận dụng IT, nhưng cần nắm rõ mặt hạn chế của nó — Khớp hoàn toàn với hai vế trong đoạn kết của bài đọc.",
           "id": 65
         },
         {
@@ -1148,7 +1148,7 @@ window.JLPT_DATA[7] = {
             "英語で話すときには、相手との関係性がよくわからなくなるから。"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>Phân tích đoạn văn:</b><br>• Đoạn 2 giải thích ngay trước và sau phần gạch chân ①:「日本の社会、特にサラリーマン社会では、目上、目下という上下関係が基本になる。だから①<u>名刺交換がないとどのレベルの敬語を使ったらいいか分からない</u>… <b>目下の人か、目上の人か、目上だったら、どの程度上なのかを把握しないと日本語で会話するのが不可能なのだそうだ</b>」.<br>• Tức là nếu không trao đổi danh thiếp thì không biết được chức danh/địa vị cao thấp của đối phương – vốn là tiêu chuẩn để quyết định mức độ kính ngữ.<br>&rarr; Đáp án đúng: <b>2. 敬語のレベルを決めるときの基準となる相手の地位がわからないから。</b>",
+          "explanation": "<b>❓ Câu hỏi:</b> Tại sao lại nói ①「名刺交換がないとどのレベルの敬語を使ったらいいか分からない」 (không trao đổi danh thiếp thì không biết dùng kính ngữ ở mức độ nào)?<br><b>📌 Dữ kiện bài đọc:</b> Đoạn 2 giải thích ngay sau đó: 「日本の社会、特にサラリーマン社会では、目上、目下という上下関係が基本になる。… <b>目下の人か、目上の人か、目上だったら、どの程度上なのかを把握しないと日本語で会話するのが不可能なのだそうだ</b>」 (Vì trong xã hội công sở Nhật Bản, quan hệ trên-dưới là nền tảng; nếu không nắm được đối phương là cấp dưới hay cấp trên, và trên đến mức nào thì không biết chọn cấp độ kính ngữ).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì loại kính ngữ sử dụng khi nói tiếng Anh và tiếng Nhật khác nhau — Không phải nguyên nhân cần trao đổi danh thiếp; bài chỉ nhắc đến cảm giác như biến thành người khác khi nói hai thứ tiếng.<br>✅ <b>Đáp án 2 (Đúng):</b> Vì không biết địa vị của đối phương — vốn là tiêu chuẩn để quyết định mức độ kính ngữ — Khớp chính xác với thông tin cần biết cấp trên/cấp dưới và mức độ địa vị qua danh thiếp.<br>❌ <b>Đáp án 3 (Sai):</b> Vì khi ở nước ngoài thì ý thức mạnh mẽ hơn về quan hệ trên-dưới trong xã hội công sở Nhật — Suy diễn sai; chi tiết 「外国に出張している人」 chỉ là nguồn tác giả nghe câu chuyện (vì ở nước ngoài ít trao đổi danh thiếp kiểu Nhật).<br>❌ <b>Đáp án 4 (Sai):</b> Vì khi nói tiếng Anh thì không hiểu rõ mối quan hệ với đối phương — Ngược lại, trong bài nói rằng chính khi nói <i>tiếng Nhật</i> mới không thể hội thoại nếu thiếu việc nắm rõ thứ bậc.",
           "id": 66
         },
         {
@@ -1164,7 +1164,7 @@ window.JLPT_DATA[7] = {
             "相手が自分と同じ組織にいるかどうかということ"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>Phân tích đoạn văn:</b><br>• Từ chỉ thị「そういった」quy chiếu trực tiếp về mối quan hệ cấp trên – cấp dưới（目上、目下という上下関係）được nêu ở đầu đoạn 2, và được làm rõ ngay câu sau:「<b>相手が平社員であろうが部長であろうが関係ない。社長だから敬語がさらに丁寧になるということはない</b>」.<br>&rarr; Do đó ②<u>そういった「関係性」</u> chính là việc đối phương có địa vị/chức vụ cao hơn mình hay không.<br>&rarr; Đáp án đúng: <b>1. 相手が自分より上の立場かどうかということ</b>.",
+          "explanation": "<b>❓ Câu hỏi:</b> ②「そういった『関係性』」 (kiểu \"mối quan hệ\" như thế) là cái gì?<br><b>📌 Dữ kiện bài đọc:</b> Cụm 「そういった」 quy chiếu về quan hệ trên-dưới (目上、目下という上下関係) nêu ở đoạn 2, và được làm rõ ngay câu kế tiếp: 「<b>相手が平社員であろうが部長であろうが関係ない。社長だから敬語がさらに丁寧になるということはない</b>」 (Đối phương là nhân viên thường hay trưởng phòng cũng không liên quan, không có chuyện vì là giám đốc mà kính ngữ lịch sự hơn).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Việc đối phương có ở vị thế/chức vụ cao hơn mình hay không — Khớp hoàn toàn với mối quan hệ cấp trên – cấp dưới (上下関係: nhân viên thường, trưởng phòng, giám đốc).<br>❌ <b>Đáp án 2 (Sai):</b> Việc đối phương có thân thiết với mình hay không — Đây là kiểu \"mối quan hệ\" theo định nghĩa riêng của tác giả ở đoạn 3, không phải kiểu quan hệ thứ bậc mà tác giả không bận tâm ở đoạn 2.<br>❌ <b>Đáp án 3 (Sai):</b> Việc đối phương có nổi tiếng hơn mình hay không — Cũng thuộc nội dung đoạn 3 (người nổi tiếng cần bảo vệ quyền riêng tư), không phải nội dung mà ② quy chiếu tới.<br>❌ <b>Đáp án 4 (Sai):</b> Việc đối phương có ở cùng tổ chức với mình hay không — Sai; tác giả chỉ nói vì mình không thuộc tổ chức nào nên không phải để tâm đến quan hệ thứ bậc cấp trên – cấp dưới.",
           "id": 67
         },
         {
@@ -1180,7 +1180,7 @@ window.JLPT_DATA[7] = {
             "筆者は、相手の生活や自分との親しさを考えながら、コミュニケーションをとる。"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>Phân tích đối chiếu 4 phương án với bài đọc:</b><br>• 1. Sai: Tác giả khẳng định không bận tâm chuyện cấp trên cấp dưới trong xã hội công sở（相手が平社員であろうが部長であろうが関係ない）.<br>• 2 & 3. Sai: Đây là câu chuyện tác giả nghe từ những người làm công ăn lương đi công tác nước ngoài（外国に出張している人からよく聞く）, chứ không phải bản thân tác giả.<br>• <b>4. Đúng:</b> Đoạn 3 tác giả nêu rõ khi giao tiếp, ông luôn nhạy bén với「関係性」theo nghĩa: <b>mức độ thân sơ với mình</b>（その人とはどのくらい親しいのか、親しくないのか）và <b>hoàn cảnh sống/công việc của đối phương</b>（プライバシーを守らなくてはいけない有名人なのか… 非常に多忙な人なのか、あるいは時間だけは充分ある人なのか）.<br>&rarr; Đáp án đúng: <b>4. 筆者は、相手の生活や自分との親しさを考えながら、コミュニケーションをとる。</b>",
+          "explanation": "<b>❓ Câu hỏi:</b> Ý nào phù hợp với nội dung bài đọc?<br><b>📌 Dữ kiện bài đọc:</b> Đoạn 3 tác giả định nghĩa 「関係性」 mà mình luôn nhạy bén là khoảng cách và sự công bằng với từng cá nhân: mức độ thân thiết (どのくらい親しいのか), người nổi tiếng cần giữ riêng tư hay không, người bận rộn hay rảnh rỗi (非常に多忙な人なのか、あるいは時間だけは充分ある人なのか).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Tác giả chú ý xem đối phương là cấp trên hay cấp dưới trong xã hội công sở — Trái ngược bài đọc; tác giả khẳng định rõ 「そういった『関係性』に気を遣うことはない」.<br>❌ <b>Đáp án 2 (Sai):</b> Tác giả không biết dùng kính ngữ mức nào nếu không đổi danh thiếp — Sai chủ thể; đây là chuyện tác giả nghe từ những người đi công tác nước ngoài, không phải bản thân tác giả.<br>❌ <b>Đáp án 3 (Sai):</b> Tác giả có cảm giác như biến thành người khác khi nói tiếng Anh và tiếng Nhật — Sai chủ thể tương tự đáp án 2; bài dùng 「〜らしい」 để kể lại cảm nhận của những nhân viên công ty kia.<br>✅ <b>Đáp án 4 (Đúng):</b> Tác giả giao tiếp trong khi cân nhắc hoàn cảnh sinh hoạt của đối phương và mức độ thân thiết với mình — Khớp hoàn toàn với đoạn 3 (mức độ thân sơ, sự bận rộn/rảnh rỗi, quyền riêng tư của đối phương).",
           "id": 68
         },
         {
@@ -1196,7 +1196,7 @@ window.JLPT_DATA[7] = {
             "『日本人のための文章学習』"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>💡 Bối cảnh bài đọc (Mondai 12 - So sánh đối chiếu):</b><br>Cả hai bài viết <b>【A】</b> và <b>【B】</b> đều giới thiệu về <b>cùng một cuốn giáo trình tiếng Nhật</b> (「この本」).<br><b>🔍 Phân tích chọn đáp án:</b><br>• Cả A và B đều giới thiệu đây là sách viết cho người nước ngoài học tiếng Nhật（A:「この本は日本語を学ぶ外国人向けに書かれたテキストだが」、B:「練習問題（英語、中国語、韓国語の翻訳つき）も豊富。日本語学習者はもちろん…」）&rarr; <b>Loại 3 và 4</b> (『日本人のための…』).<br>• Nội dung trọng tâm là các <b>quy tắc ngữ pháp</b> và nhiều <b>bài tập thực hành</b>（A:「文法的ルール」「練習問題」; B:「文法的な決まり」「練習問題も豊富」), không phải sách luyện viết đoạn văn（文章）.<br>&rarr; Tiêu đề phù hợp nhất là: <b>1. 『日本語文法練習帳』</b>.",
+          "explanation": "<b>❓ Câu hỏi:</b> [Đối tượng chung của A và B: cuốn sách được giới thiệu] Tên sách nào được cho là phù hợp nhất cho cuốn sách này?<br><b>📌 Dữ kiện bài đọc:</b> Cả A và B đều nói đây là sách viết cho người nước ngoài học tiếng Nhật (A: 「日本語を学ぶ外国人向けに書かれたテキスト」; B: 「練習問題（英語、中国語、韓国語の翻訳つき）も豊富」), nội dung trọng tâm là các quy tắc ngữ pháp (A: 「文法的ルール」; B: 「文法的な決まり」) kèm nhiều bài tập luyện tập (練習問題).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> 『日本語文法練習帳』 (Sổ luyện tập ngữ pháp tiếng Nhật) — Khớp hoàn toàn cả 2 yếu tố: đối tượng rộng (người học tiếng Nhật nói chung, gốc viết cho người nước ngoài) và nội dung trọng tâm là bài tập ngữ pháp.<br>❌ <b>Đáp án 2 (Sai):</b> 『日本語文章練習帳』 (Sổ luyện tập viết văn tiếng Nhật) — Sai nội dung trọng tâm; sách dạy các quy tắc ngữ pháp như は/が, thể て, cấu trúc câu chứ không phải sách luyện viết văn (文章).<br>❌ <b>Đáp án 3 (Sai):</b> 『日本人のための文法学習』 (Học ngữ pháp dành cho người Nhật) — Sai đối tượng gốc; bài A nói rõ sách vốn viết cho người nước ngoài học tiếng Nhật, người Nhật đọc thêm cũng thấy bổ ích.<br>❌ <b>Đáp án 4 (Sai):</b> 『日本人のための文章学習』 (Học viết văn dành cho người Nhật) — Sai cả đối tượng (dành cho người Nhật) lẫn nội dung (luyện viết văn).",
           "id": 69
         },
         {
@@ -1212,7 +1212,7 @@ window.JLPT_DATA[7] = {
             "Aは自分の母国語である日本語をあらためて考えてみようとする人に、Bは日本語と外国語の比較に関心がある人に読んでもらいたいと言っている。"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>Phân tích đối chiếu A và B:</b><br>• <b>Đoạn A</b> hướng tới độc giả là người Nhật nói chung（日本人として当たり前のように日本語を使っているのに… 日本人が読んでもおもしろくてためになる）.<br>• <b>Đoạn B</b> hướng tới người học tiếng Nhật và những người làm công tác giảng dạy tiếng Nhật（日本語学習者はもちろん、外国人に日本語を教えたいと思っている人、実際に日本語教育の現場で教えている教師もほしい１冊）.<br>&rarr; Đáp án đúng: <b>3. Aは一般の日本人が読むことを意識して書かれた紹介文であり、Bは日本語の学習や教育に関係する人が読むことを意識して書かれた紹介文である。</b>",
+          "explanation": "<b>❓ Câu hỏi:</b> Điều nào đúng về bài giới thiệu A và B?<br><b>📌 Dữ kiện bài đọc:</b> Bài A mở đầu bằng 「日本人として当たり前のように日本語を使っているのに…」 và khuyên người Nhật thử đọc, thử làm bài tập để khám phá vẻ sâu sắc của tiếng Nhật. Bài B giới thiệu cuốn sách hữu ích cho cả người học tiếng Nhật lẫn người muốn dạy hoặc đang giảng dạy tiếng Nhật (日本語の学習にも、教育にも役立つ).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Cả A và B đều nói sách viết cho người học ngoại ngữ nhưng người Nhật dùng tiếng Nhật vô thức đọc cũng có ích — Sai với bài B; bài B không hề nhắc tới đối tượng người Nhật nói chung mà chỉ nhắc người học và giáo viên tiếng Nhật.<br>❌ <b>Đáp án 2 (Sai):</b> Cả A và B đều nói đây là sách giáo viên dạy người nước ngoài viết cho người Nhật thiếu tự tin về tiếng Nhật — Sai cả hai bài; sách được viết cho người nước ngoài học tiếng Nhật chứ không phải viết cho người Nhật.<br>✅ <b>Đáp án 3 (Đúng):</b> A là bài giới thiệu hướng tới độc giả là người Nhật nói chung, còn B hướng tới những người liên quan đến việc học và giảng dạy tiếng Nhật — Khớp chính xác đối tượng mục tiêu của từng đoạn.<br>❌ <b>Đáp án 4 (Sai):</b> A muốn người muốn suy nghĩ lại về tiếng mẹ đẻ đọc, còn B muốn người quan tâm so sánh tiếng Nhật và ngoại ngữ đọc — Sai vế B; bài B chỉ nói bài tập có bản dịch tiếng Anh/Trung/Hàn chứ không hề nói sách dành cho người quan tâm so sánh ngôn ngữ.",
           "id": 70
         },
         {
@@ -3849,7 +3849,7 @@ window.JLPT_DATA[7] = {
             "二字熟語は完全に避けるのではなく、必要に応じて使えばいい。"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>Phân tích:</b> Không cần cố dùng từ khó hay từ cầu kỳ, chỉ cần dùng những từ thông dụng hàng ngày mà người đọc hiểu được là đủ &rarr; <b>Đáp án 3</b>."
+          "explanation": "<b>❓ Câu hỏi:</b> Về ngôn từ khi viết văn hay, tác giả nghĩ như thế nào?<br><b>📌 Dữ kiện bài đọc:</b> Tác giả khẳng định không nhất thiết phải có vốn từ thật phong phú hay cố dùng từ hiếm, từ cầu kỳ (変に凝った言葉を使うと、かえって伝わりません), mà chỉ cần dùng cách diễn đạt thông thường như 「本当に悲しい」 miễn truyền đạt được ý là đủ.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Nên biết thật nhiều từ dùng để truyền đạt cảm xúc và suy nghĩ — Trái với câu mở đầu 「豊富な語彙があったほうがいいかといえば、そうでもありません」.<br>❌ <b>Đáp án 2 (Sai):</b> Nên dùng phân biệt các loại từ khác nhau tùy theo nội dung muốn truyền đạt — Không được đề cập trong bài; tác giả không khuyên phân loại dùng nhiều từ khác nhau.<br>✅ <b>Đáp án 3 (Đúng):</b> Không cần gượng ép dùng từ khó mà chỉ cần dùng từ hay dùng hằng ngày — Khớp trực tiếp với quan điểm không cần dùng từ hiếm/cầu kỳ như 悲痛, chỉ cần 本当に悲しい là đủ.<br>❌ <b>Đáp án 4 (Sai):</b> Không nên tránh hoàn toàn từ Hán 2 chữ mà dùng khi cần thiết — Suy diễn sai ý; tác giả chỉ lấy từ Hán 2 chữ (悲痛, 哀痛, 痛惜) làm ví dụ cho từ khó không cần thiết chứ không bàn quy tắc dùng khi cần."
         },
         {
           "id": 324,
@@ -3864,7 +3864,7 @@ window.JLPT_DATA[7] = {
             "テレビのチャンネルの設定は頼まないことにしたので、見積もりも作り直してほしい。"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>Phân tích:</b> Nhờ ghé nhà bạn lấy tivi chở tới nhà mới (không cần cài kênh), và nhờ làm lại báo giá &rarr; <b>Đáp án 2</b>."
+          "explanation": "<b>❓ Câu hỏi:</b> Điều muốn truyền đạt trong email này là gì?<br><b>📌 Dữ kiện bài đọc:</b> Người gửi (Morimura) được bạn nhượng lại cho một chiếc tivi, nên muốn hôm chuyển nhà công ty ghé nhà bạn (cùng thị trấn với nhà mới) chở tivi đó tới nhà mới; không cần cài đặt kênh tivi; và đề nghị làm lại bảng báo giá (再度見積もりを作成していただけないでしょうか).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Muốn chở chiếc tivi hiện đang dùng tới nhà bạn nên nhờ làm lại báo giá — Sai chiều vận chuyển; không phải chở tivi từ nhà mình tới nhà bạn, mà là lấy tivi ở nhà bạn chở tới nhà mới của mình.<br>✅ <b>Đáp án 2 (Đúng):</b> Muốn chở chiếc tivi đang ở nhà bạn nên nhờ làm lại báo giá — Khớp chính xác nội dung nhờ ghé nhà bạn lấy tivi chở tới nhà mới và báo giá lại.<br>❌ <b>Đáp án 3 (Sai):</b> Muốn chở tivi ở nhà bạn và nhờ cài đặt kênh luôn nên làm lại báo giá — Trái ngược chi tiết 「テレビのチャンネルの設定などは不要です」 (không cần cài đặt kênh).<br>❌ <b>Đáp án 4 (Sai):</b> Vì quyết định không nhờ cài đặt kênh tivi nên nhờ làm lại báo giá — Sai lý do làm lại báo giá; lý do là vì phát sinh thêm việc ghé nhà bạn vận chuyển tivi chứ không phải hủy dịch vụ cài kênh."
         },
         {
           "id": 325,
@@ -3879,7 +3879,7 @@ window.JLPT_DATA[7] = {
             "無意識に嬉しい表情になり、その結果として嬉しい感情が起きる。"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>Phân tích:</b> Khi thấy người đối diện vui, ta vô thức bắt chước biểu cảm đó (ついその表情を写し取ってしまう), và khi đã có biểu cảm vui thì tín hiệu thần kinh vui vẻ trong não được kích hoạt &rarr; <b>Đáp án 4</b>."
+          "explanation": "<b>❓ Câu hỏi:</b> Theo tác giả, khi nhìn thấy biểu cảm vui vẻ của đối phương thì con người sẽ như thế nào?<br><b>📌 Dữ kiện bài đọc:</b> Bài viết nêu quy trình: thấy người đối diện có vẻ vui → vô thức sao chép biểu cảm đó (ついその表情を写し取ってしまう) → khi đã có biểu cảm vui thì tín hiệu thần kinh lúc vui trong não bị kích hoạt (嬉しい時に脳に起こる神経信号が誘発される), tức cảm giác vui xuất hiện theo sau biểu cảm.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Đọc ra cảm xúc vui từ biểu cảm đối phương rồi nảy sinh cảm xúc tương tự — Thiếu bước trung gian cốt lõi là <i>vô thức bắt chước biểu cảm</i> trước rồi biểu cảm mới kích hoạt não.<br>❌ <b>Đáp án 2 (Sai):</b> Nhờ biểu cảm đối phương mà não hết căng thẳng, từ đó tự nhiên mỉm cười — Đảo ngược nhân quả; bài đọc nói chính việc <i>bị cuốn theo cười theo</i> (つい笑ってしまうと) mới giúp giải tỏa căng thẳng của não.<br>❌ <b>Đáp án 3 (Sai):</b> Vô thức có biểu cảm giống đối phương để cố gắng chia sẻ cảm xúc vui — Sai mục đích; phản ứng bắt chước biểu cảm diễn ra vô thức (つい), không phải hành động có chủ đích muốn chia sẻ cảm xúc.<br>✅ <b>Đáp án 4 (Đúng):</b> Vô thức mang biểu cảm vui vẻ, và kết quả là cảm xúc vui nảy sinh — Khớp chính xác trình tự nhân quả trong bài: vô thức bắt chước biểu cảm → kích hoạt tín hiệu thần kinh vui trong não."
         },
         {
           "id": 326,
@@ -3894,7 +3894,7 @@ window.JLPT_DATA[7] = {
             "誤りのあった図表を再度修正する。"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>Phân tích:</b> Biểu đồ mới làm xong đã đính kèm trong email này để xác nhận trước (5 bảng lỗi đang sửa, cuối tuần mới gửi) &rarr; <b>Đáp án 2</b>."
+          "explanation": "<b>❓ Câu hỏi:</b> Sau khi nhận email này, việc đầu tiên cô Aoyama phải làm là gì?<br><b>📌 Dữ kiện bài đọc:</b> Biên tập viên Kawanami gửi đính kèm 1 biểu đồ bổ sung vừa hoàn thành để cô Aoyama kiểm tra (添付いたします。ご確認をお願いします). Còn 5 bảng biểu bị lỗi hiện vẫn đang sửa, dự kiến trong tuần này mới gửi sau.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Tạo một biểu đồ mới — Sai chủ thể thực hiện; bên nhà xuất bản đã tạo xong biểu đồ mới theo chỉ thị của cô Aoyama rồi.<br>✅ <b>Đáp án 2 (Đúng):</b> Kiểm tra biểu đồ mới được tạo — Khớp hoàn toàn vì biểu đồ này đã được đính kèm ngay trong email cùng lời nhờ 「ご確認をお願いします」.<br>❌ <b>Đáp án 3 (Sai):</b> Kiểm tra phần chỉnh sửa của các bảng biểu bị lỗi — Sai trình tự thời gian; 5 bảng lỗi hiện vẫn đang sửa (現在修正中), cuối tuần mới gửi nên chưa thể kiểm tra ngay lúc này.<br>❌ <b>Đáp án 4 (Sai):</b> Tự sửa lại lần nữa các bảng biểu bị lỗi — Sai vai trò; việc sửa do bên nhà xuất bản làm, cô Aoyama chỉ kiểm tra và báo lại nếu cần sửa thêm."
         },
         {
           "id": 327,
@@ -3909,7 +3909,7 @@ window.JLPT_DATA[7] = {
             "他者に頼らず自分の責任を果たすことができたら、誇りを持つべきである。"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>Phân tích:</b> Tác giả khẳng định việc nhờ cậy người khác để hoàn thành trách nhiệm của mình không phải trốn tránh và không có gì đáng xấu hổ &rarr; <b>Đáp án 1</b>."
+          "explanation": "<b>❓ Câu hỏi:</b> Điều tác giả muốn nói là gì?<br><b>📌 Dữ kiện bài đọc:</b> Tác giả khẳng định có những lúc ta phải nhờ cậy người khác để hoàn thành trách nhiệm (責任を果たすために、他者を頼らなければならないときがある), điều đó không phải trốn tránh trách nhiệm và không có gì đáng xấu hổ (それは恥ずかしいことではない).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Không cần phải cảm thấy xấu hổ khi nhờ cậy người khác để hoàn thành trách nhiệm của mình — Khớp hoàn toàn với thông điệp xuyên suốt bài đọc.<br>❌ <b>Đáp án 2 (Sai):</b> Khi ôm đồm nhiều việc thì cứ để người khác gánh vác/hoàn thành trách nhiệm thay — Sai bản chất; bài nhấn mạnh ta vẫn là chủ thể chịu trách nhiệm (責任の主体として), chỉ mượn sức người khác để <i>tự mình</i> hoàn thành trách nhiệm.<br>❌ <b>Đáp án 3 (Sai):</b> So với việc nhờ cậy người khác, không hoàn thành được trách nhiệm mới đáng xấu hổ hơn — Bài đọc không hề đặt phép so sánh mức độ xấu hổ này.<br>❌ <b>Đáp án 4 (Sai):</b> Nếu có thể tự hoàn thành trách nhiệm mà không nhờ ai thì nên tự hào — Trái ngược tinh thần bài viết; tác giả khuyên hãy sống ngẩng cao đầu đầy tự hào ngay cả khi biết mượn tay người khác để hoàn thành trách nhiệm."
         },
         {
           "id": 328,
@@ -3924,7 +3924,7 @@ window.JLPT_DATA[7] = {
             "相手が欲しいものだろうと思ったのに、そうではなかったものを贈ること"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>Phân tích:</b> Mang 3 cuốn sách tranh tặng nhưng nhà đó đã có cả 3 cuốn rồi (tưởng họ muốn nhưng hóa ra không phải) &rarr; <b>Đáp án 4</b>."
+          "explanation": "<b>❓ Câu hỏi:</b> 「そんなこと」 (chuyện như thế) là chuyện như thế nào?<br><b>📌 Dữ kiện bài đọc:</b> Ngay trước 「そんなこと」, tác giả kể: từng chọn mua 3 cuốn sách tranh mang tặng gia đình có con nhỏ (tưởng rằng họ sẽ thích/cần), nhưng hóa ra cả 3 cuốn đó họ đều đã có sẵn rồi (どの本もすでにお持ちでした).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Đã từng tặng đối phương trước đây nhưng lại tặng trùng món giống hệt — Sai chi tiết; bài không nói 3 cuốn sách kia là do chính tác giả từng tặng trước đó.<br>❌ <b>Đáp án 2 (Sai):</b> Món mình tặng trùng khớp với thứ đối phương đang muốn — Trái ngược hoàn toàn với tình huống họ đã có sẵn cả 3 cuốn.<br>❌ <b>Đáp án 3 (Sai):</b> Không biết người khác đã tặng nên tặng món giống hệt — Suy diễn chi tiết không có trong bài; bài không đề cập ai đã mua hay tặng 3 cuốn sách đó trước.<br>✅ <b>Đáp án 4 (Đúng):</b> Tưởng là món đối phương sẽ muốn nhưng hóa ra lại tặng thứ không phải như vậy — Khớp chính xác câu chuyện suy đoán chọn quà tặng nhưng người nhận đã có sẵn rồi."
         },
         {
           "id": 329,
@@ -3939,7 +3939,7 @@ window.JLPT_DATA[7] = {
             "相手が欲しいものを贈れば、どんなものでも強い印象が与えられる。"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>Phân tích:</b> Dù không đúng thứ người nhận muốn, món quà được chọn bằng cả tấm lòng suy nghĩ cho đối phương vẫn có thể gợi nhớ và khơi dậy cảm xúc nơi họ &rarr; <b>Đáp án 1</b>."
+          "explanation": "<b>❓ Câu hỏi:</b> Điều tác giả muốn nói là gì?<br><b>📌 Dữ kiện bài đọc:</b> Ý nghĩa của quà tặng nằm ở tấm lòng muốn trao tặng chứ không chỉ ở vật chất. Dù khác với thứ người nhận mong muốn, món quà được đối phương suy nghĩ kỹ lưỡng để chọn vẫn có khả năng gợi nhớ, tạo dựng mối quan hệ và khơi dậy cảm xúc trong lòng người nhận (感情を喚起する可能性があります / 相手のなかに目に見えない何かを生み出す).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Dù là món gì, món quà được chọn bằng sự suy nghĩ dành cho đối phương vẫn có thể lay động lòng người nhận — Khớp hoàn toàn với ý đoạn cuối bài.<br>❌ <b>Đáp án 2 (Sai):</b> Qua số tiền của món quà cũng có thể thể hiện mình nghĩ cho đối phương nhiều đến mức nào — Trái ý bài đọc; tác giả nói sự bất định về giá tiền hay món đồ mới tạo ý nghĩa đặc biệt, không bảo dùng giá tiền để đo tấm lòng.<br>❌ <b>Đáp án 3 (Sai):</b> Nếu tặng món quà đọng lại trong lòng đối phương thì có thể tạo quan hệ tốt — Thiếu yếu tố cốt lõi là <i>tấm lòng suy nghĩ cho đối phương khi chọn quà</i>, đồng thời biến điều vốn là kết quả (đọng lại trong lòng) thành điều kiện.<br>❌ <b>Đáp án 4 (Sai):</b> Nếu tặng thứ đối phương muốn thì món gì cũng gây ấn tượng mạnh — Trái ngược quan điểm bài viết; tác giả cho rằng tặng đúng món được chỉ định chỉ giống như trả tiền hộ hay trao đổi hàng hóa."
         },
         {
           "id": 330,
@@ -3954,7 +3954,7 @@ window.JLPT_DATA[7] = {
             "森林より、草原や低い木の林に棲む密度のほうが高い。"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>Phân tích:</b> Đoạn 1: Tổng trọng lượng nhện (~25 triệu tấn) gần bằng tổng trọng lượng của tất cả các loài chim (27 triệu tấn) &rarr; <b>Đáp án 2</b>."
+          "explanation": "<b>❓ Câu hỏi:</b> Về loài nhện sống trên toàn Trái Đất, ý nào khớp với điều tác giả nêu?<br><b>📌 Dữ kiện bài đọc:</b> Đoạn 1–2 nêu các số liệu: tổng trọng lượng nhện toàn cầu khoảng 25 triệu tấn, bằng khoảng nửa tổng trọng lượng các loài thú hoang dã (đã trừ người và gia súc: 47 triệu tấn), và gần bằng tổng trọng lượng tất cả các loài chim (27 triệu tấn). Nơi có mật độ nhện cao nhất là rừng; đồng cỏ và rừng cây bụi chỉ bằng nửa mật độ đó.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Số lượng nhiều đến mức tổng trọng lượng bằng khoảng nửa tổng trọng lượng của tất cả con người và gia súc — Sai chi tiết 「除いた」; bài nói là bằng nửa tổng trọng lượng thú hoang dã <i>trừ</i> con người và gia súc ra.<br>✅ <b>Đáp án 2 (Đúng):</b> Số lượng rất nhiều, tổng trọng lượng gần bằng tổng trọng lượng của tất cả các loài chim — Khớp chính xác số liệu 25 triệu tấn gần bằng 27 triệu tấn của các loài chim (すべての鳥の体重2700万トンとほぼ同じ).<br>❌ <b>Đáp án 3 (Sai):</b> Số lượng sống ở rừng nhiều nhất, chiếm một nửa toàn bộ — Sai số liệu; bài chỉ nói ở đồng cỏ có mật độ bằng một nửa so với rừng, không nói nhện ở rừng chiếm một nửa tổng số toàn cầu.<br>❌ <b>Đáp án 4 (Sai):</b> Mật độ sống ở đồng cỏ và rừng cây bụi cao hơn ở rừng — Ngược hoàn toàn với bài đọc (rừng cao nhất, đồng cỏ và rừng cây bụi chỉ bằng một nửa mật độ của rừng)."
         },
         {
           "id": 331,
@@ -3969,7 +3969,7 @@ window.JLPT_DATA[7] = {
             "クモに食べられていた昆虫が農作物を食べるので、収穫量が減る。"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>Phân tích:</b> Nếu nhện biến mất, côn trùng vốn bị nhện ăn thịt sẽ sinh sôi mạnh và ăn cây trồng, khiến sản lượng thu hoạch giảm &rarr; <b>Đáp án 4</b>."
+          "explanation": "<b>❓ Câu hỏi:</b> Theo tác giả, nếu nhện biến mất thì sẽ có ảnh hưởng gì?<br><b>📌 Dữ kiện bài đọc:</b> Đoạn cuối nêu rõ: nhện ăn chủ yếu là côn trùng (30~60% tổng lượng côn trùng). Nếu nhện biến mất, côn trùng thoát khỏi kẻ săn mồi sẽ tăng mạnh về số lượng và ăn thực vật/hoa màu, làm giảm sản lượng thu hoạch nông sản (農地では収穫できる作物の量が減るかもしれません).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Côn trùng sẽ ăn được nông sản vốn do nhện ăn nên côn trùng tăng lên — Sai kiến thức bài đọc; nhện ăn côn trùng chứ không ăn nông sản.<br>❌ <b>Đáp án 2 (Sai):</b> Côn trùng vốn ăn nhện sẽ chuyển sang ăn nông sản nên sản lượng giảm — Đảo ngược quan hệ ăn thịt: nhện ăn côn trùng, không phải côn trùng ăn nhện.<br>❌ <b>Đáp án 3 (Sai):</b> Côn trùng vốn bị nhện ăn sẽ giúp cây trồng phát triển nên sản lượng tăng — Trái ngược hoàn toàn; côn trùng ăn phá cây trồng khiến sản lượng giảm chứ không giúp cây lớn.<br>✅ <b>Đáp án 4 (Đúng):</b> Côn trùng vốn bị nhện ăn sẽ ăn nông sản nên sản lượng thu hoạch giảm — Khớp chính xác chuỗi nhân quả ở hai đoạn cuối bài."
         },
         {
           "id": 332,
@@ -3984,7 +3984,7 @@ window.JLPT_DATA[7] = {
             "指摘されてはじめて気づき、なぜその場で指摘してくれなかったのかと思う。"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>Phân tích:</b> Đoạn 2: Để sau mới mắng thì đương sự đã quên mình làm gì, phản ứng lại kiểu 'lầm bầm chuyện gì thế' &rarr; <b>Đáp án 1</b>."
+          "explanation": "<b>❓ Câu hỏi:</b> Theo tác giả, nếu cấp trên để đến sau này mới chỉ ra lỗi nhỏ của cấp dưới thì cấp dưới sẽ thế nào?<br><b>📌 Dữ kiện bài đọc:</b> Đoạn 2 viết: 「のちに叱ったときは当人は小さなミスだから、自分のしたことを忘れています。そのうえ、なんのことをぶつぶついってるんだと反発したり、あんなことをまだ根に持っていたのかと思って、しつこく険悪な上司だというイメージを与えてしまったりする」 (Đương sự đã quên mình làm gì, nên phản kháng kiểu 'lầm bầm chuyện gì thế' và nghĩ cấp trên thù dai, xấu tính).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Không hiểu vì sao bị nhắc nhở và cảm thấy bất mãn với việc bị chỉ trích — Khớp chính xác với việc đã quên lỗi nhỏ, thầm phản ứng 「なんのことをぶつぶついってるんだ」 và có ác cảm với sếp.<br>❌ <b>Đáp án 2 (Sai):</b> Dù bị nhắc cũng không nhớ ra và khăng khăng mình không mắc lỗi — Suy diễn quá mức; bài không nói cấp dưới chối tội hay khẳng định mình không làm sai.<br>❌ <b>Đáp án 3 (Sai):</b> Phản kháng không chịu kiểm điểm và gây ra lỗi nghiêm trọng hơn — Không được đề cập trong bài đọc.<br>❌ <b>Đáp án 4 (Sai):</b> Bị nhắc mới nhận ra và trách tại sao lúc đó không nhắc luôn — Sai với bài đọc; cấp dưới quên luôn chuyện đã làm và thấy sếp lải nhải/thù dai, không phải nhận ra lỗi rồi trách sếp nhắc muộn."
         },
         {
           "id": 333,
@@ -3999,7 +3999,7 @@ window.JLPT_DATA[7] = {
             "ほかの部下も含め一緒にミスの原因を考えたうえで、責任を持って対処させる。"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>Phân tích:</b> Đoạn 3: Với lỗi lớn, việc mắng để sau; trước hết động viên cả đương sự và cấp dưới khác cùng xử lý sự cố, xong xuôi rồi mới nhắc nhở kỹ và tìm nguyên nhân &rarr; <b>Đáp án 3</b>."
+          "explanation": "<b>❓ Câu hỏi:</b> Theo tác giả, đối với cấp dưới mắc lỗi lớn thì cấp trên nên làm thế nào?<br><b>📌 Dữ kiện bài đọc:</b> Đoạn 3 viết: với lỗi lớn thì để việc mắng lại sau (叱るのはあとまわし), ưu tiên khắc phục hậu quả. Cấp trên phải động viên cả người mắc lỗi lẫn các nhân viên khác cùng đứng ra xử lý (当人も含め、ほかの部下も督励しながら、先頭に立って事に当たらなければならない). Sau khi xử lý xong mới nhắc nhở kỹ lưỡng và tìm nguyên nhân (その処理が終わってから、じっくりと注意し、ミスの原因をつかむ).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Không cho cấp dưới xử lý lỗi mà nhắc nhở để họ tự kiểm điểm — Trái ngược hoàn toàn; bài yêu cầu cho cả đương sự tham gia xử lý sự cố trước.<br>❌ <b>Đáp án 2 (Sai):</b> Không nhắc nhở cho đến khi cấp dưới hết sốc — Sai mốc thời gian; mốc để bắt đầu nhắc nhở kỹ là <i>sau khi xử lý xong sự cố</i> (その処理が終わってから), không phải chờ hết sốc.<br>✅ <b>Đáp án 3 (Đúng):</b> Cùng xử lý sự cố với cả những cấp dưới khác trước, sau đó mới nhắc nhở cẩn thận — Khớp chính xác quy trình 2 bước tác giả đưa ra ở đoạn 3.<br>❌ <b>Đáp án 4 (Sai):</b> Cùng các cấp dưới khác tìm nguyên nhân trước rồi mới giao trách nhiệm xử lý — Đảo ngược trình tự; phải ưu tiên xử lý sự cố trước rồi mới tìm nguyên nhân sau."
         },
         {
           "id": 334,
@@ -4014,7 +4014,7 @@ window.JLPT_DATA[7] = {
             "いろいろな情報が与えられるので、どれに価値があるのか分からない。"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>Phân tích:</b> Đoạn 3–4: Quá nhiều thông tin ập vào cùng lúc và hình ảnh trôi đi liên tục nên không có thời gian dừng lại để suy nghĩ &rarr; <b>Đáp án 3</b>."
+          "explanation": "<b>❓ Câu hỏi:</b> Tác giả nêu vấn đề của TV là gì?<br><b>📌 Dữ kiện bài đọc:</b> Đoạn 3–4 chỉ ra: nhiều thông tin (biểu cảm, giọng nói, không khí, chữ chạy trên màn hình...) cùng lúc ập vào đầu; nhưng khi định suy ngẫm về thông tin đó thì hình ảnh cứ trôi tiếp sang diễn biến mới nên không có thời gian dừng lại suy nghĩ (立ち止まって思考をめぐらせている暇がない).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Ấn tượng hình ảnh quá mạnh nên không nảy sinh ý định tự suy nghĩ gì — Sai nguyên nhân; bài nói ngay cả khi <i>muốn</i> suy nghĩ (考えをめぐらせようとしても) cũng không kịp vì hình ảnh trôi quá nhanh.<br>❌ <b>Đáp án 2 (Sai):</b> Diễn biến hình ảnh quá nhanh nên chỉ những điều ấn tượng mới đọng lại trong đầu — Lệch trọng tâm; bài chỉ nhắc câu nói ấn tượng được chạy chữ to (テロップ), không kết luận chỉ điều ấn tượng mới đọng lại.<br>✅ <b>Đáp án 3 (Đúng):</b> Bị đưa cho lượng lớn thông tin liên tiếp nên không có thời gian tự suy nghĩ về chúng — Khớp trực tiếp với đoạn 3–4 về dòng thông tin ồ ạt khiến người xem không kịp dừng lại tư duy.<br>❌ <b>Đáp án 4 (Sai):</b> Nhận quá nhiều thông tin nên không biết thông tin nào có giá trị — Không hề được đề cập trong bài đọc."
         },
         {
           "id": 335,
@@ -4029,7 +4029,7 @@ window.JLPT_DATA[7] = {
             "好きなときに自分のペースで読め、孤独を感じないから"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>Phân tích:</b> Đoạn 1: Đọc sách giúp não nhận kích thích và suy nghĩ liên tục, nhờ đó không có thời gian để cảm thấy cô đơn &rarr; <b>Đáp án 2</b>."
+          "explanation": "<b>❓ Câu hỏi:</b> Tại sao tác giả lại nói việc đọc sách 「おすすめだ」 (được khuyên dùng)?<br><b>📌 Dữ kiện bài đọc:</b> Đoạn 1 nêu: đọc sách giúp não nhận kích thích và liên tục vận động suy nghĩ (tán thành, phản đối, nhập tâm), nhờ đó não không còn thời gian rảnh để cảm thấy cô đơn (脳に刺激が入り、それによっていろいろ思考がめぐっているということは、脳は孤独を感じている暇がないってことだ). Cuối bài nhắc lại đọc sách cho phép giao tiếp trong não bộ (脳内コミュニケーション).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Nhận được nhiều loại thông tin nên có thể chạy trốn khỏi sự cô đơn — Sai vì việc nhiều thông tin ập vào là đặc điểm của TV (vốn không giúp xua tan cô đơn hiệu quả), không phải lý do khuyên đọc sách.<br>✅ <b>Đáp án 2 (Đúng):</b> Vì não nhận kích thích và phải suy nghĩ, nhờ đó khó cảm thấy cô đơn hơn — Khớp chính xác lập luận ở đoạn 1 và câu kết của bài.<br>❌ <b>Đáp án 3 (Sai):</b> Vì nhận ra mình có cùng cảm xúc với tác giả nên nỗi cô đơn được an ủi — Sai chi tiết; bài nói người đọc có thể tán thành <i>hoặc phản đối</i> ý kiến tác giả để tự suy nghĩ, không phải chỉ tìm sự đồng cảm.<br>❌ <b>Đáp án 4 (Sai):</b> Vì có thể đọc theo nhịp độ riêng vào lúc mình thích nên không thấy cô đơn — Tuy đúng về mặt thực tế nhưng không phải lý do cốt lõi được nêu trong bài đọc."
         },
         {
           "id": 336,
@@ -4044,7 +4044,7 @@ window.JLPT_DATA[7] = {
             "Aは勉強する時間と場所を決めたほうがいいと述べ、Bは簡単に達成できる目標を立てたほうがいいと述べている。"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>Phân tích:</b> Bài A khuyên quyết định trước thời gian và địa điểm học; Bài B khuyên đặt mục tiêu nhỏ dễ đạt được (như 5 phút, 1 trang) &rarr; <b>Đáp án 4</b>."
+          "explanation": "<b>❓ Câu hỏi:</b> Về phương pháp biến việc học thành thói quen, bài A và bài B nêu như thế nào?<br><b>📌 Dữ kiện bài đọc:</b> Bài A khuyên quyết định trước học lúc nào, ở đâu và gắn kèm hành vi thường ngày (いつ、どこで勉強するのかを決めておく / 日常的な行為とセットにして行う). Bài B khuyên đặt mục tiêu một ngày thật nhỏ, dễ làm như đọc 5 phút hay làm 1 trang (一日の目標を小さくすること / 少しの努力でできることにする).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Cả A và B đều khuyên làm hành động cố định vào giờ cố định mỗi ngày — Sai với bài B; bài B không yêu cầu giờ cố định mà khuyên đặt mục tiêu nhỏ rồi tăng dần.<br>❌ <b>Đáp án 2 (Sai):</b> Cả A và B đều khuyên giữ lượng học mỗi ngày cố định — Sai cả hai; bài B còn nói rõ sau khi quen rồi có thể thay đổi dần thời lượng và nội dung (少しずつ変えていけばいい).<br>❌ <b>Đáp án 3 (Sai):</b> A khuyên làm kèm hành vi khác, B khuyên cố định thời lượng và nội dung — Sai vế B; bài B khuyên bắt đầu nhỏ và điều chỉnh dần về sau chứ không cố định.<br>✅ <b>Đáp án 4 (Đúng):</b> A khuyên quyết định trước thời gian và địa điểm học, còn B khuyên đặt mục tiêu dễ đạt được — Khớp chính xác lời khuyên cốt lõi của cả hai bài."
         },
         {
           "id": 337,
@@ -4059,7 +4059,7 @@ window.JLPT_DATA[7] = {
             "勉強に対して不安を感じなくなる。"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>Phân tích:</b> Bài A: 「やる気が出ないこともある。しかし、勉強が習慣になれば、そんなときも勉強を無理なく進めていくことができる」; Bài B: 「やる気がわいてこない日が時々あっても、ふだん通り勉強を行うことができる」 &rarr; <b>Đáp án 1</b>."
+          "explanation": "<b>❓ Câu hỏi:</b> Điểm chung mà cả A và B cùng nêu về lợi ích của việc biến học tập thành thói quen là gì?<br><b>📌 Dữ kiện bài đọc:</b> Bài A: 「一時的にやる気が出ないこともある。しかし、勉強が習慣になれば、そんなときも勉強を無理なく進めていくことができる」. Bài B: 「やる気がわいてこない日が時々あっても、ふだん通り勉強を行うことができる」. Cả hai đều nhấn mạnh ngay cả lúc không có động lực vẫn học được.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Trở nên có thể bắt tay vào học ngay cả khi không có động lực/hứng thú — Khớp hoàn toàn với ý chung được nêu rõ ở cả bài A và bài B.<br>❌ <b>Đáp án 2 (Sai):</b> Trở nên có thể tự tin vào bản thân — Chỉ có bài A nhắc tới (自信にもなり), bài B không đề cập.<br>❌ <b>Đáp án 3 (Sai):</b> Dù lượng học ít vẫn dễ ra kết quả — Sai; bài B chỉ nói học ít dễ bắt đầu/duy trì chứ không nói học ít mà dễ ra kết quả, còn bài A không bàn chuyện lượng học ít.<br>❌ <b>Đáp án 4 (Sai):</b> Không còn cảm thấy bất an với việc học — Sai; bài B có nhắc tới việc sợ học ít sẽ bất an, không phải lợi ích chung của việc tạo thói quen."
         },
         {
           "id": 338,
@@ -4074,7 +4074,7 @@ window.JLPT_DATA[7] = {
             "人生に迷わないように、自分が達成できるものにすべきだ。"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>Phân tích:</b> Đoạn 1–3: Mục tiêu là cột mốc chỉ đường (道しるべ) giúp ta không lạc hướng trên chặng đường dài của cuộc đời &rarr; <b>Đáp án 2</b>."
+          "explanation": "<b>❓ Câu hỏi:</b> Tác giả nêu như thế nào về mục tiêu (目標)?<br><b>📌 Dữ kiện bài đọc:</b> Đoạn 1–3 viết: mục tiêu chỉ là một cột mốc chỉ đường (道しるべ) trong quá trình sống; trên chặng đường dài của cuộc đời, cần có mục tiêu để không đánh mất phương hướng (方向を見失わないためにも目標という存在が必要なのです).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Sau khi đạt được một mục tiêu thì nên đặt mục tiêu tiếp theo — Không được đề cập trong bài đọc.<br>✅ <b>Đáp án 2 (Đúng):</b> Trong quá trình sống, mục tiêu giúp ta không bị lạc hướng trên con đường đi — Diễn đạt tương đương chính xác ý 「生きていく過程の一つ… 方向を見失わないためにも目標という存在が必要」.<br>❌ <b>Đáp án 3 (Sai):</b> Đến đích cuối cùng của cuộc đời mới hiểu được ý nghĩa của mục tiêu — Sai ý bài đọc; bài chỉ ví tuổi thọ trung bình khoảng 80 tuổi như đích cuối, không nói đến lúc chết mới hiểu ý nghĩa mục tiêu.<br>❌ <b>Đáp án 4 (Sai):</b> Để không lạc lối trong đời, nên chọn mục tiêu bản thân có thể đạt được — Sai trọng tâm; tác giả khuyên đặt mục tiêu ở gần bên cạnh (横に置く) để đồng hành, không bàn tiêu chí chọn mục tiêu dễ đạt."
         },
         {
           "id": 339,
@@ -4089,7 +4089,7 @@ window.JLPT_DATA[7] = {
             "目標を重荷に感じたら、いつでも変えられるから"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>Phân tích:</b> Đặt mục tiêu hai bên mình giúp luôn sống cùng mục tiêu (ý thức được), mà không bị trở thành gánh nặng hay bị trói buộc quá mức &rarr; <b>Đáp án 2</b>."
+          "explanation": "<b>❓ Câu hỏi:</b> Bài viết có câu 「自分の前に置くのではなく、横に置く」 (không đặt trước mặt mà đặt ở bên cạnh), tại sao đặt ở bên cạnh lại tốt?<br><b>📌 Dữ kiện bài đọc:</b> Bài đọc giải thích: nếu đặt quá xa phía trước thì mục tiêu dễ thành \"kỳ vọng\" rồi \"ảo tưởng\". Ngược lại, đặt ở hai bên mình (両脇に置く) thì luôn ở cùng mục tiêu (いつも目標と一緒にいる), không trở thành gánh nặng quá mức và không bị trói buộc quá mức (必要以上に重荷になることもないし、とらわれすぎることもない).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì biết ngay được đã đạt mục tiêu hay chưa — Không được đề cập trong bài.<br>✅ <b>Đáp án 2 (Đúng):</b> Vì không bị trói buộc quá mức bởi mục tiêu mà vẫn có thể luôn ý thức được về nó — Khớp chính xác với 「いつも目標と一緒にいる」 (luôn đồng hành/ý thức) và 「とらわれすぎることもない」 (không bị trói buộc quá mức).<br>❌ <b>Đáp án 3 (Sai):</b> Vì luôn nhìn thấy mục tiêu nên có thể tin rằng mình sẽ đạt được — Suy diễn sai; bài không nói việc nhìn thấy giúp tin là sẽ đạt được.<br>❌ <b>Đáp án 4 (Sai):</b> Vì nếu thấy mục tiêu là gánh nặng thì lúc nào cũng có thể đổi — Sai chi tiết; bài nói đặt bên cạnh khiến nó <i>không trở thành gánh nặng quá mức</i>, không nhắc tới việc thay đổi mục tiêu."
         },
         {
           "id": 340,
@@ -4104,7 +4104,7 @@ window.JLPT_DATA[7] = {
             "便利な生活は危険でもあるので、以前の生活に戻りたい。"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>Phân tích:</b> Hai đoạn cuối: Thời đại quá hướng về 'tiện lợi', tác giả cố tình không muốn chạy theo phía trước mà muốn sống analog, không bị cuốn theo sự tiện lợi như số đông &rarr; <b>Đáp án 1</b>."
+          "explanation": "<b>❓ Câu hỏi:</b> Tác giả nghĩ thế nào về cách sống của bản thân mình?<br><b>📌 Dữ kiện bài đọc:</b> Hai đoạn cuối tác giả viết: thời đại hiện nay mọi người lao về phía \"tiện lợi\" một cách đáng sợ (みんなが「便利」という方向に向かっている), nên tác giả càng không muốn chạy theo phía trước, mà muốn ngoái lại phía sau và cố tình sống theo kiểu analog (あえてアナログに生きる / なるべく前に行きたくない).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Không muốn bị cuốn trôi theo sự tiện lợi như số đông mọi người trong xã hội — Khớp hoàn toàn với thái độ không muốn chạy theo trào lưu \"tiến về phía tiện lợi\" của xã hội.<br>❌ <b>Đáp án 2 (Sai):</b> Muốn vứt bỏ sự tiện lợi để thử sống khác người — Sai sắc thái; tác giả không tuyên bố vứt bỏ hoàn toàn mọi sự tiện lợi hay sống chỉ để tỏ ra khác biệt, mà vì thấy tốc độ chạy theo tiện lợi đáng sợ nên muốn chậm lại/nhìn lại.<br>❌ <b>Đáp án 3 (Sai):</b> Dù sống cuộc sống tiện lợi nhưng không muốn quên con đường mình đã đi — Chưa đúng trọng tâm đoạn kết; tác giả thực sự có xu hướng cố tình sống kiểu analog, né tránh lao theo sự tiện lợi.<br>❌ <b>Đáp án 4 (Sai):</b> Vì cuộc sống tiện lợi nguy hiểm nên muốn quay trở lại cuộc sống trước đây — Suy diễn quá đà; 「後ろへ来いよ」 là cách ví von việc ngoái nhìn quá khứ và giữ nhịp sống analog chứ không phải quay ngược về sinh hoạt thời xưa."
         },
         {
           "id": 341,
@@ -4119,7 +4119,7 @@ window.JLPT_DATA[7] = {
             "西田さん"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>Phân tích:</b> Điều kiện: dùng ≥2 nguyên liệu trong danh sách, ≤30 phút, ≤1,000 yên, sống/làm việc/học tại thành phố.<br>- Hao: 40 phút ❌<br>- Nakamura: chỉ 1 nguyên liệu trong danh sách (米) ❌<br>- Matt: làm việc tại Aohara, dùng トマト・きゅうり (2 loại), 15 phút, 350 yên ⭕<br>- Nishida: 1,290 yên ❌<br>Vậy chọn <b>マットさん (Đáp án 3)</b>."
+          "explanation": "<b>❓ Câu hỏi:</b> Trong 4 người dưới đây, ai có thể đăng ký tham gia cuộc thi công thức nấu ăn?<br><b>📌 Dữ kiện bài đọc:</b> Điều kiện hợp lệ: (1) Sống/làm việc/học đại học tại 青原市 (hoặc học THCS/THPT tại 青原市), (2) Dùng từ 2 nguyên liệu trở lên trong danh sách [トマト、きゅうり、たまねぎ、なす、たまご、とり肉、米], (3) Thời gian nấu ≤ 30 phút, (4) Chi phí nguyên liệu ≤ 1,000円.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> ハオさん — Thời gian nấu 40 phút, vượt quá giới hạn tối đa 30 phút.<br>❌ <b>Đáp án 2 (Sai):</b> 中村さん — Trong các nguyên liệu (米、くり、にんじん) chỉ có duy nhất 1 loại nằm trong danh sách quy định (米), không đủ yêu cầu từ 2 loại trở lên.<br>✅ <b>Đáp án 3 (Đúng):</b> マットさん — Đáp ứng đủ mọi điều kiện: dù sống ở 木山市 nhưng làm việc tại công ty trong 青原市 (đạt tư cách 一般の部), dùng 2 nguyên liệu trong danh sách (トマト、きゅうり), thời gian 15 phút (≤ 30 phút), chi phí 350円 (≤ 1,000円).<br>❌ <b>Đáp án 4 (Sai):</b> 西田さん — Chi phí nguyên liệu là 1,290円, vượt quá mức tối đa 1,000円."
         },
         {
           "id": 342,
@@ -4134,7 +4134,7 @@ window.JLPT_DATA[7] = {
             "2枚の応募用紙に1品ずつレシピを書いて、6月24日必着で農業課に郵送する"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>Phân tích:</b> Mỗi tờ phiếu đăng ký chỉ ghi 1 món (応募用紙1枚あたり1品) -> cần 2 tờ cho 2 món. Học sinh cấp 3 học tại trường trong thành phố Aohara nộp tại trường trước ngày 20/6 &rarr; <b>Đáp án 3</b>."
+          "explanation": "<b>❓ Câu hỏi:</b> Bạn Hayashi là học sinh THPT đang học tại trường cấp 3 trong thành phố 青原市, muốn nộp 2 công thức nấu ăn. Bạn Hayashi phải làm thế nào?<br><b>📌 Dữ kiện bài đọc:</b> Mục 3 quy định: mỗi tờ phiếu đăng ký chỉ ghi 1 món (応募用紙1枚あたり1品のレシピを記入) → 2 món cần 2 tờ phiếu. Mục 4 quy định: học sinh đang học tại trường THCS/THPT trong thành phố 青原市 phải nộp tại trường mình đang học chậm nhất ngày 20/6 (6月20日（月）までに在籍する学校に提出).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Viết 2 món vào 1 tờ phiếu rồi nộp tại trường trước ngày 20/6 — Sai cách ghi phiếu; quy định bắt buộc mỗi tờ chỉ ghi 1 món.<br>❌ <b>Đáp án 2 (Sai):</b> Viết 2 món vào 1 tờ phiếu rồi gửi bưu điện tới Phòng Nông nghiệp trước 24/6 — Sai cả số tờ phiếu (phải dùng 2 tờ) lẫn nơi/hạn nộp (học sinh trường trong thành phố phải nộp ở trường trước 20/6).<br>✅ <b>Đáp án 3 (Đúng):</b> Viết mỗi món vào 1 tờ trên 2 tờ phiếu đăng ký rồi nộp tại trường trước ngày 20/6 — Khớp chính xác cả quy định 1 tờ/1 món lẫn quy định riêng cho học sinh cấp 2–3 trong thành phố.<br>❌ <b>Đáp án 4 (Sai):</b> Viết mỗi món vào 1 tờ trên 2 tờ phiếu rồi gửi bưu điện tới Phòng Nông nghiệp trước 24/6 — Sai nơi nộp và hạn nộp vì bỏ sót dòng ghi chú 「※」 dành riêng cho học sinh học tại trường trong thành phố 青原市."
         }
       ]
     },

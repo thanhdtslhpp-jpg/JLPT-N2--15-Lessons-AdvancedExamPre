@@ -2416,7 +2416,7 @@ window.JLPT_DATA[2] = {
             "自分のしていることに自信を持てなくなる。"
           ],
           "correctAnswer": 2,
-          "explanation": "A nói trẻ sẽ không muốn thử thách nữa (チャレンジすることをやめてしまう); B nói trẻ sợ thất bại nên bỏ cuộc trước cả khi thử thách (チャレンジする前からあきらめる). Cả hai đều chung ý trẻ không dám thử điều mới.<br><b>Đáp án đúng là 2</b>."
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Về đứa trẻ bị cha mẹ trách mắng khi thất bại, điểm nào được cả A và B cùng đề cập?<br><b>📌 Dẫn chứng:</b> Bài A viết: <i>「失敗したくないという気持ちが強くなりチャレンジすることをやめてしまうだろう」</i> (trẻ trở nên sợ thất bại và sẽ ngừng thử thách). Bài B viết: <i>「失敗することを恐れて、チャレンジする前からあきらめるようになってしまう」</i> (sợ thất bại nên bỏ cuộc ngay từ trước khi thử thách).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Không còn kể cho cha mẹ nghe chuyện thất bại nữa — Chỉ có bài A nhắc đến việc trẻ sẽ giấu giếm thất bại (失敗を隠すようになってしまう), bài B không đề cập.<br>✅ <b>Đáp án 2 (Đúng):</b> Không còn muốn thử làm những điều mới nữa — Khớp hoàn toàn với điểm chung của cả A (ngừng thử thách) và B (bỏ cuộc trước cả khi thử thách).<br>❌ <b>Đáp án 3 (Sai):</b> Không muốn thừa nhận mình đã thất bại — Không được cả A lẫn B đề cập (A nói trẻ nghĩ mình làm điều xấu rồi giấu đi, không phải không thừa nhận).<br>❌ <b>Đáp án 4 (Sai):</b> Trở nên không thể tự tin vào việc mình đang làm — Chỉ có bài B đề cập (自分の行動に自信が持てなくなり), bài A không nói đến điểm này."
         },
         {
           "id": 193,
@@ -2431,7 +2431,7 @@ window.JLPT_DATA[2] = {
             "Aは失敗を次に生かす方法をアドバイスするといいと述べ、Bは子供自身で対処できないことだけを手助けすればいいと述べている。"
           ],
           "correctAnswer": 3,
-          "explanation": "A khuyên cha mẹ cùng con suy nghĩ nguyên nhân và cách cải thiện; B khuyên cha mẹ nhẫn nại đứng nhìn để con tự tìm hiểu.<br><b>Đáp án đúng là 3</b>."
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Về cách ứng xử của cha mẹ khi con thất bại, A và B khuyên như thế nào?<br><b>📌 Dẫn chứng:</b> Bài A viết: <i>「子供と一緒になぜできなかったのか、どうすればうまくいくのかを考えることが大切だ」</i> (quan trọng là cùng con suy nghĩ tại sao không làm được và làm thế nào để tốt hơn). Bài B viết: <i>「親は助けたい気持ちを我慢して見守ることが大切だ…子供は自身で試行錯誤しながら何がいけなかったのか、次に成功するために何が必要かを考えようとする」</i> (cha mẹ nhẫn nại đứng nhìn để con tự mình thử sai và suy nghĩ nguyên nhân cũng như cách thành công).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Cả A và B đều nói cứ để tự con suy nghĩ xem tại sao thất bại — Sai với bài A, vì A khuyên cha mẹ <i>cùng suy nghĩ với con</i> (子供と一緒に考える) chứ không để con tự nghĩ một mình.<br>❌ <b>Đáp án 2 (Sai):</b> Cả A và B đều nói nên cùng con thử nghiệm phương pháp cải thiện — Sai với bài B, vì B khuyên cha mẹ không nên giúp đỡ hay đưa lời khuyên mà chỉ đứng nhìn.<br>✅ <b>Đáp án 3 (Đúng):</b> A nói nên cùng con suy nghĩ nguyên nhân và cách cải thiện, B nói nên đứng nhìn để tự con suy nghĩ nguyên nhân và cách cải thiện — Khớp chính xác tuyệt đối với cả hai bài.<br>❌ <b>Đáp án 4 (Sai):</b> A nói nên khuyên cách vận dụng thất bại cho lần sau, B nói chỉ nên giúp những việc con tự làm không nổi — Sai cả hai vế: A chỉ khuyên khi đã cùng nghĩ mà vẫn không hiểu; còn B nói tuyệt đối không giúp đỡ cũng không khuyên bảo (責めることもアドバイスもしないほうがいい)."
         },
         {
           "id": 194,
@@ -2446,7 +2446,7 @@ window.JLPT_DATA[2] = {
             "中村さん 5,020円、娘は無料"
           ],
           "correctAnswer": 4,
-          "explanation": "Đi từ 夏野港 và muốn ngồi ghế (loại hạng 2 phòng trải thảm, chọn hạng 1 rẻ nhất có ghế -> người lớn 5,020 yên). Bé 4 tuổi (dưới 6 tuổi) miễn phí!<br><b>Đáp án đúng là 4</b>."
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Anh/chị Nakamura định đi đảo Iwane từ cảng Natsuno cùng con gái 4 tuổi. Muốn đi càng rẻ càng tốt nhưng phải có ghế ngồi. Tiền vé của hai cha con là bao nhiêu?<br><b>📌 Dẫn chứng:</b> Tuyến 夏野港〜岩根島: hạng 2 (2等) giá 2,960 yên nhưng là phòng trải thảm không có ghế (いすの席はなく) → loại. Hạng có ghế rẻ nhất là hạng 1 (1等): người lớn 5,020 yên. Con gái 4 tuổi thuộc diện dưới 6 tuổi → miễn phí (6歳未満のお子様は無料です).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Nakamura 2,960 yên, con gái 1,480 yên — Sai cả hai: 2,960 yên là vé hạng 2 không có ghế ngồi, và trẻ 4 tuổi được miễn phí chứ không tính giá trẻ em (6–dưới 12 tuổi).<br>❌ <b>Đáp án 2 (Sai):</b> Nakamura 2,960 yên, con gái miễn phí — Sai vé người lớn vì 2,960 yên là hạng 2 (phòng trải thảm, không có ghế ngồi).<br>❌ <b>Đáp án 3 (Sai):</b> Nakamura 5,020 yên, con gái 2,510 yên — Sai vé con gái; trẻ dưới 6 tuổi được miễn phí, không phải trả giá trẻ em 2,510 yên.<br>✅ <b>Đáp án 4 (Đúng):</b> Nakamura 5,020 yên, con gái miễn phí — Đúng vé hạng 1 có ghế ngồi rẻ nhất tuyến Natsuno (5,020 yên) và miễn phí cho bé 4 tuổi."
         },
         {
           "id": 195,
@@ -2461,7 +2461,7 @@ window.JLPT_DATA[2] = {
             "10月21日（日）の17時までに、赤木港発着所に電話する。"
           ],
           "correctAnswer": 4,
-          "explanation": "Khởi hành 22/10 (Thứ 2) -> hạn đặt là ngày làm việc trước đó (21/10 CN). Trụ sở chính nghỉ Chủ Nhật, còn trạm bến cảng Akagi làm việc hàng ngày 9:00-17:00.<br><b>Đáp án đúng là 4</b>."
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Yuki định đi tàu khởi hành từ cảng Akagi vào thứ Hai ngày 22/10 để đến đảo Iwane. Cách đặt vé nào sau đây là đúng?<br><b>📌 Dẫn chứng:</b> Quy định: gọi điện cho Trụ sở chính Maruyama Kisen hoặc Trạm bến cảng khởi hành (赤木港発着所); hạn đặt là đến <i>ngày làm việc trước ngày khởi hành</i> (出発日の前営業日まで). Khởi hành thứ Hai 22/10:<br>• Trụ sở chính (丸山汽船本社): Chủ Nhật nghỉ, Thứ Bảy chỉ làm 9:00–12:00 → nếu gọi trụ sở chính phải gọi trước 12:00 Thứ Bảy 20/10.<br>• Trạm cảng Akagi (赤木港発着所): làm việc hàng ngày 9:00–17:00 → gọi trước 17:00 Chủ Nhật 21/10.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Gọi Trụ sở chính trước 17:30 Thứ Bảy 20/10 — Sai giờ làm việc; Thứ Bảy trụ sở chính chỉ làm đến 12:00 (土曜：9時～12時), không phải 17:30.<br>❌ <b>Đáp án 2 (Sai):</b> Gọi Trạm cảng Akagi trước 17:30 Thứ Bảy 20/10 — Sai giờ làm việc; Trạm cảng Akagi chỉ mở đến 17:00 (毎日9時～17時), không phải 17:30.<br>❌ <b>Đáp án 3 (Sai):</b> Gọi Trụ sở chính trước 17:00 Chủ Nhật 21/10 — Sai vì Chủ Nhật trụ sở chính đóng cửa nghỉ (日曜：休み).<br>✅ <b>Đáp án 4 (Đúng):</b> Gọi Trạm cảng Akagi trước 17:00 Chủ Nhật 21/10 — Đúng nơi tiếp nhận (cảng khởi hành), đúng ngày làm việc liền trước (Chủ Nhật 21/10) và đúng giờ đóng cửa (17:00)."
         },
         {
           "id": 196,
@@ -2476,7 +2476,7 @@ window.JLPT_DATA[2] = {
             "Aは勉強する時間と場所を決めたほうがいいと述べ、Bは簡単に達成できる目標を立てたほうがいいと述べている。"
           ],
           "correctAnswer": 4,
-          "explanation": "A khuyên quyết định trước thời gian và địa điểm học; B khuyên đặt mục tiêu hàng ngày thật nhỏ dễ đạt được.<br><b>Đáp án đúng là 4</b>."
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Về phương pháp biến việc học thành thói quen, A và B trình bày như thế nào?<br><b>📌 Dẫn chứng:</b> Bài A viết: <i>「いつ、どこで勉強するのかを決めておくことが効果的だ。さらに言うと、日常的な行為とセットにして行うことにするといい」</i> (quyết định trước khi nào, ở đâu sẽ học và gắn kèm với hành vi thường nhật). Bài B viết: <i>「一日の目標を小さくすることだ…少しの努力でできることにするのだ」</i> (thu nhỏ mục tiêu mỗi ngày thành việc chỉ cần nỗ lực chút ít là làm được).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Cả A và B đều nói nên làm hành động cố định vào giờ cố định mỗi ngày — Bài B không hề khuyên cố định thời gian học mỗi ngày.<br>❌ <b>Đáp án 2 (Sai):</b> Cả A và B đều nói nên giữ cố định lượng học mỗi ngày — Sai cả hai: bài A không nói đến lượng học cố định; bài B thậm chí còn nói sau khi quen thì thay đổi dần thời lượng và nội dung (少しずつ変えていけばいい).<br>❌ <b>Đáp án 3 (Sai):</b> A nói nên làm kèm hành động khác, B nói nên cố định thời lượng và nội dung — Sai vế B; bài B khuyên bắt đầu từ mục tiêu nhỏ rồi <i>thay đổi dần</i> thời lượng và nội dung khi đã thành thói quen, không phải cố định.<br>✅ <b>Đáp án 4 (Đúng):</b> A nói nên quyết định thời gian và địa điểm học, B nói nên đặt mục tiêu dễ dàng đạt được — Khớp chính xác hoàn toàn với nội dung của cả A và B."
         },
         {
           "id": 197,
@@ -2491,7 +2491,7 @@ window.JLPT_DATA[2] = {
             "勉強に対して不安を感じなくなる。"
           ],
           "correctAnswer": 1,
-          "explanation": "A nói dù nhất thời không có động lực vẫn tiến hành học nhẹ nhàng được; B nói dù có ngày không thấy hứng thú vẫn học như bình thường được.<br><b>Đáp án đúng là 1</b>."
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Về lợi ích của việc biến việc học thành thói quen, điều nào được cả A và B cùng đề cập?<br><b>📌 Dẫn chứng:</b> Bài A viết: <i>「一時的にやる気が出ないこともある。しかし、勉強が習慣になれば、そんなときも勉強を無理なく進めていくことができる」</i> (dù nhất thời không có động lực vẫn tiến hành học nhẹ nhàng được). Bài B viết: <i>「やる気がわいてこない日が時々あっても、ふだん通り勉強を行うことができる」</i> (dù thỉnh thoảng có ngày không thấy hứng thú vẫn học được như bình thường).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Trở nên có thể bắt tay vào học ngay cả khi không có động lực — Khớp trực tiếp với điểm chung rõ ràng nhất của cả A và B.<br>❌ <b>Đáp án 2 (Sai):</b> Trở nên tự tin hơn vào bản thân — Chỉ có bài A nhắc đến (勉強を続けていることが自信にもなり), bài B không đề cập.<br>❌ <b>Đáp án 3 (Sai):</b> Dù lượng học ít vẫn dễ đạt kết quả — Bài A không nói về lượng học ít; bài B nói bắt đầu lượng ít để tạo thói quen rồi tăng dần chứ không nói ít mà vẫn dễ đạt kết quả.<br>❌ <b>Đáp án 4 (Sai):</b> Không còn cảm thấy lo lắng đối với việc học — Không phải điểm chung; bài B chỉ nói có thể lo lắng vì học ít lúc đầu và học không còn thấy khổ sở (苦痛だと感じなくなる), còn bài A không nhắc đến nỗi lo lắng."
         },
         {
           "id": 198,
@@ -2506,7 +2506,7 @@ window.JLPT_DATA[2] = {
             "西田さん"
           ],
           "correctAnswer": 3,
-          "explanation": "Hao: 40 phút (quá 30p -> loại); Nakamura: chỉ dùng 1 nguyên liệu trong danh sách là 米 (cần >=2 -> loại); Nishida: 1,290 yên (quá 1,000 yên -> loại); Matt: làm ở công ty trong TP Aohara (đạt), dùng cà chua + dưa chuột (2 loại), 15 phút, 350 yên -> Đạt!<br><b>Đáp án đúng là 3</b>."
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Trong 4 người sau đây muốn dự thi cuộc thi công thức nấu ăn, ai là người đủ điều kiện tham gia?<br><b>📌 Dẫn chứng:</b> Điều kiện bắt buộc: (1) Dùng ≥ 2 nguyên liệu trong danh sách <i>[トマト、きゅうり、たまねぎ、なす、たまご、とり肉、米]</i>; (2) Thời gian nấu ≤ 30 phút; (3) Tiền nguyên liệu ≤ 1,000 yên; (4) Tư cách dự thi: sống/học/làm việc tại TP Aohara (青原市).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Hao — Vi phạm điều kiện thời gian: nấu hết 40 phút, vượt quá giới hạn 30 phút (30分以内).<br>❌ <b>Đáp án 2 (Sai):</b> Nakamura — Vi phạm điều kiện nguyên liệu: dùng gạo (米), hạt dẻ (くり), cà rốt (にんじん) → chỉ có đúng 1 nguyên liệu (米) nằm trong danh sách quy định (yêu cầu ≥ 2 loại).<br>✅ <b>Đáp án 3 (Đúng):</b> Matt — Tuy sống ở TP Kiyama nhưng làm việc tại công ty trong TP Aohara (đạt hạng mục 一般の部: 市内で働いている方), dùng 2 nguyên liệu trong danh sách (トマト、きゅうり), thời gian 15 phút (≤ 30p), chi phí 350 yên (≤ 1,000 yên) → Đạt tất cả điều kiện.<br>❌ <b>Đáp án 4 (Sai):</b> Nishida — Vi phạm điều kiện chi phí: tiền nguyên liệu 1,290 yên, vượt quá giới hạn 1,000 yên (1,000円以内)."
         },
         {
           "id": 199,
@@ -2521,7 +2521,7 @@ window.JLPT_DATA[2] = {
             "2枚の応募用紙に1品ずつレシピを書いて、6月24日必着で農業課に郵送する"
           ],
           "correctAnswer": 3,
-          "explanation": "Mỗi tờ chỉ ghi 1 món (nên 2 món dùng 2 tờ); học sinh THPT trong thành phố nộp tại trường hạn 20/6.<br><b>Đáp án đúng là 3</b>."
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Học sinh THPT Hayashi muốn nộp 2 công thức dự thi. Hayashi học tại một trường THPT trong TP Aohara. Hayashi cần làm thế nào?<br><b>📌 Dẫn chứng:</b> Mục 3: <i>「応募用紙1枚あたり1品のレシピを記入してください」</i> (mỗi tờ đơn chỉ ghi 1 món → 2 món cần dùng 2 tờ). Mục 4: <i>「※青原市の中学校・高等学校に通う生徒は、6月20日（月）までに在籍する学校に提出してください」</i> (học sinh THCS/THPT trong TP Aohara nộp tại trường đang học hạn chót 20/6).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Viết 2 món vào 1 tờ đơn và nộp ở trường trước 20/6 — Sai số lượng tờ đơn; quy định mỗi tờ chỉ được ghi 1 món (1枚あたり1品).<br>❌ <b>Đáp án 2 (Sai):</b> Viết 2 món vào 1 tờ đơn và gửi bưu điện đến Phòng Nông nghiệp trước 24/6 — Sai cả số tờ đơn (phải 2 tờ) lẫn nơi và hạn nộp (học sinh trong TP nộp ở trường hạn 20/6).<br>✅ <b>Đáp án 3 (Đúng):</b> Viết mỗi món vào 1 tờ trên 2 tờ đơn và nộp tại trường trước 20/6 — Đúng hoàn toàn cả hai quy định về số tờ đơn và cách thức/thời hạn nộp dành cho học sinh THPT trong TP Aohara.<br>❌ <b>Đáp án 4 (Sai):</b> Viết mỗi món vào 1 tờ trên 2 tờ đơn và gửi bưu điện đến Phòng Nông nghiệp trước 24/6 — Sai cách nộp và hạn nộp; mục lưu ý (※) yêu cầu học sinh đang theo học trường THCS/THPT trong thành phố phải nộp tại trường trước 20/6."
         },
         {
           "id": 200,
@@ -2536,7 +2536,7 @@ window.JLPT_DATA[2] = {
             "失敗を防ぐには、できるだけ緊張しないほうがいい。"
           ],
           "correctAnswer": 1,
-          "explanation": "A nói căng thẳng vừa phải giúp tăng tập trung nên không cần xóa bỏ; B nói sự căng thẳng truyền tải sự nghiêm túc tạo ấn tượng tốt nên không cần sợ. Cả hai đều cho rằng căng thẳng không phải điều xấu.<br><b>Đáp án đúng là 1</b>."
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Về việc căng thẳng (緊張), điều nào được cả A và B cùng đề cập?<br><b>📌 Dẫn chứng:</b> Bài A viết: <i>「適度に緊張している状態は、集中力を高める効果があるので、緊張をなくそうとする必要はない」</i> (căng thẳng vừa phải giúp tăng sự tập trung nên không cần cố xóa bỏ nó). Bài B viết: <i>「緊張している姿から真剣さが伝わり、逆に好印象を与えることがある。だから、緊張を恐れなくてもいい」</i> (dáng vẻ căng thẳng truyền tải sự nghiêm túc, ngược lại tạo ấn tượng tốt nên không cần sợ căng thẳng).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Căng thẳng không phải là điều xấu — Khớp chính xác với điểm chung của cả hai bài (A: có hiệu quả tăng tập trung, không cần loại bỏ; B: tạo ấn tượng tốt về sự nghiêm túc, không cần sợ).<br>❌ <b>Đáp án 2 (Sai):</b> Nghĩ cách để không căng thẳng cũng vô nghĩa — Sai với bài B, vì bài B vẫn đưa ra cách giảm căng thẳng là không quá để ý người khác mà tập trung vào điều muốn truyền đạt.<br>❌ <b>Đáp án 3 (Sai):</b> Khi căng thẳng thì phát huy được năng lực của bản thân hơn — Lệch ý: bài A chỉ nói căng thẳng <i>vừa phải</i> tăng tập trung và nên tìm cách phát huy năng lực <i>ngay cả khi</i> đang căng thẳng; bài B không hề nói căng thẳng giúp phát huy năng lực.<br>❌ <b>Đáp án 4 (Sai):</b> Để tránh thất bại thì càng ít căng thẳng càng tốt — Trái ngược quan điểm tích cực về sự căng thẳng của cả hai bài."
         },
         {
           "id": 201,
@@ -2551,7 +2551,7 @@ window.JLPT_DATA[2] = {
             "Aは成功した自分を想像したほうがいいと述べ、Bは自分をよく見せようと考えるのをやめたほうがいいと述べている。"
           ],
           "correctAnswer": 4,
-          "explanation": "A khuyên hình dung bản thân làm tốt (成功した自分); B khuyên hướng ý thức vào việc truyền đạt thay vì cố tỏ ra giỏi giang trước người khác.<br><b>Đáp án đúng là 4</b>."
+          "explanation": "<b>❓ Dịch câu hỏi:</b> A và B cho rằng khi cảm thấy căng thẳng thì nên làm thế nào?<br><b>📌 Dẫn chứng:</b> Bài A viết: <i>「緊張しているときに大事なのは、うまくできた状況を思い描くことだ」</i> (điều quan trọng là hình dung ra tình huống mình làm tốt/thành công). Bài B viết: <i>「自分をよく見せることではなく、伝えたいことをきちんと伝えることに意識を向けば、気持ちが落ちついてくるはずだ」</i> (đừng cố tỏ ra tốt đẹp/giỏi giang trước người khác mà hãy hướng sự chú ý vào việc truyền đạt cho rõ điều muốn nói).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Cả A và B đều nói càng không nghĩ về kết quả càng tốt — Sai với bài A, vì A khuyên hãy chủ động hình dung <i>kết quả làm tốt</i> (うまくできた状況を思い描く).<br>❌ <b>Đáp án 2 (Sai):</b> Cả A và B đều nói nên bỏ ý nghĩ cố tỏ ra bảnh bao/giỏi giang quá mức — Chỉ đúng với bài B, bài A không đề cập đến việc sĩ diện hay cố làm ra vẻ trước người khác.<br>❌ <b>Đáp án 3 (Sai):</b> A nói không nên hình dung tình huống thất bại, B nói nên suy nghĩ xem tại sao mình căng thẳng — Sai vế B; bài B tự phân tích nguyên nhân căng thẳng rồi khuyên không để ý người khác, chứ không khuyên người đang căng thẳng ngồi nghĩ nguyên nhân.<br>✅ <b>Đáp án 4 (Đúng):</b> A nói nên tưởng tượng bản thân thành công, B nói nên từ bỏ suy nghĩ cố thể hiện mình tốt đẹp trước người khác — Khớp chính xác 100% với cả hai bài."
         },
         {
           "id": 202,
@@ -2566,7 +2566,7 @@ window.JLPT_DATA[2] = {
             "Aは部下が理解しやすい言葉を使って教えていると述べ、Bは部下が担当する仕事に限定して教えていると述べている。"
           ],
           "correctAnswer": 4,
-          "explanation": "A dùng từ ngữ dễ hiểu cho cấp dưới; B giới hạn dạy đúng công việc cấp dưới sắp phụ trách.<br><b>Đáp án đúng là 4</b>."
+          "explanation": "<b>❓ Dịch câu hỏi:</b> A và B nói rằng bản thân đang hướng dẫn công việc như thế nào?<br><b>📌 Dẫn chứng:</b> Bài A viết: <i>「私はできるだけ社内用語や専門用語を使わずに、誰が聞いても分かる言葉で説明するようにしている」</i> (cố gắng không dùng thuật ngữ nội bộ/chuyên môn mà giải thích bằng từ ngữ dễ hiểu). Bài B viết: <i>「私が実践しているのは、仕事を一度に教えようとしないで、すぐに担当してもらう仕事に絞って教えることだ」</i> (không dạy dồn một lúc mà chỉ thu hẹp vào công việc cấp dưới sắp phụ trách ngay).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Cả A và B đều nói dạy bằng từ ngữ đơn giản không dùng từ khó — Chỉ có bài A nói về cách dùng từ ngữ, bài B không đề cập.<br>❌ <b>Đáp án 2 (Sai):</b> Cả A và B đều nói dạy kèm các công việc liên quan cùng với việc cấp dưới phụ trách — Trái ngược hoàn toàn với bài B (B khuyên thu hẹp lại chỉ dạy việc phụ trách ngay, không dạy nhiều thứ cùng lúc).<br>❌ <b>Đáp án 3 (Sai):</b> A nói dạy trước những việc cấp dưới dễ nhớ ngay, B nói thu hẹp nội dung công việc — Sai vế A; bài A không nói chọn việc dễ nhớ để dạy trước mà nói dùng <i>ngôn từ dễ hiểu</i>.<br>✅ <b>Đáp án 4 (Đúng):</b> A nói dạy bằng từ ngữ cấp dưới dễ hiểu, B nói giới hạn dạy vào công việc mà cấp dưới phụ trách — Khớp chính xác hoàn toàn với phương pháp thực tế của cả A và B."
         },
         {
           "id": 203,
@@ -2581,7 +2581,7 @@ window.JLPT_DATA[2] = {
             "部下とのよい関係を維持すること。"
           ],
           "correctAnswer": 3,
-          "explanation": "A nhấn mạnh 「部下の能力に応じた教え方」; B nhấn mạnh 「部下のレベルに合わせた内容やスピードで教える」. Cả hai đều chung ý hướng dẫn phù hợp với năng lực cấp dưới.<br><b>Đáp án đúng là 3</b>."
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Điều quan trọng khi hướng dẫn công việc được cả A và B cùng đề cập là gì?<br><b>📌 Dẫn chứng:</b> Bài A viết: <i>「大切なのは、部下の能力に応じた教え方をすることではないだろうか」</i> (điều quan trọng là cách dạy phù hợp với năng lực của cấp dưới). Bài B viết: <i>「部下がどんな知識や経験を持ち、何ができるのかを考えて教えることが大切だ…部下のレベルに合わせた内容やスピードで教えることができる」</i> (cần cân nhắc kiến thức, kinh nghiệm, khả năng của cấp dưới để dạy theo nội dung và tốc độ phù hợp trình độ của họ).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Khơi dậy động lực của cấp dưới — Chỉ có bài A nhắc đến (やる気を引き出す), bài B không đề cập.<br>❌ <b>Đáp án 2 (Sai):</b> Tìm ra và phát huy điểm mạnh của cấp dưới — Bài B chỉ nhắc thoáng qua là việc cấp dưới giỏi thì để tự làm thử (得意なことは一人でやらせてみたり), không phải ý trọng tâm hay điểm chung của cả hai bài.<br>✅ <b>Đáp án 3 (Đúng):</b> Hướng dẫn phù hợp với năng lực của cấp dưới — Khớp hoàn toàn với điểm chung cốt lõi của cả A (部下の能力に応じた教え方) và B (部下のレベルに合わせた内容やスピードで教える).<br>❌ <b>Đáp án 4 (Sai):</b> Duy trì mối quan hệ tốt đẹp với cấp dưới — Không được cả A lẫn B đề cập."
         }
       ]
     },

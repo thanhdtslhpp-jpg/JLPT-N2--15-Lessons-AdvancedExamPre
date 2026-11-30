@@ -1772,7 +1772,7 @@ window.JLPT_DATA[14] = {
             "娯楽であるため科学のような事実の説明は必要ない。"
           ],
           "correctAnswer": 1,
-          "explanation": "Đoạn văn nêu rõ văn học là loại hình giải trí mà người đọc tự lấp đầy khoảng trống theo sở thích của mình để tạo thành một câu chuyện.<br><b>Đáp án:</b> 1",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Tác giả nói gì về văn học?<br><b>📌 Dẫn chứng bài đọc:</b> Đoạn văn nêu rõ văn học không phải là môn học giải thích \"sự thật\" không kẽ hở như khoa học, mà là loại hình giải trí để người đọc tự lấp đầy những khoảng trống theo \"sở thích\" của mình và dệt nên một câu chuyện.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Là thứ mà người đọc tự lấp đầy khoảng trống theo ý thích để thưởng thức — Khớp hoàn toàn với câu 「隙間を読者の『好み』によって埋める娯楽なのである」.<br>❌ <b>Đáp án 2 (Sai):</b> Phải là loại giải trí được sáng tác dựa trên việc cân nhắc sở thích của người đọc — Sai chủ thể: bài nói người đọc tự dùng sở thích của mình để lấp khoảng trống, không nói tác giả phải sáng tác theo sở thích người đọc.<br>❌ <b>Đáp án 3 (Sai):</b> Phải được tạo ra sao cho ai đọc cũng hiểu giống nhau — Trái ngược hoàn toàn với bài: tác giả khẳng định văn học nên đa nghĩa (多義的) và rời rạc (断片的).<br>❌ <b>Đáp án 4 (Sai):</b> Vì là giải trí nên không cần giải thích sự thật như khoa học — Sai quan hệ nhân quả và trọng tâm: bài đối lập bản chất của văn học với khoa học chứ không lập luận rằng \"vì là giải trí nên không cần giải thích sự thật\".",
           "id": 151
         },
         {
@@ -1787,7 +1787,7 @@ window.JLPT_DATA[14] = {
             "豊富な知識が必要なことは明らかだが、知識の詰め込みは勧められない。"
           ],
           "correctAnswer": 3,
-          "explanation": "Tác giả phản bác việc phủ nhận giáo dục nhồi nhét kiến thức vì cho rằng phải có nền tảng kiến thức phong phú thì sức sáng tạo mới nở hoa.<br><b>Đáp án:</b> 3",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Ý nào phù hợp với suy nghĩ của tác giả?<br><b>📌 Dẫn chứng bài đọc:</b> Tác giả cho rằng nền tảng của \"năng lực tư duy\" và \"sức sáng tạo\" chính là \"nhồi nhét kiến thức\" (知識の詰め込み), đồng thời phản bác những người phủ nhận giáo dục nhồi nhét là suy nghĩ thiển cận.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Trong thời đại khó đoán trước như hiện nay, giáo dục nhà trường không quá quan trọng — Trái ngược với bài: tác giả bảo vệ vai trò của giáo dục nhà trường kiểu cung cấp nhiều kiến thức.<br>❌ <b>Đáp án 2 (Sai):</b> Dù kiến thức là nền tảng của tư duy nhưng việc nhồi nhét để có kiến thức là suy nghĩ đơn giản — Sai đối tượng bị phê phán: tác giả gọi việc \"phủ nhận giáo dục nhồi nhét\" mới là suy nghĩ đơn giản/thiển cận (短絡的発想).<br>✅ <b>Đáp án 3 (Đúng):</b> Vì có kiến thức mới có sức sáng tạo nên không thể nói giáo dục kiểu nhồi nhét là xấu — Khớp chính xác với câu cuối 「創造力を開花させるためにこそ、豊富な知識が必要なのです」.<br>❌ <b>Đáp án 4 (Sai):</b> Rõ ràng cần kiến thức phong phú nhưng không nên nhồi nhét kiến thức — Trái ngược ý tác giả: tác giả khẳng định chính \"nhồi nhét kiến thức\" là nền tảng (土台) của tư duy và sáng tạo.",
           "id": 152
         },
         {
@@ -1802,7 +1802,7 @@ window.JLPT_DATA[14] = {
             "科学者に対する評価は、徐々に下がってきている。"
           ],
           "correctAnswer": 3,
-          "explanation": "Trước đây nhà khoa học là thiên tài hiếm có, nhưng ngày nay nhờ hệ thống đào tạo ngắn hạn, nhà khoa học đã trở thành một nghề phổ thông (không nhất thiết phải là thiên tài).<br><b>Đáp án:</b> 3",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Câu nào phù hợp với nội dung bài đọc?<br><b>📌 Dẫn chứng bài đọc:</b> Trước đây (かつて), nhà khoa học là những thiên tài hiếm có (めったにいない天才), nhưng cùng với sự tiến bộ của khoa học, hệ thống đào tạo ngắn hạn ra đời khiến nhà khoa học trở thành một nghề phổ thông (一般的な職業).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Nghề nhà khoa học là nghề dành cho thiên tài — Sai về mốc thời gian: đó chỉ là chuyện quá khứ, hiện nay nhà khoa học đã là nghề phổ thông.<br>❌ <b>Đáp án 2 (Sai):</b> Đào tạo nhiều nhà khoa học sẽ dẫn đến sự tiến bộ của khoa học — Đảo ngược nhân quả: bài nói *do* khoa học tiến bộ (科学の進歩にともない) nên mới cần đào tạo nhiều nhà khoa học hơn.<br>✅ <b>Đáp án 3 (Đúng):</b> Nhà khoa học ngày xưa là thiên tài, nhưng ngày nay không hẳn như vậy — Khớp với sự chuyển biến từ \"thiên tài hiếm có\" sang \"nghề nghiệp phổ thông\".<br>❌ <b>Đáp án 4 (Sai):</b> Đánh giá đối với nhà khoa học đang dần giảm xuống — Không được đề cập trong bài.",
           "id": 153
         },
         {
@@ -1817,7 +1817,7 @@ window.JLPT_DATA[14] = {
             "森に生えている木をすべて伐採することを規制する法律は、まだ多く残っている。"
           ],
           "correctAnswer": 3,
-          "explanation": "Vì lý do hiệu quả, việc chặt phá toàn bộ cây trong phạm vi rộng vẫn diễn ra (bất chấp quy định pháp luật, khai thác lậu vẫn tiếp diễn).<br><b>Đáp án:</b> 3",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Câu nào phù hợp với nội dung bài đọc?<br><b>📌 Dẫn chứng bài đọc:</b> Vì lý do hiệu suất (効率上の理由から), hoạt động khai thác thương mại thường chặt sạch toàn bộ cây trên phạm vi rộng bất kể gỗ có đắt hay không; dù luật pháp siết chặt hơn nhưng khai thác trái phép vẫn tiếp diễn (違法伐採は依然として続いている).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Để ngăn rừng suy giảm, việc khai thác thương mại bị pháp luật cấm — Sai mức độ: bài chỉ nói quy định pháp luật đang siết chặt (規制が強まっている), không nói cấm hoàn toàn khai thác thương mại.<br>❌ <b>Đáp án 2 (Sai):</b> Phương pháp chỉ chọn chặt cây gỗ bán giá cao có hiệu suất tốt nên thường được làm — Trái ngược hoàn toàn với bài: vì lý do hiệu suất, họ chặt sạch mọi cây trên diện rộng chứ không chọn lọc.<br>✅ <b>Đáp án 3 (Đúng):</b> Phương pháp chặt sạch không phân biệt toàn bộ cây trong phạm vi mục tiêu rất tiện lợi và hiện vẫn chưa chấm dứt — Khớp chính xác với ý hiệu suất cao và tình trạng chặt phá vẫn tiếp diễn.<br>❌ <b>Đáp án 4 (Sai):</b> Luật quy định việc chặt sạch toàn bộ cây trong rừng hiện vẫn còn nhiều — Sai nghĩa: bài nói gần đây quy định pháp luật đang mạnh hơn, không nói \"vẫn còn sót lại nhiều luật\".",
           "id": 154
         },
         {
@@ -1832,7 +1832,7 @@ window.JLPT_DATA[14] = {
             "現代の日本には、平均化された町と独自の文化を守る町が共存している。"
           ],
           "correctAnswer": 2,
-          "explanation": "Tác giả cho rằng người nói 'nơi nào cũng giống nhau' chỉ nhìn vào các tòa nhà; nếu đi sâu vào đời sống người dân địa phương sẽ thấy rất nhiều nét văn hóa khác biệt.<br><b>Đáp án:</b> 2",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Tác giả nêu ý kiến gì về nước Nhật hiện đại?<br><b>📌 Dẫn chứng bài đọc:</b> Tác giả cho rằng người than phiền \"nơi nào ở Nhật cũng giống nhau\" có lẽ chỉ nhìn vào các tòa nhà (建物しか見ていない); khi hòa mình vào đời sống người dân địa phương sẽ thấy rất nhiều điểm khác biệt (異なる点がたくさん見えてくる) về ngành nghề, lễ hội truyền thống.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Nước Nhật hiện đại cũng cần các ngành công nghiệp và lễ hội truyền thống — Không phải trọng tâm bài viết: tác giả chỉ dẫn chứng chúng như ví dụ về sự khác biệt văn hóa đang tồn tại, không kêu gọi cần phải có.<br>✅ <b>Đáp án 2 (Đúng):</b> Ở nước Nhật hiện đại vẫn có những nền văn hóa khác nhau tùy theo địa phương — Khớp hoàn toàn với lập luận cốt lõi của tác giả.<br>❌ <b>Đáp án 3 (Sai):</b> Ở nước Nhật hiện đại, sự khác biệt văn hóa giữa các địa phương đã mất đi — Trái ngược hoàn toàn với quan điểm của tác giả (đây là nhận xét hời hợt mà tác giả bác bỏ).<br>❌ <b>Đáp án 4 (Sai):</b> Ở nước Nhật hiện đại tồn tại song song thị trấn đồng nhất hóa và thị trấn giữ văn hóa riêng — Sai ý: tác giả cho rằng ngay tại những nơi có bề ngoài giống nhau vẫn ẩn chứa văn hóa đời sống riêng biệt, không chia thành hai loại thị trấn.",
           "id": 155
         }
       ]
@@ -4191,7 +4191,7 @@ window.JLPT_DATA[14] = {
             "最低の注文数、量が多い時の割引率、納期"
           ],
           "correctAnswer": 2,
-          "explanation": "Kimura xác nhận: 注文は100個から (số lượng đặt tối thiểu), 5%/10%引き (tỷ lệ chiết khấu), 送料は貴社負担 (phí vận chuyển), 納期 (thời hạn giao hàng).<br><b>Đáp án:</b> 2",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Ông Kimura muốn xác nhận điều gì?<br><b>📌 Dẫn chứng bài đọc:</b> Trong email, ông Kimura xác nhận 4 nội dung: 「注文は100個から」 (số lượng đặt tối thiểu), 「5％引き / 10％引き」 (tỷ lệ chiết khấu), 「送料は貴社負担」 (phí vận chuyển), và 「納期はどのぐらいになるか」 (thời hạn giao hàng).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Số lượng đặt tối thiểu, phí vận chuyển và thời hạn giao hàng — Thiếu nội dung \"tỷ lệ chiết khấu\" (割引率).<br>✅ <b>Đáp án 2 (Đúng):</b> Số lượng đặt tối thiểu, tỷ lệ chiết khấu, phí vận chuyển và thời hạn giao hàng — Bao quát đầy đủ cả 4 nội dung ông Kimura hỏi/xác nhận.<br>❌ <b>Đáp án 3 (Sai):</b> Giá niêm yết của sản phẩm, số lượng đặt tối thiểu, tỷ lệ chiết khấu, phí vận chuyển — Sai chi tiết: ông đã biết giá niêm yết là 100 yên (定価100円) nên không cần xác nhận, đồng thời thiếu \"thời hạn giao hàng\" (納期).<br>❌ <b>Đáp án 4 (Sai):</b> Số lượng đặt tối thiểu, tỷ lệ chiết khấu khi mua nhiều, thời hạn giao hàng — Thiếu nội dung \"phí vận chuyển\" (送料).",
           "id": 302
         },
         {
@@ -4206,7 +4206,7 @@ window.JLPT_DATA[14] = {
             "全ての過程でそうする理由を述べている。"
           ],
           "correctAnswer": 3,
-          "explanation": "Sử dụng enzyme (酵素) trong táo để làm mềm thịt, đưa về nhiệt độ phòng để tránh cháy -> ứng dụng phương pháp khoa học.<br><b>Đáp án:</b> 3",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Câu nào phù hợp với nội dung bài đọc?<br><b>📌 Dẫn chứng bài đọc:</b> Bài liệt kê 5 mẹo làm gà rán Karaage ngon, trong đó có dùng enzyme trong táo để làm mềm thịt (② 酵素の働き), đưa thịt về nhiệt độ phòng để chống cháy (③), lắc trong dầu tạo lỗ khí cho giòn (④).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Thời gian ướp sốt càng lâu càng tốt — Không được đề cập: bài chỉ nói quán nổi tiếng ướp 1 ngày rưỡi, ở nhà khoảng 30 phút cũng được nhưng bóp kỹ mới quan trọng.<br>❌ <b>Đáp án 2 (Sai):</b> Chỉ có một cách để làm gà giòn — Suy diễn quá mức: bài nêu cách lắc trong dầu 2 phút (④) và quạt cho ráo dầu thừa (⑤), không hề nói \"chỉ có một cách\".<br>✅ <b>Đáp án 3 (Đúng):</b> Để làm ngon cũng sử dụng cả phương pháp mang tính khoa học — Khớp với việc tận dụng cơ chế enzyme (酵素) làm mềm thịt, kiểm soát nhiệt độ và tạo lỗ khí.<br>❌ <b>Đáp án 4 (Sai):</b> Nêu lý do cho tất cả các công đoạn — Sai chi tiết: ở công đoạn ① bài không giải thích lý do vì sao cần những loại gia vị đó hay vì sao phải bóp kỹ.",
           "id": 303
         },
         {
@@ -4221,7 +4221,7 @@ window.JLPT_DATA[14] = {
             "採用されたら必ず賞金がもらえる。"
           ],
           "correctAnswer": 3,
-          "explanation": "Chủ đề là giấy Washi (和紙), không phải nguyên liệu nào cũng được.<br><b>Đáp án:</b> 3",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Câu nào KHÁC với nội dung bài đọc?<br><b>📌 Dẫn chứng bài đọc:</b> Thông báo ghi rõ chủ đề tuyển chọn ý tưởng năm nay là giấy Washi (テーマは和紙), tuyển kế hoạch đồ tạp hóa làm từ giấy Washi; chấp nhận cả giấy làm sẵn lẫn giấy tự thiết kế (既製品、オリジナル紙を問わず).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai - đúng với bài):</b> Có thể dùng loại giấy Washi đặc biệt — Phù hợp với bài vì thông báo cho phép dùng cả giấy tự thiết kế riêng (オリジナル紙).<br>❌ <b>Đáp án 2 (Sai - đúng với bài):</b> Nộp bao nhiêu ý tưởng cũng được — Không mâu thuẫn với bài vì thông báo không đặt giới hạn số lượng bài dự thi.<br>✅ <b>Đáp án 3 (Đúng - khác với bài):</b> Ý tưởng dùng nguyên liệu nào cũng được — Trái ngược với yêu cầu bắt buộc: chủ đề và nguyên liệu chính phải là giấy Washi (和紙), không phải nguyên liệu nào cũng được.<br>❌ <b>Đáp án 4 (Sai - đúng với bài):</b> Nếu được chọn chắc chắn nhận được tiền thưởng — Phù hợp với bài: thông báo nêu rõ giải thưởng là 20 vạn yên (賞金：20万円), nếu thương mại hóa còn thêm 3% doanh số.",
           "id": 304
         },
         {
@@ -4236,7 +4236,7 @@ window.JLPT_DATA[14] = {
             "花模様のピンクのブラウスに白いスカート"
           ],
           "correctAnswer": 3,
-          "explanation": "Màu lạnh (xanh nhạt, xanh navy) + mở cúc trên tạo cổ chữ V.<br><b>Đáp án:</b> 3",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Người muốn trông gầy hơn nên mặc bộ nào là tốt nhất?<br><b>📌 Dẫn chứng bài đọc:</b> Các nguyên tắc mặc đồ giúp trông thon gọn hơn: màu lạnh trông nhỏ hơn màu nóng (寒色は小さく見える), phối màu tương phản rõ ràng (色の違いがはっきり), tạo đường dọc dài, và cổ áo chữ V (襟はV字形).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Áo len cổ tròn màu trắng với quần đen — Có độ tương phản trắng-đen nhưng cổ tròn (丸い襟) không giúp trông gầy bằng cổ chữ V.<br>❌ <b>Đáp án 2 (Sai):</b> Váy liền màu hồng với áo khoác ngắn cùng màu — Vi phạm nhiều tiêu chí: màu hồng là màu nóng (trông to hơn), cùng màu (không tương phản), áo khoác ngắn (không tạo đường dọc).<br>✅ <b>Đáp án 3 (Đúng):</b> Áo sơ mi xanh nhạt mở cúc trên và quần xanh navy — Đáp ứng tốt nhất các nguyên tắc: đều là màu lạnh (xanh nhạt, xanh navy), sắc độ tương phản rõ, và mở cúc trên tạo cổ áo chữ V.<br>❌ <b>Đáp án 4 (Sai):</b> Áo blouse hồng họa tiết hoa với chân váy trắng — Màu hồng là màu nóng trông mập hơn, họa tiết hoa không tạo đường dọc và không có cổ chữ V.",
           "id": 305
         },
         {
@@ -4251,7 +4251,7 @@ window.JLPT_DATA[14] = {
             "深夜に働くことが出来る。"
           ],
           "correctAnswer": 3,
-          "explanation": "未経験者歓迎 = Người chưa có kinh nghiệm (lần đầu làm) cũng được.<br><b>Đáp án:</b> 3",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Hãy chọn câu phù hợp với nội dung thông báo tuyển dụng.<br><b>📌 Dẫn chứng bài đọc:</b> Thông báo tuyển nhân viên phát tờ rơi ghi rõ: 「未経験者歓迎」 (hoan nghênh người chưa có kinh nghiệm), trang phục tự do, giờ làm 9h–21h, đi bộ hay xe đạp đều được.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Mặc đồng phục khi làm việc — Sai chi tiết: trang phục và kiểu tóc tự do (服装・髪型自由), chỉ cấp đồng phục cho người có nguyện vọng (希望者には).<br>❌ <b>Đáp án 2 (Sai):</b> Cần có bằng lái xe — Sai chi tiết: có thể đi bộ hoặc đi xe đạp (徒歩・自転車もOK) nên không bắt buộc biết lái xe máy.<br>✅ <b>Đáp án 3 (Đúng):</b> Người lần đầu tiên làm công việc này cũng được — Khớp trực tiếp với dòng 「未経験者歓迎」 (hoan nghênh người chưa có kinh nghiệm).<br>❌ <b>Đáp án 4 (Sai):</b> Có thể làm việc vào đêm khuya — Sai chi tiết: khung giờ làm việc chỉ từ 9 giờ sáng đến 21 giờ tối (9時～21時).",
           "id": 306
         },
         {
@@ -4266,7 +4266,7 @@ window.JLPT_DATA[14] = {
             "紫外線を浴びても構わない人は日の光を全身に浴びる。"
           ],
           "correctAnswer": 3,
-          "explanation": "Tác giả khuyên phơi nắng với diện tích và thời gian phù hợp theo vùng và mùa.<br><b>Đáp án:</b> 3",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Tác giả khuyên cách hấp thụ vitamin D như thế nào?<br><b>📌 Dẫn chứng bài đọc:</b> Tác giả khuyên nạp qua bữa ăn tốt hơn thực phẩm chức năng, và \"tốt hơn nữa là phơi nắng\" (更によいのは紫外線を浴びること), đồng thời nêu rõ diện tích tiếp xúc (mặt và hai mu bàn tay) và thời gian cần thiết khác nhau theo từng vùng và mùa.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Ăn cá mỗi ngày là tốt nhất — Sai chi tiết: bài chỉ nói cá hồi ăn 2 ngày 1 miếng (2日に1切れ) là đủ, và tác giả đánh giá phơi nắng còn tốt hơn.<br>❌ <b>Đáp án 2 (Sai):</b> Thực phẩm chức năng nguy hiểm nên hãy hấp thụ qua bữa ăn — Chưa chính xác: bài chỉ cảnh báo *uống quá liều* mới gây hại, hơn nữa cách được tác giả khuyên tốt hơn cả là phơi nắng.<br>✅ <b>Đáp án 3 (Đúng):</b> Khi hấp thụ qua ánh nắng mặt trời thì chú ý diện tích và thời gian cần thiết — Phản ánh đúng trọng tâm phần khuyên phơi nắng của tác giả.<br>❌ <b>Đáp án 4 (Sai):</b> Người không ngại tia cực tím thì phơi nắng toàn thân — Sai chi tiết: bài chỉ nêu cần phơi diện tích cỡ mặt và hai mu bàn tay (顔と両手の甲ほどの面積), không khuyên phơi toàn thân.",
           "id": 307
         },
         {
@@ -4280,7 +4280,7 @@ window.JLPT_DATA[14] = {
             "紫外線だけでは足りないから"
           ],
           "correctAnswer": 2,
-          "explanation": "Cần thiết để làm chắc xương, duy trì cơ bắp và sức khỏe.<br><b>Đáp án:</b> 2",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Tại sao cần phải hấp thụ vitamin D?<br><b>📌 Dẫn chứng bài đọc:</b> Câu mở đầu nêu rõ: 「ビタミンDは骨を強くしたり筋肉を維持したりするのに必要です」 (Vitamin D cần thiết để làm chắc xương và duy trì cơ bắp), ngoài ra còn được cho là có liên quan đến bệnh cúm và ung thư.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì có thể phòng ngừa cúm và ung thư — Khẳng định quá mức: bài chỉ nói \"được cho là có liên quan đến việc phát bệnh\" (関係があるとも言われています), không khẳng định phòng ngừa được.<br>✅ <b>Đáp án 2 (Đúng):</b> Vì nó không thể thiếu để duy trì cơ thể khỏe mạnh — Tóm lược chính xác vai trò làm chắc xương, duy trì cơ bắp và bảo vệ sức khỏe.<br>❌ <b>Đáp án 3 (Sai):</b> Vì có khả năng phát bệnh tăng canxi máu — Hiểu ngược hoàn toàn: tăng canxi máu là tác hại khi hấp thụ *quá thừa* vitamin D, không phải lý do cần bổ sung.<br>❌ <b>Đáp án 4 (Sai):</b> Vì chỉ tia cực tím thôi là không đủ — Sai với bài: bài chỉ rõ chỉ cần phơi nắng đúng thời lượng là da đã tự tổng hợp đủ 5.5μg cần thiết mỗi ngày.",
           "id": 308
         },
         {
@@ -4294,7 +4294,7 @@ window.JLPT_DATA[14] = {
             "南の方ほど紫外線を浴びる時間が短くて済む。"
           ],
           "correctAnswer": 1,
-          "explanation": "Phải là tia cực tím (紫外線) từ ánh sáng mặt trời, không phải 'bất kỳ ánh sáng nào'.<br><b>Đáp án:</b> 1",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Câu nào KHÔNG phù hợp với nội dung bài đọc?<br><b>📌 Dẫn chứng bài đọc:</b> Bài nêu rõ vitamin D được tổng hợp ở da nhờ tiếp xúc với tia cực tím từ ánh nắng mặt trời (紫外線を浴びること / 日光に当てる).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng - không khớp bài):</b> Vitamin D có thể được tổng hợp từ bất kỳ loại ánh sáng nào — Sai vì bài nêu rõ phải là tia cực tím (紫外線) từ ánh sáng mặt trời, không phải mọi loại ánh sáng.<br>❌ <b>Đáp án 2 (Sai - khớp bài):</b> Phơi tia cực tím ở bộ phận nào trên cơ thể cũng được — Khớp với câu cuối: ai sợ đen mặt có thể phơi nắng các bộ phận khác ngoài mặt.<br>❌ <b>Đáp án 3 (Sai - khớp bài):</b> Vitamin D thiếu hay thừa đều gây hại sức khỏe — Khớp bài: thiếu ảnh hưởng xương/cơ, thừa gây tăng canxi máu và nhiều triệu chứng bệnh.<br>❌ <b>Đáp án 4 (Sai - khớp bài):</b> Càng về phía Nam thời gian phơi nắng càng ngắn — Khớp số liệu: Hokkaido (4.6/76 phút) > Tokyo (3.5/22 phút) > Okinawa (2.9/7.5 phút).",
           "id": 309
         },
         {
@@ -4309,7 +4309,7 @@ window.JLPT_DATA[14] = {
             "初めは驚いたが今は当たり前だと思っている。"
           ],
           "correctAnswer": 2,
-          "explanation": "Lúc đầu thấy trẻ con, nhưng giờ thấy đáng yêu (chuyển từ đánh giá tiêu cực sang tích cực).<br><b>Đáp án:</b> 2",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Tác giả nghĩ thế nào về cách gọi 「飴ちゃん」 (kẹo-chan)?<br><b>📌 Dẫn chứng bài đọc:</b> 「初めて『飴ちゃん』と言うのを聞いた時は子供っぽいなあと思ったが、今では何だか可愛らしいなあと感じるようになった。」 (Lần đầu nghe thấy rất trẻ con, nhưng giờ lại cảm thấy thật đáng yêu).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Cảm thấy đó là cách nói của trẻ con nhưng đáng yêu — Sai chi tiết: \"trẻ con\" là ấn tượng ban đầu, không phải suy nghĩ hiện tại của tác giả.<br>✅ <b>Đáp án 2 (Đúng):</b> Ban đầu có thái độ phủ định/tiêu cực nhưng bây giờ đã trở nên khẳng định/tích cực — Diễn đạt chính xác sự chuyển biến từ \"trẻ con\" (子供っぽい) sang \"đáng yêu\" (可愛らしい).<br>❌ <b>Đáp án 3 (Sai):</b> Bây giờ cảm thấy vừa trẻ con vừa đáng yêu — Sai mốc thời gian: hiện tại tác giả chỉ thấy đáng yêu, không còn thấy trẻ con.<br>❌ <b>Đáp án 4 (Sai):</b> Ban đầu ngạc nhiên nhưng bây giờ thấy là chuyện đương nhiên — Sai sắc thái cảm xúc so với nguyên văn (không dùng \"ngạc nhiên\" hay \"đương nhiên\").",
           "id": 310
         },
         {
@@ -4323,7 +4323,7 @@ window.JLPT_DATA[14] = {
             "尊敬する気持ちより親しみの気持ちが多いから"
           ],
           "correctAnswer": 2,
-          "explanation": "Vừa có lòng tôn kính vừa cảm thấy thân thiết.<br><b>Đáp án:</b> 2",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Tại sao người Kansai gắn 「さん」 vào thần Phật, mặt trăng, mặt trời...?<br><b>📌 Dẫn chứng bài đọc:</b> 「しかし関西人に尊敬の気持ちが足りないという意味ではなく、尊敬の気持ちを持ちながらも親しみを感じているのだと思う。」 (Không phải người Kansai thiếu lòng tôn kính, mà vừa tôn kính vừa cảm thấy thân thiết).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì thiếu lòng tôn kính — Trái ngược hoàn toàn với bài: tác giả phủ định thẳng điều này.<br>✅ <b>Đáp án 2 (Đúng):</b> Vì cảm thấy sự thân thiết song hành cùng lòng tôn kính — Khớp sát với câu 「尊敬の気持ちを持ちながらも親しみを感じている」.<br>❌ <b>Đáp án 3 (Sai):</b> Vì không tôn kính đến mức dùng 「様」 — Sai ý: tác giả không nói mức độ tôn kính ít hơn, mà chỉ là người Kansai cảm thấy gần gũi thay vì xa cách như ở Kanto.<br>❌ <b>Đáp án 4 (Sai):</b> Vì cảm giác thân thiết nhiều hơn lòng tôn kính — Bài không hề so sánh hơn kém giữa hai cảm xúc này.",
           "id": 311
         },
         {
@@ -4337,7 +4337,7 @@ window.JLPT_DATA[14] = {
             "女官達は食べ物が丸くて可愛いから「お～さん」と呼んでいた。"
           ],
           "correctAnswer": 2,
-          "explanation": "Gọi mặt trời, mặt trăng là 「お日さん」「お月さん」.<br><b>Đáp án:</b> 2",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Câu nào phù hợp với nội dung bài đọc?<br><b>📌 Dẫn chứng bài đọc:</b> Đoạn 2 viết: 「また神仏や月や日も『天神さん』『観音さん』『お日さん』『お月さん』などと呼ぶ。」 (Thần Phật hay mặt trăng, mặt trời cũng được gọi kèm 「お～さん」).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Người Kanto không có lòng tôn kính mạnh bằng người Kansai — Ngược với bài: người Kanto dùng 「様」 (thể hiện sự tôn kính cao và cảm giác tôn nghiêm khó lại gần).<br>✅ <b>Đáp án 2 (Đúng):</b> Đôi khi cũng gắn 「お～さん」 vào các vật thể tự nhiên — Khớp với ví dụ mặt trời 「お日さん」 và mặt trăng 「お月さん」.<br>❌ <b>Đáp án 3 (Sai):</b> Lời nói của cung nữ đã lan rộng và tất cả mọi người đều dùng — Quá khái quát (\"tất cả mọi người\"): bài chỉ nói lan rộng ra người dân thường ở vùng Kansai.<br>❌ <b>Đáp án 4 (Sai):</b> Các cung nữ gọi là 「お～さん」 vì đồ ăn tròn và đáng yêu — Nhầm lẫn nguyên nhân và thời điểm: cung nữ dùng vì tấm lòng trân trọng thức ăn (食べ物を大切にする気持ち); còn xu hướng gọi đồ ăn tròn, đáng yêu là chuyện của \"hiện nay\" (今は特に).",
           "id": 312
         },
         {
@@ -4352,7 +4352,7 @@ window.JLPT_DATA[14] = {
             "これからプロ選手になりたい人達"
           ],
           "correctAnswer": 1,
-          "explanation": "Nhắm tới các vận động viên chuyên nghiệp hiện tại.<br><b>Đáp án:</b> 1",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Bài viết này đang nói với đối tượng nào?<br><b>📌 Dẫn chứng bài đọc:</b> Tác giả nêu khó khăn của vận động viên chuyên nghiệp sau giải nghệ (プロの場合はその後の生活に困ってしまいます), rồi khuyên: \"Trong thời kỳ còn là VĐV nên chuẩn bị gì? Trước hết hãy tập trung vào việc đang làm hiện tại\" (今、取り組んでいることに集中しましょう).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Các vận động viên chuyên nghiệp hiện tại — Khớp hoàn toàn với lời khuyên dành cho người đang thi đấu chuyên nghiệp.<br>❌ <b>Đáp án 2 (Sai):</b> Các vận động viên nghiệp dư — Sai đối tượng: bài tập trung vào VĐV chuyên nghiệp (プロ) không thuộc biên chế công ty.<br>❌ <b>Đáp án 3 (Sai):</b> Các vận động viên chuyên nghiệp đã giải nghệ — Sai thời điểm: bài khuyên cách chuẩn bị \"trong thời kỳ còn là vận động viên\" (選手時代に).<br>❌ <b>Đáp án 4 (Sai):</b> Những người sắp tới muốn trở thành VĐV chuyên nghiệp — Sai đối tượng: lời khuyên hướng đến người đang trực tiếp thi đấu và tập luyện hiện tại.",
           "id": 313
         },
         {
@@ -4366,7 +4366,7 @@ window.JLPT_DATA[14] = {
             "海外で活動しているのではないから"
           ],
           "correctAnswer": 2,
-          "explanation": "Vì trong quá trình đó sẽ rèn luyện được năng lực tư duy và tinh thần mạnh mẽ (sức mạnh đối mặt với thử thách).<br><b>Đáp án:</b> 2",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Tại sao tác giả nói \"hãy tập trung vào việc đang làm hiện tại\"?<br><b>📌 Dẫn chứng bài đọc:</b> 「その中で考える力や強い精神力が鍛えられるでしょう。これがもっともその後の人生に必要な力だと…」 (Trong quá trình đó sẽ rèn luyện được năng lực tư duy và tinh thần mạnh mẽ — sức mạnh cần thiết nhất cho cuộc sống sau này).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì lấy bằng cấp khác rất khó — Không được đề cập: tác giả không nói lấy bằng khó, chỉ nói tập trung thi đấu mang lại năng lực cốt lõi hơn.<br>✅ <b>Đáp án 2 (Đúng):</b> Vì sẽ có được sức mạnh để đối mặt với khó khăn/thử thách — Diễn giải chuẩn xác ý \"rèn luyện năng lực tư duy và tinh thần mạnh mẽ\" (考える力や強い精神力).<br>❌ <b>Đáp án 3 (Sai):</b> Vì có thể làm hai việc cùng một lúc — Sai trọng tâm: cụm \"nhất cử lưỡng tiện\" (一石二鳥) chỉ nói thêm rằng việc đó còn giúp kéo dài tuổi nghề, không phải lý do chính.<br>❌ <b>Đáp án 4 (Sai):</b> Vì không hoạt động ở nước ngoài — Sai chi tiết: việc sống ở nước ngoài chỉ được nhắc đến như một ngoại lệ giúp tự có ngoại ngữ.",
           "id": 314
         },
         {
@@ -4380,7 +4380,7 @@ window.JLPT_DATA[14] = {
             "普通の仕事より辞めるのが早いから"
           ],
           "correctAnswer": 4,
-          "explanation": "Thời gian hoạt động với tư cách vận động viên ngắn (nghỉ hưu sớm hơn công việc bình thường).<br><b>Đáp án:</b> 4",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Tại sao nên suy nghĩ về cuộc sống sau khi giải nghệ?<br><b>📌 Dẫn chứng bài đọc:</b> Câu đầu tiên nêu rõ: 「スポーツ選手は選手として活動できる期間が短いです」 (Thời gian hoạt động với tư cách vận động viên rất ngắn), thậm chí có thể phải nghỉ đột ngột vì chấn thương.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì thế giới thể thao chật hẹp — Bài chỉ nói rất ít người làm được HLV/bình luận viên sau giải nghệ, còn lý do gốc rễ phải lo sớm là do tuổi nghề ngắn.<br>❌ <b>Đáp án 2 (Sai):</b> Vì không tích lũy được kiến thức chuyên môn — Không đúng với bài: bài chỉ nói thành tích thể thao không trực tiếp áp dụng được vào công ty bình thường.<br>❌ <b>Đáp án 3 (Sai):</b> Vì phải nghỉ việc ở công ty — Trái ngược bài: VĐV thuộc công ty vẫn có thể ở lại làm việc bình thường (そのまま働くこともできます).<br>✅ <b>Đáp án 4 (Đúng):</b> Vì nghỉ hưu sớm hơn so với các công việc bình thường — Khớp trực tiếp với ý \"thời gian hoạt động với tư cách VĐV rất ngắn\".",
           "id": 315
         },
         {
@@ -4395,7 +4395,7 @@ window.JLPT_DATA[14] = {
             "女子大が置かれている状況"
           ],
           "correctAnswer": 4,
-          "explanation": "Cả A và B đều đề cập đến tình hình hiện tại của trường đại học nữ (số lượng giảm, vị thế thay đổi do xu hướng học chung).<br><b>Đáp án:</b> 4",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Điều nào được cả A và B cùng đề cập?<br><b>📌 Dẫn chứng bài đọc:</b> Bài A nêu số lượng đại học nữ ở nước ngoài và Nhật đều giảm (từ 98 xuống 76 trường do ít con và xu hướng học chung); Bài B nêu gần đây trường học chung được ưa chuộng hơn khiến ngay cả vị thế của đại học nữ nổi tiếng cũng giảm.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Cơ hội giao lưu/hẹn hò với nam giới — Chỉ có bài B đề cập ở câu cuối.<br>❌ <b>Đáp án 2 (Sai):</b> Lợi ích của giáo dục ít người — Chỉ có bài A đề cập (少人数のおかげで).<br>❌ <b>Đáp án 3 (Sai):</b> Ưu và nhược điểm của trường học chung và trường tách biệt — Cả hai bài chủ yếu tập trung vào ưu điểm của đại học nữ, không phân tích đầy đủ ưu nhược điểm của cả hai mô hình.<br>✅ <b>Đáp án 4 (Đúng):</b> Tình hình/hoàn cảnh hiện tại mà đại học nữ đang đối mặt — Cả A và B đều mở đầu bằng thực trạng suy giảm về số lượng/độ phổ biến và vị thế của đại học nữ.",
           "id": 316
         },
         {
@@ -4409,7 +4409,7 @@ window.JLPT_DATA[14] = {
             "女子大が一番良い点は就職率の高さだ。"
           ],
           "correctAnswer": 2,
-          "explanation": "Cả A và B đều khẳng định đại học nữ có những ưu điểm mà trường học chung nam nữ không có.<br><b>Đáp án:</b> 2",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Ý kiến chung của A và B đối với đại học nữ là gì?<br><b>📌 Dẫn chứng bài đọc:</b> A nhấn mạnh đại học nữ vẫn có ý nghĩa tồn tại và mang lại trải nghiệm khác biệt (làm lãnh đạo, tập trung học); B khẳng định học ở đại học nữ có những lợi ích lớn mà trường học chung không có (共学にはない大きなメリット).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Việc đại học nữ giảm đi là đương nhiên — Bài A không hề nói sự suy giảm là đương nhiên, mà vẫn nhấn mạnh ý nghĩa tồn tại của nó.<br>✅ <b>Đáp án 2 (Đúng):</b> Đại học nữ có những ưu điểm mà trường học chung không có — Khớp hoàn toàn với quan điểm chung của cả hai tác giả.<br>❌ <b>Đáp án 3 (Sai):</b> Người tốt nghiệp đại học nữ có thể tỏa sáng ngoài xã hội hơn — Bài B không đưa ra so sánh kết quả hoạt động ngoài xã hội giữa hai nhóm như vậy.<br>❌ <b>Đáp án 4 (Sai):</b> Điểm tốt nhất của đại học nữ là tỷ lệ có việc làm cao — Trái với bài B: bài B nhấn mạnh rằng ngay cả khi bỏ qua tỷ lệ việc làm tốt thì trải nghiệm 4 năm không phân biệt giới tính mới là quý giá nhất.",
           "id": 317
         },
         {
@@ -4424,7 +4424,7 @@ window.JLPT_DATA[14] = {
             "多くが下請けの仕事をしていること"
           ],
           "correctAnswer": 4,
-          "explanation": "Dù có kỹ thuật cao nhưng phần lớn doanh nghiệp vừa và nhỏ làm thầu phụ cho doanh nghiệp lớn (nên dễ bị ép giá hoặc mất việc ra nước ngoài).<br><b>Đáp án:</b> 4",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Tác giả nói vấn đề lớn nhất của doanh nghiệp vừa và nhỏ là gì?<br><b>📌 Dẫn chứng bài đọc:</b> 「日本の中小企業の多くは高い技術があるにもかかわらず大企業の下請け仕事をしています。ですから安い海外に仕事が取られたり…潰れてしまう企業も多いです。」 (Dù có kỹ thuật cao nhưng phần lớn làm thầu phụ cho doanh nghiệp lớn, dẫn đến mất việc, bị ép giá và phá sản).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Bị nước ngoài lấy mất việc — Đây chỉ là một *hệ quả* (ですから) bắt nguồn từ việc phụ thuộc làm thầu phụ.<br>❌ <b>Đáp án 2 (Sai):</b> Không tham khảo ý kiến người bên ngoài — Đây là giải pháp tác giả đề xuất ở đoạn 2 để tự phát triển sản phẩm, không phải vấn đề gốc rễ nêu ở đoạn 1.<br>❌ <b>Đáp án 3 (Sai):</b> Hầu hết không có năng lực kỹ thuật cao — Trái ngược hoàn toàn với bài: tác giả khẳng định họ \"có kỹ thuật cao\" (高い技術があるにもかかわらず).<br>✅ <b>Đáp án 4 (Đúng):</b> Phần lớn đang làm công việc thầu phụ — Chính là nguyên nhân cốt lõi khiến nhiều doanh nghiệp vừa và nhỏ gặp khó khăn.",
           "id": 318
         },
         {
@@ -4438,7 +4438,7 @@ window.JLPT_DATA[14] = {
             "内部の人より専門家のほうがいい考えが出るから"
           ],
           "correctAnswer": 3,
-          "explanation": "Vì chỉ dựa vào người trong nội bộ thì cơ hội/ý tưởng nảy sinh sẽ bị giới hạn.<br><b>Đáp án:</b> 3",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Tại sao tác giả nói \"cần thông qua con mắt của người bên ngoài\"?<br><b>📌 Dẫn chứng bài đọc:</b> 「今までのようにたまたまその企業の中に才能があった人がいたり…というような状態ではチャンスが限られてしまうと思います…しかし社内でできることは限られています。」 (Nếu chỉ trông chờ người trong nội bộ thì cơ hội và những gì làm được sẽ bị giới hạn).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì người trong nội bộ có năng lực thấp — Trái với bài: tác giả không chê năng lực nội bộ thấp mà đánh giá cao kỹ thuật của họ.<br>❌ <b>Đáp án 2 (Sai):</b> Vì người trong nội bộ không tích cực — Không được đề cập trong bài.<br>✅ <b>Đáp án 3 (Đúng):</b> Vì nếu chỉ có người trong nội bộ thì ý tưởng nảy sinh sẽ bị giới hạn — Khớp chính xác với 「チャンスが限られてしまう / 社内でできることは限られています」.<br>❌ <b>Đáp án 4 (Sai):</b> Vì chuyên gia đưa ra ý tưởng tốt hơn người trong nội bộ — Sai lệch trọng tâm: tác giả không chỉ nhờ chuyên gia mà còn khuyến khích kêu gọi rộng rãi cả người bình thường (広く普通の人にも).",
           "id": 319
         },
         {
@@ -4452,7 +4452,7 @@ window.JLPT_DATA[14] = {
             "中小企業は大企業に頼らない道を探したほうがよい。"
           ],
           "correctAnswer": 2,
-          "explanation": "Tác giả chỉ nói thời đại internet giúp dễ kêu gọi ý kiến người bình thường hơn, không nói 'nếu không dùng internet thì không thể sống sót'.<br><b>Đáp án:</b> 2",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Câu nào KHÔNG phải là ý kiến của tác giả về doanh nghiệp vừa và nhỏ?<br><b>📌 Dẫn chứng bài đọc:</b> Câu cuối bài chỉ nói: 「インターネット時代ですからその可能性は高いのではないでしょうか。」 (Vì là thời đại internet nên khả năng thu hút ý tưởng từ người bình thường khá cao).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai - đúng ý tác giả):</b> Ngay cả doanh nghiệp vừa và nhỏ cũng có khả năng đứng số 1 thế giới — Khớp bài (có nhiều công ty nhỏ chiếm thị phần số 1 thế giới nhờ kỹ thuật độc đáo).<br>✅ <b>Đáp án 2 (Đúng - không phải ý tác giả):</b> Doanh nghiệp vừa và nhỏ nếu không dùng internet thì không thể sống sót — Suy diễn cực đoan: tác giả chỉ coi internet là công cụ tăng cơ hội tiếp cận ý kiến bên ngoài, không hề nói thiếu nó thì không sống sót được.<br>❌ <b>Đáp án 3 (Sai - đúng ý tác giả):</b> Tùy cách làm mà doanh nghiệp vừa và nhỏ cũng ổn định được kinh doanh — Khớp bài (các công ty nhỏ tự phát triển sản phẩm riêng vẫn tỏa sáng).<br>❌ <b>Đáp án 4 (Sai - đúng ý tác giả):</b> Doanh nghiệp vừa và nhỏ nên tìm con đường không dựa dẫm vào doanh nghiệp lớn — Khớp thông điệp chính của tác giả (thoát khỏi thế phụ thuộc thầu phụ).",
           "id": 320
         },
         {
@@ -4467,7 +4467,7 @@ window.JLPT_DATA[14] = {
             "無し"
           ],
           "correctAnswer": 3,
-          "explanation": "Hợp đồng yêu cầu làm T7 hoặc CN + 7h thực tế; Part cố định 4h; chỉ có Arbeit (2–8h thực tế, thứ tự ngày linh hoạt) phù hợp.<br><b>Đáp án:</b> 3",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Bạn Ogawa là sinh viên đại học, muốn làm 6 tiếng chỉ vào ngày thường trong kỳ nghỉ đông. Bạn ấy có thể ứng tuyển vị trí nào?<br><b>📌 Dẫn chứng bài đọc:</b> Đối chiếu yêu cầu (6 tiếng/ngày, chỉ làm ngày thường) với 3 vị trí trong thông báo tuyển dụng siêu thị Hibari.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Nhân viên hợp đồng (契約社員) — Không phù hợp vì yêu cầu làm 7 tiếng thực tế, 5 ngày/tuần và bắt buộc làm thứ 7 hoặc Chủ nhật (hoặc cả hai).<br>❌ <b>Đáp án 2 (Sai):</b> Nhân viên Part-time (パート社員) — Không phù hợp vì thời gian làm việc cố định là 4 tiếng/ngày, không đáp ứng nhu cầu 6 tiếng.<br>✅ <b>Đáp án 3 (Đúng):</b> Làm thêm (アルバイト) — Phù hợp hoàn toàn vì thời gian thực làm từ 2–8 tiếng (đáp ứng 6 tiếng), từ 2 ngày/tuần, khung giờ thương lượng và không bắt buộc làm cuối tuần.<br>❌ <b>Đáp án 4 (Sai):</b> Không có vị trí nào — Sai vì vị trí アルバイト thỏa mãn mọi điều kiện của Ogawa.",
           "id": 321
         },
         {
@@ -4481,7 +4481,7 @@ window.JLPT_DATA[14] = {
             "全員、勤務時間中はずっと働いていなければならない。"
           ],
           "correctAnswer": 1,
-          "explanation": "Nhân viên hợp đồng bắt buộc làm cả T7&CN (1300 yên) hoặc 1 trong 2 ngày T7/CN (1200 yên), nên không thể chỉ chọn ngày thường.<br><b>Đáp án:</b> 1",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Thông tin nào là đúng?<br><b>📌 Dẫn chứng bài đọc:</b> Mục nhân viên hợp đồng (契約社員) chỉ quy định 2 chế độ: làm cả T7 & CN (1,300 yên/h) hoặc làm 1 trong 2 ngày T7/CN (1,200 yên/h), không có chế độ chỉ làm ngày thường.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Nhân viên hợp đồng không thể chọn chỉ làm việc vào ngày thường — Khớp với điều kiện bắt buộc làm ít nhất 1 ngày cuối tuần (T7 hoặc CN).<br>❌ <b>Đáp án 2 (Sai):</b> Lương giờ của nhân viên hợp đồng đều cao hơn nhân viên part-time — Sai chi tiết: lương hợp đồng làm 1 ngày cuối tuần là 1,200 yên, bằng với lương part-time ngày Chủ nhật (1,100 + 100 = 1,200 yên).<br>❌ <b>Đáp án 3 (Sai):</b> Công việc nào thời gian thực làm cũng ngắn hơn thời gian làm việc — Sai chi tiết: nhân viên part-time làm 4 tiếng \"không nghỉ giải lao\" (休憩なし), nên thời gian thực làm bằng thời gian làm việc.<br>❌ <b>Đáp án 4 (Sai):</b> Tất cả mọi người đều phải làm liên tục suốt thời gian làm việc — Sai chi tiết: nhân viên hợp đồng có 1 tiếng nghỉ giải lao (休憩1時間).",
           "id": 322
         }
       ]
@@ -5357,7 +5357,7 @@ window.JLPT_DATA[14] = {
             "1日3回食事をして筋肉トレーニングをする。"
           ],
           "correctAnswer": 3,
-          "explanation": "Để tăng cơ cần kết hợp tập luyện cơ bắp và nạp đủ dinh dưỡng (protein).<br><b>Đáp án:</b> 3",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Giải thích nào đúng về phương pháp tăng khối lượng cơ bắp?<br><b>📌 Dẫn chứng bài đọc:</b> 「特に朝食における蛋白質が不足すると筋肉量が減少してしまう…また蛋白質だけでは筋肉を維持するだけなので増やすためには筋肉トレーニングも必要だ。」 (Chỉ nạp protein thì mới duy trì được cơ; để tăng cơ cần kết hợp thêm tập luyện cơ bắp).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Ăn sáng và tập squat — Chưa đầy đủ/chính xác: bài nhấn mạnh phải nạp đủ *protein* chứ không chỉ ăn sáng chung chung, và squat chỉ là một bài tập được gợi ý.<br>❌ <b>Đáp án 2 (Sai):</b> Tập squat và ngừng ăn kiêng — Sai chi tiết: bài chỉ cảnh báo người ăn kiêng dễ bị giảm cơ, không yêu cầu ngừng ăn kiêng.<br>✅ <b>Đáp án 3 (Đúng):</b> Tập luyện cơ bắp và nạp đủ dinh dưỡng — Tóm gọn chính xác hai yếu tố cốt lõi là tập luyện cơ (筋肉トレーニング) và bổ sung dinh dưỡng/protein.<br>❌ <b>Đáp án 4 (Sai):</b> Ăn ngày 3 bữa và tập luyện cơ bắp — Không có thông tin nào nhắc đến \"ngày 3 bữa\" trong bài.",
           "id": 375
         },
         {
@@ -5372,7 +5372,7 @@ window.JLPT_DATA[14] = {
             "毎日良かったことを話すこと"
           ],
           "correctAnswer": 4,
-          "explanation": "Quy ước nhỏ hàng ngày là kể cho nhau nghe chuyện vui trong ngày hôm nay.<br><b>Đáp án:</b> 4",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Hiện nay tác giả đang được khích lệ bởi điều gì?<br><b>📌 Dẫn chứng bài đọc:</b> 「二人で毎日必ず話すことがある。今日良かったことだ…一人暮らしの友人を励ますために始めたこのたわいない決めごとに今では私が励まされている。」 (Quy ước nhỏ hàng ngày là kể cho nhau nghe chuyện tốt đẹp trong ngày giờ lại chính là điều khích lệ tác giả).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Việc khích lệ bạn bè — Sai đối tượng: ban đầu bắt đầu *để* khích lệ bạn, nhưng thứ đang khích lệ ngược lại tác giả chính là \"quy ước nhỏ\" kể chuyện vui mỗi ngày.<br>❌ <b>Đáp án 2 (Sai):</b> Kể về nhiều kỷ niệm khác nhau — Sai chi tiết: kỷ niệm đại học hay du lịch chỉ là chuyện trò thường ngày, không phải \"quy ước nhỏ\" (決めごと) ở câu cuối.<br>❌ <b>Đáp án 3 (Sai):</b> Xác nhận xem bạn có bình an không — Không được đề cập trong bài.<br>✅ <b>Đáp án 4 (Đúng):</b> Kể cho nhau nghe những điều tốt đẹp mỗi ngày — Khớp hoàn toàn với 「今日良かったこと」 và 「このたわいない決めごと」.",
           "id": 376
         },
         {
@@ -5387,7 +5387,7 @@ window.JLPT_DATA[14] = {
             "長く使えるほうを利用したほうがいい。"
           ],
           "correctAnswer": 3,
-          "explanation": "Mùa rét đậm (厳寒期) nên dùng ruồi, còn mùa khác dùng ong mật -> chia theo mùa.<br><b>Đáp án:</b> 3",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Hiện nay nên sử dụng ong mật và ruồi nhặng xanh (Hirozukinbae) để thụ phấn như thế nào?<br><b>📌 Dẫn chứng bài đọc:</b> 「今後不足しがちな蜜蜂の過剰な消費を抑えるためにも厳寒期はハエを使うことが望まれます。」 (Để tránh tiêu hao quá mức ong mật vốn đang thiếu hụt, mùa rét đậm nên dùng ruồi).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Nên dùng loại rẻ hơn — Trái ý bài: hiện nay ruồi đắt hơn ong nhưng tác giả vẫn khuyên dùng ruồi vào mùa lạnh.<br>❌ <b>Đáp án 2 (Sai):</b> Nên thả cả hai cùng lúc — Không được đề cập trong bài.<br>✅ <b>Đáp án 3 (Đúng):</b> Nên phân chia sử dụng tùy theo mùa — Khớp chính xác: mùa rét đậm (厳寒期) dùng ruồi chịu lạnh tốt, các mùa khác dùng ong mật.<br>❌ <b>Đáp án 4 (Sai):</b> Nên dùng loại sử dụng được lâu hơn — Trái ý bài: ruồi chỉ sống khoảng 10 ngày (ngắn hơn) nhưng vẫn được khuyến khích dùng vào mùa rét đậm.",
           "id": 377
         },
         {
@@ -5402,7 +5402,7 @@ window.JLPT_DATA[14] = {
             "忙しい人はご飯は食べない。"
           ],
           "correctAnswer": 3,
-          "explanation": "Câu cuối: Nếu ăn bánh mì thì hãy tránh bánh mềm ngọt mà chọn bánh cứng như bánh mì Pháp.<br><b>Đáp án:</b> 3",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Điều tác giả muốn nói nhất là gì?<br><b>📌 Dẫn chứng bài đọc:</b> Tác giả công nhận cơm tốt cho sức khỏe hơn, nhưng vì bánh mì tiện cho buổi sáng bận rộn nên khó bỏ; do đó câu kết chốt lại: 「だからせめて柔らかくて甘いパンを避けてフランスパンのような硬いパンを選んでほしい。」<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Ăn bánh mì không tốt cho sức khỏe — Diễn đạt quá tiêu cực và không phải thông điệp cuối cùng (bài chỉ so sánh cơm tốt hơn bánh mì).<br>❌ <b>Đáp án 2 (Sai):</b> Người ăn sáng bằng bánh mì nhiều hơn — Đây chỉ là số liệu mở đầu (56.6%), không phải ý kiến tác giả muốn nhắn nhủ nhất.<br>✅ <b>Đáp án 3 (Đúng):</b> Nếu ăn bánh mì thì nên chọn loại bánh mì cứng — Khớp trực tiếp với câu kết luận kêu gọi tránh bánh mềm ngọt, chọn bánh cứng như bánh mì Pháp.<br>❌ <b>Đáp án 4 (Sai):</b> Người bận rộn không ăn cơm — Suy diễn quá mức: bài chỉ nói bánh mì tiện cho buổi sáng bận rộn, không khẳng định người bận rộn không ăn cơm.",
           "id": 378
         },
         {
@@ -5417,7 +5417,7 @@ window.JLPT_DATA[14] = {
             "東駅前の洋品店で1,000円のハンカチをカードで買うと1ポイント"
           ],
           "correctAnswer": 4,
-          "explanation": "Cửa hàng Higashi-ekimae toàn bộ là cửa hàng chuyên doanh (0.1 điểm/100 yên). Mua 1,000 yên bằng thẻ được 10 x 0.1 = 1 điểm.<br><b>Đáp án:</b> 4",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Trường hợp nào tính số điểm thưởng chính xác?<br><b>📌 Dẫn chứng bài đọc:</b> Dùng thẻ Ai-Card tại cửa hàng trực thuộc (直営店) được 1 điểm/100 yên; tại cửa hàng chuyên doanh (専門店) được 0.1 điểm/100 yên. Lưu ý: Toàn bộ Higashi-ekimae (東駅前店) và quầy thực phẩm tại Hibari (ひばり店の食料品売り場) đều là cửa hàng chuyên doanh.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Trả 2,000 yên bằng tiền mặt ở tiệm hoa trong Higashi-ekimae được 20 điểm — Sai vì trả bằng *tiền mặt* (現金) không dùng thẻ nên không tích điểm, hơn nữa Higashi-ekimae chỉ tính 0.1 điểm/100 yên.<br>❌ <b>Đáp án 2 (Sai):</b> Trả 2,000 yên bằng thẻ ở hiệu sách trong Hibari được 2 điểm — Sai: tại Hibari chỉ có quầy thực phẩm mới bị tính là cửa hàng chuyên doanh (0.1 điểm), hiệu sách không nằm trong ngoại lệ đó.<br>❌ <b>Đáp án 3 (Sai):</b> Mua cá 1,000 yên bằng thẻ ở tiệm cá trong Hibari được 10 điểm — Sai: quầy thực phẩm tại Hibari là cửa hàng chuyên doanh (0.1 điểm/100 yên), nên 1,000 yên chỉ được 1 điểm chứ không phải 10 điểm.<br>✅ <b>Đáp án 4 (Đúng):</b> Mua khăn tay 1,000 yên bằng thẻ ở tiệm đồ tây tại Higashi-ekimae được 1 điểm — Chính xác: toàn bộ Higashi-ekimae là cửa hàng chuyên doanh (0.1 điểm/100 yên), thanh toán bằng thẻ 1,000 yên được 10 × 0.1 = 1 điểm.",
           "id": 379
         },
         {
@@ -5432,7 +5432,7 @@ window.JLPT_DATA[14] = {
             "海底のポストから手紙を出す経験がしたくなるから"
           ],
           "correctAnswer": 4,
-          "explanation": "Sự tồn tại ít người biết của hòm thư đáy biển kích thích thợ lặn muốn trải nghiệm gửi thư từ đó.<br><b>Đáp án:</b> 4",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Tại sao người ta lại muốn bỏ thư vào hòm thư dưới đáy biển?<br><b>📌 Dẫn chứng bài đọc:</b> 「ほとんど知られていない海底ポストの存在がダイバーを刺激してここに手紙を入れたくなる人が後を絶たない。」 (Sự tồn tại ít người biết của hòm thư đáy biển kích thích thợ lặn khiến nhiều người muốn bỏ thư vào đây).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì có giấy chống nước — Sai nguyên nhân: giấy chống nước chỉ là điều kiện cần thiết để gửi được thư, không phải động lực khiến họ muốn gửi.<br>❌ <b>Đáp án 2 (Sai):</b> Vì muốn báo tin mình đang lặn biển — Không được đề cập trong bài.<br>❌ <b>Đáp án 3 (Sai):</b> Vì không có hòm thư nào khác — Vô lý và không có trong bài đọc.<br>✅ <b>Đáp án 4 (Đúng):</b> Vì muốn trải nghiệm việc gửi thư từ hòm thư dưới đáy biển — Phản ánh đúng tâm lý bị kích thích bởi sự độc đáo, ít người biết của hòm thư đáy biển.",
           "id": 380
         },
         {
@@ -5446,7 +5446,7 @@ window.JLPT_DATA[14] = {
             "伝える内容によってはメールより手紙のほうがいい。"
           ],
           "correctAnswer": 4,
-          "explanation": "Khi muốn truyền đạt lời cảm ơn, xin lỗi trang trọng hay tình cảm đặc biệt thì viết thư tay giúp người nhận cảm nhận được tấm lòng.<br><b>Đáp án:</b> 4",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Ý kiến của tác giả là gì?<br><b>📌 Dẫn chứng bài đọc:</b> Email rất tiện lợi nhưng khi muốn truyền đạt trang trọng (thông báo quan trọng, cảm ơn, xin lỗi) hoặc gửi gắm tình cảm, thư tay tuy tốn công nhưng giúp người nhận cảm nhận được tấm lòng và thấy vui hơn.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Không truyền đạt tình cảm bằng email — Khẳng định quá tuyệt đối, bài không hề nói email không thể truyền đạt tình cảm.<br>❌ <b>Đáp án 2 (Sai):</b> Trải nghiệm đặc biệt chỉ có thể truyền đạt bằng thư tay — Dùng từ quá cực đoan (\"chỉ có thể\" - でしか), không khớp với sắc thái bài viết.<br>❌ <b>Đáp án 3 (Sai):</b> Vì email tiện hơn thư tay nên dùng email thì tốt hơn — Sai ý tác giả: tác giả vẫn đề cao giá trị tinh thần của thư tay trong những dịp đặc biệt.<br>✅ <b>Đáp án 4 (Đúng):</b> Tùy theo nội dung muốn truyền đạt mà thư tay tốt hơn email — Tóm tắt chính xác quan điểm cân bằng của tác giả.",
           "id": 381
         },
         {
@@ -5460,7 +5460,7 @@ window.JLPT_DATA[14] = {
             "手紙を書くのは特別な経験をした時だけである。"
           ],
           "correctAnswer": 3,
-          "explanation": "Phải viết trên giấy chống nước (防水された紙).<br><b>Đáp án:</b> 3",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Câu nào phù hợp với nội dung bài đọc?<br><b>📌 Dẫn chứng bài đọc:</b> Câu cuối bài viết: 「勿論防水された紙に書いた手紙でなければならないが、郵便ポストに入れるときちんと配達されるそうだ。」 (Đương nhiên phải là thư viết trên giấy chống nước).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Có người gửi thư qua bưu điện mỗi ngày — Sai chi tiết: người chồng vẽ thiệp tranh mỗi ngày cho vợ là \"trao tận tay\" (妻に手渡す), không phải gửi qua bưu điện.<br>❌ <b>Đáp án 2 (Sai):</b> Có nhiều điều không thể truyền đạt bằng email — Không được khẳng định như vậy trong bài.<br>✅ <b>Đáp án 3 (Đúng):</b> Khi gửi ở hòm thư đáy biển cần loại giấy đặc biệt — Khớp trực tiếp với yêu cầu phải dùng giấy chống nước (防水された紙).<br>❌ <b>Đáp án 4 (Sai):</b> Chỉ viết thư khi có trải nghiệm đặc biệt — Sai chi tiết: bài còn nêu viết thư để cảm ơn, xin lỗi, báo tin quan trọng hoặc bày tỏ tình cảm.",
           "id": 382
         },
         {
@@ -5475,7 +5475,7 @@ window.JLPT_DATA[14] = {
             "選手の技術を向上させるため"
           ],
           "correctAnswer": 3,
-          "explanation": "Trong câu trước có 2 mục đích: công bằng (前) và làm trận đấu thú vị hơn (後者).<br><b>Đáp án:</b> 3",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Từ gạch chân 「①後者」 (cái sau) chỉ điều gì?<br><b>📌 Dẫn chứng bài đọc:</b> Câu ngay trước nêu 2 mục đích đổi luật thể thao: 「公平さが第一に考えられているが (1. tính công bằng), 試合を面白くするために変えられることもある (2. làm trận đấu thú vị hơn).」 Việc đổi màu vợt bóng bàn sang đỏ-đen thuộc mục đích thứ hai (①後者).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Để duy trì sự công bằng — Đây là mục đích thứ nhất (前者 - cái trước), không phải cái sau.<br>❌ <b>Đáp án 2 (Sai):</b> Để thay đổi luật chơi — Sai logic: đổi màu vợt chính là hành động đổi luật, không phải mục đích.<br>✅ <b>Đáp án 3 (Đúng):</b> Để làm cho trận đấu thú vị hơn — Khớp chính xác với vế sau của câu mở đầu 「試合を面白くするため」.<br>❌ <b>Đáp án 4 (Sai):</b> Để nâng cao kỹ thuật của vận động viên — Đây là hiệu quả bất ngờ xảy ra về sau, không phải mục đích ban đầu của việc đổi luật.",
           "id": 383
         },
         {
@@ -5489,7 +5489,7 @@ window.JLPT_DATA[14] = {
             "裏表のどちらで打ったかわかりやすくなった。"
           ],
           "correctAnswer": 3,
-          "explanation": "Nhờ đổi màu vợt, rally kéo dài, vận động viên buộc phải sáng tạo kỹ thuật mới -> trình độ tiến bộ vượt bậc.<br><b>Đáp án:</b> 3",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Câu \"Luật này đã mang lại hiệu quả không ngờ tới\" có nghĩa là gì?<br><b>📌 Dẫn chứng bài đọc:</b> Nhờ vợt đỏ-đen dễ đoán quỹ đạo nên rally kéo dài; chỉ đánh qua lại sẽ không thắng được nên VĐV phải tung ra kỹ thuật mới (新しい技を使わなければ勝てない), kết quả là kỹ thuật của VĐV tiến bộ vượt bậc.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Các pha đánh qua lại kéo dài khiến không phân định được thắng thua — Đây chỉ là tình huống dẫn đến nhu cầu cải tiến, không phải \"hiệu quả\" tích cực cuối cùng.<br>❌ <b>Đáp án 2 (Sai):</b> Trở nên dễ biết hơn quả bóng nào sẽ bay tới — Đây là tác dụng trực tiếp đã lường trước của việc đổi màu vợt, không phải \"hiệu quả không ngờ tới\".<br>✅ <b>Đáp án 3 (Đúng):</b> Các vận động viên bắt đầu sáng tạo ra các kỹ thuật mới — Khớp chính xác với hệ quả bất ngờ làm trình độ thi đấu tiến bộ vượt bậc.<br>❌ <b>Đáp án 4 (Sai):</b> Trở nên dễ biết hơn là bóng được đánh bằng mặt trước hay mặt sau — Đây là mục đích trực tiếp của quy định hai màu khác nhau, không phải hiệu quả bất ngờ.",
           "id": 384
         },
         {
@@ -5503,7 +5503,7 @@ window.JLPT_DATA[14] = {
             "大きい方が有利とは言えないし、公平さに関係がないから"
           ],
           "correctAnswer": 4,
-          "explanation": "Thử vợt siêu to vẫn thua, nên vợt to hơn không hẳn có lợi và không ảnh hưởng đến tính công bằng.<br><b>Đáp án:</b> 4",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Tại sao không có quy định về kích thước của vợt bóng bàn?<br><b>📌 Dẫn chứng bài đọc:</b> Đoạn 2 kể về trận đấu biểu diễn dùng vợt siêu lớn gần che kín bàn nhưng vẫn thua hoàn toàn -> vợt to hơn không hẳn đánh trả dễ hơn hay tạo ra lợi thế bất công.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì không biết kích thước nào thì công bằng — Không được đề cập trong bài.<br>❌ <b>Đáp án 2 (Sai):</b> Vì nếu quy định cả kích thước thì trận đấu sẽ nhàm chán — Không có thông tin này trong bài.<br>❌ <b>Đáp án 3 (Sai):</b> Vì dù không quy định thì mọi người vẫn dùng vợt cùng kích cỡ — Đảo ngược nhân quả: họ dùng cỡ gần giống nhau là do vợt to cũng không có lợi, chứ không phải lý do ban đầu để không đặt luật.<br>✅ <b>Đáp án 4 (Đúng):</b> Vì không thể nói vợt to hơn là có lợi và nó không liên quan đến tính công bằng — Phản ánh đúng ý nghĩa của ví dụ chiếc vợt khổng lồ và quy tắc công bằng ở đầu bài.",
           "id": 385
         },
         {
@@ -5518,7 +5518,7 @@ window.JLPT_DATA[14] = {
             "思い出させそうな瞬間"
           ],
           "correctAnswer": 2,
-          "explanation": "Não (hạch hạnh nhân) hiểu nhầm việc cố nhớ lại một điều gì đó như thể đang gặp chuyện sinh tử (nhìn thấy rắn độc).<br><b>Đáp án:</b> 2",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Bài viết nói \"Thật thú vị làm sao\" (何とも面白い), điều gì thú vị?<br><b>📌 Dẫn chứng bài đọc:</b> Câu ngay trước đó viết: Khi cố sức nhớ lại một việc gì đó, hạch hạnh nhân trong não hiểu nhầm thành \"tình huống liên quan đến sinh tử\" (「生死にかかわる事態が起きた」と勘違いして) như khi thấy rắn độc nên kích hoạt và làm trí nhớ tốt lên.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Việc rèn luyện (training) — Quá chung chung, không nêu đúng hiện tượng gây thích thú ở câu liền trước.<br>✅ <b>Đáp án 2 (Đúng):</b> Việc bộ não hiểu nhầm — Khớp trực tiếp với cơ chế hạch hạnh nhân \"hiểu nhầm\" (勘違いして) việc cố nhớ thành tình huống nguy hiểm sinh tử.<br>❌ <b>Đáp án 3 (Sai):</b> Việc bộ não được kích hoạt — Thiếu yếu tố bất ngờ thú vị nhất là nguyên nhân \"hiểu nhầm\" của não.<br>❌ <b>Đáp án 4 (Sai):</b> Khoảnh khắc sắp sửa nhớ ra — Chi tiết này nằm ở câu trước đó nữa (nói về thời điểm tối ưu cho trí nhớ), không phải đối tượng trực tiếp của câu cảm thán.",
           "id": 386
         },
         {
@@ -5532,7 +5532,7 @@ window.JLPT_DATA[14] = {
             "12時前には寝ることにする。"
           ],
           "correctAnswer": 2,
-          "explanation": "Không ngồi lì một chỗ (⑤), thường xuyên đứng dậy vận động.<br><b>Đáp án:</b> 2",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Nên làm gì để nâng cao trí nhớ?<br><b>📌 Dẫn chứng bài đọc:</b> Mục ⑤ khuyên: 「座りっぱなしにならないこと…度々立ち上がって動くか、座り続けている場合は踵の上げ下ろしをする。」 (Không ngồi lì một chỗ, thường xuyên đứng dậy vận động hoặc nâng hạ gót chân).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Ngừng việc ghi chú — Sai chi tiết: bài khuyên \"trước khi nhìn lại ghi chú hãy thử tự nhớ lại\" (見る前に思い出してみること), không khuyên bỏ ghi chú.<br>✅ <b>Đáp án 2 (Đúng):</b> Không ngồi yên một chỗ mà hãy vận động cơ thể — Khớp hoàn toàn với lời khuyên ở mục ⑤.<br>❌ <b>Đáp án 3 (Sai):</b> Quyết định không đi phương tiện giao thông — Suy diễn quá mức: bài chỉ lấy ví dụ đơn giản là không dùng thang máy mà đi bộ (エレベーターを使わないで、歩く).<br>❌ <b>Đáp án 4 (Sai):</b> Quyết định đi ngủ trước 12 giờ — Không được đề cập: mục ④ chỉ nói cần ngủ đủ 6,5–7,5 tiếng, không quy định giờ đi ngủ.",
           "id": 387
         },
         {
@@ -5546,7 +5546,7 @@ window.JLPT_DATA[14] = {
             "記憶力アップと健康を維持する方法はほぼ同じである。"
           ],
           "correctAnswer": 4,
-          "explanation": "Các cách tăng trí nhớ (nhai kỹ, ăn đạm, đi bộ tránh béo phì, ngủ đủ, không ngồi lì) cũng chính là các cách duy trì sức khỏe.<br><b>Đáp án:</b> 4",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Câu nào phù hợp với nội dung bài đọc?<br><b>📌 Dẫn chứng bài đọc:</b> Cả 6 phương pháp tăng trí nhớ (nhai kỹ, nạp protein, đi bộ tránh béo phì, ngủ đủ giấc, không ngồi lì một chỗ, rèn luyện não) đều là những thói quen lành mạnh giúp duy trì sức khỏe.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Học vào ban đêm không tốt cho việc ghi nhớ — Sai chi tiết: bài chỉ nói *thức trắng đêm* (徹夜) học mới kém hiệu quả vì thiếu ngủ, không nói học buổi tối không tốt.<br>❌ <b>Đáp án 2 (Sai):</b> Vận động cơ thể là quan trọng nhất — Bài liệt kê 6 cách bình đẳng, không hề xếp hạng cách nào là \"quan trọng nhất\".<br>❌ <b>Đáp án 3 (Sai):</b> Cần phải nghĩ cho đến khi nhớ ra điều không nhớ được — Sai mức độ: bài chỉ khuyên kéo dài \"thời gian cố nhớ\" thay vì tra ngay lập tức, không ép phải nhớ ra bằng được mới thôi.<br>✅ <b>Đáp án 4 (Đúng):</b> Phương pháp tăng cường trí nhớ và duy trì sức khỏe gần như giống nhau — Khái quát chính xác điểm chung của các phương pháp được liệt kê trong bài.",
           "id": 388
         },
         {
@@ -5561,7 +5561,7 @@ window.JLPT_DATA[14] = {
             "Aは主に既婚者への少子化対策について、Bは少子化に対する主婦や未婚者の意見"
           ],
           "correctAnswer": 2,
-          "explanation": "A nói về các chính sách cho người đã kết hôn (bảo hiểm hiếm muộn, nhà trẻ, nghỉ chăm con cho nam); B phân tích các nguyên nhân khiến tỷ lệ sinh giảm không phanh.<br><b>Đáp án:</b> 2",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> A và B chủ yếu tập trung vào khía cạnh nào của vấn đề giảm sinh?<br><b>📌 Dẫn chứng bài đọc:</b> Bài A liệt kê các chính sách cho người đã kết hôn (bảo hiểm hiếm muộn, nhà trẻ, nghỉ chăm con cho nam giới); Bài B phân tích các nguyên nhân khiến tỷ lệ sinh giảm (chưa kết hôn, kết hôn muộn, khó khăn của các bà nội trợ, lý do không muốn kết hôn).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> A là đánh giá chính sách nhà nước, B là nguyên nhân và cách giải quyết — Sai ở B: bài B chỉ phân tích nguyên nhân chứ không trình bày phương pháp giải quyết cụ thể.<br>✅ <b>Đáp án 2 (Đúng):</b> A là biện pháp đối phó giảm sinh cho người đã kết hôn, B là nguyên nhân khiến tình trạng giảm sinh không dừng lại — Khái quát chính xác trọng tâm của cả hai văn bản.<br>❌ <b>Đáp án 3 (Sai):</b> A là chính sách nhà nước giải quyết toàn bộ vấn đề giảm sinh, B là nguyên nhân — Sai ở A: bài A tự nêu đây chỉ là chính sách dành cho *người đã kết hôn* (結婚した人のための政策), chưa bao trùm người chưa kết hôn.<br>❌ <b>Đáp án 4 (Sai):</b> A chủ yếu là biện pháp cho người đã kết hôn, B là ý kiến của nội trợ và người độc thân về giảm sinh — Chưa chính xác ở B: bài B phân tích tổng thể nguyên nhân giảm sinh (bao gồm cả kết hôn muộn, hiếm muộn, khó khăn kinh tế) chứ không chỉ là \"ý kiến\".",
           "id": 389
         },
         {
@@ -5575,7 +5575,7 @@ window.JLPT_DATA[14] = {
             "Aは既婚者より未婚者に対する対策が重要、Bは少子化の原因ごとに対策が必要だという考え"
           ],
           "correctAnswer": 3,
-          "explanation": "A nhấn mạnh cần ngăn chặn xu hướng không kết hôn nhiều hơn; B cho rằng vấn đề không kết hôn do kinh tế có thể cải thiện bằng chính sách nhà nước.<br><b>Đáp án:</b> 3",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> A và B nghĩ thế nào về các biện pháp của nhà nước đối với vấn đề giảm sinh?<br><b>📌 Dẫn chứng bài đọc:</b> A cho rằng chính sách hiện tại tạm ổn nhưng ngăn chặn việc không kết hôn còn cần thiết hơn (結婚しない人の増加に歯止めをかけることは…もっと必要); B cho rằng nhà nước không thể can thiệp chuyện cá nhân nhưng có thể cải thiện trường hợp không kết hôn do kinh tế (国の政策次第で改善できます).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> A cho rằng biện pháp nhà nước đã đủ, B cho rằng nhà nước không thể can thiệp vào vấn đề độc thân — Sai cả hai: A nói chưa hoàn hảo và cần thêm chính sách cho người chưa kết hôn; B nói với lý do kinh tế thì nhà nước *có thể* cải thiện.<br>❌ <b>Đáp án 2 (Sai):</b> A cho rằng biện pháp nhà nước vô hiệu, B cho rằng có thể cải thiện — Sai ở A: tác giả A đánh giá nếu thực hiện được thì \"cũng tạm ổn\" (まずまず), không nói vô hiệu.<br>✅ <b>Đáp án 3 (Đúng):</b> A cho rằng biện pháp tăng người kết hôn quan trọng hơn, B cho rằng cũng có những biện pháp có thể cải thiện vấn đề giảm sinh — Khớp hoàn toàn với lập luận kết bài của cả A và B.<br>❌ <b>Đáp án 4 (Sai):</b> A cho rằng biện pháp cho người chưa kết hôn quan trọng hơn, B cho rằng cần biện pháp cho từng nguyên nhân — Sai ở B: bài B khẳng định có những nguyên nhân cá nhân mà nhà nước *không thể* can thiệp.",
           "id": 390
         },
         {
@@ -5590,7 +5590,7 @@ window.JLPT_DATA[14] = {
             "食糧の増産と温室ガスを出さないこと"
           ],
           "correctAnswer": 1,
-          "explanation": "2 vấn đề được nêu ngay trước: thiếu lương thực (食糧不足) và ngăn chặn nóng lên toàn cầu (温暖化防止).<br><b>Đáp án:</b> 1",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Từ gạch chân 「①両者」 (cả hai vấn đề) là gì?<br><b>📌 Dẫn chứng bài đọc:</b> Hai câu ngay trước nêu 2 vấn đề cấp bách: 「現在でも食糧不足ですから…」 (thiếu lương thực) và 「地球温暖化の原因である温室ガスを減らさなければなりません」 (giảm khí nhà kính gây nóng lên toàn cầu).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Thiếu lương thực và ngăn chặn sự nóng lên toàn cầu — Khớp chính xác hai vấn đề được nêu liền trước 「①両者」.<br>❌ <b>Đáp án 2 (Sai):</b> Sản xuất thịt thay thế và sự suy thoái môi trường — Sai: thịt thay thế là *giải pháp* cho 「①両者」, không phải bản thân vấn đề.<br>❌ <b>Đáp án 3 (Sai):</b> Sự gia tăng dân số và sự sụt giảm khí nhà kính — Sai chi tiết: việc khí nhà kính giảm là mục tiêu mong muốn, không phải vấn đề cần giải quyết.<br>❌ <b>Đáp án 4 (Sai):</b> Tăng sản lượng lương thực và không thải khí nhà kính — Sai mức độ: bài nói *giảm* khí nhà kính (減らす), không phải tuyệt đối \"không thải\".",
           "id": 391
         },
         {
@@ -5604,7 +5604,7 @@ window.JLPT_DATA[14] = {
             "企業が売る商品が安くて美味しいかどうかわからない。"
           ],
           "correctAnswer": 3,
-          "explanation": "Nếu doanh nghiệp không làm ra sản phẩm thật ngon hoặc rẻ thì tiêu thụ ở Nhật khó tăng -> năng lực của doanh nghiệp nằm ở việc tạo ra sản phẩm ngon và rẻ.<br><b>Đáp án:</b> 3",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Câu \"Năng lực của các doanh nghiệp đang bị thử thách\" (企業の力が問われています) chỉ điều gì?<br><b>📌 Dẫn chứng bài đọc:</b> Câu ngay trước giải thích: ở Nhật ít người kiêng thịt vì tôn giáo hay sức khỏe, nên 「よほど美味しいか安くなければ消費は増えないのではないでしょうか」 (Nếu không thật sự ngon hoặc rẻ thì tiêu thụ khó mà tăng).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Nếu doanh nghiệp có năng lực bán hàng thì tiêu thụ sẽ tăng — Sai trọng tâm: câu trước nói về chất lượng và giá thành (ngon hoặc rẻ), không nói về kỹ năng bán hàng.<br>❌ <b>Đáp án 2 (Sai):</b> Nếu doanh nghiệp khuyên ăn thử vì lạ thì người ta sẽ mua — Sai ý: ăn thử vì tò mò chỉ là nhất thời, không giúp tăng lượng tiêu thụ lâu dài.<br>✅ <b>Đáp án 3 (Đúng):</b> Nếu doanh nghiệp tung ra được sản phẩm vừa rẻ vừa ngon thì lượng tiêu thụ sẽ tăng — Khớp chính xác với điều kiện 「よほど美味しいか安くなければ」 ngay trước đó.<br>❌ <b>Đáp án 4 (Sai):</b> Không biết sản phẩm doanh nghiệp bán có rẻ và ngon hay không — Sai sắc thái: câu này nhấn mạnh thách thức đặt ra cho các doanh nghiệp phải tạo ra sản phẩm ngon và rẻ.",
           "id": 392
         },
         {
@@ -5618,7 +5618,7 @@ window.JLPT_DATA[14] = {
             "大会社が代替肉を作るのに比例して消費が伸びている。"
           ],
           "correctAnswer": 2,
-          "explanation": "Đoạn 2: Sản phẩm gần như không khác gì thịt thật đã góp phần mở rộng tiêu thụ.<br><b>Đáp án:</b> 2",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Suy nghĩ của tác giả là câu nào?<br><b>📌 Dẫn chứng bài đọc:</b> Đoạn 2 viết: 「いくら体に良いと言ってもまずければ消費はこんなに伸びないでしょう。近年、本物の肉とほとんど変わらない製品ができたことが消費の拡大に一役買っていると思います。」 (Dù tốt cho sức khỏe nhưng nếu dở thì tiêu thụ không tăng mạnh thế; việc tạo ra sản phẩm gần như thịt thật đã góp phần mở rộng tiêu thụ).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Ở Nhật thịt thay thế cũng đã được ăn một cách phổ biến — Trái ngược bài: ở Nhật vẫn chỉ bán hạn chế ở tiệm nhỏ cho người ăn chay hoặc qua mạng, chủng loại còn ít.<br>✅ <b>Đáp án 2 (Đúng):</b> Vì chất lượng thịt thay thế được nâng cao nên lượng tiêu thụ đang tăng — Khớp trực tiếp với nhận định của tác giả ở cuối đoạn 2.<br>❌ <b>Đáp án 3 (Sai):</b> Nếu không ăn thịt thay thế thì không thể giải quyết thiếu lương thực — Quá cực đoan: bài chỉ nói đây là *một trong các giải pháp* (解決策の一つ).<br>❌ <b>Đáp án 4 (Sai):</b> Tiêu thụ tăng tỷ lệ thuận với việc các công ty lớn sản xuất thịt thay thế — Không chính xác: tác giả không khẳng định tỷ lệ thuận, mà nhấn mạnh yếu tố vị ngon/chất lượng sản phẩm.",
           "id": 393
         },
         {
@@ -5633,7 +5633,7 @@ window.JLPT_DATA[14] = {
             "D"
           ],
           "correctAnswer": 3,
-          "explanation": "A thời gian thử việc 6 tháng đầu lương tháng 20 vạn yên; B không kinh nghiệm 22 vạn/tháng; C lương năm đảm bảo 300 vạn yên (= 25 vạn/tháng, cao nhất trong các lựa chọn cho người chưa có kinh nghiệm).<br><b>Đáp án:</b> 3",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Anh Yamada có bằng lái xe cỡ lớn nhưng chưa từng đi làm. Hiện tại anh muốn công việc có lương tháng cao nhất. Nên chọn công việc nào?<br><b>📌 Dẫn chứng bài đọc:</b> So sánh điều kiện tuyển dụng và mức lương khởi điểm cho người chưa có kinh nghiệm ở 4 công việc A, B, C, D.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> A — Trong 6 tháng thử việc đầu tiên lương tháng chỉ là 20 vạn yên (試用期間6か月間は月給20万円), thấp nhất trong 4 lựa chọn.<br>❌ <b>Đáp án 2 (Sai):</b> B — Vì anh chưa có kinh nghiệm nông nghiệp nên lương tháng là 22 vạn yên (農業経験が無い場合22万円), thấp hơn C.<br>✅ <b>Đáp án 3 (Đúng):</b> C — Đủ điều kiện bằng lái cỡ lớn loại 1 và được đảm bảo thu nhập năm 300 vạn yên (tương đương 25 vạn yên/tháng), cao nhất cho người mới đi làm.<br>❌ <b>Đáp án 4 (Sai):</b> D — Thu nhập năm 280 vạn yên (tương đương khoảng 23.3 vạn yên/tháng), thấp hơn mức của C.",
           "id": 394
         },
         {
@@ -5647,7 +5647,7 @@ window.JLPT_DATA[14] = {
             "D"
           ],
           "correctAnswer": 1,
-          "explanation": "A nhận bằng thường loại 1 trên 3 năm, có bảo hiểm xã hội đầy đủ, và cho phép thi lấy bằng loại 2 (nâng cao năng lực lái xe).<br><b>Đáp án:</b> 1",
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Anh Oyama có bằng lái xe thường trên 3 năm kinh nghiệm. Anh muốn công việc có đóng bảo hiểm xã hội và giúp nâng cao năng lực lái xe. Nên chọn công việc nào?<br><b>📌 Dẫn chứng bài đọc:</b> Cần thỏa mãn 3 điều kiện: (1) nhận bằng thường trên 3 năm, (2) có bảo hiểm xã hội (社会保険完備), (3) giúp nâng cao năng lực lái xe.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> A — Đáp ứng trọn vẹn cả 3 yêu cầu: nhận bằng thường loại 1 trên 3 năm (普通1種免許所有者・取得後3年以上), có bảo hiểm xã hội đầy đủ, và hỗ trợ thi lấy bằng lái loại 2 (2種免許取得が可能).<br>❌ <b>Đáp án 2 (Sai):</b> B — Tuy nhận bằng thường và có bảo hiểm xã hội nhưng là việc quản lý nông trại du lịch, không có hỗ trợ nâng cao năng lực lái xe.<br>❌ <b>Đáp án 3 (Sai):</b> C — Yêu cầu bằng lái cỡ lớn loại 1 (大型1種免許), anh Oyama chỉ có bằng thường nên không đủ điều kiện ứng tuyển.<br>❌ <b>Đáp án 4 (Sai):</b> D — Không có thông tin về bảo hiểm xã hội và chỉ hỗ trợ học lấy chứng chỉ điều dưỡng (介護の資格), không phải nâng cao năng lực lái xe.",
           "id": 395
         }
       ]

@@ -1968,7 +1968,7 @@ window.JLPT_DATA[6] = {
             "Aはあまり必要ではないと述べ、Bは必要だと述べている。"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>Dịch nghĩa câu hỏi:</b> Về việc hiểu lời bài hát trước khi hát, A và B suy nghĩ như thế nào?<br><b>Phân tích bài đọc:</b> Cả hai tác giả đều khẳng định việc hiểu rõ lời bài hát trước khi hát là rất cần thiết/quan trọng: Tác giả A viết 「まず歌詞を理解して曲を覚えることが必要だ」; Tác giả B viết 「それには歌詞を深く理解することが大切だ」.<br><i>Phân tích các phương án:</i><br>• <b>1. AもBも、必要だと述べている: Cả A và B đều cho rằng điều đó là cần thiết [Đúng]</b><br>• 2, 3, 4. Sai vì trái với quan điểm đồng thuận của cả A và B trong bài."
+          "explanation": "<b>Dịch câu hỏi:</b> Về việc hiểu lời bài hát trước khi hát, A và B suy nghĩ như thế nào?<br><b>Căn cứ bài đọc:</b> Cả hai tác giả đều khẳng định việc hiểu lời bài hát là điều cần thiết/quan trọng: Bài A viết <i>「まず歌詞を理解して曲を覚えることが必要だ。」</i> (Trước tiên cần hiểu lời bài hát và thuộc giai điệu); Bài B viết <i>「それには歌詞を深く理解することが大切だ。」</i> (Để làm được điều đó, việc hiểu sâu lời bài hát rất quan trọng).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Cả A và B đều cho rằng điều đó là cần thiết — Khớp hoàn toàn với quan điểm đồng thuận ở cả hai bài.<br>❌ <b>Đáp án 2 (Sai):</b> Cả A và B đều nói không cần thiết lắm — Sai trái ngược hoàn toàn với cả hai bài (cả A và B đều nhấn mạnh sự cần thiết/quan trọng).<br>❌ <b>Đáp án 3 (Sai):</b> A nói cần thiết, B nói không cần thiết lắm — Sai ở vế B vì B khẳng định hiểu sâu lời bài hát là điều tối quan trọng (大切だ) để truyền tải thông điệp.<br>❌ <b>Đáp án 4 (Sai):</b> A nói không cần thiết lắm, B nói cần thiết — Sai ở vế A vì A khẳng định rõ 「まず歌詞を理解して...必要だ」."
         },
         {
           "id": 121,
@@ -2073,7 +2073,7 @@ window.JLPT_DATA[6] = {
             "誰でも誤解をしてしまうことがある。"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>Phân tích:</b> Đoạn 1 viết: 「私たちはどうしても先入観(＝思い込み)を持ってしまうため、それが誤解を生む原因になるのだ。」 (Vì chúng ta hay có định kiến/suy nghĩ áp đặt sẵn nên đó là nguyên nhân sinh ra hiểu lầm) &rarr; <b>Đáp án 3</b>."
+          "explanation": "<b>Dịch câu hỏi:</b> Khi đưa ra ví dụ về giảng viên đại học, tác giả muốn nêu lên điều gì?<br><b>Căn cứ bài đọc:</b> Đoạn 1 nêu định kiến thường thấy về giảng viên khối tự nhiên và xã hội, rồi kết luận: <i>「これは政治家、警察官、医者などにも当てはまることであり、私たちはどうしても先入観（＝思い込み）を持ってしまうため、それが誤解を生む原因になるのだ。」</i> (Việc chúng ta hay mang định kiến/suy nghĩ áp đặt sẵn chính là nguyên nhân sinh ra hiểu lầm).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Hình ảnh chung về các nghề nghiệp khớp với thực tế — Sai trái ngược với bài vì bài nói 「もちろんそうでない人も多い」 (tất nhiên cũng có rất nhiều người không phải như vậy).<br>❌ <b>Đáp án 2 (Sai):</b> Nếu có hình ảnh khác với mọi người xung quanh thì sẽ nảy sinh hiểu lầm — Sai vì nguyên nhân gây hiểu lầm là việc mang sẵn định kiến (先入観), không phải do suy nghĩ khác số đông.<br>✅ <b>Đáp án 3 (Đúng):</b> Sự hiểu lầm nảy sinh từ những suy nghĩ áp đặt sẵn (định kiến) — Khớp hoàn toàn với câu chốt đoạn 1 (chú thích 2 cũng giải nghĩa 先入観＝思い込み).<br>❌ <b>Đáp án 4 (Sai):</b> Bất kỳ ai cũng có lúc gây ra hiểu lầm — Quá chung chung và không phải trọng tâm mà ví dụ về giảng viên đại học minh họa (ví dụ đó minh họa cho cơ chế định kiến → hiểu lầm)."
         },
         {
           "id": 253,
@@ -2088,7 +2088,7 @@ window.JLPT_DATA[6] = {
             "聞いた人が省略された内容とは違うことを補って理解するから"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>Phân tích:</b> Đoạn 2 viết: 「相手は自分の意図とは異なる形で補うために誤解につながっていくのだ。」 (Đối phương tự bổ sung phần bị lược bỏ theo cách khác với ý định của người nói nên dẫn đến hiểu lầm) &rarr; <b>Đáp án 4</b>."
+          "explanation": "<b>Dịch câu hỏi:</b> Tại sao việc lược bỏ khi nói lại gây ra hiểu lầm?<br><b>Căn cứ bài đọc:</b> Đoạn 2 giải thích: Khi người nói lược bỏ một phần thông tin, <i>「そうなると相手は自分の意図とは異なる形で補うために誤解につながっていくのだ。」</i> (Khi đó đối phương sẽ tự bổ sung phần thiếu theo cách khác với ý định của người nói, nên dẫn đến hiểu lầm).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì định kiến của người nghe trở nên quá mạnh — Sai nguyên nhân; đoạn 2 đang nói về nguyên nhân từ phía người nói (lược bỏ thông tin), không nói định kiến người nghe mạnh lên.<br>❌ <b>Đáp án 2 (Sai):</b> Vì người nghe không chịu bổ sung nội dung bị lược bỏ — Sai ngược hoàn toàn; người nghe CÓ tự bổ sung (補う), chỉ là bổ sung lệch với ý định người nói.<br>❌ <b>Đáp án 3 (Sai):</b> Vì người nghe không nhận ra có nội dung bị lược bỏ — Sai vì bài không nói người nghe không nhận ra, mà nhấn mạnh việc họ tự điền vào chỗ thiếu khác với ý định người nói.<br>✅ <b>Đáp án 4 (Đúng):</b> Vì người nghe tự bổ sung điều khác với nội dung đã bị lược bỏ rồi hiểu theo đó — Khớp hoàn toàn với 「自分の意図とは異なる形で補うために誤解につながっていく」."
         },
         {
           "id": 254,
@@ -2103,7 +2103,7 @@ window.JLPT_DATA[6] = {
             "多様な考えを自然に受け入れられるようになる。"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>Phân tích:</b> Đoạn cuối: 「誤解によって人々の考えに自然に多様性が生まれるということだ。様々な意見があることは...」 (Nhờ hiểu lầm mà tự nhiên nảy sinh sự đa dạng trong suy nghĩ, tạo ra nhiều ý kiến khác nhau) &rarr; <b>Đáp án 1</b>."
+          "explanation": "<b>Dịch câu hỏi:</b> Theo tác giả, điểm tốt của sự hiểu lầm là gì?<br><b>Căn cứ bài đọc:</b> Đoạn cuối viết: <i>「また、誤解のプラスといえる面にも気が付いた。それは誤解によって人々の考えに自然に多様性が生まれるということだ。様々な意見があることは、健全な社会のための重要な要素である。」</i> (Nhờ hiểu lầm mà tự nhiên nảy sinh sự đa dạng trong suy nghĩ của mọi người, tạo ra nhiều ý kiến khác nhau).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Làm nảy sinh ra nhiều luồng suy nghĩ khác nhau — Diễn đạt tương đương chính xác cụm 「人々の考えに自然に多様性が生まれる」.<br>❌ <b>Đáp án 2 (Sai):</b> Giúp nhận ra sai lầm trong suy nghĩ của bản thân — Sai vì bài không đề cập đến việc tự nhận ra lỗi sai của mình.<br>❌ <b>Đáp án 3 (Sai):</b> Giúp thay đổi cách nhìn nhận sai lầm về người khác — Sai vì bài không nói hiểu lầm giúp sửa đổi định kiến về người khác.<br>❌ <b>Đáp án 4 (Sai):</b> Giúp tự nhiên chấp nhận được những suy nghĩ đa dạng — Sai lệch động từ: bài nói hiểu lầm <i>tạo ra/làm nảy sinh</i> (生まれる/つくる) sự đa dạng, chứ không nói giúp con người <i>chấp nhận</i> (受け入れられる) sự đa dạng."
         },
         {
           "id": 255,
@@ -2118,7 +2118,7 @@ window.JLPT_DATA[6] = {
             "昔は窓の外の風景に興味を持ったが、今は興味を示さない。"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>Phân tích:</b> Đoạn 1–2: Ngày xưa học sinh chăm chú ngắm cảnh qua cửa sổ và hứng thú với phong cảnh vùng đất lạ; nhưng ngày nay không thèm nhìn ra ngoài cửa sổ mà chỉ mải hát karaoke, chơi game &rarr; <b>Đáp án 4</b>."
+          "explanation": "<b>Dịch câu hỏi:</b> Về dáng vẻ của học sinh tiểu học và THCS trong lúc di chuyển đi dã ngoại/tham quan, tác giả mô tả như thế nào?<br><b>Căn cứ bài đọc:</b> Đoạn 1–2 so sánh: Ngày xưa học sinh chăm chú ngắm cảnh qua cửa sổ, hứng thú với phong cảnh vùng đất lạ (<i>「車窓の風景を真剣に眺めていた...興味をかきたてられていた」</i>); ngược lại ngày nay không thèm ngắm cảnh bên ngoài mà mải hát karaoke, chơi đố vui/trò chơi trong xe (<i>「乗り物の窓の外を眺めようとはせず、歌に夢中...クイズやゲームを楽しんでいる」</i>).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Dù xưa hay nay đều thích ca hát và chơi trò chơi — Sai vế \"xưa\" vì ngày xưa các em chăm chú ngắm cảnh bên ngoài.<br>❌ <b>Đáp án 2 (Sai):</b> Dù xưa hay nay đều tỏ ra hứng thú với phong cảnh ngoài cửa sổ — Sai vế \"nay\" vì ngày nay các em không thèm nhìn ra cửa sổ.<br>❌ <b>Đáp án 3 (Sai):</b> Ngày xưa thích hát và chơi game, còn nay không muốn chơi nữa — Sai vì bị đảo ngược hoàn toàn giữa quá khứ và hiện tại.<br>✅ <b>Đáp án 4 (Đúng):</b> Ngày xưa hứng thú với phong cảnh ngoài cửa sổ, nhưng ngày nay không còn tỏ ra hứng thú nữa — Tóm tắt chính xác sự đối lập giữa đoạn 1 và đoạn 2."
         },
         {
           "id": 256,
@@ -2133,7 +2133,7 @@ window.JLPT_DATA[6] = {
             "目的地を決めることから旅ははじまると考える。"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>Phân tích:</b> Đoạn 3: 「最近の人々の考えでは、旅は目的地に着いてからはじまる。」 (Chuyến đi chỉ thực sự bắt đầu sau khi đã tới nơi) &rarr; <b>Đáp án 2</b>."
+          "explanation": "<b>Dịch câu hỏi:</b> 「目的地主義」(chủ nghĩa điểm đến) là suy nghĩ như thế nào?<br><b>Căn cứ bài đọc:</b> Đoạn 3 định nghĩa trực tiếp: <i>「わたしは、それを『目的地主義』と名づけようと思う。最近の人々の考えでは、旅は目的地に着いてからはじまる。目的地に到着するまでの移動の時間は、どうも無駄な時間に感じられている。」</i> (Theo suy nghĩ người nay, chuyến đi chỉ bắt đầu sau khi đến đích, còn thời gian di chuyển bị coi là lãng phí).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Cho rằng du lịch quan trọng là phải đến đích thật nhanh — Sai vì trọng tâm định nghĩa không phải là tốc độ đến nhanh, mà là quan niệm chỉ có thời gian ở đích mới là chuyến đi.<br>✅ <b>Đáp án 2 (Đúng):</b> Cho rằng khoảng thời gian sau khi đến đích mới là chuyến đi — Khớp chính xác câu 「旅は目的地に着いてからはじまる」.<br>❌ <b>Đáp án 3 (Sai):</b> Muốn tận hưởng khoảng thời gian di chuyển cho đến khi tới đích — Sai ngược hoàn toàn; đó là quan niệm du lịch ngày xưa (道中が楽しかった), còn \"chủ nghĩa điểm đến\" coi thời gian di chuyển là vô ích.<br>❌ <b>Đáp án 4 (Sai):</b> Cho rằng chuyến đi bắt đầu từ việc chọn điểm đến — Sai vì bài nói chuyến đi bắt đầu <i>sau khi đã tới điểm đến</i> (着いてからはじまる), không phải từ lúc lên kế hoạch chọn điểm đến."
         },
         {
           "id": 257,
@@ -2148,7 +2148,7 @@ window.JLPT_DATA[6] = {
             "人生は目標を明確に決めてしまうと寂しいものになる。"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>Phân tích:</b> Đoạn cuối: 「人生は『道中』が大事だ。」 (Cuộc đời thì 'quá trình trên đường đi' mới là quan trọng — không nên xem nhẹ quá trình hướng tới mục tiêu) &rarr; <b>Đáp án 1</b>."
+          "explanation": "<b>Dịch câu hỏi:</b> Điều tác giả muốn nói (thông điệp chính) là gì?<br><b>Căn cứ bài đọc:</b> Đoạn cuối nâng vấn đề từ du lịch lên cuộc đời: <i>「人生は『道中』が大事だ。高校生であれば、高校の三年間の毎日を大切にせねばならない...『道中』を軽視するなら、その人の人生は寂しいものだ。」</i> (Trong cuộc đời, \"quá trình trên đường đi\" mới là điều quan trọng; nếu chỉ coi trọng mục tiêu như vào đại học hay lên chức trưởng phòng mà xem nhẹ quá trình hướng tới đó thì cuộc đời thật tẻ nhạt).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Trong cuộc đời phải trân trọng quá trình đi đến mục tiêu — Khớp hoàn toàn với thông điệp 「人生は『道中』が大事だ」.<br>❌ <b>Đáp án 2 (Sai):</b> Trong cuộc đời, làm gì sau khi đạt được mục tiêu mới là quan trọng — Sai ngược hoàn toàn vì đây chính là thái độ \"chủ nghĩa điểm đến\" mà tác giả phê phán.<br>❌ <b>Đáp án 3 (Sai):</b> Cuộc đời không cần có mục tiêu mà chỉ cần làm gì ở hiện tại — Sai vì tác giả không phủ nhận việc có mục tiêu (vào đại học, thăng chức), mà khuyên không được xem nhẹ quá trình đi đến mục tiêu đó.<br>❌ <b>Đáp án 4 (Sai):</b> Nếu đặt mục tiêu rõ ràng cho cuộc đời thì cuộc đời sẽ trở nên buồn tẻ — Sai nguyên nhân; điều làm cuộc đời buồn tẻ là việc <i>xem nhẹ quá trình</i> (「道中」を軽視する), không phải việc đặt mục tiêu rõ ràng."
         },
         {
           "id": 258,
@@ -2163,7 +2163,7 @@ window.JLPT_DATA[6] = {
             "人工物の製作に社会が大きな影響を与えている。"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>Phân tích:</b> Đoạn 1: Ban đầu máy tính chỉ được chế tạo để tính toán, nhưng nay được dùng cho đủ mục đích và làm thay đổi lớn môi trường sống — minh họa cho việc 「その社会に与える影響は設計者の予想を越える場合があり」 &rarr; <b>Đáp án 2</b>."
+          "explanation": "<b>Dịch câu hỏi:</b> Khi đưa ra ví dụ về máy tính (コンピュータ), tác giả muốn nói điều gì?<br><b>Căn cứ bài đọc:</b> Đoạn 1 nêu luận điểm rồi lấy máy tính làm ví dụ minh họa: <i>「その社会に与える影響は設計者の予想を越える場合があり...たとえばコンピュータは...当初は計算を行う機器として製作されてきたが、現在では...さまざまな用途に用いられ、生活環境を大きく変えてきている。」</i> (Ban đầu máy tính chỉ được chế tạo để tính toán, nhưng nay được dùng cho nhiều mục đích và làm thay đổi lớn môi trường sống — minh họa cho việc sản phẩm nhân tạo tác động đến xã hội vượt ngoài dự đoán của người thiết kế).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Sản phẩm nhân tạo bị sử dụng trái ngược với ý định của người thiết kế — Sai sắc thái; máy tính được mở rộng sang nhiều công dụng vượt dự kiến (予想を越える), không phải bị lạm dụng hay dùng \"trái ngược\" ý định.<br>✅ <b>Đáp án 2 (Đúng):</b> Sản phẩm nhân tạo gây ảnh hưởng đến xã hội vượt ngoài dự đoán của người thiết kế — Khớp trực tiếp câu luận điểm trước ví dụ 「その社会に与える影響は設計者の予想を越える場合があり」.<br>❌ <b>Đáp án 3 (Sai):</b> Xã hội vận hành nhờ sản phẩm nhân tạo hỗ trợ con người — Sai vì đoạn này không bàn về việc sản phẩm hỗ trợ để duy trì xã hội mà nhấn mạnh sức ảnh hưởng dẫn dắt xã hội vượt ngoài dự tính.<br>❌ <b>Đáp án 4 (Sai):</b> Xã hội gây ảnh hưởng lớn đến việc chế tạo sản phẩm nhân tạo — Sai vì bị đảo ngược chiều tác động (bài nói sản phẩm nhân tạo tác động lên xã hội, không phải ngược lại ở đoạn 1)."
         },
         {
           "id": 259,
@@ -2178,7 +2178,7 @@ window.JLPT_DATA[6] = {
             "現代の最も進んだ科学技術を取り入れること"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>Phân tích:</b> Đoạn 2: Thiết kế viên cần suy nghĩ xem mỗi người muốn sống cuộc sống thế nào, xây dựng xã hội ra sao (tầm nhìn/giá trị quan) và đưa giá trị quan đó vào sản phẩm nhân tạo &rarr; <b>Đáp án 1</b>."
+          "explanation": "<b>Dịch câu hỏi:</b> Theo tác giả, khi thiết kế sản phẩm nhân tạo, điều người thiết kế cần làm là gì?<br><b>Căn cứ bài đọc:</b> Đoạn 2 viết: <i>「これからわたし達一人一人がどんな生活を送り、どのような社会を作り上げたいのかというビジョン（世界観・価値観）であり、設計者は常にこのビジョンがどのようなものであるか考え、人工物にその価値観をもたせることが必要だと思われる。」</i> (Người thiết kế cần luôn suy nghĩ về tầm nhìn/giá trị quan về cuộc sống và xã hội tương lai mong muốn, rồi đưa giá trị quan đó vào sản phẩm).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Phản ánh những điều mong muốn cho cuộc sống và xã hội tương lai vào sản phẩm nhân tạo — Khớp chính xác ý đưa tầm nhìn (ビジョン/価値観) về cuộc sống và xã hội tương lai vào sản phẩm.<br>❌ <b>Đáp án 2 (Sai):</b> Nghĩ ra sản phẩm nhân tạo làm thay đổi giá trị quan của mọi người — Sai vì bài nói phản ánh/đưa giá trị quan vào sản phẩm (và đoạn 3 còn nói cần hài hòa với giá trị quan người tiêu dùng), không nói cố tình thay đổi giá trị quan của mọi người.<br>❌ <b>Đáp án 3 (Sai):</b> Tạo ra nhiều công dụng khác nhau cho một sản phẩm nhân tạo — Sai vì \"nhiều công dụng\" chỉ là diễn biến thực tế của máy tính ở đoạn 1, không phải yêu cầu đặt ra cho người thiết kế ở đoạn 2.<br>❌ <b>Đáp án 4 (Sai):</b> Đưa khoa học kỹ thuật tiên tiến nhất hiện đại vào sản phẩm — Sai vì bài không hề nhắc đến việc phải dùng công nghệ tối tân nhất."
         },
         {
           "id": 260,
@@ -2193,7 +2193,7 @@ window.JLPT_DATA[6] = {
             "マーケットニーズの変化を考慮しながらも、自身の価値観を優先させる。"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>Phân tích:</b> Đoạn 3: Để hài hòa giữa giá trị quan của người thiết kế và nhu cầu thị trường, cần điều tra giá trị quan của người tiêu dùng và tạo ra điểm chung giữa giá trị quan của người mua và người thiết kế &rarr; <b>Đáp án 3</b>."
+          "explanation": "<b>Dịch câu hỏi:</b> Để tạo ra sản phẩm bán chạy, người thiết kế nên làm như thế nào?<br><b>Căn cứ bài đọc:</b> Đoạn 3 viết: Sản phẩm không có nhu cầu thị trường sẽ không bán được; để hài hòa giữa giá trị quan của mình và nhu cầu thị trường, <i>「設計者の価値観が購買者の価値観とのなんらかの共通性をもつ必要がある。そのために...人々の価値観を調査したうえで、設計者としてのビジョンをもつことが求められるだろう。」</i> (Cần điều tra tình hình xã hội và giá trị quan của người tiêu dùng, từ đó tạo ra điểm chung giữa giá trị quan của người mua và bản thân).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Từ bỏ giá trị quan của bản thân và ưu tiên giá trị quan chung của người tiêu dùng — Sai vì tác giả khuyên <i>hài hòa</i> (調和させる) chứ không phải từ bỏ hoàn toàn giá trị quan của người thiết kế.<br>❌ <b>Đáp án 2 (Sai):</b> Điều tra tình hình xã hội để xác nhận rằng giá trị quan của bản thân là đúng — Sai mục đích điều tra; người thiết kế điều tra để xây dựng tầm nhìn có điểm chung với người mua, không phải để tự chứng minh mình đúng.<br>✅ <b>Đáp án 3 (Đúng):</b> Điều tra nhu cầu/giá trị quan của người tiêu dùng và tạo ra điểm chung giữa giá trị quan của người tiêu dùng với bản thân — Khớp chính xác yêu cầu hài hòa và tìm điểm chung ở đoạn 3.<br>❌ <b>Đáp án 4 (Sai):</b> Dù cân nhắc biến đổi nhu cầu thị trường nhưng vẫn ưu tiên giá trị quan của bản thân — Sai vì không phải ưu tiên một phía (bản thân), mà là hài hòa và có điểm chung với nhu cầu người mua."
         }
       ]
     },

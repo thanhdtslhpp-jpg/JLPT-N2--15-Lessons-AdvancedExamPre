@@ -2434,7 +2434,7 @@ window.JLPT_DATA[8] = {
             "6つ"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>Phân tích:</b> Điều kiện: (1) SV năm 2 dùng được học bổng/giảm giá SV (学割), (2) ≤15 ngày, (3) xe AT. Các trường thỏa mãn là: 2. SJI (14 ngày, 学割あり), 5. KANTO (15 ngày, 学割あり), 8. 東 (14 ngày, 学割あり) &rarr; Tổng cộng <b>3 trường (Đáp án 1)</b>."
+          "explanation": "<b>❓ Câu hỏi:</b> Bạn A là sinh viên đại học năm 2, muốn dùng ưu đãi giảm giá sinh viên (学割) để lấy bằng lái xe AT trong vòng 15 ngày trở lại. Có mấy trường đáp ứng điều kiện của bạn A?<br><b>📌 Dữ kiện bài đọc:</b> Điều kiện: (1) Sinh viên năm 2 được dùng 学割 (loại trường 1 chỉ cho SV năm 1, trường 4 chỉ cho học sinh cấp 3, trường 10 chỉ cho xe MT, các trường 3/6/11 không có 学割), (2) thời gian ngắn nhất ≤ 15 ngày (loại trường 7: 18 ngày, trường 9: 21 ngày, trường 12: 16 ngày), (3) xe AT. Các trường thỏa mãn gồm: <b>2. SJI自動車学校</b> (14 ngày, 学割あり), <b>5. KANTO自動車学校</b> (15 ngày, 学割あり), <b>8. 東自動車教習所</b> (14 ngày, 学割あり) — tổng cộng 3 trường.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> 3 trường — Khớp chính xác 3 trường thỏa mãn đủ mọi điều kiện là số 2 (SJI), số 5 (KANTO) và số 8 (東).<br>❌ <b>Đáp án 2 (Sai):</b> 4 trường — Sai do tính nhầm thêm 1 trường không đủ điều kiện (ví dụ bỏ sót ghi chú giới hạn SV năm 1 ở trường 1, giới hạn học sinh cấp 3 ở trường 4 hoặc chỉ áp dụng MT ở trường 10).<br>❌ <b>Đáp án 3 (Sai):</b> 5 trường — Sai do bỏ qua nhiều điều kiện ràng buộc về đối tượng giảm giá 学割 hoặc số ngày tối thiểu ≤ 15 ngày.<br>❌ <b>Đáp án 4 (Sai):</b> 6 trường — Sai vì đã đếm cả những trường vượt quá 15 ngày hoặc có điều kiện hạn chế khiến SV năm 2 học xe AT không được áp dụng 学割."
         },
         {
           "id": 188,
@@ -2449,7 +2449,7 @@ window.JLPT_DATA[8] = {
             "平成ドライビングカレッジ"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>Phân tích:</b> Đi bộ được từ ga tuyến 北西線 (loại 高田 vì đi xe buýt đưa đón). So sánh giá MT: SJI 320,500; 山川 295,000; KANTO 313,000; 平成 261,500; 希望 306,800 &rarr; Rẻ nhất là <b>平成ドライビングカレッジ (Đáp án 4)</b>."
+          "explanation": "<b>❓ Câu hỏi:</b> Anh B là nhân viên công ty, định lấy bằng lái xe MT. Trường nào có thể đi bộ từ ga trên tuyến 北西線 (nơi có công ty) và có học phí rẻ nhất?<br><b>📌 Dữ kiện bài đọc:</b> Điều kiện: (1) Đi bộ được (徒歩) từ ga thuộc tuyến 北西線 (loại trường 3 và 6 vì phải đi xe buýt đưa đón 送迎バス; loại trường 10 vì phải đi xe buýt công cộng rồi mới đi bộ; loại trường 1, 7, 8, 11 vì thuộc tuyến 東線/南線), (2) so sánh giá xe MT trong các trường còn lại: SJI (320,500円), 山川 (295,000円), KANTO (313,000円), 平成 (261,500円), 希望 (306,800円) → Rẻ nhất là 平成ドライビングカレッジ (261,500円).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> SJI自動車学校 — Đi bộ 3 phút từ ga 山下 (tuyến 北西線) nhưng học phí MT là 320,500円, đắt nhất trong nhóm phù hợp.<br>❌ <b>Đáp án 2 (Sai):</b> 山川自動車教習所 — Đi bộ 5 phút từ ga 山川 (tuyến 北西線) nhưng học phí MT là 295,000円, vẫn đắt hơn 平成ドライビングカレッジ.<br>❌ <b>Đáp án 3 (Sai):</b> 高田モータースクール — Dù học phí MT rất rẻ (261,000円) nhưng từ ga 高田 phải đi xe buýt đưa đón 10 phút (送迎バス10分), không thể đi bộ nên bị loại.<br>✅ <b>Đáp án 4 (Đúng):</b> 平成ドライビングカレッジ — Đi bộ 10 phút từ ga 山中 trên tuyến 北西線 và có học phí MT là 261,500円, rẻ nhất trong tất cả các trường đạt điều kiện."
         },
         {
           "id": 189,
@@ -2464,7 +2464,7 @@ window.JLPT_DATA[8] = {
             "一周コース。"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>Phân tích:</b> Có tàu leo núi (loại 半周), ≤2 giờ (loại 一周 3h), xuất phát & đích khác nhau (loại らくらく vì 北口→北口) &rarr; <b>花を楽しむコース (Đáp án 2)</b>."
+          "explanation": "<b>❓ Câu hỏi:</b> Anika cùng 2 bạn (nhóm 3 người) muốn chọn lộ trình leo núi từ mục 「お勧めコース」 phù hợp nhất với cả 3 yêu cầu: đi tàu leo núi (登山鉄道), tổng thời gian tối đa 2 tiếng, điểm xuất phát và điểm kết thúc khác nhau.<br><b>📌 Dữ kiện bài đọc:</b> So sánh 4 lộ trình với 3 điều kiện: có tàu leo núi, ≤ 2 giờ, điểm đầu ≠ điểm cuối.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Lộ trình らくらくコース — Có tàu leo núi và thời gian 1 tiếng (≤ 2 tiếng), nhưng điểm xuất phát và điểm kết thúc đều là 北口 (北口 → 北口), trái với yêu cầu của Anika.<br>✅ <b>Đáp án 2 (Đúng):</b> Lộ trình 花を楽しむコース — Đáp ứng đủ cả 3 yêu cầu: đi tàu leo núi từ 北口 lên đỉnh, tổng thời gian 1,5 tiếng (≤ 2 tiếng), xuất phát ở 北口 và kết thúc ở 南口 (khác nơi).<br>❌ <b>Đáp án 3 (Sai):</b> Lộ trình 半周コース — Thời gian 1,5 tiếng và điểm đầu/cuối khác nhau (南口 → 北口), nhưng toàn bộ đi bộ, không đi tàu leo núi (登山鉄道), trái với yêu cầu của Teie.<br>❌ <b>Đáp án 4 (Sai):</b> Lộ trình 一周コース — Tổng thời gian là 3 tiếng (vượt quá giới hạn 2 tiếng của Sana) và điểm đầu/cuối đều là 南口 (trái với yêu cầu của Anika)."
         },
         {
           "id": 190,
@@ -2479,7 +2479,7 @@ window.JLPT_DATA[8] = {
             "出発時間は、午前8時30分から午前11時までの間で指定する必要がある。"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>Phân tích:</b> Đi tổng 16 người (>11 người), quy định ghi: 「11名以上でお申し込みの場合、当日複数のグループに分かれていただきます。」 &rarr; <b>Đáp án 3</b>."
+          "explanation": "<b>❓ Câu hỏi:</b> Anh Dan muốn dùng tour có hướng dẫn vào tháng 10 cùng 15 đồng nghiệp (tổng 16 người). Điều nào đúng về lưu ý khi đăng ký?<br><b>📌 Dữ kiện bài đọc:</b> Mục 「ガイドツアーのご案内」 quy định: đăng ký qua điện thoại trước 18h của 10 ngày trước ngày đi; phí hướng dẫn mọi lộ trình đều 500円/người; định mức 1 nhóm là 10 người, từ 11 người trở lên sẽ chia thành nhiều nhóm vào ngày đi; giờ xuất phát từ lúc mở cửa (tháng 10~3 mở cửa lúc 9:00) đến 11:00.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Phải gọi điện đăng ký trước 18h của 3 ngày trước ngày đi — Sai chi tiết thời hạn: 3 ngày trước là hạn hủy (キャンセル), còn hạn đăng ký (申し込み) là 10 ngày trước.<br>❌ <b>Đáp án 2 (Sai):</b> Phí hướng dẫn thay đổi tùy theo lộ trình đã chọn — Trái với thông tin bài đọc: 「どのコースでも、ガイド料金は参加者1名につき500円です」 (lộ trình nào phí hướng dẫn cũng cố định 500円/người).<br>✅ <b>Đáp án 3 (Đúng):</b> Có thể đăng ký gộp chung nhưng đến ngày đi phải chia thành nhiều nhóm — Khớp hoàn toàn vì đoàn có 16 người (≥ 11 người), bài đọc nêu rõ: 「11名以上でお申し込みの場合、当日複数のグループに分かれていただきます」.<br>❌ <b>Đáp án 4 (Sai):</b> Phải chỉ định giờ xuất phát trong khoảng 8:30 đến 11:00 — Sai thời điểm mở cửa: anh Dan đi vào tháng 10, mà khung giờ tháng 10~3 mở cửa lúc 9:00 sáng (8:30 chỉ áp dụng từ tháng 4~9)."
         },
         {
           "id": 191,
@@ -2494,7 +2494,7 @@ window.JLPT_DATA[8] = {
             "4つ"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>Phân tích:</b> 18:00~21:00 (3 tiếng), đang học ĐH (chưa tốt nghiệp nên loại ワンダーキッズ). Các nơi phù hợp: 日之国屋スーパー (16~22h, >=3h) và 居酒屋わいわい (16~22h, >=3h) &rarr; <b>2つ (Đáp án 2)</b>."
+          "explanation": "<b>❓ Câu hỏi:</b> Shane là du học sinh đang học tâm lý học ở đại học, có bằng N1, nói được tiếng Anh, muốn làm thêm 2 ngày/tuần từ khoảng 18:00 trong 3 tiếng (18:00~21:00). Có mấy công ty Shane có thể ứng tuyển?<br><b>📌 Dữ kiện bài đọc:</b> Kiểm tra từng công ty với điều kiện: ca làm 18:00~21:00 (3 tiếng), 2 ngày/tuần, N1, đang là sinh viên đại học (chưa tốt nghiệp). Chỉ có <b>日之国屋スーパー</b> (16:00~22:00, ≥ 3h, N3 trở lên) và <b>居酒屋わいわい</b> (16:00~22:00, ≥ 3h, N4/N3 trở lên) là phù hợp — tổng 2 nơi. Các nơi khác bị loại: 東京グリーンサービス (không có ca 18~21h), トークハート (ca 8 tiếng cố định), Good jobサービス (yêu cầu tối thiểu 4h/ngày), ワンダーキッズ (yêu cầu đã tốt nghiệp khoa giáo dục/tâm lý, trong khi Shane mới đang học).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> 1 công ty — Thiếu 1 nơi phù hợp vì cả 日之国屋スーパー lẫn 居酒屋わいわい đều cho phép chọn giờ tự do từ 3 tiếng trở lên trong khung 16:00~22:00.<br>✅ <b>Đáp án 2 (Đúng):</b> 2 công ty — Chính xác là 日之国屋スーパー và 居酒屋わいわい đáp ứng đầy đủ thời gian (18:00~21:00, 3 tiếng) và yêu cầu tuyển dụng.<br>❌ <b>Đáp án 3 (Sai):</b> 3 công ty — Sai do tính nhầm thêm ワンダーキッズ (bỏ sót điều kiện đã tốt nghiệp 「卒業していること」) hoặc Good jobサービス (bỏ sót điều kiện tối thiểu 4h/ngày).<br>❌ <b>Đáp án 4 (Sai):</b> 4 công ty — Sai vì đã tính thêm nhiều công ty không khớp khung giờ 3 tiếng buổi tối hoặc điều kiện tốt nghiệp đại học."
         },
         {
           "id": 192,
@@ -2509,7 +2509,7 @@ window.JLPT_DATA[8] = {
             "Good jobサービス"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>Phân tích:</b> Làm 9:00~15:00 (6 tiếng), chưa có kinh nghiệm:<br>- 日之国屋: 9~12h (1,300×3) + 12~15h (1,350×3) = 7,950 yên.<br>- Good job: 1,250×6 = 7,500 yên.<br>Vậy thu nhập cao nhất là <b>日之国屋スーパー (Đáp án 2)</b>."
+          "explanation": "<b>❓ Câu hỏi:</b> Sarah có tiếng mẹ đẻ là tiếng Anh, muốn làm trong lúc con đi học (9:00~15:00, tức 6 tiếng), biết thao tác máy tính cơ bản, có N2, chưa từng đi làm thêm. Công việc nào mang lại thu nhập cao nhất cho Sarah (không tính phí đi lại)?<br><b>📌 Dữ kiện bài đọc:</b> Với khung giờ 9:00~15:00 (6 tiếng) và chưa có kinh nghiệm: so sánh các nơi có thể ứng tuyển là 日之国屋スーパー (9~12h: 1,300×3 = 3,900円; 12~15h: 1,350×3 = 4,050円 → tổng <b>7,950円</b>) và Good jobサービス (1,250×6 = <b>7,500円</b>, không được +100円 vì chưa có kinh nghiệm văn phòng).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> トークハート — Không ứng tuyển được vì thời gian làm việc là 8 tiếng (9:00~17:00 hoặc 13:00~21:00), vượt quá khung giờ 9:00~15:00 của Sarah.<br>✅ <b>Đáp án 2 (Đúng):</b> 日之国屋スーパー — Được chọn giờ tự do trong khung 9:00~15:00, chưa có kinh nghiệm vẫn nhận, tổng thu nhập 1 ngày là 1,300×3 + 1,350×3 = 7,950円, cao nhất trong các lựa chọn phù hợp.<br>❌ <b>Đáp án 3 (Sai):</b> 居酒屋わいわい — Ca làm bắt đầu từ 12:00 (12:00~16:00), chỉ làm được 3 tiếng (12:00~15:00) với tối đa 1,300×3 = 3,900円, thấp hơn nhiều.<br>❌ <b>Đáp án 4 (Sai):</b> Good jobサービス — Dù đủ điều kiện ứng tuyển (N2, biết máy tính, làm 6 tiếng ≥ 4 tiếng) nhưng vì chưa có kinh nghiệm nên lương chỉ 1,250×6 = 7,500円, thấp hơn 日之国屋スーパー (7,950円)."
         },
         {
           "id": 193,
@@ -2524,7 +2524,7 @@ window.JLPT_DATA[8] = {
             "3,250円"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>Phân tích:</b> Matsumoto mới nghỉ nửa năm (&lt;1 năm) nên KHÔNG được hưởng ưu đãi ①~③. Phải đóng đủ: Phí nhập hội 5,400 + Phí thủ tục 3,000 + Hội phí 2 tháng đầu (6,500×2 = 13,000) = <b>21,400円 (Đáp án 1)</b>."
+          "explanation": "<b>❓ Câu hỏi:</b> Anh Matsumoto đã rời câu lạc bộ nửa năm trước, đầu tháng 3 cùng bạn là Aoki tái gia nhập gói hội viên buổi tối ngày thường (平日夜間会員: 6,500円/tháng). Khi tái gia nhập, anh Matsumoto phải trả bao nhiêu tiền?<br><b>📌 Dữ kiện bài đọc:</b> Quy định ghi rõ: người tái gia nhập trong vòng chưa đầy 1 năm kể từ khi rời hội (退会後1年未満) sẽ <b>không thuộc đối tượng áp dụng cả 3 ưu đãi ①~③</b>. Do đó, anh Matsumoto phải đóng đủ toàn bộ chi phí thủ tục nhập hội: phí nhập hội 5,400円 + phí thủ tục lần đầu 3,000円 + hội phí 2 tháng đầu (6,500円 × 2 = 13,000円) = <b>21,400円</b>.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> 21,400円 — Tính đúng tổng 5,400 + 3,000 + 6,500×2 = 21,400円 do anh Matsumoto mới nghỉ nửa năm nên không được hưởng bất kỳ ưu đãi nào.<br>❌ <b>Đáp án 2 (Sai):</b> 18,400円 — Sai vì đã trừ nhầm phí thủ tục 3,000円 theo ưu đãi ③ (đi 2 người), quên rằng người nghỉ dưới 1 năm không được áp dụng cả ưu đãi ③.<br>❌ <b>Đáp án 3 (Sai):</b> 16,000円 — Sai vì đã trừ nhầm phí nhập hội 5,400円 theo ưu đãi ①, trong khi anh Matsumoto không thuộc diện hưởng chiến dịch.<br>❌ <b>Đáp án 4 (Sai):</b> 3,250円 — Sai hoàn toàn vì áp dụng nhầm cả 3 ưu đãi ①, ②, ③ (chỉ trả nửa tháng 4 là 6,500/2 = 3,250円)."
         },
         {
           "id": 194,
@@ -2539,7 +2539,7 @@ window.JLPT_DATA[8] = {
             "5,400円"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>Phân tích:</b> Morimoto nhập hội lần đầu (hưởng ①, ②), nhưng đi 1 mình (không hưởng ③). Phí cần đóng: Phí nhập hội 0 + Phí thủ tục 3,000 + Tháng 3 (0) + Tháng 4 nửa giá (4,800/2 = 2,400) = <b>5,400円 (Đáp án 4)</b>."
+          "explanation": "<b>❓ Câu hỏi:</b> Morimoto cùng bạn là Nakamura đi tham quan chung, nhưng ngày 20/3 chỉ có một mình Morimoto đăng ký gói hội viên ban ngày ngày thường (平日昼間会員: 4,800円/tháng). Morimoto gia nhập lần đầu thì khi đăng ký phải trả bao nhiêu tiền?<br><b>📌 Dữ kiện bài đọc:</b> Morimoto gia nhập lần đầu vào ngày 20/3 (trước 31/3) nên được hưởng ưu đãi ① (miễn phí nhập hội 5,400円) và ưu đãi ② (miễn hội phí tháng 3, giảm nửa hội phí tháng 4: 4,800 ÷ 2 = 2,400円). Tuy nhiên vì chỉ có 1 mình đăng ký nên <b>không</b> được hưởng ưu đãi ③ (phải đóng phí thủ tục 3,000円). Tổng cộng: 0 + 3,000 + 0 + 2,400 = <b>5,400円</b>.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> 18,000円 — Sai vì không áp dụng ưu đãi nào cả (5,400 + 3,000 + 4,800×2 = 18,000円), trái với việc Morimoto nhập hội lần đầu trước 31/3.<br>❌ <b>Đáp án 2 (Sai):</b> 10,200円 — Sai vì tính nhầm hội phí tháng 3 vẫn phải đóng (3,000 + 4,800 + 2,400 = 10,200円), bỏ sót ưu đãi ② miễn phí tháng 3.<br>❌ <b>Đáp án 3 (Sai):</b> 7,200円 — Sai vì tính nhầm hội phí tháng 4 không giảm giá hoặc nhầm sang phí của gói khác.<br>✅ <b>Đáp án 4 (Đúng):</b> 5,400円 — Tính chính xác: phí nhập hội 0円 (ưu đãi ①) + phí thủ tục 3,000円 (không hưởng ưu đãi ③ do đăng ký 1 mình) + tháng 3: 0円 + tháng 4 giảm một nửa: 2,400円 (ưu đãi ②) = 5,400円."
         }
       ]
     },
@@ -3447,7 +3447,7 @@ window.JLPT_DATA[8] = {
             "減給しても休みを増やすか社員の意思を確認するまで判断できない。"
           ],
           "correctAnswer": 3,
-          "explanation": "<b>Phân tích:</b> Chưa rõ công ty sẽ giữ nguyên lương, tăng giờ/ngày hay giảm lương, nên tác giả cho rằng cần theo dõi thêm &rarr; <b>Đáp án 3</b>."
+          "explanation": "<b>❓ Câu hỏi:</b> Tác giả nghĩ thế nào về 「選択的週休3日制」 (chế độ tùy chọn nghỉ 3 ngày/tuần)?<br><b>📌 Dữ kiện bài đọc:</b> Tác giả chỉ ra rằng nghỉ 3 ngày/tuần không đơn giản là giảm giờ làm: có công ty tăng lên 10 tiếng/ngày × 4 ngày, có công ty giảm xuống 32 tiếng nhưng lại giảm lương. Cuối bài tác giả kết luận cần phải theo dõi thêm (見守る必要があるだろう) xem có ai muốn giảm lương để thêm ngày nghỉ hay có công ty lý tưởng nào vừa tăng ngày nghỉ vừa tăng lương hay không.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì đồng nghĩa với việc giảm giờ làm nên cần đánh giá cao — Trái ngược bài đọc: tác giả phủ nhận rõ 「単純に労働時間が短くなるということではない」.<br>❌ <b>Đáp án 2 (Sai):</b> Vì giảm giờ làm dẫn đến bị cắt lương nên cần phản đối — Quá cực đoan; tác giả chỉ nêu đó là một khả năng có thể xảy ra ở một số công ty chứ không kêu gọi phản đối.<br>✅ <b>Đáp án 3 (Đúng):</b> Vì mối quan hệ giữa thời gian làm việc và tiền lương chưa rõ ràng nên hiện tại chưa thể phán đoán ngay — Khớp hoàn toàn với lập luận các khả năng giờ làm/lương khác nhau và kết luận cần theo dõi thêm (見守る必要がある).<br>❌ <b>Đáp án 4 (Sai):</b> Chưa thể phán đoán cho đến khi xác nhận ý muốn của nhân viên xem có chịu giảm lương để tăng ngày nghỉ không — Thiếu chính xác và thu hẹp quá mức; tác giả không chỉ đặt câu hỏi về phía nhân viên mà còn xem các công ty sẽ vận hành lương và giờ làm ra sao."
         },
         {
           "id": 250,
@@ -3462,7 +3462,7 @@ window.JLPT_DATA[8] = {
             "請求書の内容を訂正して至急に送ってほしい。"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>Phân tích:</b> Hóa đơn ghi nhầm 50 suất thay vì 35 suất, đề nghị kiểm tra và gửi lại hóa đơn đã chỉnh sửa gấp &rarr; <b>Đáp án 4</b>."
+          "explanation": "<b>❓ Câu hỏi:</b> Mục đích/yêu cầu chính của email này là gì?<br><b>📌 Dữ kiện bài đọc:</b> Công ty gửi mail đã đặt 50 suất cơm hộp rồi báo sửa còn 35 suất và nhận đúng 35 suất, nhưng hóa đơn giao hàng vẫn ghi 50 suất. Đã yêu cầu xuất lại hóa đơn nhưng qua 1 tuần vẫn chưa nhận được. Câu chốt cuối mail: 「至急調査の上、改めて請求書の送付をお願いいたします」 (Xin hãy khẩn trương kiểm tra và gửi lại hóa đơn).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì người tham gia giảm nên nhờ thay đổi số lượng cơm hộp đặt mua — Sai thời điểm: việc đổi từ 50 sang 35 suất đã thực hiện từ hôm trước ngày giao và hàng đã được giao xong rồi.<br>❌ <b>Đáp án 2 (Sai):</b> Nhờ điều tra số lượng cơm hộp thực tế đã giao — Chưa đủ mục đích chính; việc kiểm tra hồ sơ giao hàng chỉ là bước trung gian để chỉnh sửa và gửi lại hóa đơn.<br>❌ <b>Đáp án 3 (Sai):</b> Nhờ xác nhận xem thủ tục thay đổi đã được thực hiện chính xác chưa — Lệch trọng tâm: công ty đã biết hóa đơn bị sai số lượng và mục tiêu cuối cùng là cần nhận hóa đơn đã sửa.<br>✅ <b>Đáp án 4 (Đúng):</b> Nhờ chỉnh sửa nội dung hóa đơn và gửi gấp — Khớp hoàn toàn với yêu cầu cuối thư: kiểm tra gấp và gửi lại hóa đơn đúng (35 suất) để kịp xử lý kế toán."
         },
         {
           "id": 251,
@@ -3477,7 +3477,7 @@ window.JLPT_DATA[8] = {
             "スポーツ選手や心理学者にとっても有効である。"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>Phân tích:</b> Giúp giảm áp lực gây stress từ bên ngoài và tập trung vào việc trước mắt &rarr; <b>Đáp án 2</b>."
+          "explanation": "<b>❓ Câu hỏi:</b> Ý nào phù hợp với suy nghĩ của tác giả về 「マインドフルネス」 (chánh niệm)?<br><b>📌 Dữ kiện bài đọc:</b> Bài viết định nghĩa chánh niệm là quan sát, nhận thức và chấp nhận trạng thái tâm lý, cơ thể ngay hiện tại, đồng thời nêu rõ hiệu quả: 「これによってストレスとなる外部からの圧迫を減らし、目の前のことに集中することができます」 (nhờ đó giảm áp lực gây stress từ bên ngoài và có thể tập trung vào việc trước mắt).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Có thể nâng cao năng suất của tất cả các doanh nghiệp — Sai vì nói quá (「すべての企業」); bài đọc chỉ nói ngày càng có nhiều doanh nghiệp đưa vào đào tạo để hướng tới tăng năng suất.<br>✅ <b>Đáp án 2 (Đúng):</b> Có hiệu quả giúp giải tỏa căng thẳng để tập trung vào công việc v.v. — Khớp trực tiếp với câu 「ストレスとなる外部からの圧迫を減らし、目の前のことに集中することができます」.<br>❌ <b>Đáp án 3 (Sai):</b> Nên chứng minh hiệu quả bằng khoa học não bộ — Sai thực tế bài đọc: khoa học não bộ vốn đã công nhận hiệu quả của hoạt động này rồi (「脳科学からも…有効とされており」), không phải chưa chứng minh.<br>❌ <b>Đáp án 4 (Sai):</b> Cũng có hiệu quả đối với vận động viên thể thao và nhà tâm lý học — Sai chi tiết: bài đọc chỉ nhắc đến việc xem video do vận động viên thể thao hoặc nhà tâm lý học sản xuất, không nói về hiệu quả đối với họ."
         },
         {
           "id": 252,
@@ -3492,7 +3492,7 @@ window.JLPT_DATA[8] = {
             "工場の機械が止まってから5月中旬まで出荷できない予定だが、再開が早まる可能性はない。"
           ],
           "correctAnswer": 1,
-          "explanation": "<b>Phân tích:</b> Thời điểm ngừng xuất hàng là khi hết hàng tồn (製品がなくなり次第), dự kiến mở lại giữa tháng 5 nhưng có thể thay đổi/hoãn tùy tình hình khôi phục &rarr; <b>Đáp án 1</b>."
+          "explanation": "<b>❓ Câu hỏi:</b> Thông báo này muốn truyền đạt điều gì?<br><b>📌 Dữ kiện bài đọc:</b> Do máy móc nhà máy gặp trục trặc không sản xuất được nên phải tạm ngừng xuất hàng loại phân bón 「不思議」. Thời điểm ngừng xuất hàng: khi hết hàng tồn (製品がなくなり次第). Dự kiến mở lại: giữa tháng 5 (5月中旬), nhưng có thể thay đổi tùy tình hình khôi phục nhà máy (変動する可能性がございます).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Dự kiến sẽ không thể xuất hàng từ lúc hết sản phẩm cho đến giữa tháng 5, nhưng cũng có khả năng hoãn thời điểm mở lại — Khớp chính xác cả 3 ý: bắt đầu ngừng khi hết hàng (製品がなくなり次第), dự kiến giữa tháng 5, và có thể biến động/hoãn lại.<br>❌ <b>Đáp án 2 (Sai):</b> Dự kiến không thể xuất hàng từ ngay bây giờ đến giữa tháng 5... — Sai thời điểm bắt đầu ngừng xuất hàng: không phải từ hiện tại (現在から) mà là từ khi hết sản phẩm tồn kho (製品がなくなり次第).<br>❌ <b>Đáp án 3 (Sai):</b> Không thể xuất hàng từ khi máy móc nhà máy dừng đến giữa tháng 5, có khả năng mở lại sớm hơn — Sai thời điểm ngừng xuất hàng (không phải từ lúc máy dừng mà là từ lúc hết hàng tồn).<br>❌ <b>Đáp án 4 (Sai):</b> Không thể xuất hàng từ khi máy móc dừng đến giữa tháng 5, và không có khả năng mở lại sớm hơn — Sai cả thời điểm ngừng xuất hàng lẫn chi tiết phủ định khả năng biến động (bài chỉ nói 「変動する可能性」 tức có thể sớm hơn hoặc muộn hơn)."
         },
         {
           "id": 253,
@@ -3507,7 +3507,7 @@ window.JLPT_DATA[8] = {
             "コミュニケーション能力が意味するのは、実際の半分だけである。"
           ],
           "correctAnswer": 2,
-          "explanation": "<b>Phân tích:</b> Chính lúc không hiểu ý nhau mới là lúc cần năng lực giao tiếp &rarr; <b>Đáp án 2</b>."
+          "explanation": "<b>❓ Câu hỏi:</b> Ý nào phù hợp với suy nghĩ của tác giả?<br><b>📌 Dữ kiện bài đọc:</b> Tác giả cho rằng chỉ nghe và hiểu ý định đối phương mới là một nửa của giao tiếp. Trên thực tế, có những lúc ta không hiểu ý đối phương hoặc đối phương không hiểu ý ta; tác giả nhấn mạnh: 「その時に、どうコミュニケーションするか、その能力こそが求められているといえるだろう」 (chính năng lực giao tiếp ra sao trong những lúc không hiểu nhau đó mới là điều được đòi hỏi).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Năng lực giao tiếp không thể nói là năng lực thực sự có ích — Trái ngược hoàn toàn bài đọc; tác giả khẳng định năng lực giao tiếp là rất cần thiết.<br>✅ <b>Đáp án 2 (Đúng):</b> Chính những lúc không thể hiểu nhau thì năng lực giao tiếp mới quan trọng — Khớp chính xác với câu kết 「その時に、どうコミュニケーションするか、その能力こそが求められている」.<br>❌ <b>Đáp án 3 (Sai):</b> Năng lực giao tiếp là năng lực thấu hiểu đối phương — Chưa đầy đủ theo quan điểm tác giả; bài viết nói rõ việc hiểu đối phương mới chỉ chiếm một nửa (半分しか意味しない).<br>❌ <b>Đáp án 4 (Sai):</b> Điều mà năng lực giao tiếp biểu thị chỉ là một nửa trên thực tế — Hiểu nhầm chủ ngữ của bài đọc; cái 「半分しか意味しない」 là việc chỉ lắng nghe và hiểu ý đối phương, chứ không phải bản thân năng lực giao tiếp."
         }
       ]
     },

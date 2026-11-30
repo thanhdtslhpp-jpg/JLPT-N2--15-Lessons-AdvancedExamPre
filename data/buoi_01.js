@@ -3234,7 +3234,7 @@ window.JLPT_DATA[1] = {
             "疑問があっても答えが見つけられない。"
           ],
           "correctAnswer": 3,
-          "explanation": "Tác giả tiếc rằng trẻ em ngày nay quen được dạy sẵn đáp án nên không biết được niềm vui khi tự mình giải quyết thắc mắc.<br><b>Đáp án đúng là 3</b>."
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Tác giả nghĩ như thế nào về trẻ em ngày nay?<br><b>📌 Dẫn chứng:</b> Tác giả cho rằng trẻ em ngày nay quen được giáo viên ra đề và chỉ sẵn đáp án, cứ học thuộc câu hỏi – đáp án rồi thỏa mãn với việc có kiến thức, nên <i>「疑問を解く過程で味わう楽しみや、何日もかかって答えにたどり着いた時の喜びを味わうことができない」</i> (không thể nếm trải niềm vui trong quá trình giải đáp thắc mắc hay niềm hân hoan khi mất nhiều ngày tìm ra câu trả lời).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Không nỗ lực để có được kiến thức — Bài đọc nói trẻ vẫn học thuộc câu hỏi và đáp án để thu nạp kiến thức (問題と答えを覚え、知識を得た), không hề nói các em không nỗ lực lấy kiến thức.<br>❌ <b>Đáp án 2 (Sai):</b> Vì kiến thức phong phú nên khó cảm thấy thắc mắc — Lý do trẻ không tự tìm ra thắc mắc là do quen được thầy cô cho sẵn đề và đáp án (慣れ), không phải do kiến thức quá phong phú.<br>✅ <b>Đáp án 3 (Đúng):</b> Không biết niềm vui và sự thích thú khi giải đáp thắc mắc — Khớp chính xác với câu <i>「疑問を解く過程で味わう楽しみや…喜びを味わうことができない」</i> trong bài.<br>❌ <b>Đáp án 4 (Sai):</b> Dù có thắc mắc cũng không tìm được đáp án — Bài đọc nói trẻ thậm chí còn không tự đặt ra/tìm thấy thắc mắc (疑問さえも見つけることをしなくなってしまった), chứ không phải có thắc mắc mà không giải được."
         },
         {
           "id": 231,
@@ -3249,7 +3249,7 @@ window.JLPT_DATA[1] = {
             "12月18日に会議室Bのテーブルやいすなどを準備する。"
           ],
           "correctAnswer": 3,
-          "explanation": "Theo lịch: họp trước vào 12/11 để xác nhận trình độ tiếng Nhật; đặt phòng A hạn 12/10; chuẩn bị phòng A (không phải B) vào 12/18; chuẩn bị 20 tờ giới thiệu công ty hạn 12/17.<br><b>Đáp án đúng là 3</b>."
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Việc anh/chị Nakajima cần chuẩn bị nào dưới đây là đúng?<br><b>📌 Dẫn chứng:</b> Đối chiếu lịch chuẩn bị đón đoàn tham quan nhà máy (12/18): đặt phòng họp A hạn chót 12/10; họp trước tại phòng B vào 12/11 để xác nhận trình độ tiếng Nhật và ngôn ngữ tờ rơi; chuẩn bị 20 bản tờ rơi giới thiệu công ty hạn chót 12/17; chuẩn bị bàn ghế và tờ rơi tại phòng A trước 9:30 ngày 12/18.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Xác nhận trình độ tiếng Nhật của khách tham quan vào ngày 10/12 — Sai ngày; việc xác nhận trình độ tiếng Nhật diễn ra trong buổi họp trước vào ngày 11/12 (12月11日), không phải 10/12.<br>❌ <b>Đáp án 2 (Sai):</b> Đặt phòng họp A trước ngày 11/12 — Sai hạn chót; hạn đặt phòng họp A là trước ngày 10/12 (12月10日まで), không phải 11/12.<br>✅ <b>Đáp án 3 (Đúng):</b> Chuẩn bị tờ rơi giới thiệu công ty trước ngày 17/12 — Khớp hoàn toàn với mục <i>「12月17日（木）までに会社案内パンフレットの準備（20部）」</i>.<br>❌ <b>Đáp án 4 (Sai):</b> Chuẩn bị bàn ghế ở phòng họp B vào ngày 18/12 — Sai địa điểm; ngày 18/12 cần chuẩn bị ở phòng họp A (会議室A), còn phòng họp B chỉ dùng cho buổi họp trước ngày 11/12."
         },
         {
           "id": 232,
@@ -3264,7 +3264,7 @@ window.JLPT_DATA[1] = {
             "ヒトと動物とのちがいを意識して料理してきたこと"
           ],
           "correctAnswer": 2,
-          "explanation": "「これ」 chỉ việc con người đã dùng mọi cách (gia vị, mùi hương, nóng lạnh) để kích thích sự thèm ăn.<br><b>Đáp án đúng là 2</b>."
+          "explanation": "<b>❓ Dịch câu hỏi:</b> 「これ」 (điều này) chỉ điều gì?<br><b>📌 Dẫn chứng:</b> Câu ngay trước 「これ」 viết: <i>「ヒトは、辛い味、強烈なにおい、熱い、冷たいなど、あらゆる手段を使って、食欲を刺激する工夫をしてきたのです」</i> (Con người đã dùng mọi cách như vị cay, mùi nồng, nóng, lạnh... để tìm tòi, sáng tạo nhằm kích thích sự thèm ăn).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Việc thích ăn các món ở nhiệt độ thường — Trái ngược hoàn toàn với bài đọc; động vật mới ăn đồ nhiệt độ thường, còn con người không thích (常温の料理を好みません).<br>✅ <b>Đáp án 2 (Đúng):</b> Việc đã tìm tòi, sáng tạo để khiến bản thân thấy muốn ăn — Diễn đạt lại chính xác cụm <i>「食欲を刺激する工夫をしてきた」</i> (tìm cách kích thích cảm giác thèm ăn) ngay trước 「これ」.<br>❌ <b>Đáp án 3 (Sai):</b> Việc nấu ăn phù hợp theo sở thích từng cá nhân — Bài đọc nói chung về loài người (ヒト) so với động vật, không đề cập đến việc nấu theo sở thích riêng của từng người.<br>❌ <b>Đáp án 4 (Sai):</b> Việc nấu ăn với ý thức về sự khác biệt giữa người và động vật — Cụm 「ヒトと動物のちがいを強調したもの」 chỉ cách diễn đạt của tác giả, không phải là con người cố tình ý thức sự khác biệt đó khi nấu ăn."
         },
         {
           "id": 233,
@@ -3279,7 +3279,7 @@ window.JLPT_DATA[1] = {
             "スタッフの能力の限界まで仕事をさせるべきだ。"
           ],
           "correctAnswer": 1,
-          "explanation": "Tác giả khuyên quản lý hãy gạt giới hạn bản thân sang một bên để yêu cầu nhân viên làm cả những việc mà chính quản lý cũng không làm được.<br><b>Đáp án đúng là 1</b>."
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Điều tác giả muốn nói với các quản lý (manager) là gì?<br><b>📌 Dẫn chứng:</b> Tác giả nêu nếu không yêu cầu nhân viên làm cả những việc bản thân mình không làm nổi (自分じゃ到底できないことも…要求していかないと), thì năng lực của bản thân sẽ trở thành trần giới hạn của cả tổ chức. Do đó tác giả nhắn nhủ quản lý: <i>「自分のことを棚に上げて、スタッフに要求すべきことは要求してください」</i> (hãy gạt khả năng bản thân sang một bên để yêu cầu những gì cần yêu cầu ở nhân viên).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Nên giao cho nhân viên cả những công việc vượt quá năng lực của quản lý — Khớp chính xác với thông điệp không để năng lực cá nhân của quản lý giới hạn tổ chức và hãy cứ yêu cầu dù bản thân quản lý không làm được.<br>❌ <b>Đáp án 2 (Sai):</b> Nên tập hợp những nhân viên có năng lực cao hơn quản lý — Bài đọc nói về cách quản lý giao việc/yêu cầu đối với nhân viên hiện có, không bàn về việc tuyển dụng hay tập hợp nhân viên.<br>❌ <b>Đáp án 3 (Sai):</b> Nên yêu cầu những việc có thể đạt được phù hợp với năng lực nhân viên — Không có trong bài; tác giả nhấn mạnh hãy yêu cầu dựa trên mục tiêu cần đạt để phát triển công ty, chứ không nói hạ thấp yêu cầu theo năng lực nhân viên.<br>❌ <b>Đáp án 4 (Sai):</b> Nên bắt nhân viên làm việc đến giới hạn năng lực của họ — Lệch ý; cụm 「能力の限界」 trong bài là nói về việc tránh để năng lực của quản lý trở thành giới hạn của tổ chức, không phải ép nhân viên làm đến kiệt sức."
         },
         {
           "id": 234,
@@ -3294,7 +3294,7 @@ window.JLPT_DATA[1] = {
             "不満があっても我慢したほうがいい。"
           ],
           "correctAnswer": 3,
-          "explanation": "Nếu cứ im lặng không nói ra suy nghĩ thì quan hệ sẽ xây dựng trên sự hiểu lầm; cần truyền đạt rõ cảm xúc của bản thân.<br><b>Đáp án đúng là 3</b>."
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Về mối quan hệ giữa người với người, điều tác giả muốn nói là gì?<br><b>📌 Dẫn chứng:</b> Tác giả chỉ ra nếu cứ im lặng không phản bác, không nói ra cảm xúc khó chịu vì sợ làm người khác phật lòng, thì đối phương sẽ mất cơ hội hiểu mình và mối quan hệ sẽ được xây dựng trên sự hiểu lầm (誤解のうえに人間関係がつくられていく).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Nên diễn đạt sao cho không làm người khác khó chịu — Sai trọng tâm; bài đọc cảnh báo việc quá lo sợ làm người khác khó chịu mà im lặng, chứ không bàn cách diễn đạt khéo léo.<br>❌ <b>Đáp án 2 (Sai):</b> Phải hiểu cảm xúc của đối phương — Bài đọc nhấn mạnh việc giúp đối phương hiểu mình bằng cách bày tỏ suy nghĩ/cảm xúc của bản thân (相手はあなたを理解するチャンスを失い), không phải chỉ một chiều đi hiểu đối phương.<br>✅ <b>Đáp án 3 (Đúng):</b> Nên truyền đạt rõ ràng cảm xúc của bản thân — Khớp với lập luận chính của bài: cần nói ra ý kiến, cảm xúc thay vì né tránh mâu thuẫn để xây dựng quan hệ chân thật, không hiểu lầm.<br>❌ <b>Đáp án 4 (Sai):</b> Dù có bất mãn cũng nên nhẫn nhịn — Trái ngược hoàn toàn với quan điểm của tác giả (nhẫn nhịn im lặng sẽ dẫn đến hiểu lầm và không thể sống thật với nhau)."
         },
         {
           "id": 235,
@@ -3309,7 +3309,7 @@ window.JLPT_DATA[1] = {
             "自分が理解したのと同じやり方で相手に理解させる。"
           ],
           "correctAnswer": 2,
-          "explanation": "Đoạn 1: Người dạy hay tóm gọn nhanh những điểm mình đã hiểu và lược bỏ nhiều giải thích.<br><b>Đáp án đúng là 2</b>."
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Điều mà người dạy thường hay mắc phải là gì?<br><b>📌 Dẫn chứng:</b> Đoạn 1 viết: <i>「自分でわかっていることに関しては手早くポイントだけを取り出して相手に教えて、たくさんの説明をつい省略してしまいがちだ」</i> (Đối với những gì bản thân đã hiểu, con người hay nhanh chóng chỉ rút ra điểm chính để dạy và vô tình lược bỏ rất nhiều giải thích).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Dạy hết tất cả những gì bản thân hiểu cho đối phương — Trái ngược với bài đọc; người dạy thường lược bỏ nhiều giải thích (省略してしまいがち) chứ không dạy hết.<br>✅ <b>Đáp án 2 (Đúng):</b> Giải thích qua loa/đơn giản đối với những điều bản thân đã hiểu — Diễn đạt lại chính xác ý chỉ nói nhanh điểm chính và lược bỏ nhiều phần giải thích trong đoạn 1.<br>❌ <b>Đáp án 3 (Sai):</b> Lược bỏ giải thích những điều bản thân chưa hiểu rõ — Sai đối tượng; bài đọc nói lược bỏ giải thích những điều bản thân <i>đã hiểu</i> (自分でわかっていること), không phải điều chưa hiểu.<br>❌ <b>Đáp án 4 (Sai):</b> Khiến đối phương hiểu bằng đúng cách mà bản thân đã hiểu — Trái ngược ý bài đọc; tác giả khuyên nên quay lại thời điểm mình mới hiểu để giải thích kỹ, còn thực tế người dạy lại hay bỏ qua bước đó."
         },
         {
           "id": 236,
@@ -3324,7 +3324,7 @@ window.JLPT_DATA[1] = {
             "最後の部分は、教わる側に自分で考えて理解させるようにすること"
           ],
           "correctAnswer": 4,
-          "explanation": "Đoạn 4: Truyền đạt phần lớn, còn phần cuối để người học tự suy nghĩ để hiểu ra.<br><b>Đáp án đúng là 4</b>."
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Cách dạy lý tưởng là làm như thế nào?<br><b>📌 Dẫn chứng:</b> Đoạn 4 nêu rõ: <i>「すべてを教えるのではなく大部分を伝え、最後の部分は自分で考えて理解させるようにするのが、理想的な教え方ではないか」</i> (Không dạy tất cả mà truyền đạt phần lớn, còn phần cuối để người học tự suy nghĩ và hiểu ra mới là cách dạy lý tưởng).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Đặt câu hỏi cho người học để xác nhận xem họ đã hiểu chưa — Sai chủ thể; đoạn 2 nói <i>người học</i> (教わる側) chủ động đặt câu hỏi thì rất quan trọng, không phải người dạy hỏi để kiểm tra.<br>❌ <b>Đáp án 2 (Sai):</b> Vừa cùng suy nghĩ với người học vừa giúp họ hiểu — Bài đọc nói để người học <i>tự mình</i> (自分で考えて) suy nghĩ phần cuối, không phải cùng suy nghĩ.<br>❌ <b>Đáp án 3 (Sai):</b> Cuối cùng tóm tắt lại toàn bộ nội dung trước đó để làm sâu sắc hiểu biết — Không được đề cập trong bài.<br>✅ <b>Đáp án 4 (Đúng):</b> Phần cuối để người học tự mình suy nghĩ và hiểu ra — Trùng khớp nguyên văn với câu định nghĩa 「理想的な教え方」 ở đoạn 4."
         },
         {
           "id": 237,
@@ -3339,7 +3339,7 @@ window.JLPT_DATA[1] = {
             "誰でも理解できるような知識だけを選べること"
           ],
           "correctAnswer": 3,
-          "explanation": "Đoạn cuối: Điều chỉnh tinh tế nội dung và cách dạy sao cho phù hợp với trình độ và nhu cầu của đối phương.<br><b>Đáp án đúng là 3</b>."
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Trong bài có cụm 「ある種の職人技」 (một dạng kỹ nghệ của nghệ nhân), đó là điều gì?<br><b>📌 Dẫn chứng:</b> Câu ngay trước đó viết: <i>「相手のレベルに合わせて、相手が必要としていることを教えなければ意味はない。それは、非常に微妙な調整を必要とする、ある種の職人技だ」</i> (Nếu không dạy điều đối phương cần phù hợp với trình độ của họ thì vô nghĩa. Việc đó đòi hỏi sự điều chỉnh hết sức tinh tế, giống như một dạng kỹ nghệ của nghệ nhân).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Có thể dạy lặp đi lặp lại cho đến khi đối phương nhớ — Việc giải thích lặp lại được nhắc ở đoạn 2, không phải nội dung mà 「それ」 (ある種の職人技) ở đoạn cuối chỉ đến.<br>❌ <b>Đáp án 2 (Sai):</b> Có thể dạy cả những nội dung vượt quá trình độ đối phương — Trái ngược hoàn toàn; bài đọc lấy ví dụ cho học sinh tiểu học nghe giảng đại học là vô nghĩa vì vượt quá trình độ.<br>✅ <b>Đáp án 3 (Đúng):</b> Có thể thay đổi nội dung và cách dạy tùy theo đối phương — Khớp hoàn toàn với ý điều chỉnh tinh tế nội dung/cách dạy phù hợp với trình độ và nhu cầu của người học.<br>❌ <b>Đáp án 4 (Sai):</b> Có thể chỉ chọn lọc những kiến thức mà ai cũng hiểu được — Sai ý; không phải chọn kiến thức đại trà ai cũng hiểu, mà là điều chỉnh linh hoạt theo từng đối tượng cụ thể."
         },
         {
           "id": 238,
@@ -3354,7 +3354,7 @@ window.JLPT_DATA[1] = {
             "おもちゃの中には大人でも楽しめるものがあること"
           ],
           "correctAnswer": 3,
-          "explanation": "Đoạn 2: Nhiều người lớn vẫn giữ nguyên nỗi niềm/tình cảm với đồ chơi từ hồi nhỏ.<br><b>Đáp án đúng là 3</b>."
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Trong bài có cụm 「そこに注目した」 (đã chú ý vào điểm đó), các hãng đồ chơi đã chú ý vào điều gì?<br><b>📌 Dẫn chứng:</b> Câu ngay trước viết: <i>「買ってもらいたかったのにという思いを忘れられず、今でもおもちゃに思いを寄せる大人は意外と多い。おもちゃメーカーはそこに注目した」</i> (Có rất nhiều người lớn không quên được nỗi niềm ngày xưa muốn được mua đồ chơi mà không được, và đến giờ vẫn còn tình cảm/niềm yêu thích với đồ chơi).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Có nhiều người lớn hồi nhỏ ít chơi đồ chơi — Suy diễn sai; bài đọc nói không ai được mua <i>tất cả</i> đồ chơi mình muốn hồi nhỏ, chứ không nói họ ít chơi đồ chơi.<br>❌ <b>Đáp án 2 (Sai):</b> Người lớn đang muốn có những món đồ chơi mà hồi nhỏ họ từng chơi — Sai chi tiết; bài nói họ tiếc nuối những món hồi nhỏ <i>không được mua cho</i> (買ってもらいたかったのに), không phải món họ từng chơi.<br>✅ <b>Đáp án 3 (Đúng):</b> Có nhiều người lớn vẫn luôn giữ tình cảm/nỗi niềm với đồ chơi — Khớp trực tiếp với câu <i>「今でもおもちゃに思いを寄せる大人は意外と多い」</i>.<br>❌ <b>Đáp án 4 (Sai):</b> Trong số đồ chơi có những món người lớn cũng có thể chơi vui — Không phải nội dung mà 「そこ」 chỉ đến; ngược lại câu sau còn nói người lớn thấy ngại và chưa thỏa mãn với đồ chơi trẻ em."
         },
         {
           "id": 239,
@@ -3369,7 +3369,7 @@ window.JLPT_DATA[1] = {
             "何度でも飽きずに遊べるようにしてある。"
           ],
           "correctAnswer": 1,
-          "explanation": "Ngoài việc để chơi, đồ chơi cho người lớn còn có sức hút khác như làm đồ trang trí nội thất, giúp thư giãn...<br><b>Đáp án đúng là 1</b>."
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Đồ chơi dành cho người lớn có sự sáng tạo/cải tiến như thế nào?<br><b>📌 Dẫn chứng:</b> Đoạn 2 liệt kê: mô hình tàu hỏa dùng chất liệu đặc biệt để trang trí nội thất sau khi lắp, đàn guitar mini có thể chơi nhạc thực thụ, game bài màu sắc dịu giúp thư giãn, rồi kết luận: <i>「単におもちゃとして遊ぶだけではない他の魅力がある」</i> (có những sức hút khác ngoài việc chỉ chơi như đồ chơi đơn thuần).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Được thiết kế để cảm nhận được những điểm hay khác ngoài mục đích chơi — Khớp chính xác với câu kết đoạn 2 về các giá trị cộng thêm (trang trí, thư giãn, biểu diễn...).<br>❌ <b>Đáp án 2 (Sai):</b> Được thiết kế để có thể chơi những trò chơi trình độ cao phù hợp với người lớn — Sai trọng tâm; bài đọc nhấn mạnh giá trị <i>ngoài việc chơi</i> (chất liệu, trang trí, thư giãn), không nhấn mạnh độ khó cao của trò chơi.<br>❌ <b>Đáp án 3 (Sai):</b> Được thiết kế để có thể chơi theo từ hai cách trở lên — Không được đề cập trong bài.<br>❌ <b>Đáp án 4 (Sai):</b> Được thiết kế để có thể chơi bao nhiêu lần cũng không chán — Không được đề cập trong bài."
         },
         {
           "id": 240,
@@ -3384,7 +3384,7 @@ window.JLPT_DATA[1] = {
             "価格を高くしても売れる点"
           ],
           "correctAnswer": 4,
-          "explanation": "Đoạn 3: Thông thường khó đặt giá cao nhưng đồ chơi cho người lớn giá cao vẫn bán chạy.<br><b>Đáp án đúng là 4</b>."
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Đối với các nhà sản xuất, điều gì ở thị trường đồ chơi người lớn là hấp dẫn?<br><b>📌 Dẫn chứng:</b> Đoạn 3 viết: <i>「高くしたほうが価値があると考えられて人気が出ることさえある。一般的にメーカーは商品価格をあまり高く設定できないものだが、大人向けのおもちゃならできる。おもちゃメーカーにとっては魅力的なマーケットである」</i> (Thông thường hãng khó đặt giá cao, nhưng với đồ chơi người lớn thì làm được, thậm chí giá cao càng được coi là có giá trị và được ưa chuộng).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Điểm bán được nhiều tương đương đồ chơi trẻ em — Bài không so sánh số lượng bán ra ngang bằng đồ chơi trẻ em mà nhấn mạnh khả năng định giá cao.<br>❌ <b>Đáp án 2 (Sai):</b> Điểm cứ làm đồ chơi giống ngày xưa là bán được — Trái ngược với đoạn 2 (đồ chơi người lớn cần nhiều cải tiến, sáng tạo mới mẻ chứ không phải làm giống hệt đồ chơi trẻ em cũ).<br>❌ <b>Đáp án 3 (Sai):</b> Điểm càng nhiều sáng tạo thì càng bán chạy — Không phải lý do được nêu ở đoạn 3 khi kết luận thị trường này hấp dẫn.<br>✅ <b>Đáp án 4 (Đúng):</b> Điểm dù đặt giá cao vẫn bán được — Khớp trực tiếp với lập luận ở đoạn 3 về khả năng định giá cao (価格を高く設定できる)."
         },
         {
           "id": 241,
@@ -3399,7 +3399,7 @@ window.JLPT_DATA[1] = {
             "科学に関心がないので、携帯電話などの機器を十分に活用していない。"
           ],
           "correctAnswer": 2,
-          "explanation": "Đoạn 1: Không biết nguyên lý hoạt động nhưng vẫn được hưởng lợi và sử dụng hàng ngày.<br><b>Đáp án đúng là 2</b>."
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Tác giả nhìn nhận giới trẻ ngày nay như thế nào?<br><b>📌 Dẫn chứng:</b> Đoạn 1 viết giới trẻ sinh ra trong xã hội khoa học đã khá hoàn thiện (điện thoại, định vị ô tô là chuyện đương nhiên), <i>「どういった原理でそれらが機能しているのかを知らない。知らなくても、その恩恵を受けることができる」</i> (không biết các thiết bị đó vận hành theo nguyên lý nào, nhưng không cần biết vẫn hưởng lợi và dùng chúng).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì sinh ra trong xã hội khoa học phát triển nên không biết sự bất tiện khi thiếu thiết bị như điện thoại — Bài không nhấn mạnh sự bất tiện khi thiếu thiết bị mà nhấn mạnh việc không hiểu nguyên lý hoạt động.<br>✅ <b>Đáp án 2 (Đúng):</b> Dù lớn lên trong xã hội khoa học nhưng vẫn sử dụng các thiết bị như điện thoại mà không biết nguyên lý của chúng — Tóm lược chính xác nội dung toàn bộ đoạn 1.<br>❌ <b>Đáp án 3 (Sai):</b> Vì không biết quá trình phát triển khoa học nên không cảm nhận được sự tiến bộ của thiết bị — Bài nói họ không biết nguyên lý hoạt động (原理を知らない) chứ không bàn việc có cảm nhận được sự tiến bộ hay không.<br>❌ <b>Đáp án 4 (Sai):</b> Vì không quan tâm đến khoa học nên không tận dụng đủ các thiết bị như điện thoại — Sai; thực tế họ vẫn đang dùng hàng ngày và hưởng lợi từ chúng (恩恵を受けることができる)."
         },
         {
           "id": 242,
@@ -3414,7 +3414,7 @@ window.JLPT_DATA[1] = {
             "科学教育は、科学の楽しさばかりを強調している。"
           ],
           "correctAnswer": 4,
-          "explanation": "Đoạn 2: Giáo dục khoa học cứ lặp đi lặp lại thái độ áp đặt 'niềm vui của khoa học'.<br><b>Đáp án đúng là 4</b>."
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Trong bài có cụm 「僕が感じることが一つある」 (có một điều tôi cảm thấy), tác giả cảm thấy điều gì?<br><b>📌 Dẫn chứng:</b> Các câu ngay sau đó giải thích: những người làm giáo dục khoa học đều là người yêu thích khoa học, nên họ đồng thanh nói 「科学の楽しさを子供たちに知ってもらいたい」 (muốn trẻ biết niềm vui của khoa học), và tác giả <i>「『楽しさ』を押しつけている姿勢を感じずにはいられない」</i> (không thể không cảm thấy thái độ đang áp đặt cái gọi là 'niềm vui').<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Không phải chỉ người thích khoa học mới dạy được niềm vui của khoa học — Tác giả không bàn về việc ai dạy được niềm vui khoa học mà phê phán chính việc cứ nhấn mạnh 'niềm vui'.<br>❌ <b>Đáp án 2 (Sai):</b> Để ngăn tình trạng xa rời khoa học thì dạy niềm vui khoa học là quan trọng — Trái ngược quan điểm tác giả; tác giả cho rằng với khoa học thì không thể thong thả chỉ nói chuyện vui/thích được.<br>❌ <b>Đáp án 3 (Sai):</b> Niềm vui của khoa học không phải thứ trẻ em dễ hiểu — Không được đề cập trong bài.<br>✅ <b>Đáp án 4 (Đúng):</b> Giáo dục khoa học đang chỉ nhấn mạnh mãi vào sự thú vị/niềm vui của khoa học — Khớp chính xác với cảm nhận của tác giả về việc giáo dục khoa học luôn áp đặt 「楽しさ」."
         },
         {
           "id": 243,
@@ -3429,7 +3429,7 @@ window.JLPT_DATA[1] = {
             "これからは科学嫌いをなくさなければならない。"
           ],
           "correctAnswer": 1,
-          "explanation": "Đoạn cuối: Trong thời đại ngày nay hầu như không thể tránh né khoa học mà sống được.<br><b>Đáp án đúng là 1</b>."
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Điều nào phù hợp với suy nghĩ của tác giả?<br><b>📌 Dẫn chứng:</b> Đoạn cuối tác giả viết: đọc sách hay thể thao ai ghét thì không làm cũng được, <i>「しかし、科学を避けることは、この現代に生きていくうえではほとんど無理なのである…もはや、好きとか嫌いで片づけられるものではない」</i> (nhưng việc né tránh khoa học khi sống trong thời đại ngày nay gần như là bất khả thi... không còn là chuyện có thể giải quyết bằng thích hay ghét nữa).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Trong thời đại hiện nay không thể sống mà không liên quan đến khoa học — Diễn đạt lại chính xác câu <i>「科学を避けることは、この現代に生きていくうえではほとんど無理なのである」</i>.<br>❌ <b>Đáp án 2 (Sai):</b> Thời nay không cần phải cố ép mình thích khoa học — Lệch trọng tâm; tác giả nói khoa học quan trọng đến mức vượt qua chuyện thích hay ghét (bắt buộc phải tiếp xúc/học), chứ không khuyên 'không cần thích'.<br>❌ <b>Đáp án 3 (Sai):</b> Việc khoa học kém vui hơn đọc sách hay thể thao là đương nhiên — Bài không hề so sánh mức độ vui giữa khoa học với đọc sách hay thể thao.<br>❌ <b>Đáp án 4 (Sai):</b> Từ nay về sau phải xóa bỏ tình trạng ghét khoa học — Sai ý; tác giả khẳng định đây không phải chuyện giải quyết ở mức độ thích hay ghét (好きとか嫌いで片づけられるものではない)."
         },
         {
           "id": 244,
@@ -3444,7 +3444,7 @@ window.JLPT_DATA[1] = {
             "情報をうまく整理できること"
           ],
           "correctAnswer": 1,
-          "explanation": "Cả A (自分の考えを後から見直す) và B (自身の考えを改めて検討する) đều chung ý có thể xem lại suy nghĩ của bản thân.<br><b>Đáp án đúng là 1</b>."
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Về lợi ích của việc ghi chép vào sổ tay, điểm chung trong quan điểm của A và B là gì?<br><b>📌 Dẫn chứng:</b> Bài A viết: <i>「ノートに書いておけば、自分の考えを後から見直すこともできます」</i> (viết vào sổ thì sau này có thể xem lại suy nghĩ của mình). Bài B viết: <i>「ノートをうまく利用すれば、自身の考えを改めて検討することができる」</i> (dùng sổ khéo léo thì có thể xem xét lại suy nghĩ của chính mình).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Có thể nhìn lại/xem xét lại suy nghĩ của bản thân sau này — Khớp với cả hai bài (A: 見直す; B: 改めて検討する).<br>❌ <b>Đáp án 2 (Sai):</b> Có thể viết một cách thoải mái bất kể thời gian, địa điểm — Chỉ có trong bài A (いつでもどこでも書くことが可能 / 気楽にできます), bài B không đề cập.<br>❌ <b>Đáp án 3 (Sai):</b> Có thể tìm ra các ý tưởng mới — Bài B chỉ nói công việc đòi hỏi năng lực đề xuất ý tưởng mới và giải quyết vấn đề khó nên việc ghi chép giúp rèn luyện năng lực đó, còn bài A hoàn toàn không nhắc tới việc tìm ra ý tưởng mới.<br>❌ <b>Đáp án 4 (Sai):</b> Có thể sắp xếp thông tin một cách khéo léo — Bài A thậm chí còn khuyên không nên phân loại hay sắp xếp (分類したり、整理して書こうとすると負担となり続けられない), nên không phải điểm chung."
         },
         {
           "id": 245,
@@ -3459,7 +3459,7 @@ window.JLPT_DATA[1] = {
             "Aは何でも一冊のノートに書くといいと述べ、Bは情報と自身の考えはノートを分けて書くといいと述べている。"
           ],
           "correctAnswer": 4,
-          "explanation": "A khuyên viết tất cả vào một cuốn theo thứ tự ngày; B khuyên tách riêng sổ ghi thông tin và sổ ghi suy nghĩ cá nhân.<br><b>Đáp án đúng là 4</b>."
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Về cách viết sổ tay, A và B đã trình bày như thế nào?<br><b>📌 Dẫn chứng:</b> Bài A khuyên: <i>「日付の順で構いません。仕事に関することは何でも一冊のノートに書き込んでいくのがいい」</i> (theo thứ tự ngày là được, viết tất cả mọi thứ liên quan công việc vào một cuốn sổ). Bài B khuyên: <i>「情報のメモと考えはノートを別にするのがよいだろう」</i> (nên tách riêng sổ ghi chú thông tin và sổ ghi suy nghĩ).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Cả A và B đều nói nên cứ viết liên tục những điều nhận ra — Bài B không nhấn mạnh việc viết thoải mái/liên tục mọi thứ mà nhấn mạnh viết để sắp xếp và tách riêng hai cuốn sổ.<br>❌ <b>Đáp án 2 (Sai):</b> Cả A và B đều nói nên vừa sắp xếp thông tin và suy nghĩ vừa viết — Sai với bài A, vì A khuyên không cần phân loại hay sắp xếp (整理して書こうとすると負担となり続けられない).<br>❌ <b>Đáp án 3 (Sai):</b> A nói nên viết theo chủ đề vào 1 cuốn, B nói nên chia thông tin ra nhiều cuốn — Sai cả hai vế: A phản đối phân loại theo chủ đề (テーマ別に分類…負担), còn B tách giữa <i>thông tin</i> và <i>suy nghĩ</i> chứ không chia thông tin ra nhiều cuốn.<br>✅ <b>Đáp án 4 (Đúng):</b> A nói nên viết mọi thứ vào một cuốn sổ, B nói nên tách riêng sổ ghi thông tin và sổ ghi suy nghĩ cá nhân — Khớp chính xác 100% với cả hai bài."
         },
         {
           "id": 246,
@@ -3474,7 +3474,7 @@ window.JLPT_DATA[1] = {
             "話題作ばかり読んでも、作品の本当のよさがわからないから"
           ],
           "correctAnswer": 3,
-          "explanation": "Vì có quá nhiều người đọc và tham khảo sách bán chạy, nên làm theo hướng đó cũng không thể nổi bật được.<br><b>Đáp án đúng là 3</b>."
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Trong bài có cụm 「①もっとよくない」 (càng không tốt hơn nữa), tại sao vậy?<br><b>📌 Dẫn chứng:</b> Đoạn 2 giải thích về việc chạy theo sách bán chạy (ベストセラー): <i>「それを読んで参考にしている人がたくさんいる、ということなのだ。みんなが狙っている方向で、自分もやってみるというのでは、目立つこともないわけである」</i> (có rất nhiều người cũng đọc và tham khảo chúng; nếu mình cũng làm theo hướng mọi người đang nhắm tới thì sẽ chẳng thể nào nổi bật được).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì các tác phẩm gây sốt thay đổi liên tục nên không nắm được đặc điểm chung — Bài đọc không nói về việc tác phẩm bán chạy thay đổi nhanh hay không có đặc điểm chung.<br>❌ <b>Đáp án 2 (Sai):</b> Vì lý do trở thành tác phẩm gây sốt rất đa dạng nên không tham khảo được — Trái ngược với ý bài; tác giả thừa nhận sách bán chạy có điểm hay và nhiều người tham khảo được, vấn đề là <i>quá nhiều người</i> cùng tham khảo.<br>✅ <b>Đáp án 3 (Đúng):</b> Vì dù có tham khảo tác phẩm gây sốt thì cũng chỉ tạo ra tác phẩm giống người khác — Khớp chính xác với ý mọi người cùng nhắm một hướng nên không thể nổi bật (目立つこともない).<br>❌ <b>Đáp án 4 (Sai):</b> Vì nếu chỉ đọc tác phẩm gây sốt thì không hiểu được cái hay thực sự của tác phẩm — Không được đề cập trong bài."
         },
         {
           "id": 247,
@@ -3489,7 +3489,7 @@ window.JLPT_DATA[1] = {
             "話題作をたくさん書いたひとりの作家の小説作法"
           ],
           "correctAnswer": 2,
-          "explanation": "「それ」 chỉ phương pháp viết tiểu thuyết (小説作法) của một tác giả duy nhất mà mình yêu thích.<br><b>Đáp án đúng là 2</b>."
+          "explanation": "<b>❓ Dịch câu hỏi:</b> 「②それ」 (điều đó) chỉ điều gì?<br><b>📌 Dẫn chứng:</b> Đoạn ngay trước 「それ」 nói: <i>「ひとりの作家（あなたにとって、不思議に肌合いがよくて楽しめる小説を書く人）の全小説を読んでみるのは、知らず知らずのうちに、その作家の『小説作法』を感じ取ることである」</i> (Đọc toàn bộ tiểu thuyết của một tác giả mà bạn thấy hợp gu và thích thú là để cảm nhận một cách tự nhiên 'phương pháp viết tiểu thuyết' của tác giả đó — cách bố cục, miêu tả tâm lý, quan điểm xã hội).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Phương pháp viết tiểu thuyết của nhiều tác giả mình yêu thích — Sai số lượng; bài nhấn mạnh chỉ đọc kỹ <i>một</i> tác giả (ひとりの作家), không phải nhiều tác giả.<br>✅ <b>Đáp án 2 (Đúng):</b> Phương pháp viết tiểu thuyết của một tác giả mà mình yêu thích — Khớp hoàn toàn với 「ひとりの作家…の『小説作法』」 ngay phía trên.<br>❌ <b>Đáp án 3 (Sai):</b> Phương pháp viết tiểu thuyết của nhiều tác giả viết sách gây sốt — Trái ngược hoàn toàn; tác giả phản đối việc chạy theo sách bán chạy và đọc mỗi tác giả một ít.<br>❌ <b>Đáp án 4 (Sai):</b> Phương pháp viết tiểu thuyết của một tác giả viết nhiều sách gây sốt — Sai tiêu chí chọn tác giả; bài nói chọn tác giả <i>hợp với mình và mình thích</i>, không phải tác giả viết nhiều sách gây sốt."
         },
         {
           "id": 248,
@@ -3504,7 +3504,7 @@ window.JLPT_DATA[1] = {
             "世の中の人に読んでもらえる段階まで上達すること"
           ],
           "correctAnswer": 4,
-          "explanation": "Đoạn cuối: Đừng vội thể hiện cái tôi ngay, trước hết cần tiến bộ đến mức viết được tác phẩm khiến xã hội ngoái nhìn và đọc.<br><b>Đáp án đúng là 4</b>."
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Theo tác giả, điều mà người muốn trở thành tiểu thuyết gia cần hướng tới trước tiên là gì?<br><b>📌 Dẫn chứng:</b> Các đoạn cuối viết: <i>「いきなり自分らしさを出したいと考えるのではなく、まずは世間が振り向いてくれるレベルのものが書けるよう、上達する必要があるのだ…だから、まずはうまく書けるようにならなければいけない」</i> (Đừng vội nghĩ đến việc thể hiện chất riêng ngay, trước hết cần tiến bộ để viết được tác phẩm ở trình độ khiến công chúng ngoái nhìn/đón đọc).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Viết tác phẩm có độ hoàn thiện cao theo mong muốn thể hiện bản thân — Trái ý; tác giả khuyên đừng vội chạy theo mong muốn thể hiện cái tôi ngay từ đầu (慌てないで順に段取りを踏んでいこう).<br>❌ <b>Đáp án 2 (Sai):</b> Tự tin vào tác phẩm mình viết rồi công bố ra công chúng — Trái ý; bài còn cảnh báo nhiều người ảo tưởng rằng bài mình viết có giá trị nên thiên hạ phải chú ý, kết quả là chẳng ai đọc.<br>❌ <b>Đáp án 3 (Sai):</b> Viết thật hay để truyền tải được chất riêng của bản thân — Trái thứ tự tác giả nêu; tác giả bảo <i>đừng vội thể hiện chất riêng</i> (いきなり自分らしさを出したいと考えるのではなく) mà hãy rèn kỹ năng viết trước.<br>✅ <b>Đáp án 4 (Đúng):</b> Tiến bộ đến giai đoạn có thể được mọi người trong xã hội đón đọc — Khớp chính xác với câu <i>「まずは世間が振り向いてくれるレベルのものが書けるよう、上達する必要がある」</i>."
         },
         {
           "id": 249,
@@ -3519,7 +3519,7 @@ window.JLPT_DATA[1] = {
             "AとD"
           ],
           "correctAnswer": 4,
-          "explanation": "1 tuần sau (đặt trước được C, D), trẻ 10 tuổi (A,B,C,D đều được), phải rời đi trước 13:00 và mang đồ về trong ngày: A kết thúc 12:45 không cần đợi (OK); B 11:15-12:15 + đợi 1h = 13:15 (lố giờ); C 11:00-11:30 + đợi 2h = 13:30 (lố giờ); D 10:15-10:45 + đợi 2h = 12:45 (OK!). Vậy chọn A và D.<br><b>Đáp án đúng là 4</b>."
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Anh/chị Marco muốn tham gia lớp trải nghiệm cùng con 10 tuổi vào 1 tuần sau. Do có việc riêng nên phải rời bảo tàng trước 13:00, nhưng vẫn muốn mang tác phẩm về ngay trong ngày. Marco có thể chọn lớp nào?<br><b>📌 Dẫn chứng:</b> Kiểm tra đủ 4 điều kiện: 1 tuần sau (đặt trước 3 ngày OK cho cả C, D), trẻ 10 tuổi (đủ tuổi cả A, B, C, D), rời đi trước 13:00 và mang đồ về trong ngày (tính cả thời gian chờ nguội):<br>• A: ca ① 11:45–12:45, không phải chờ → xong lúc 12:45 (≤ 13:00: <b>Đạt</b>).<br>• B: ca ① 11:15–12:15 + chờ 1 tiếng = 13:15 (> 13:00: <b>Loại</b>).<br>• C: ca ① 11:00–11:30 + chờ 2 tiếng = 13:30 (> 13:00: <b>Loại</b>).<br>• D: ca ① 10:15–10:45 + chờ 2 tiếng = 12:45 (≤ 13:00: <b>Đạt</b>).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Chỉ có A — Thiếu lớp D, vì lớp D ca sáng kết thúc 10:45 cộng 2 tiếng chờ nguội là 12:45, vẫn kịp mang về trước 13:00.<br>❌ <b>Đáp án 2 (Sai):</b> A, B và C — Sai vì cả B (13:15 mới lấy được) và C (13:30 mới lấy được) đều quá giờ rời bảo tàng 13:00.<br>❌ <b>Đáp án 3 (Sai):</b> A, C và D — Sai vì lớp C xong 11:30 + chờ 2 tiếng = 13:30, không kịp trước 13:00.<br>✅ <b>Đáp án 4 (Đúng):</b> A và D — Cả hai lớp đều đáp ứng đủ tuổi (10 tuổi), thời hạn đặt chỗ (1 tuần sau) và đều mang được tác phẩm về trước 13:00 (cùng xong lúc 12:45)."
         },
         {
           "id": 250,
@@ -3534,7 +3534,7 @@ window.JLPT_DATA[1] = {
             "BとC"
           ],
           "correctAnswer": 2,
-          "explanation": "Tham gia vào ngày mai -> chỉ chọn được khóa không cần đặt trước (A, B). Không muốn làm đồ đựng thức ăn (loại A: cốc, D: đĩa). Vậy chỉ còn B (mặt dây chuyền).<br><b>Đáp án đúng là 2</b>."
+          "explanation": "<b>❓ Dịch câu hỏi:</b> Sinh viên đại học Yuu muốn tham gia lớp trải nghiệm vào ngày mai và muốn làm vật gì đó ngoài đồ ăn/bát đĩa (食器以外). Lớp nào phù hợp với mong muốn và có khả năng tham gia được?<br><b>📌 Dẫn chứng:</b> Kiểm tra 2 điều kiện: (1) Tham gia vào <i>ngày mai</i> → loại các lớp yêu cầu đặt trước 3 ngày (C, D), chỉ còn các lớp không cần đặt trước là A và B. (2) Không phải đồ đựng thức ăn/đồ uống (食器以外) → loại A (コップ: cốc) và D (お皿: đĩa), chỉ còn B (ペンダント: mặt dây chuyền) và C (キーホルダー: móc khóa). Giao của 2 điều kiện chỉ còn lớp B.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Chỉ có A — Sai vì A là làm cốc (コップ), thuộc nhóm đồ ăn uống/chén bát (食器), trái với yêu cầu 「食器以外」.<br>✅ <b>Đáp án 2 (Đúng):</b> Chỉ có B — Lớp B (làm mặt dây chuyền) vừa không cần đặt trước (tham gia ngay ngày mai được), vừa không phải bát đĩa/cốc chén.<br>❌ <b>Đáp án 3 (Sai):</b> A và D — Sai cả hai: A và D đều là đồ dùng ăn uống (cốc, đĩa), hơn nữa D còn phải đặt trước 3 ngày.<br>❌ <b>Đáp án 4 (Sai):</b> B và C — Sai vì lớp C tuy là móc khóa (không phải bát đĩa) nhưng bắt buộc đặt trước 3 ngày (3日前までに予約), không thể đăng ký cho ngày mai."
         }
       ]
     },

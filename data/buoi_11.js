@@ -1183,7 +1183,7 @@ window.JLPT_DATA[11] = {
             "「みよし」のランチビュッフェ"
           ],
           "correctAnswer": 4,
-          "explanation": "<b>Dịch câu hỏi:</b> Bạn Yun muốn đi buffet tuần sau, thứ Sáu hoặc thứ Bảy trong khoảng 12:00–17:00, và muốn ở lại được 2 tiếng. Buffet nào hợp với mong muốn của Yun?<br><b>Phân tích điều kiện:</b><br>• 1. ベルン ランチ: 11:30～14:00 nhưng giới hạn 90 phút (không đủ 2 tiếng).<br>• 2. ベルン デザート: 15:00～17:00 nhưng giới hạn 60 phút (không đủ 2 tiếng).<br>• 3. ベルン 夕食: 18:00～21:00 (ngoài khung 12:00–17:00).<br>• <b>4. みよし ランチ: 11:00～16:00, giới hạn 2 tiếng, mở cuối tuần (thứ Bảy đi được) → [Đúng].</b>",
+          "explanation": "<b>Dịch câu hỏi:</b> Bạn Yun muốn đi buffet tuần sau, vào thứ Sáu hoặc thứ Bảy trong khoảng 12:00–17:00, và muốn ở lại được 2 tiếng. Buffet nào phù hợp với mong muốn của Yun?<br><b>Căn cứ bài đọc:</b> Đối chiếu thời gian mở cửa, ngày phục vụ và thời gian giới hạn (制限時間) của từng gói buffet tại nhà hàng 「ベルン」 và 「みよし」.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Buffet trưa tại 「ベルン」 — Mở cửa 11:30–14:00 (nằm trong khung giờ), nhưng thời gian giới hạn chỉ 90 phút, không đủ 2 tiếng theo yêu cầu.<br>❌ <b>Đáp án 2 (Sai):</b> Buffet tráng miệng tại 「ベルン」 — Mở cửa 15:00–17:00, nhưng thời gian giới hạn chỉ 60 phút, không đủ 2 tiếng.<br>❌ <b>Đáp án 3 (Sai):</b> Buffet tối tại 「ベルン」 — Dù thời gian giới hạn là 2 tiếng, nhưng khung giờ mở cửa là 18:00–21:00, nằm ngoài khoảng 12:00–17:00 mà Yun mong muốn.<br>✅ <b>Đáp án 4 (Đúng):</b> Buffet trưa tại 「みよし」 — Mở cửa 11:00–16:00 (nằm trong khoảng 12:00–17:00), thời gian giới hạn 2 tiếng và phục vụ vào cuối tuần/ngày lễ (đi được vào thứ Bảy), đáp ứng đầy đủ mọi điều kiện.",
           "passage": "ミハマホテル ビュッフェのご案内\nレストラン「ベルン」および「みよし」では、以下のビュッフェをご用意しております。\nお好みの料理を食べ放題でお楽しみください。\n\n【ベルン（洋食）】\n◆ランチ 11:30～14:00（制限時間90分）\n料金：（平日）おとな 3,300円 / シニア 3,000円 / こども 1,700円\n　　　（土日・祝日）おとな 4,000円 / シニア 3,700円 / こども 2,000円\n\n◆デザート 15:00～17:00（制限時間60分）\n料金：（平日）おとな 2,500円 / シニア 2,200円 / こども 1,500円\n　　　（土日・祝日）おとな 3,000円 / シニア 2,700円 / こども 1,800円\n\n◆夕食 18:00～21:00（制限時間2時間）\n料金：（平日）おとな 5,500円 / シニア 5,000円 / こども 2,000円\n　　　（土日・祝日）おとな 6,000円 / シニア 5,500円 / こども 2,500円\n\n“窓際特別テーブル”のご案内\nレストラン「ベルン」では、海が見渡せる窓際の特別席をご用意しております。最高の眺めとともにビュッフェをお楽しみください。ビュッフェ料金に、1テーブル（2～4名様）1,000円の追加料金でご利用いただけます。\n\n【みよし（和食）】\n◆ランチ 11:00～16:00（制限時間2時間）土日・祝日のみ\n料金：おとな 4,500円 / シニア 4,200円 / こども 2,200円\n\n※ビュッフェ料金の区分について（ベルン・みよし共通）\nおとな…中学生から64歳までのお客様\nシニア…65歳以上のお客様\nこども…4歳から小学生までのお子様（3歳以下のお子様は無料です。）\n\nご予約・お問い合わせ\nベルン 03-1277-1116（直通）／ みよし 03-1277-1119（直通）"
         },
         {
@@ -3739,7 +3739,7 @@ window.JLPT_DATA[11] = {
             "夏は食べるためでなく、見て楽しむために販売されているから。"
           ],
           "correctAnswer": 3,
-          "explanation": "Bài viết nêu rõ: 'ビニールハウスなど特別な環境で栽培されているからだ' -> <b>3</b>.",
+          "explanation": "<b>Dịch câu hỏi:</b> Vì sao ①「mùa hè cũng có thể mua được quýt」?<br><b>Căn cứ bài đọc:</b> Đoạn 2 nêu trực tiếp nguyên nhân ngay sau câu gạch chân: 「ビニールハウスなど特別な環境で栽培されているからだ」 (vì được trồng trong môi trường đặc biệt như nhà kính nilon).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì có 2 loại là quýt chính vụ mùa đông và quýt chính vụ mùa hè — Sai thông tin; bài chỉ nói mùa chính vụ của quýt là mùa đông (みかんの旬は冬), không nhắc đến loại quýt chính vụ mùa hè.<br>❌ <b>Đáp án 2 (Sai):</b> Vì có người thích mua quýt xanh đang trong quá trình phát triển — Sai nguyên nhân; bài có nhắc quýt mùa hè nhỏ và còn xanh nhưng không nói vì có người thích mua nên mới bán.<br>✅ <b>Đáp án 3 (Đúng):</b> Vì có thể nuôi trồng trong môi trường đặc biệt như nhà kính nilon — Khớp chính xác với câu giải thích 「ビニールハウスなど特別な環境で栽培されているからだ」 trong bài.<br>❌ <b>Đáp án 4 (Sai):</b> Vì mùa hè không bán để ăn mà bán để ngắm — Không được đề cập trong bài; bài nói quýt mùa hè vẫn để ăn nhưng vị không thể bằng chính vụ.",
           "id": 320
         },
         {
@@ -3753,7 +3753,7 @@ window.JLPT_DATA[11] = {
             "価格が安く、ほかの季節よりもおいしく食べられるから。"
           ],
           "correctAnswer": 4,
-          "explanation": "Vào đúng mùa (旬), vừa ngon (味のよい) lại vừa rẻ (安く売られている) -> <b>4</b>.",
+          "explanation": "<b>Dịch câu hỏi:</b> Vì sao tác giả nói ②「nếu ăn rau củ và trái cây thì vẫn nên ăn vào đúng mùa chính vụ」?<br><b>Căn cứ bài đọc:</b> Đoạn 2 so sánh quýt mùa đông (chính vụ) vừa ngon vừa rẻ (味のよいみかんが安く売られている), còn quýt trái mùa thì vị kém xa mà giá lại đắt gấp nhiều lần.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì tuy giá đắt hơn các mùa khác nhưng có thể mua ở bất cứ đâu — Ngược hoàn toàn với bài đọc; rau quả chính vụ giá rẻ hơn, không phải đắt hơn.<br>❌ <b>Đáp án 2 (Sai):</b> Vì những loại cao cấp được làm công phu sẽ được bày bán — Sai thông tin; loại trái mùa (mùa hè) mới có giá đắt như hàng cao cấp (ちょっとした高級品), còn chính vụ thì giá bình dân.<br>❌ <b>Đáp án 3 (Sai):</b> Vì kích thước nhỏ hơn nhưng có thể thưởng thức hương vị đậm đà — Lẫn lộn thông tin; quýt trái mùa mới có kích thước nhỏ (サイズは小さく) và vị không bằng chính vụ.<br>✅ <b>Đáp án 4 (Đúng):</b> Vì giá rẻ và có thể ăn ngon hơn các mùa khác — Khớp đúng với định nghĩa 旬 (tươi ngon hơn các thời kỳ khác) và chi tiết 「味のよいみかんが安く売られている」 trong bài.",
           "id": 321
         },
         {
@@ -3768,7 +3768,7 @@ window.JLPT_DATA[11] = {
             "「数え年」で年齢を考えると、古くから日本では長寿になると言われてきたから。"
           ],
           "correctAnswer": 2,
-          "explanation": "Đoạn 2 viết rõ: '「数え年」は生まれた年を1歳とする' -> <b>2</b>.",
+          "explanation": "<b>Dịch câu hỏi:</b> Theo cách tính 「tuổi mụ (数え年)」, vì sao ①「em bé mới sinh ra đã là 1 tuổi」?<br><b>Căn cứ bài đọc:</b> Đoạn 2 giải thích rõ: 「『数え年』は生まれた年を1歳とする。だから、生まれたばかりの赤ちゃんは1歳になる」 (Trong cách tính tuổi mụ, năm sinh ra được tính là 1 tuổi).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì trong tuổi mụ, sinh nhật của tất cả mọi người đều là ngày 1/1 — Sai chi tiết; bài nói đến ngày 1/1 (Tết) thì cộng thêm 1 tuổi, chứ không phải đổi ngày sinh nhật của mọi người thành 1/1, và đây cũng không phải lý do trẻ mới sinh đã 1 tuổi.<br>✅ <b>Đáp án 2 (Đúng):</b> Vì trong tuổi mụ, năm sinh ra được tính là 1 tuổi — Trùng khớp hoàn toàn với câu nguyên nhân 「生まれた年を1歳とする」 ngay trước phần gạch chân.<br>❌ <b>Đáp án 3 (Sai):</b> Vì tính theo tuổi mụ giúp cảm thấy trẻ lớn nhanh hơn — Không được đề cập trong bài đọc.<br>❌ <b>Đáp án 4 (Sai):</b> Vì từ xưa ở Nhật có quan niệm tính theo tuổi mụ sẽ sống thọ — Suy diễn sai từ chi tiết tuổi mụ được dùng trong dịp mừng thọ người già ở đoạn 3.",
           "id": 322
         },
         {
@@ -3782,7 +3782,7 @@ window.JLPT_DATA[11] = {
             "正月を迎えてすぐに、お年寄りに自分の年齢を伝えるとき。"
           ],
           "correctAnswer": 3,
-          "explanation": "Đoạn 3 nêu: dùng trong lễ Shichi-Go-San chúc mừng sự trưởng thành của trẻ em (7, 5, 3 tuổi) và chúc thọ người già -> <b>3</b>.",
+          "explanation": "<b>Dịch câu hỏi:</b> Khi nào người ta sử dụng ②「tuổi mụ (数え年)」?<br><b>Căn cứ bài đọc:</b> Đoạn 3 nêu rõ: tuổi mụ vẫn được dùng trong lễ 「Shichi-Go-San (七五三)」 chúc mừng sự trưởng thành của trẻ em 7, 5, 3 tuổi và trong dịp chúc thọ người cao tuổi.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Khi điền tuổi của mình vào giấy tờ công — Sai; đoạn 3 ghi rõ khi viết giấy tờ công (公的な書類) cần dùng tuổi dương/tuổi tròn (満年齢).<br>❌ <b>Đáp án 2 (Sai):</b> Khi nói tuổi của mình cho người lần đầu gặp mặt — Sai; khi tự giới thiệu (自己紹介) cần dùng 満年齢 để tránh hiểu lầm.<br>✅ <b>Đáp án 3 (Đúng):</b> Khi đếm tuổi trẻ em trong lễ hội truyền thống của Nhật chúc mừng sự trưởng thành của trẻ — Khớp chính xác với chi tiết lễ 「七五三」 (7歳、5歳、3歳になった子どもの成長を祝う行事) trong đoạn 3.<br>❌ <b>Đáp án 4 (Sai):</b> Khi nói tuổi của mình cho người già ngay sau khi đón Tết — Suy diễn ghép nhầm chi tiết; bài chỉ nói dùng tuổi mụ khi chúc thọ người già (お年寄りの長寿を祝う際), không phải cứ sau Tết nói tuổi với người già.",
           "id": 323
         },
         {
@@ -3797,7 +3797,7 @@ window.JLPT_DATA[11] = {
             "巣穴を埋めた後にもう一度掘り返そうと考えているから。"
           ],
           "correctAnswer": 3,
-          "explanation": "Đoạn 4 giải thích rõ: '決まった順番で決まった行動を本能としてとっているだけだからです' -> <b>3</b>.",
+          "explanation": "<b>Dịch câu hỏi:</b> Bài viết nói 「dù con mồi bị lấy ra khỏi hang ngay trước mắt, con ong vẫn cứ thế lấp hang lại」, tại sao vậy?<br><b>Căn cứ bài đọc:</b> Đoạn 4 trả lời trực tiếp: 「ハチが自分で考えて行動しているわけではなく、決まった順番で決まった行動を本能としてとっているだけだからです」 (không phải ong tự suy nghĩ mà chỉ làm theo trình tự cố định như một bản năng).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì nó đinh ninh rằng côn trùng đã bị gây mê thì không thể cử động — Sai nguyên nhân; bài không nói ong đinh ninh như vậy khi lấp hang.<br>❌ <b>Đáp án 2 (Sai):</b> Vì nó không nhận ra con mồi đã bị lấy khỏi hang — Sai trọng tâm giải thích; tác giả nhấn mạnh ong hành động máy móc theo bản năng chứ không quy kết do không để ý.<br>✅ <b>Đáp án 3 (Đúng):</b> Vì hành động lấp hang chỉ là điều nó thực hiện theo bản năng — Khớp hoàn toàn với câu giải thích ở đoạn 4.<br>❌ <b>Đáp án 4 (Sai):</b> Vì nó định lấp xong rồi đào lên lại — Hoàn toàn không có trong bài đọc.",
           "id": 324
         },
         {
@@ -3811,7 +3811,7 @@ window.JLPT_DATA[11] = {
             "失敗することにより、自分の頭で考えて行動することの難しさを学ぼう。"
           ],
           "correctAnswer": 2,
-          "explanation": "Câu kết khẳng định: '人や情報に流されることなく、自分で理由を考えて動く習慣を身につけましょう' -> <b>2</b>.",
+          "explanation": "<b>Dịch câu hỏi:</b> Đâu là chủ trương đúng nhất của tác giả?<br><b>Căn cứ bài đọc:</b> Đoạn cuối tác giả liên hệ sang con người: 「人間は、自分で判断し、行動することができる生き物です。人や情報に流されることなく、自分で理由を考えて動く習慣を身につけましょう」 (Đừng bị cuốn theo người khác hay thông tin, hãy rèn thói quen tự suy nghĩ lý do và hành động).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Hãy tiếp nhận thông tin chính xác và hành động theo trình tự đã định — Trái với ý tác giả; hành động theo trình tự cố định không suy nghĩ chính là kiểu bản năng của loài ong mà tác giả khuyên tránh.<br>✅ <b>Đáp án 2 (Đúng):</b> Đừng bị cuốn theo người khác hay thông tin, hãy rèn thói quen tự phán đoán và hành động — Khớp chính xác với thông điệp kết bài của tác giả.<br>❌ <b>Đáp án 3 (Sai):</b> Đừng bỏ cuộc kiểu 「đành chịu」, mà hãy chờ chỉ thị của người khác rồi mới phán đoán tình hình — Ngược ý bài; tác giả khuyên tự suy nghĩ thay vì thụ động chờ chỉ thị người khác.<br>❌ <b>Đáp án 4 (Sai):</b> Hãy học sự khó khăn của việc tự suy nghĩ hành động thông qua thất bại — Không được đề cập trong bài.",
           "id": 325
         },
         {
@@ -3826,7 +3826,7 @@ window.JLPT_DATA[11] = {
             "水溶性のタンニンがだ液に溶けて、舌で苦く感じてしまうから。"
           ],
           "correctAnswer": 4,
-          "explanation": "Đoạn 2: '食べたときにこのタンニンがだ液（つば）に溶けて、舌で強い苦い味として感じられるのです' -> <b>4</b>.",
+          "explanation": "<b>Dịch câu hỏi:</b> Vì sao khi ăn quả hồng chát (渋柿) lại cảm thấy đắng/chát?<br><b>Căn cứ bài đọc:</b> Đoạn 2 giải thích: hồng chát chứa nhiều tannin hòa tan trong nước (水溶性のタンニン); khi ăn, chất này tan vào nước bọt (だ液に溶けて) và khiến lưỡi cảm nhận vị đắng/chát mạnh.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì trước khi thu hoạch, tannin không tan chuyển thành tannin hòa tan — Ngược quy trình; bài nói ở hồng ngọt hoặc khi phơi khô hồng chát, tannin hòa tan mới chuyển sang dạng không tan (不溶性).<br>❌ <b>Đáp án 2 (Sai):</b> Vì tannin không tan kìm hãm vị ngọt vốn có — Sai; tannin không tan làm mất vị đắng/chát và giúp cảm nhận vị ngọt vốn có, chất gây chát là tannin hòa tan.<br>❌ <b>Đáp án 3 (Sai):</b> Vì quả chín và khô đi làm tăng lượng tannin hòa tan — Ngược sự thật trong bài; khi phơi khô, tannin hòa tan chuyển thành không tan nên không còn đắng/chát nữa.<br>✅ <b>Đáp án 4 (Đúng):</b> Vì tannin hòa tan trong nước tan vào nước bọt, khiến lưỡi cảm thấy đắng/chát — Khớp chính xác với câu 「食べたときにこのタンニンがだ液（つば）に溶けて、舌で強い苦い味として感じられるのです」.",
           "id": 326
         },
         {
@@ -3840,7 +3840,7 @@ window.JLPT_DATA[11] = {
             "干し柿づくりには時間と手間がかかるので、もっと簡単にできる技術を生み出していきたい。"
           ],
           "correctAnswer": 1,
-          "explanation": "Câu cuối bài: '伝統的な干し柿づくりの技術、知恵を受け継いでいきたいものです' -> <b>1</b>.",
+          "explanation": "<b>Dịch câu hỏi:</b> Đâu là chủ trương đúng nhất của tác giả?<br><b>Căn cứ bài đọc:</b> Hai câu cuối bài viết: 「最近では、自然の環境を上手に利用した干し柿づくりが見直されています。伝統的な干し柿づくりの技術、知恵を受け継いでいきたいものです」 (Tôi muốn kế thừa kỹ thuật và trí tuệ làm hồng khô truyền thống biết tận dụng khéo léo môi trường tự nhiên).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Muốn trân trọng, gìn giữ kỹ thuật và trí tuệ làm hồng khô truyền thống biết tận dụng khéo léo tự nhiên — Khớp sát nhất với hai câu kết bài.<br>❌ <b>Đáp án 2 (Sai):</b> Muốn truyền lại cho hậu thế ưu điểm ngọt hơn hồng tươi và bảo quản lâu của hồng khô — Thiếu trọng tâm; bài nói muốn kế thừa 「kỹ thuật và trí tuệ làm hồng khô truyền thống」, không phải chỉ truyền đạt ưu điểm.<br>❌ <b>Đáp án 3 (Sai):</b> Muốn kế thừa kỹ thuật làm bánh kẹo ngọt dùng đường từ nguyên liệu hồng chát — Sai thông tin; bài nói ngày xưa bánh kẹo dùng đường hiếm nên hồng khô là món ăn vặt quý, chứ hồng khô không dùng đường.<br>❌ <b>Đáp án 4 (Sai):</b> Vì làm hồng khô tốn thời gian và công sức nên muốn tạo ra kỹ thuật đơn giản hơn — Hoàn toàn không có trong bài; tác giả muốn giữ gìn kỹ thuật truyền thống chứ không đòi thay bằng kỹ thuật đơn giản hơn.",
           "id": 327
         }
       ]
@@ -4739,7 +4739,7 @@ window.JLPT_DATA[11] = {
             "コンサートは、愛する人と一緒に行くと、より大きな喜びを感じることができるだろう。"
           ],
           "correctAnswer": 2,
-          "explanation": "Câu cuối đoạn văn: '同じ音楽を愛する人々と、同じ空気と同じ感動を共有する喜びもあるだろう' -> <b>2</b>.",
+          "explanation": "<b>Dịch câu hỏi:</b> Điều nào phù hợp với nội dung đoạn văn này?<br><b>Căn cứ bài đọc:</b> Tác giả nêu sức hấp dẫn của buổi hòa nhạc/live không chỉ là nghe nhạc sống, mà còn là cùng chia sẻ khoảnh khắc với nghệ sĩ và câu cuối: 「同じ音楽を愛する人々と、同じ空気と同じ感動を共有する喜びもあるだろう」 (niềm vui cùng chia sẻ bầu không khí và sự xúc động với những người cùng yêu âm nhạc tại đó).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Khán giả đi concert muốn vừa thưởng thức nhạc hay vừa ăn đồ ăn ngon — Không có thông tin nào về 「đồ ăn ngon」 trong bài.<br>✅ <b>Đáp án 2 (Đúng):</b> Người đi concert tận hưởng việc cùng chia sẻ cảm xúc xúc động với những người có mặt tại đó — Diễn đạt lại chính xác câu cuối bài 「同じ空気と同じ感動を共有する喜び」.<br>❌ <b>Đáp án 3 (Sai):</b> Gần đây dễ nghe nhạc mình thích nên người cất công đi concert giảm đi — Trái ngược bài đọc; bài nói 「それでも、お金を払ってコンサートに足を運ぶ人は尽きない」 (người trả tiền đi concert vẫn không hề giảm/không ngớt).<br>❌ <b>Đáp án 4 (Sai):</b> Đi concert cùng người mình yêu sẽ cảm thấy niềm vui lớn hơn — Nhầm nghĩa từ 「同じ音楽を愛する人々」 (những người cùng yêu một dòng nhạc) thành 「愛する人」 (người mình yêu).",
           "id": 382
         },
         {
@@ -4754,7 +4754,7 @@ window.JLPT_DATA[11] = {
             "「工場の夜景」が持つ独特の魅力が、注目されるようになった。"
           ],
           "correctAnswer": 4,
-          "explanation": "Cả đoạn nói về việc cảnh đêm nhà máy (工場夜景) thu hút sự chú ý -> <b>4</b>.",
+          "explanation": "<b>Dịch câu hỏi:</b> Điều nào phù hợp với nội dung đoạn văn này?<br><b>Căn cứ bài đọc:</b> Cả đoạn văn nói về việc bên cạnh hình ảnh khói và tiếng ồn, gần đây 「cảnh đêm nhà máy (工場夜景)」 được thấy đẹp và lãng mạn, thu hút tour du lịch của thành phố, công ty tư nhân và cả hội nghị toàn quốc.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Có người cảm thấy 「vẻ đẹp」 từ khói và tiếng ồn phát ra từ nhà máy — Sai chi tiết; thứ đẹp là ánh đèn nhà máy và ánh sáng phát ra từ ống khói vào ban đêm (明かりや煙突などから出る光), không phải khói và tiếng ồn.<br>❌ <b>Đáp án 2 (Sai):</b> Các chủ doanh nghiệp nhà máy đã nhận ra nhà máy ban đêm rất lãng mạn — Sai chủ thể; người nhận ra và lên kế hoạch tour là 「một thành phố có khu công nghiệp (工場地帯を抱えるある市)」, không phải chủ nhà máy.<br>❌ <b>Đáp án 3 (Sai):</b> Nhờ kế hoạch của các công ty du lịch mà nhiều người nhận ra vẻ đẹp cảnh đêm nhà máy — Sai trình tự; chính quyền thành phố lập tour trước, sau đó thấy đăng ký vượt dự kiến thì các công ty du lịch tư nhân mới tham gia.<br>✅ <b>Đáp án 4 (Đúng):</b> Sức hấp dẫn độc đáo của 「cảnh đêm nhà máy」 đã bắt đầu thu hút sự chú ý — Tóm gọn đúng nội dung toàn đoạn (một ví dụ về việc đổi góc nhìn để phát hiện giá trị mới).",
           "id": 383
         },
         {
@@ -4769,7 +4769,7 @@ window.JLPT_DATA[11] = {
             "この調査結果から、現代の高校生が昔よりまじめでおとなしくなっていることがわかる。"
           ],
           "correctAnswer": 3,
-          "explanation": "Tác giả cho rằng học sinh hiện nay hạ tiêu chuẩn tự đánh giá xuống chứ thực tế không hẳn chăm chỉ hơn thế hệ trước -> kết quả khảo sát không phản ánh thực trạng thật (<b>3</b>).",
+          "explanation": "<b>Dịch câu hỏi:</b> Tác giả nêu suy nghĩ gì về một cuộc khảo sát ý thức đối với học sinh cấp 3?<br><b>Căn cứ bài đọc:</b> Dù tỷ lệ học sinh cấp 3 tự cho là 「mình chăm học」 tăng hơn 1,5 lần trong 30 năm, tác giả không đồng ý rằng giới trẻ chăm chỉ hơn xưa, mà cho rằng thực chất các em đã hạ thấp tiêu chuẩn tự đánh giá (自分に対する要求水準を下げてしまっている).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Nghi ngờ phương pháp khảo sát nên không thể tin kết quả — Sai; tác giả không phê phán phương pháp điều tra mà chỉ nghi ngờ cách diễn giải kết quả đó là 「học sinh chăm chỉ hơn」.<br>❌ <b>Đáp án 2 (Sai):</b> Khảo sát này nhận được đánh giá cao nhưng tác giả không phục — Sai thông tin; bài không nói cuộc khảo sát được đánh giá cao.<br>✅ <b>Đáp án 3 (Đúng):</b> Không cho rằng kết quả khảo sát này phản ánh đúng thực trạng của học sinh cấp 3 hiện đại — Khớp với lập luận rằng dù tự nhận là chăm học, thực tế cách học không hẳn chăm chỉ mà chỉ do tiêu chuẩn đánh giá bị hạ thấp.<br>❌ <b>Đáp án 4 (Sai):</b> Từ kết quả khảo sát có thể thấy học sinh hiện đại chăm chỉ và ngoan hiền hơn xưa — Trái ngược hoàn toàn quan điểm tác giả (「見方には賛成できない」).",
           "id": 384
         },
         {
@@ -4784,7 +4784,7 @@ window.JLPT_DATA[11] = {
             "苦手なタイプがいるかどうかは、その人の経験や人間関係のあり方によるだろう。"
           ],
           "correctAnswer": 4,
-          "explanation": "Tác giả giải thích có thể do lớn lên kỹ năng giao tiếp tốt hơn (kinh nghiệm) hoặc có thể chọn người tiếp xúc (cách thức quan hệ) -> <b>4</b>.",
+          "explanation": "<b>Dịch câu hỏi:</b> Điều nào phù hợp với nội dung đoạn văn này?<br><b>Căn cứ bài đọc:</b> Càng lớn tuổi càng ít người nói 「có người mình khó hòa hợp」. Tác giả lý giải hai khả năng: cùng với tuổi tác, cách giao tiếp với người khác khéo léo hơn (年とともに付き合い方が上手になる), hoặc khi trưởng thành có thể tự chọn người tiếp xúc (付き合う相手を選べる).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Người trả lời 「có người khó hòa hợp」 là người hay tránh giao tiếp với người khác — Không được đề cập trong bài.<br>❌ <b>Đáp án 2 (Sai):</b> Nếu muốn không còn người khó hòa hợp thì nên thăng tiến trong công việc để có thể chọn cấp dưới — Quá cực đoan/sai ý; tác giả chỉ nêu việc làm lãnh đạo có thể chọn cấp dưới như một ví dụ minh họa cho việc lớn lên có quyền chọn lựa hơn, không phải lời khuyên bắt buộc.<br>❌ <b>Đáp án 3 (Sai):</b> Để không phiền lòng vì người khó hòa hợp thì điều quan trọng là chọn người để giao du — Sai sắc thái; bài mang tính phân tích lý do vì sao người lớn tuổi ít có người khó hòa hợp hơn, không đưa ra lời khuyên 「điều quan trọng là...」.<br>✅ <b>Đáp án 4 (Đúng):</b> Việc có kiểu người mình khó hòa hợp hay không có lẽ phụ thuộc vào kinh nghiệm và cách thiết lập quan hệ xã hội của mỗi người — Bao quát chính xác hai yếu tố tác giả nêu (kinh nghiệm giao tiếp theo tuổi tác và quyền lựa chọn mối quan hệ).",
           "id": 385
         },
         {
@@ -4799,7 +4799,7 @@ window.JLPT_DATA[11] = {
             "この人は、来年のニューイヤーコンサートに招待される。"
           ],
           "correctAnswer": 2,
-          "explanation": "Bưu thiếp thông báo kết quả bốc thăm vé mời concert cuối năm là '残念ながら当選とはなりませんでした' (rất tiếc không trúng) -> không được mời (<b>2</b>).",
+          "explanation": "<b>Dịch câu hỏi:</b> Giải thích nào đúng về người đã nhận được thông báo này?<br><b>Căn cứ bài đọc:</b> Tấm bưu thiếp cảm ơn vì đã đăng ký vé mời 「年末スペシャルコンサート」 (buổi hòa nhạc đặc biệt cuối năm), nhưng thông báo kết quả bốc thăm là 「残念ながら当選とはなりませんでした」 (rất tiếc đã không trúng thưởng), đồng thời giới thiệu buổi 「ニューイヤーコンサート」 tháng 1 năm sau và mong người nhận đăng ký lại.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Người này đã không đăng ký buổi hòa nhạc cuối năm nay — Trái ngược bài; thư cảm ơn vì đã đăng ký (ご応募いただき、ありがとうございました).<br>✅ <b>Đáp án 2 (Đúng):</b> Người này không được mời tham dự buổi hòa nhạc đặc biệt cuối năm nay — Khớp hoàn toàn với thông báo không trúng vé mời (当選とはなりませんでした).<br>❌ <b>Đáp án 3 (Sai):</b> Người này đã đăng ký buổi hòa nhạc năm mới năm sau — Sai thời điểm; buổi hòa nhạc năm sau mới chỉ có kế hoạch và chi tiết sẽ thông báo trên web, người này chưa đăng ký.<br>❌ <b>Đáp án 4 (Sai):</b> Người này được mời tham dự buổi hòa nhạc năm mới năm sau — Sai; công ty chỉ mời người nhận tiếp tục đăng ký bốc thăm lần sau (またのご応募をお待ちしております).",
           "id": 386
         },
         {
@@ -4814,7 +4814,7 @@ window.JLPT_DATA[11] = {
             "車の販売会社で、販売した車の台数によってその社員のボーナスの金額を決めるシステム"
           ],
           "correctAnswer": 2,
-          "explanation": "Phương pháp trừ điểm là đếm lỗi sai (失敗をカウントする) -> cách chấm thành tích dựa trên số lần mắc lỗi trong 1 tháng (<b>2</b>).",
+          "explanation": "<b>Dịch câu hỏi:</b> Trong các lựa chọn sau, cách nào là phương pháp trừ điểm (減点法)?<br><b>Căn cứ bài đọc:</b> Bài định nghĩa phương pháp trừ điểm: đúng hết được tối đa, sai thì trừ bớt đi (間違った場合はその分を差し引いていく), nói ngắn gọn là đếm thất bại/lỗi sai (失敗をカウントする).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Môn thể thao chạy một quãng đường nhất định và thi xem ai có thời gian ngắn hơn — Không phải trừ điểm từ mức tối đa cố định dựa trên lỗi sai.<br>✅ <b>Đáp án 2 (Đúng):</b> Cách quyết định thành tích của một người dựa vào số lần mắc lỗi trong 1 tháng — Đếm lỗi sai để trừ điểm/đánh giá thành tích, khớp đúng định nghĩa 「失敗をカウントする」.<br>❌ <b>Đáp án 3 (Sai):</b> Trò chơi nhặt xu đỏ cộng 5 điểm, nhặt xu xanh trừ 5 điểm — Kết hợp cả cộng điểm và trừ điểm, không phải phương pháp trừ điểm thuần túy từ điểm tối đa.<br>❌ <b>Đáp án 4 (Sai):</b> Hệ thống quyết định tiền thưởng theo số lượng xe bán được tại công ty ô tô — Đây là phương pháp cộng điểm (加点法), đếm thành công/thành tích.",
           "id": 387
         },
         {
@@ -4828,7 +4828,7 @@ window.JLPT_DATA[11] = {
             "評価される人の多くが、中間レベルである場合"
           ],
           "correctAnswer": 2,
-          "explanation": "Khi có nhiều người đạt 100 điểm (người được đánh giá giỏi nhiều), trần 100 điểm làm đánh giá trở nên mơ hồ -> <b>2</b>.",
+          "explanation": "<b>Dịch câu hỏi:</b> Trường hợp nào thì 「đánh giá trở nên mơ hồ (評価が曖昧になってしまう)」?<br><b>Căn cứ bài đọc:</b> Đoạn 3 viết: 「100点の人が5人いたとしたら、どうでしょうか。5人が優秀なのはわかるけれど、彼らに正当な評価がされたとは言えません。100点という『天井』を設定したために、評価が曖昧になってしまう」 (Nếu có 5 người cùng đạt 100 điểm thì do có mức trần 100 điểm nên không thể đánh giá chính xác sự khác biệt giữa những người giỏi đó).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Trường hợp phần lớn 「người đi đánh giá (評価する人)」 là người xuất sắc — Nhầm chủ thể giữa người đánh giá và người được đánh giá.<br>✅ <b>Đáp án 2 (Đúng):</b> Trường hợp phần lớn 「người được đánh giá (評価される人)」 là người xuất sắc — Khớp với ví dụ có nhiều người giỏi cùng chạm trần 100 điểm nên đánh giá bị mơ hồ.<br>❌ <b>Đáp án 3 (Sai):</b> Trường hợp phần lớn người đi đánh giá ở trình độ trung bình — Sai cả chủ thể lẫn trình độ.<br>❌ <b>Đáp án 4 (Sai):</b> Trường hợp phần lớn người được đánh giá ở trình độ trung bình — Trái bài; đoạn 2 nói phương pháp trừ điểm lại thích hợp để đánh giá tương đối nhóm trình độ trung bình (中間レベルを相対的に評価する場合に適しています).",
           "id": 388
         },
         {
@@ -4842,7 +4842,7 @@ window.JLPT_DATA[11] = {
             "減点法を使うと、失敗やムダを避けたいという気持ちが強く働くようになる。"
           ],
           "correctAnswer": 4,
-          "explanation": "Khi áp dụng phương pháp trừ điểm, người ta chỉ học cái ra thi (tránh việc vô ích) và cố giảm thiểu thất bại -> <b>4</b>.",
+          "explanation": "<b>Dịch câu hỏi:</b> Tác giả nhìn nhận phương pháp trừ điểm (減点法) như thế nào?<br><b>Căn cứ bài đọc:</b> Đoạn 4 nói người được đánh giá chỉ học phần dễ ra thi, coi phần khác là vô ích (ムダ); đoạn cuối nói nếu thất bại bị đếm thì người ta sẽ nỗ lực giảm thiểu thất bại (失敗を減らすように努める).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì dễ hiểu với người Nhật nên sau này vẫn sẽ được dùng rộng rãi — Tác giả không đưa ra dự đoán như vậy.<br>❌ <b>Đáp án 2 (Sai):</b> Vì phương pháp cộng điểm dễ hiểu hơn nên phương pháp trừ điểm sẽ giảm dần — Không có trong bài; bài chỉ nói mới có ít lĩnh vực áp dụng cộng điểm.<br>❌ <b>Đáp án 3 (Sai):</b> Nếu dùng phương pháp trừ điểm, mọi người sẽ nỗ lực nhiều để hướng tới 100 điểm — Sai ý đoạn 4; tác giả phê phán rằng dù có tiềm năng phát triển tiếp nhưng họ sẽ dừng lại ở mốc 100 điểm và chỉ học thứ có thi.<br>✅ <b>Đáp án 4 (Đúng):</b> Khi dùng phương pháp trừ điểm, tâm lý muốn tránh thất bại và tránh việc vô ích sẽ hoạt động mạnh — Tổng hợp chính xác ý đoạn 4 (tránh làm việc vô ích) và đoạn cuối (cố giảm thất bại).",
           "id": 389
         },
         {
@@ -4857,7 +4857,7 @@ window.JLPT_DATA[11] = {
             "歩行者が渡るはずがないと考えてしまうため"
           ],
           "correctAnswer": 4,
-          "explanation": "Câu trước đó: '歩行者は現れないと思い込んでいるからです' (Vì đinh ninh sẽ không có người đi bộ xuất hiện) -> <b>4</b>.",
+          "explanation": "<b>Dịch câu hỏi:</b> ①「Vì lý do này (このため)」 chỉ nội dung nào?<br><b>Căn cứ bài đọc:</b> Hai câu ngay trước phần gạch chân viết: 「歩行者は現れないと思い込んでいるからです。それゆえ、まれに歩行者が現れると轢いてしまうのです」 (Vì tài xế đinh ninh sẽ không có người đi bộ xuất hiện. Do đó, hiếm khi có người đi bộ xuất hiện thì họ đâm phải).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì tai nạn xảy ra ở nơi tưởng là an toàn — Đây là kết quả được giải thích, không phải nguyên nhân mà 「このため」 chỉ tới.<br>❌ <b>Đáp án 2 (Sai):</b> Vì đó là vạch qua đường ít người đi bộ — Chỉ là bối cảnh, chưa phải nguyên nhân tâm lý cốt lõi gây tai nạn.<br>❌ <b>Đáp án 3 (Sai):</b> Vì tài xế không được nhắc nhở phải chú ý người đi bộ — Hoàn toàn không có trong bài.<br>✅ <b>Đáp án 4 (Đúng):</b> Vì tài xế lỡ cho rằng chắc chắn không có người đi bộ qua đường — Diễn đạt lại chính xác câu 「歩行者は現れないと思い込んでいるからです」.",
           "id": 390
         },
         {
@@ -4871,7 +4871,7 @@ window.JLPT_DATA[11] = {
             "玄人はミスが起こらないように早く仕事を終えた方がいいと思い込んでいるから"
           ],
           "correctAnswer": 1,
-          "explanation": "Đoạn văn viết: '慣れている医師だからこそ仕事が速く、ミスに気付く前に手術が終わってしまうのです' -> <b>1</b>.",
+          "explanation": "<b>Dịch câu hỏi:</b> Tại sao tác giả cho rằng ②「người lành nghề/chuyên gia lại nguy hiểm hơn (玄人の方が危ない)」?<br><b>Căn cứ bài đọc:</b> Câu ngay trước phần gạch chân giải thích: 「慣れている医師だからこそ仕事が速く、ミスに気付く前に手術が終わってしまうのです」 (Chính vì là bác sĩ quen tay nên thao tác nhanh, ca mổ kết thúc trước khi kịp nhận ra sai sót).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Vì người lành nghề dù có xảy ra sai sót cũng làm xong việc trước khi kịp nhận ra lỗi — Khớp chính xác với lý giải về tốc độ thao tác của chuyên gia trong đoạn 5.<br>❌ <b>Đáp án 2 (Sai):</b> Vì người lành nghề không quen với việc mình mắc lỗi nên không xử lý được — Không được đề cập trong bài.<br>❌ <b>Đáp án 3 (Sai):</b> Vì người lành nghề làm việc cẩn thận nên tốn quá nhiều thời gian — Ngược hoàn toàn bài đọc; người ít kinh nghiệm mới làm chậm và thận trọng, còn người lành nghề làm rất nhanh.<br>❌ <b>Đáp án 4 (Sai):</b> Vì người lành nghề đinh ninh rằng nên làm xong nhanh để không mắc lỗi — Sai ý; họ làm nhanh do quen tay/luyện tập nhiều, không phải vì nghĩ làm nhanh sẽ tránh lỗi.",
           "id": 391
         },
         {
@@ -4885,7 +4885,7 @@ window.JLPT_DATA[11] = {
             "ミスが起きないように、仕事は注意深くゆっくりするべきである。"
           ],
           "correctAnswer": 3,
-          "explanation": "Ngay đoạn 1 tác giả nêu chủ đề: nhờ luyện tập nên làm thạo và nhanh, nhưng chính năng lực này lại phản tác dụng dẫn đến sai sót -> <b>3</b>.",
+          "explanation": "<b>Dịch câu hỏi:</b> Điều tác giả muốn nói nhất trong bài văn này là gì?<br><b>Căn cứ bài đọc:</b> Ngay đoạn 1 tác giả nêu luận điểm chủ đạo: 「繰り返し練習することで、難しい作業であっても巧みに素早くできるようになります。しかし、この能力が仇となって、ミスにつながることもあります」 (Nhờ luyện tập mà làm việc khó một cách khéo léo, nhanh chóng, nhưng chính năng lực này đôi khi phản tác dụng dẫn đến sai sót), sau đó lấy ví dụ lái xe và phẫu thuật để chứng minh.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Người nghiệp dư giỏi hơn người chuyên nghiệp vì dễ nhận ra lỗi — Suy diễn quá đà; tác giả chỉ nói người ít kinh nghiệm có nhiều cơ hội nhận ra lỗi hơn trước khi xong việc, không kết luận họ giỏi hơn.<br>❌ <b>Đáp án 2 (Sai):</b> Phải luyện tập lặp đi lặp lại để không mắc lỗi — Ngược trọng tâm; bài nói chính việc luyện tập quá quen tay có thể gây lỗi do chủ quan.<br>✅ <b>Đáp án 3 (Đúng):</b> Đôi khi chính vì có thể làm việc khó một cách dễ dàng mà lại xảy ra sai sót — Khớp hoàn toàn với luận điểm cốt lõi ở đoạn 1 và toàn bài.<br>❌ <b>Đáp án 4 (Sai):</b> Để không mắc lỗi thì nên làm việc chậm rãi, chú ý — Bài phân tích cơ chế gây lỗi của sự quen tay và định kiến, không đưa ra lời khuyên bắt buộc mọi công việc phải làm chậm.",
           "id": 392
         },
         {
@@ -4900,7 +4900,7 @@ window.JLPT_DATA[11] = {
             "人工的な音よりも自然界に存在する音を求めている。"
           ],
           "correctAnswer": 1,
-          "explanation": "Ngay cả tiếng trẻ em chơi ở công viên, tiếng ve, tiếng ếch cũng bị khiếu nại -> bất kỳ âm thanh nào nghe thấy cũng thấy khó chịu, để tâm (<b>1</b>).",
+          "explanation": "<b>Dịch câu hỏi:</b> 「Cảm thụ đối với âm thanh thay đổi và trở nên nhạy cảm hơn (音に対する感性が変わり、敏感になっている)」 có nghĩa là gì?<br><b>Căn cứ bài đọc:</b> Dù sàn chung cư dày hơn và đã có biện pháp chống ồn, số khiếu nại không giảm; thậm chí tiếng trẻ con chơi ở trường/công viên hay tiếng ve, tiếng ếch kêu cũng bị phàn nàn là ồn ào.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Bất kỳ âm thanh nào nghe thấy cũng đều trở nên khó chịu/khiến mình để tâm — Phản ánh đúng hiện tượng ngay cả tiếng trẻ em hay tiếng côn trùng tự nhiên cũng bị khiếu nại.<br>❌ <b>Đáp án 2 (Sai):</b> Cố gắng lắng nghe kỹ hơn những âm thanh nhỏ — Sai nghĩa của 「敏感」 trong ngữ cảnh khiếu nại tiếng ồn.<br>❌ <b>Đáp án 3 (Sai):</b> Khả năng phân biệt nhiều loại âm thanh khác nhau tăng cao — Không liên quan đến nội dung bài; 「敏感」 ở đây mang nghĩa dễ bị kích thích, khó chịu bởi tiếng ồn.<br>❌ <b>Đáp án 4 (Sai):</b> Tìm kiếm âm thanh tự nhiên hơn là âm thanh nhân tạo — Trái ngược bài đọc; ngay cả âm thanh tự nhiên như tiếng ve, tiếng ếch cũng bị phàn nàn là ồn.",
           "id": 393
         },
         {
@@ -4914,7 +4914,7 @@ window.JLPT_DATA[11] = {
             "近所と付き合う機会が減り、近所の人への不満を持ちやすくなったから"
           ],
           "correctAnswer": 4,
-          "explanation": "Đoạn 5 giải thích do gia đình hạt nhân, ít cơ hội giao lưu hàng xóm nên dễ nảy sinh bất mãn với người xung quanh -> <b>4</b>.",
+          "explanation": "<b>Dịch câu hỏi:</b> Tại sao các lời phàn nàn về tiếng trẻ em, v.v. lại tăng lên?<br><b>Căn cứ bài đọc:</b> Đoạn 5 lý giải: do xu hướng gia đình hạt nhân (核家族化), mỗi người có phòng riêng, ít có cơ hội mời hàng xóm đến nhà uống trà, con người ngày càng thu mình trong vỏ ốc (自分の殻に閉じこもる).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì biện pháp chống ồn của nhà ở chưa đầy đủ — Trái ngược bài đọc; đoạn 3 ghi rõ sàn chung cư đã dày hơn và có biện pháp chống ồn nhưng khiếu nại vẫn không giảm.<br>❌ <b>Đáp án 2 (Sai):</b> Vì trẻ em ồn ào không còn bị bố mẹ nhắc nhở — Không được đề cập trong bài.<br>❌ <b>Đáp án 3 (Sai):</b> Vì ve và ếch tăng lên nên ồn hơn ngày xưa — Không có thông tin này; vấn đề là do sự nhạy cảm của con người thay đổi.<br>✅ <b>Đáp án 4 (Đúng):</b> Vì cơ hội giao lưu với hàng xóm giảm đi nên dễ nảy sinh bất mãn với người xung quanh — Khớp chính xác với phân tích của giáo sư Shibuya ở đoạn 5 và 6.",
           "id": 394
         },
         {
@@ -4928,7 +4928,7 @@ window.JLPT_DATA[11] = {
             "ご近所トラブルの背景には、生活のしかたの変化がある。"
           ],
           "correctAnswer": 4,
-          "explanation": "Bối cảnh của rắc rối hàng xóm là sự thay đổi lối sống (gia đình hạt nhân, có phòng riêng, người già sống một mình...) -> <b>4</b>.",
+          "explanation": "<b>Dịch câu hỏi:</b> Bài văn này nói như thế nào về rắc rối hàng xóm (ご近所トラブル)?<br><b>Căn cứ bài đọc:</b> Bài chỉ ra nguyên nhân sâu xa của sự gia tăng khiếu nại là do thay đổi trong lối sống hiện đại: gia đình hạt nhân, mỗi người có phòng riêng, ít giao lưu hàng xóm, người già sống một mình cô đơn.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Cơ quan hành chính và cảnh sát nên quan tâm hơn nữa đến rắc rối hàng xóm — Bài chỉ trích dẫn số liệu tư vấn của cảnh sát và cơ quan hành chính, không đưa ra đề nghị như vậy.<br>❌ <b>Đáp án 2 (Sai):</b> Để tránh rắc rối hàng xóm thì biện pháp chống ồn là hiệu quả — Trái bài; dù đã có biện pháp chống ồn nhưng khiếu nại vẫn không giảm.<br>❌ <b>Đáp án 3 (Sai):</b> Rắc rối hàng xóm là vấn đề mới gần đây mới tăng lên — Sai câu đầu bài: 「古くて新しい問題だ」 (là vấn đề vừa cũ vừa mới, không phải hoàn toàn mới).<br>✅ <b>Đáp án 4 (Đúng):</b> Đằng sau rắc rối hàng xóm là sự thay đổi trong cách sống — Khái quát chính xác các nguyên nhân như gia đình hạt nhân, phòng riêng, sống độc thân được nêu ở hai đoạn cuối.",
           "id": 395
         },
         {
@@ -4943,7 +4943,7 @@ window.JLPT_DATA[11] = {
             "Bは「職業選択の自由」には限界があると主張し、Aは特に主張はしていない。"
           ],
           "correctAnswer": 4,
-          "explanation": "B khẳng định dù nói tự do chọn nghề nhưng không phải nghề nào cũng chọn được (có giới hạn); A chỉ nêu thực trạng lịch sử và ý kiến xã hội -> <b>4</b>.",
+          "explanation": "<b>Dịch câu hỏi:</b> Tác giả bài A và bài B đưa ra chủ trương gì về 「tự do chọn nghề nghiệp (職業選択の自由)」?<br><b>Căn cứ bài đọc:</b> Bài A chỉ trình bày quá trình lịch sử từ xưa đến nay và nêu ý kiến xã hội về việc cha truyền con nối, không đưa ra chủ trương phê phán giới hạn của tự do chọn nghề. Bài B khẳng định rõ: 「自由といっても、どんな職業でも選べるというわけではないのだ」 (dù nói là tự do nhưng không phải nghề nào cũng chọn được — tức có giới hạn).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Cả A và B đều chủ trương 「tự do chọn nghề」 có giới hạn — Sai ở A; A không chủ trương điều này.<br>❌ <b>Đáp án 2 (Sai):</b> Cả A và B đều chỉ giới thiệu về 「tự do chọn nghề」 chứ không có chủ trương riêng — Sai ở B; B nêu rõ quan điểm rằng tự do chọn nghề có giới hạn.<br>❌ <b>Đáp án 3 (Sai):</b> A chủ trương 「tự do chọn nghề」 có giới hạn, còn B không chủ trương — Bị đảo ngược giữa A và B.<br>✅ <b>Đáp án 4 (Đúng):</b> B chủ trương 「tự do chọn nghề」 có giới hạn, còn A không đưa ra chủ trương riêng — Khớp chính xác lập trường của cả hai bài.",
           "id": 396
         },
         {
@@ -4957,7 +4957,7 @@ window.JLPT_DATA[11] = {
             "AもBも否定的"
           ],
           "correctAnswer": 1,
-          "explanation": "A nêu quan điểm phê phán việc cha truyền con nối là bất công/độc chiếm cơ hội; B đánh giá cao việc kế thừa truyền thống sang thế hệ sau -> <b>1</b>.",
+          "explanation": "<b>Dịch câu hỏi:</b> Tác giả bài A và bài B bàn luận về việc cha truyền con nối (世襲) theo lập trường nào?<br><b>Căn cứ bài đọc:</b> Bài A nêu các góc nhìn phê phán việc nối nghiệp cha mẹ (lạc hậu, bất công, độc chiếm cơ hội của người thường) và nhận xét đó là 「ある意味当然な流れ」 (dòng chảy tất yếu) → nghiêng về phủ định. Bài B kết luận việc được học kỹ năng từ cha mẹ trong gia đình nghệ thuật truyền thống 「大いに評価できるのではないだろうか」 (rất đáng được đánh giá cao) → khẳng định.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> A phủ định, B khẳng định — Phản ánh đúng thái độ đối lập giữa hai bài văn.<br>❌ <b>Đáp án 2 (Sai):</b> A khẳng định, B phủ định — Đảo ngược hoàn toàn lập trường của A và B.<br>❌ <b>Đáp án 3 (Sai):</b> Cả A và B đều khẳng định — Sai ở A vì A đồng tình với làn sóng phê phán sự bất công của cha truyền con nối.<br>❌ <b>Đáp án 4 (Sai):</b> Cả A và B đều phủ định — Sai ở B vì B đánh giá rất cao giá trị truyền thừa của gia đình nghệ thuật truyền thống.",
           "id": 397
         },
         {
@@ -4972,7 +4972,7 @@ window.JLPT_DATA[11] = {
             "野菜の、ジュースを取った残りの部分のほうがジュースより多いから"
           ],
           "correctAnswer": 3,
-          "explanation": "Chất xơ và canxi phần lớn còn lại trong bã sau khi ép (しぼりかす) -> phần còn lại cũng chứa thành phần quan trọng cho cơ thể (<b>3</b>).",
+          "explanation": "<b>Dịch câu hỏi:</b> Tại sao nước ép rau không thể ①「thay thế cho việc ăn rau」?<br><b>Căn cứ bài đọc:</b> Đoạn 2 nói nước ép chỉ gom phần nước cốt, loại bỏ những thành phần không hòa vào nước; đoạn cuối dẫn thí nghiệm chứng minh chất xơ và canxi còn lại nhiều trong phần bã ép (しぼりかす).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì trong phần nước cốt của nước ép có nhiều thành phần khó hấp thụ vào cơ thể — Sai; chất không hấp thụ (chất xơ) lại nằm nhiều ở phần bã bị bỏ đi, không phải trong nước cốt.<br>❌ <b>Đáp án 2 (Sai):</b> Vì trong phần nước cốt có ít thành phần tốt cho cơ thể — Bài không phủ nhận giá trị phần nước cốt, mà nhấn mạnh phần bã bị loại bỏ cũng chứa nhiều chất quan trọng.<br>✅ <b>Đáp án 3 (Đúng):</b> Vì trong phần còn lại sau khi ép lấy nước của rau cũng có những thành phần quan trọng cho cơ thể — Khớp hoàn toàn với chi tiết chất xơ và canxi còn lại nhiều trong 「しぼりかす」.<br>❌ <b>Đáp án 4 (Sai):</b> Vì phần còn lại sau khi ép nhiều hơn phần nước ép — Sai trọng tâm; vấn đề là thành phần dinh dưỡng trong phần bã chứ không phải so sánh khối lượng nhiều hay ít.",
           "id": 398
         },
         {
@@ -4986,7 +4986,7 @@ window.JLPT_DATA[11] = {
             "野菜によって季節を感じることができ、食事が楽しくなるから"
           ],
           "correctAnswer": 3,
-          "explanation": "Bài viết nêu 3 lý do (1: chất hấp thụ vào cơ thể, 2: chất xơ, 3: tạo niềm vui bữa ăn/cảm giác mùa), không nêu lý do 'nhai kỹ tốt cho cơ thể' (thậm chí nói trẻ em/người yếu răng nghiền nát bỏ qua bước nhai vẫn giữ nguyên ý nghĩa ăn cả rau) -> <b>3</b>.",
+          "explanation": "<b>Dịch câu hỏi:</b> Điều nào <u>không thích hợp</u> với vai trò là lý do giải thích việc ăn rau là quan trọng?<br><b>Căn cứ bài đọc:</b> Bài liệt kê đúng 3 lý do quan trọng: (1) hấp thụ các chất thiết yếu như vitamin, khoáng chất; (2) bổ sung chất xơ chống táo bón; (3) tạo niềm vui bữa ăn nhờ hương vị, độ giòn, cảm giác mùa. Về việc nhai, đoạn 7 nói rõ ngay cả khi nghiền nát cho trẻ nhỏ/người yếu răng (bỏ qua bước nhai) thì ý nghĩa ăn toàn bộ rau vẫn như nhau.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì trong rau có nhiều chất đóng vai trò quan trọng trong cơ thể — Đây chính là lý do thứ nhất được nêu trong bài (không phải đáp án 「không thích hợp」).<br>❌ <b>Đáp án 2 (Sai):</b> Vì trong rau có chất xơ tuy không hấp thụ vào cơ thể nhưng rất quan trọng — Đây là lý do thứ hai được nêu trong bài.<br>✅ <b>Đáp án 3 (Đúng):</b> Vì khi ăn rau phải nhai kỹ nên tốt cho cơ thể — Đây là điều KHÔNG được nêu làm lý do (thậm chí bài còn nói bỏ qua bước nhai vẫn đạt được ý nghĩa ăn toàn bộ rau), nên là lựa chọn 「không thích hợp」 cần tìm.<br>❌ <b>Đáp án 4 (Sai):</b> Vì nhờ rau có thể cảm nhận được mùa và bữa ăn trở nên thú vị hơn — Đây là lý do thứ ba được nêu trong bài.",
           "id": 399
         },
         {
@@ -5000,7 +5000,7 @@ window.JLPT_DATA[11] = {
             "野菜ジュースを選ぶときは、国民生活センターの実験を参考にして、栄養のあるものを選ぶとよい。"
           ],
           "correctAnswer": 2,
-          "explanation": "Ăn cả rau (野菜全体) vừa nhận đủ chất xơ, canxi, vừa thưởng thức hương vị và mùa vụ -> ưu việt hơn uống nước ép rau (<b>2</b>).",
+          "explanation": "<b>Dịch câu hỏi:</b> Điều tác giả muốn nói trong bài văn này là gì?<br><b>Căn cứ bài đọc:</b> Tác giả khẳng định uống nước ép rau không thể thay thế việc ăn rau; chỉ khi ăn toàn bộ rau (野菜全体を食べて) mới đạt được trọn vẹn 3 lợi ích về dinh dưỡng, chất xơ và niềm vui ẩm thực.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Cách làm nước ép rau bán ở cửa hàng không giữ được nhiều vitamin nên uống vô nghĩa — Quá cực đoan và sai chi tiết; bài nói chất xơ và canxi còn ở bã, không nói nước ép mất hết vitamin hay uống vô nghĩa.<br>✅ <b>Đáp án 2 (Đúng):</b> So với việc uống nước ép rau, ăn trực tiếp rau vượt trội hơn về nhiều mặt — Khái quát chính xác toàn bộ lập luận về 3 lợi ích của việc ăn cả rau so với chỉ uống nước cốt.<br>❌ <b>Đáp án 3 (Sai):</b> Vì uống nước ép rau không tính là ăn rau nên tốt hơn là không nên uống — Suy diễn cực đoan; tác giả chỉ nói nó không thay thế được việc ăn rau, không khuyên 「đừng uống」.<br>❌ <b>Đáp án 4 (Sai):</b> Khi chọn nước ép rau nên tham khảo thí nghiệm của Trung tâm Đời sống Quốc dân để chọn loại bổ dưỡng — Sai mục đích dẫn chứng; tác giả dẫn thí nghiệm để chứng minh bã rau còn nhiều chất xơ và canxi, không phải để hướng dẫn cách chọn mua nước ép.",
           "id": 400
         },
         {
@@ -5015,7 +5015,7 @@ window.JLPT_DATA[11] = {
             "応募してから、平成25年2〜3月の土曜日に2回、研修を受ける。"
           ],
           "correctAnswer": 3,
-          "explanation": "Điều kiện đăng ký mục 2) フラワーボランティア là tham gia buổi hướng dẫn (ガイダンス) ngày 24/2/Heisei 25 -> <b>3</b>.",
+          "explanation": "<b>Dịch câu hỏi:</b> Anh Yamada muốn làm tình nguyện viên hoa (フラワーボランティア) tại Công viên Moriyama. Để làm được điều đó, anh Yamada phải làm việc gì?<br><b>Căn cứ bài đọc:</b> Đối chiếu mục 「応募条件」 (điều kiện ứng tuyển) cho mục 2) フラワーボランティア: 「2)への登録は、平成25年2月24日(日)のガイダンスに参加できる方に限らせていただきます」 (Chỉ dành cho người có thể tham gia buổi hướng dẫn ngày 24/2/Heisei 25).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Ứng tuyển trước ngày 20/1/Heisei 25 rồi đăng ký buổi tham quan — Sai mục; buổi tham quan (見学会) là của mục 1) さとやまボランティア.<br>❌ <b>Đáp án 2 (Sai):</b> Ứng tuyển rồi tham gia buổi thuyết minh ngày 1/2 hoặc 6/2/Heisei 25 — Sai mục; đây là yêu cầu của mục 1) さとやまボランティア.<br>✅ <b>Đáp án 3 (Đúng):</b> Ứng tuyển rồi tham gia buổi hướng dẫn (ガイダンス) ngày 24/2/Heisei 25 — Khớp chính xác với điều kiện đăng ký mục 2) フラワーボランティア.<br>❌ <b>Đáp án 4 (Sai):</b> Ứng tuyển rồi tham gia tập huấn 2 lần vào các ngày thứ Bảy tháng 2–3/Heisei 25 — Sai mục; yêu cầu tập huấn 2 lần thứ Bảy thuộc về mục 1) さとやまボランティア.",
           "id": 401
         },
         {
@@ -5029,7 +5029,7 @@ window.JLPT_DATA[11] = {
             "毎日活動しなくてはいけない期間があるから、フラワーボランティアはすすめられない。"
           ],
           "correctAnswer": 1,
-          "explanation": "Mục 1) さとやまボランティア chỉ yêu cầu ít nhất 2 lần/tháng vào thứ Bảy (ngày thường tự do tham gia) -> rất hợp với sinh viên (<b>1</b>).",
+          "explanation": "<b>Dịch câu hỏi:</b> Bạn Tanaka là sinh viên đại học, muốn làm tình nguyện ở Công viên Moriyama. Lời khuyên nào dưới đây là tốt nhất cho bạn Tanaka?<br><b>Căn cứ bài đọc:</b> Mục 1) さとやまボランティア chỉ yêu cầu hoạt động ít nhất 2 lần/tháng vào thứ Bảy (ngày thường tự do tham gia). Mục 2) フラワーボランティア yêu cầu thời gian tập trung (tháng 3, 8–9) làm ít nhất 2 ngày/tuần, các tháng khác vẫn phải làm khoảng 2 ngày/tháng.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Chỉ cần hoạt động 2 lần/tháng vào thứ Bảy không có tiết học cũng tham gia được, nên thử さとやまボランティア xem sao — Khớp hoàn toàn điều kiện mục 1 (ít nhất 2 lần/tháng vào thứ Bảy, ngày thường tự do).<br>❌ <b>Đáp án 2 (Sai):</b> Vì bắt buộc phải hoạt động vào thứ Hai và thứ Tư có tiết học nên không nên chọn さとやまボランティア — Sai điều kiện; ngày thường (thứ Hai, thứ Tư) là tự do tham gia (平日については自由参加), không bắt buộc.<br>❌ <b>Đáp án 3 (Sai):</b> Chỉ cần hoạt động vào kỳ nghỉ dài tháng 3 và tháng 8–9 thôi cũng được nên thử フラワーボランティア xem sao — Sai điều kiện; ngoài kỳ tập trung, các tháng khác vẫn phải tham gia khoảng 2 ngày/tháng.<br>❌ <b>Đáp án 4 (Sai):</b> Vì có giai đoạn bắt buộc phải hoạt động mỗi ngày nên không nên chọn フラワーボランティア — Sai điều kiện; tuy lịch hoạt động mở mỗi ngày trong kỳ tập trung, điều kiện ứng tuyển chỉ yêu cầu tối thiểu 2 ngày/tuần (週2日以上), không bắt buộc đi hằng ngày.",
           "id": 402
         }
       ]
@@ -5933,7 +5933,7 @@ window.JLPT_DATA[11] = {
             "子供の頃から記憶に残っている"
           ],
           "correctAnswer": 2,
-          "explanation": "Mùi hương sô-cô-la hay ca-cao cũng vậy (<b>そうだ</b> = cảm giác ngọt ngào là do ảo giác từ ký ức vị giác).<br><b>Đáp án:</b> 2",
+          "explanation": "<b>Dịch câu hỏi:</b> 「Cũng vậy (そうだ)」 chỉ điều gì?<br><b>Căn cứ bài đọc:</b> Đoạn 1 giải thích vani bản chất vị đắng nhưng do hay dùng trong bánh kẹo ngọt nên ta bị ảo giác là nó có vị ngọt (学習の結果の錯覚である). Câu tiếp theo viết: 「チョコレートやココアの香りもそうだ。甘い香りは、チョコやココアの味の記憶から来る」 (Hương sô-cô-la và ca-cao cũng vậy).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Có mùi thơm ngọt của vani — Sai; sô-cô-la và ca-cao có hương riêng của chúng, không phải mùi vani.<br>✅ <b>Đáp án 2 (Đúng):</b> Việc cảm thấy ngọt là một ảo giác — Khớp đúng với luận điểm cốt lõi ở đoạn trước (cảm giác hương thơm ngọt ngào thực chất là ảo giác từ ký ức vị giác).<br>❌ <b>Đáp án 3 (Sai):</b> Chỉ dùng một lượng nhỏ trong bánh kẹo — Đây chỉ là chi tiết phụ giải thích vì sao không nhận ra vị đắng của vani, không áp dụng cho hương sô-cô-la/ca-cao.<br>❌ <b>Đáp án 4 (Sai):</b> Còn lưu lại trong ký ức từ hồi nhỏ — Chưa đầy đủ và lệch trọng tâm; cái giống nhau ở đây là hiện tượng ảo giác cảm nhận độ ngọt từ mùi hương.",
           "id": 457
         },
         {
@@ -5948,7 +5948,7 @@ window.JLPT_DATA[11] = {
             "あきらめないで続ければ、うまくいくかもしれない。"
           ],
           "correctAnswer": 4,
-          "explanation": "Sự khác biệt giữa người bỏ cuộc và người phá vỡ bức tường chỉ là có gõ thêm một lần nữa hay không -> Không bỏ cuộc mà tiếp tục thì có thể sẽ thành công.<br><b>Đáp án:</b> 4",
+          "explanation": "<b>Dịch câu hỏi:</b> Điều tác giả muốn nói nhất là gì?<br><b>Căn cứ bài đọc:</b> Tác giả lấy hình ảnh gõ bức tường mà không biết bao nhiêu lần mới vỡ; có người chán nản bỏ cuộc, có người phá vỡ thành công, và sự khác biệt có khi chỉ nằm ở việc có cố gõ thêm một lần nữa hay không.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Bức tường không phải cứ gõ 100 lần là vỡ — Chỉ là ý mở đầu nêu sự bất định của khó khăn, không phải thông điệp chính.<br>❌ <b>Đáp án 2 (Sai):</b> Cứ lặp đi lặp lại một việc thì cũng có lúc thấy chán nản — Chỉ là trạng thái tâm lý được nêu làm nền ở giữa đoạn.<br>❌ <b>Đáp án 3 (Sai):</b> Người dù chán nản vẫn gõ thêm một lần nữa là người không bỏ cuộc — Lặp nghĩa định nghĩa, chưa nêu được thông điệp khích lệ về kết quả thành công.<br>✅ <b>Đáp án 4 (Đúng):</b> Nếu không bỏ cuộc mà tiếp tục thì có thể sẽ thành công — Diễn đạt trọn vẹn thông điệp ẩn dụ của hình ảnh cố gắng gõ thêm một lần để phá vỡ bức tường.",
           "id": 458
         },
         {
@@ -5963,7 +5963,7 @@ window.JLPT_DATA[11] = {
             "近年、「コミュ」単独の形で使われる略語の例が見られるようになった。"
           ],
           "correctAnswer": 3,
-          "explanation": "Hiện tại từ viết tắt đang được dùng dưới dạng 「コミュ○○」 (như コミュ力, コミュ障), còn dạng đứng một mình có lẽ tương lai mới có.<br><b>Đáp án:</b> 3",
+          "explanation": "<b>Dịch câu hỏi:</b> Câu nào phù hợp với nội dung bài văn này?<br><b>Căn cứ bài đọc:</b> Bài viết nêu trong thời đại internet xuất hiện từ viết tắt 「コミュ」 dưới dạng ghép 「コミュ○○」 (như コミュ力, コミュ障), còn cách dùng đứng một mình 「コミュ」 có thể tương lai mới xuất hiện.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Dùng từ viết tắt dạng 「コミュ○○」 trên mạng là thất lễ — Quá khái quát/sai chi tiết; bài chỉ nói riêng từ 「コミュ障」 (rối loạn giao tiếp) là cách nói thất lễ, không phải mọi từ dạng 「コミュ○○」.<br>❌ <b>Đáp án 2 (Sai):</b> Trên mạng chỉ dùng từ viết tắt, dạng 「コミュニケーション」 không còn được dùng nữa — Không có trong bài đọc.<br>✅ <b>Đáp án 3 (Đúng):</b> Gần đây, từ viết tắt dạng 「コミュ○○」 đã bắt đầu được sử dụng — Khớp chính xác với nội dung đoạn 2 và câu 「現在のところは『コミュ○○』の形で使いますが」.<br>❌ <b>Đáp án 4 (Sai):</b> Gần đây đã thấy ví dụ từ viết tắt 「コミュ」 đứng một mình — Sai thì; tác giả chỉ dự đoán tương lai có thể sẽ có (いずれは…来るでしょうか), hiện tại chưa dùng đứng một mình.",
           "id": 459
         },
         {
@@ -5978,7 +5978,7 @@ window.JLPT_DATA[11] = {
             "カラーコピーの枚数の減少を求めること"
           ],
           "correctAnswer": 4,
-          "explanation": "Trọng tâm văn bản (sau lời cảm ơn vì tổng số bản photo đã giảm) là đoạn 「しかし、最近カラーコピーの増加が顕著になっています... 使用は必要最小限にとどめるようにお願いします」 -> Kêu gọi giảm số lượng bản photo màu.<br><b>Đáp án:</b> 4",
+          "explanation": "<b>Dịch câu hỏi:</b> Mục đích lớn nhất của văn bản này là gì?<br><b>Căn cứ bài đọc:</b> Sau khi cảm ơn nhân viên vì tổng số bản photo đã giảm, văn bản chuyển sang trọng tâm bằng 「しかし」: gần đây photo màu tăng rõ rệt, tốn chi phí gấp 4 lần trắng đen, nên đề nghị cân nhắc kỹ và hạn chế sử dụng ở mức tối thiểu cần thiết (使用は必要最小限にとどめるようにお願いします).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Báo cáo tình hình giảm số lượng bản photo — Đây chỉ là phần mở đầu dẫn chuyện và cảm ơn, không phải mục đích chính.<br>❌ <b>Đáp án 2 (Sai):</b> Yêu cầu giảm thêm nữa tổng số bản photo — Chưa chính xác trọng tâm; trọng tâm văn bản nhắm cụ thể vào 「photo màu (カラーコピー)」.<br>❌ <b>Đáp án 3 (Sai):</b> Đề xuất phương pháp cân nhắc cách dùng photo màu — Sai; văn bản không đề xuất phương pháp cụ thể nào mà chỉ yêu cầu nhân viên tự cân nhắc kỹ để giảm dùng.<br>✅ <b>Đáp án 4 (Đúng):</b> Kêu gọi giảm số lượng bản photo màu — Khớp chính xác với mục đích chính ở đoạn 2 của thông báo nội bộ.",
           "id": 460
         },
         {
@@ -5993,7 +5993,7 @@ window.JLPT_DATA[11] = {
             "何事もきちんと話し合って決める能力を身につけること"
           ],
           "correctAnswer": 2,
-          "explanation": "「何を話しあい、何はジャンケンで決めていいかを決定できる能力」 = Biết phán đoán xem việc gì cần bàn bạc và việc gì không cần bàn bạc.<br><b>Đáp án:</b> 2",
+          "explanation": "<b>Dịch câu hỏi:</b> Tác giả nói 「trở thành người lớn (大人になる)」 nghĩa là như thế nào?<br><b>Căn cứ bài đọc:</b> Câu cuối khẳng định trực tiếp: 「何を話しあい、何はジャンケンで決めていいかを決定できる能力を身につけることが『大人になる』ということだ」 (Có năng lực quyết định xem việc gì cần bàn bạc, việc gì có thể oẳn tù tì cho xong — tức việc gì cần bàn bạc, việc gì không cần).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Biết phán đoán nên quyết định bằng biểu quyết số đông hay bằng oẳn tù tì — Lệch ý; đối lập ở đây là giữa 「cần bàn bạc」 và 「không cần bàn bạc (oẳn tù tì)」, không phải giữa số đông và oẳn tù tì.<br>✅ <b>Đáp án 2 (Đúng):</b> Có thể phán đoán được việc nào cần bàn bạc và việc nào không cần — Khớp chính xác với ý câu kết bài.<br>❌ <b>Đáp án 3 (Sai):</b> Biết phán đoán có nên giữ đúng điều đã quyết bằng oẳn tù tì hay không — Không được đề cập trong bài.<br>❌ <b>Đáp án 4 (Sai):</b> Rèn luyện năng lực chuyện gì cũng bàn bạc kỹ lưỡng để quyết định — Trái ngược quan điểm tác giả; đây là lời thầy cô hay nói với trẻ em, còn tác giả cho rằng nhiều việc không cần bàn bạc.",
           "id": 461
         },
         {
@@ -6008,7 +6008,7 @@ window.JLPT_DATA[11] = {
             "ルールに対する一般的な考え方を否定するような解釈"
           ],
           "correctAnswer": 1,
-          "explanation": "Đoạn 1 giải thích ngay sau đó: bị hiểu nhầm theo hướng 'tăng cường quản lý', 'tăng quy tắc, thu hẹp phạm vi tự do'.<br><b>Đáp án:</b> 1",
+          "explanation": "<b>Dịch câu hỏi:</b> ①「Cách diễn giải mang góc nhìn thiên lệch (角度のついた解釈)」 là cách hiểu như thế nào?<br><b>Căn cứ bài đọc:</b> Ngay sau phần gạch chân, tác giả giải thích bằng 「つまり」: bị hiểu nhầm theo hướng kiểm soát đạo đức, 「tăng cường quản lý (管理の強化)」, tăng thêm quy định và thu hẹp phạm vi tự do (自由の幅を少なくする方向).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Cách hiểu suy diễn theo hướng kìm hãm các hành động tự do — Khớp hoàn toàn với 「管理の強化」 và 「自由の幅を少なくする方向」 trong đoạn 1–2.<br>❌ <b>Đáp án 2 (Sai):</b> Cách hiểu theo hướng mở rộng phạm vi hành động tự do — Đây là quan điểm thực sự của tác giả, trái ngược với cách hiểu nhầm 「角度のついた解釈」.<br>❌ <b>Đáp án 3 (Sai):</b> Cách hiểu nhằm tháo gỡ hiểu lầm về quy tắc — Sai; bản thân cụm từ này chính là sự hiểu lầm.<br>❌ <b>Đáp án 4 (Sai):</b> Cách hiểu phủ định quan niệm thông thường về quy tắc — Ngược lại; đây chính là sự hiểu nhầm phổ biến mà mọi người hay mắc phải khi nghe nói 「quy tắc rất quan trọng」.",
           "id": 462
         },
         {
@@ -6022,7 +6022,7 @@ window.JLPT_DATA[11] = {
             "これまでは「個人の自由」を主題に述べてきたが、これからは「社会的な自由」を主題にする。"
           ],
           "correctAnswer": 2,
-          "explanation": "Trước đó tác giả nói về vai trò của 'ルール' (quy tắc giúp bảo đảm tự do), sau '逆にいえば' tác giả chuyển sang nói về '自由' (tự do không thể thành lập nếu thiếu quy tắc).<br><b>Đáp án:</b> 2",
+          "explanation": "<b>Dịch câu hỏi:</b> Khi dùng cụm ②「Nói ngược lại (逆にいえば)」, tác giả định trình bày điều gì?<br><b>Căn cứ bài đọc:</b> Trước cụm 「逆にいえば」, đoạn 3–4 lấy 「ルール」 (quy tắc) làm chủ đề: quy tắc cần thiết để bảo đảm tự do. Sau 「逆にいえば」, đoạn 5 đảo chiều lấy 「自由」 (tự do) làm chủ đề: tự do sẽ không thể tồn tại nếu không có quy tắc.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Trước đây lấy 「tự do」 làm chủ đề, từ giờ lấy 「quy tắc」 làm chủ đề — Đảo ngược trình tự thực tế trong bài.<br>✅ <b>Đáp án 2 (Đúng):</b> Trước đây lấy 「quy tắc」 làm chủ đề, từ giờ lấy 「tự do」 làm chủ đề — Khớp chính xác sự chuyển đổi chủ ngữ/chủ đề giữa đoạn 4 (ルールは…) và đoạn 5 (自由は…).<br>❌ <b>Đáp án 3 (Sai):</b> Trước đây nói về 「tự do xã hội」, từ giờ nói về 「tự do cá nhân」 — Sai cặp đối lập; bài không chia mạch văn theo cặp này.<br>❌ <b>Đáp án 4 (Sai):</b> Trước đây nói về 「tự do cá nhân」, từ giờ nói về 「tự do xã hội」 — Sai cặp đối lập tương tự đáp án 3.",
           "id": 463
         },
         {
@@ -6036,7 +6036,7 @@ window.JLPT_DATA[11] = {
             "ある特定個人の自由を保障するための条件"
           ],
           "correctAnswer": 3,
-          "explanation": "Đoạn 4: 'Quy tắc là thứ được thiết lập nhằm mục đích để càng nhiều người có được tự do tối đa càng tốt... Chỉ cần tuân thủ điều này thì phần còn lại là tự do.'<br><b>Đáp án:</b> 3",
+          "explanation": "<b>Dịch câu hỏi:</b> Tác giả nói quy tắc (ルール) là thứ như thế nào?<br><b>Căn cứ bài đọc:</b> Đoạn 4 nêu rõ: 「なるべく多くの人が、最大限の自由を得られる目的で設定されるのがルールです。ルールというのは、『これさえ守ればあとは自由』というように、『自由』とワンセットになっているのです」 (Quy tắc được đặt ra để càng nhiều người có tự do tối đa càng tốt; chỉ cần tuân thủ điều này thì phần còn lại là tự do).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Quy định cần thiết để đặt lợi ích bản thân lên hàng đầu — Trái ngược bài đọc; đặt lợi ích bản thân lên đầu là bản tính ích kỷ khiến tự do xã hội bị phá vỡ nếu thiếu quy tắc.<br>❌ <b>Đáp án 2 (Sai):</b> Quy định cần thiết để mọi người chia sẻ hệ giá trị chuẩn mực — Đây là cách hiểu nhầm ở đoạn 1 mà tác giả đã bác bỏ.<br>✅ <b>Đáp án 3 (Đúng):</b> Điều kiện được đặt ra để mọi người có được sự tự do — Khớp chính xác với định nghĩa 「これさえ守ればあとは自由」 (chỉ cần giữ điều kiện này thì được tự do) ở đoạn 4.<br>❌ <b>Đáp án 4 (Sai):</b> Điều kiện để bảo đảm tự do cho một cá nhân cụ thể nào đó — Trái ngược bài; quy tắc là để bảo đảm tự do cho 「càng nhiều người càng tốt (できるだけ多くの人)」, tránh tình trạng chỉ một kẻ mạnh được tự do.",
           "id": 464
         },
         {
@@ -6051,7 +6051,7 @@ window.JLPT_DATA[11] = {
             "人間の脳の中でどんどん変化しながら記憶に残っていく。"
           ],
           "correctAnswer": 1,
-          "explanation": "Đoạn 1 & 2: Thực tế đã qua không thể thay đổi, nhưng nhận thức của chúng ta về quá khứ có thể thay đổi.<br><b>Đáp án:</b> 1",
+          "explanation": "<b>Dịch câu hỏi:</b> Ở đây, tác giả nói như thế nào về ①「chuyện xưa/quá khứ (昔のこと)」?<br><b>Căn cứ bài đọc:</b> Đoạn 1 thừa nhận về mặt 「sự thật (事実)」 thì sự việc 10 năm trước không thể thay đổi, nhưng đoạn 2 lập tức bổ sung bằng 「一方で」: 「私たちの過去に対する認識は変えることができる」 (nhận thức của chúng ta đối với quá khứ thì có thể thay đổi).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Sự thật không thể thay đổi, nhưng nhận thức đối với nó thì có thể thay đổi — Tổng hợp chính xác hoàn hảo ý đoạn 1 và đoạn 2.<br>❌ <b>Đáp án 2 (Sai):</b> Vì không thể thay đổi nữa nên đến giờ đành chịu không làm gì được — Chỉ phản ánh quan niệm thông thường ở câu đầu (思いがちだ), bỏ qua luận điểm chính của tác giả ở đoạn 2.<br>❌ <b>Đáp án 3 (Sai):</b> Vì là chuyện đã qua không thể sửa nên luôn là đối tượng của sự hối hận — Quá cực đoan; bài chỉ nhắc thoáng qua sự ngọt ngào của cảm giác hối hận, không nói quá khứ 「luôn luôn」 chỉ để hối hận.<br>❌ <b>Đáp án 4 (Sai):</b> Lưu lại trong ký ức đồng thời không ngừng biến đổi trong não người — Chưa chính xác trọng tâm đoạn 1–2; điều biến đổi là 「nhận thức về quá khứ」 chứ không phải sự thật bị méo mó đi.",
           "id": 465
         },
         {
@@ -6065,7 +6065,7 @@ window.JLPT_DATA[11] = {
             "どの出来事も忘れないように指令を出す。"
           ],
           "correctAnswer": 3,
-          "explanation": "Đoạn 3: Khi có sự việc quan trọng xảy ra, hạch hạnh nhân sẽ 'ra lệnh' rằng 'đây là chuyện quan trọng nên hãy nhớ kỹ'.<br><b>Đáp án:</b> 3",
+          "explanation": "<b>Dịch câu hỏi:</b> ②「Não bộ con người (人間の脳)」 hoạt động như thế nào?<br><b>Căn cứ bài đọc:</b> Đoạn 3 viết: não không phân loại lưu mọi thứ như máy tính số; khi có sự việc quan trọng xảy ra, hạch hạnh nhân sẽ ra lệnh cho mạch ký ức rằng 「đây là chuyện quan trọng nên hãy nhớ thật kỹ (これは大切なことだからよく覚えておこう)」.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Sắp xếp và ghi nhớ sự việc theo từng hạng mục — Đây là cách hoạt động của máy tính số (デジタル・コンピュータ), tác giả phủ định não người làm như vậy.<br>❌ <b>Đáp án 2 (Sai):</b> Sắp xếp sự việc theo thứ tự từ quan trọng nhất trở xuống — Không có chi tiết sắp xếp theo thứ tự trong bài.<br>✅ <b>Đáp án 3 (Đúng):</b> Ghi nhớ những sự việc quan trọng — Khớp hoàn toàn với cơ chế hạch hạnh nhân ra lệnh lưu giữ khi gặp 「重要な出来事」.<br>❌ <b>Đáp án 4 (Sai):</b> Ra lệnh để không quên bất kỳ sự việc nào — Trái bài; não chỉ ưu tiên ra lệnh nhớ những sự việc quan trọng, không phải mọi sự việc.",
           "id": 466
         },
         {
@@ -6079,7 +6079,7 @@ window.JLPT_DATA[11] = {
             "後悔するような過去も、記憶の中で変えてしまうことができる。"
           ],
           "correctAnswer": 2,
-          "explanation": "Câu cuối bài: 'Những ký ức quá khứ xa xôi rất đáng để đối diện kỹ càng và nhìn nhận lại bằng đôi mắt đã trưởng thành hơn của hiện tại.'<br><b>Đáp án:</b> 2",
+          "explanation": "<b>Dịch câu hỏi:</b> Câu nào phù hợp với điều tác giả muốn nói?<br><b>Căn cứ bài đọc:</b> Hai câu cuối bài: 「遠い過去の思い出は、じっくりと向き合う価値がある。そして、その後の体験を積み重ねた分、成熟したはずの『目』で見直してみればよいのだ」 (Những ký ức quá khứ xa xôi đáng để đối diện kỹ càng và nhìn nhận lại bằng đôi mắt đã trưởng thành hơn của hiện tại).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Những chuyện quá khứ mà ta không nhớ là những thứ không đáng nhớ — Suy diễn ngược không có căn cứ trong bài; bài chỉ nói chuyện còn nhớ chắc chắn có ý nghĩa, không khẳng định chuyện quên là vô giá trị.<br>✅ <b>Đáp án 2 (Đúng):</b> Những kỷ niệm quá khứ xa xôi rất đáng để nhìn lại bằng con mắt của bản thân hiện tại — Khớp sát từng ý với hai câu kết bài.<br>❌ <b>Đáp án 3 (Sai):</b> Đừng câu nệ chuyện quá khứ mà hãy nghĩ về tương lai — Trái ngược hoàn toàn chủ đề bài viết (bài khuyên nên nhìn lại quá khứ).<br>❌ <b>Đáp án 4 (Sai):</b> Ngay cả quá khứ đáng hối tiếc cũng có thể thay đổi thành khác đi trong ký ức — Sai; bài nói sự thật không đổi, chỉ có 「nhận thức/góc nhìn」 về quá khứ thay đổi khi ta trưởng thành hơn.",
           "id": 467
         },
         {
@@ -6094,7 +6094,7 @@ window.JLPT_DATA[11] = {
             "きちんと計画を立ててから動くタイプ"
           ],
           "correctAnswer": 1,
-          "explanation": "Loại 1 là đa nhiệm, phân tán, dựa trên 'lợi-hại' (損得). Ngược lại, loại 2 là tập trung cao độ vào thứ mình thích (cũng gợi ý từ tên nguồn trích dẫn 『「損得の人」「好き嫌いの人」』).<br><b>Đáp án:</b> 1",
+          "explanation": "<b>Dịch câu hỏi:</b> Đối lập với ①「kiểu thứ nhất (1つ目のタイプ)」, có thể suy ra kiểu thứ hai là kiểu người như thế nào?<br><b>Căn cứ bài đọc:</b> Kiểu 1 (đa nhiệm/マルチタスク型) có đặc điểm: làm đều mọi thứ, không tập trung một điểm (phân tán), lấy 「lợi - hại (損得)」 làm tiêu chuẩn hành động, thích lên lịch/hiệu quả. Từ sự đối lập này (và cả tựa sách nguồn 『「損得の人」「好き嫌いの人」』), kiểu 2 sẽ tập trung sâu vào thứ mình thích.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>✅ <b>Đáp án 1 (Đúng):</b> Kiểu người làm một cách tập trung triệt để những việc mình thích — Đối lập trực tiếp với kiểu 1 (phân tán, dựa trên lợi hại).<br>❌ <b>Đáp án 2 (Sai):</b> Kiểu người chỉ làm những việc thấy có lợi cho mình — Đây là đặc điểm của kiểu 1 (行動基準は「損得」), không phải kiểu 2.<br>❌ <b>Đáp án 3 (Sai):</b> Kiểu người làm giỏi rộng khắp mọi việc — Đây là đặc điểm của kiểu 1 (なんでも満遍なくマルチにこなしていく).<br>❌ <b>Đáp án 4 (Sai):</b> Kiểu người lập kế hoạch chu đáo rồi mới hành động — Đây cũng là đặc điểm của kiểu 1 (スケジュールなどが大好き).",
           "id": 468
         },
         {
@@ -6108,7 +6108,7 @@ window.JLPT_DATA[11] = {
             "40人の子どもがいても、その一クラスに集中することができる。"
           ],
           "correctAnswer": 2,
-          "explanation": "Đoạn 3: Giáo viên hướng dẫn 40 học sinh, nếu có tính tập trung cao quá sẽ chỉ nhìn thấy học sinh trước mắt mà khó để ý đến toàn thể; chính vì không tập trung một điểm nên mới có tài năng quan sát rộng.<br><b>Đáp án:</b> 2",
+          "explanation": "<b>Dịch câu hỏi:</b> Trong bài văn, tác giả nói như thế nào về ②「giáo viên ở trường (学校の先生)」?<br><b>Căn cứ bài đọc:</b> Đoạn 3 lấy giáo viên làm ví dụ cho 「tài năng không tập trung (phân tán)」: giáo viên dạy 40 học sinh, nếu tập trung cao độ quá sẽ chỉ thấy học sinh trước mắt mà khó bao quát cả lớp; 「集中力がないからこそ、広く気づくことができる」 (chính vì không tập trung một điểm nên mới có thể quan sát rộng khắp 40 em).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Vì dễ tập trung vào một việc nên không thể quan tâm xung quanh — Sai; bài dùng câu giả định 「もし集中力のある先生だったら」 (nếu là giáo viên tập trung quá thì mới khó bao quát), chứ thực tế giáo viên thuộc nhóm quan sát rộng.<br>✅ <b>Đáp án 2 (Đúng):</b> Chính vì không có tính tập trung (vào một điểm) nên mới có thể quan tâm đến cả 40 học sinh — Khớp hoàn toàn với câu 「集中力がないからこそ、広く気づくことができる」.<br>❌ <b>Đáp án 3 (Sai):</b> Vì một lớp có tới 40 học sinh nên không thể để ý tới từng em — Trái ngược ý ví dụ của tác giả.<br>❌ <b>Đáp án 4 (Sai):</b> Dù có 40 học sinh nhưng vẫn có thể tập trung vào một lớp đó — Lệch ý hoàn toàn so với lập luận về sự phân tán chú ý của tác giả.",
           "id": 469
         },
         {
@@ -6122,7 +6122,7 @@ window.JLPT_DATA[11] = {
             "無駄なく効率的に勉強できる方法を伝える。"
           ],
           "correctAnswer": 4,
-          "explanation": "Đoạn cuối: Trẻ thuộc nhóm đa nhiệm ghét sự lãng phí, thích tính hiệu quả, thích phương pháp luận, cách làm, bí quyết (ノウハウ).<br><b>Đáp án:</b> 4",
+          "explanation": "<b>Dịch câu hỏi:</b> Theo bài văn, để khiến trẻ thuộc kiểu đa nhiệm (マルチタスク型) chịu học tập thì nên làm thế nào?<br><b>Căn cứ bài đọc:</b> Đoạn cuối nêu rõ đặc điểm trẻ kiểu đa nhiệm: ghét sự lãng phí (無駄が嫌い), thích tính hiệu quả (効率性を好む), rất thích phương pháp luận, cách làm, bí quyết, lịch trình (方法論、やり方、ノウハウ、スケジュールなどが大好き), hiểu là hợp lý và có lợi thì sẽ hành động.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Cho học cùng vài người bạn hợp tính — Không được đề cập trong bài.<br>❌ <b>Đáp án 2 (Sai):</b> Thể hiện quá trình điểm số tăng lên bằng biểu đồ — Không được nhắc đến trong bài.<br>❌ <b>Đáp án 3 (Sai):</b> Cho học những nội dung thỏa mãn trí tò mò — Phù hợp hơn với nhóm làm theo sở thích (kiểu 2), không phải nhóm chuộng hiệu quả/lợi ích.<br>✅ <b>Đáp án 4 (Đúng):</b> Truyền đạt phương pháp học tập hiệu quả, không lãng phí — Khớp chính xác với sở thích về 「効率性」「無駄が嫌い」「方法論・ノウハウ」 của trẻ kiểu đa nhiệm.",
           "id": 470
         },
         {
@@ -6137,7 +6137,7 @@ window.JLPT_DATA[11] = {
             "AもBも、カタカナ語の使用は積極的に進めたほうがいいと言っている。"
           ],
           "correctAnswer": 3,
-          "explanation": "A nói dùng 'コンセプト' dễ truyền đạt sắc thái hơn so với dịch sang tiếng Nhật dài dòng; B chỉ phân loại 3 quá trình tiếp nhận từ ngoại lai chứ không bình luận tốt hay xấu.<br><b>Đáp án:</b> 3",
+          "explanation": "<b>Dịch câu hỏi:</b> Về việc sử dụng từ Katakana (từ ngoại lai), suy nghĩ của bài A và bài B như thế nào?<br><b>Căn cứ bài đọc:</b> Bài A lấy ví dụ từ 「コンセプト」 và cho rằng dùng từ Katakana truyền đạt sắc thái dễ hơn nhiều so với dịch sang tiếng Nhật dài dòng hoặc mơ hồ. Bài B chỉ phân loại khách quan 3 quá trình tiếp nhận từ ngoại lai của người Nhật hiện đại, không đánh giá tốt hay xấu.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> A tán thành dùng từ Katakana, còn B nói dùng quá nhiều là không tốt — Sai ở B; B không hề phê phán việc dùng nhiều từ ngoại lai.<br>❌ <b>Đáp án 2 (Sai):</b> A nói gần đây dùng quá nhiều từ Katakana, còn B không nói tốt hay xấu — Sai ở A; A ủng hộ tính tiện dụng của từ 「コンセプト」, không chê dùng quá nhiều.<br>✅ <b>Đáp án 3 (Đúng):</b> A nói có trường hợp dùng từ Katakana dễ dùng hơn, còn B không bình luận tốt hay xấu — Mô tả chính xác hoàn toàn lập trường của cả hai bài.<br>❌ <b>Đáp án 4 (Sai):</b> Cả A và B đều nói nên tích cực thúc đẩy việc dùng từ Katakana — Sai ở B (B trung lập) và cũng hơi quá mức với A.",
           "id": 471
         },
         {
@@ -6151,7 +6151,7 @@ window.JLPT_DATA[11] = {
             "相当するものはない"
           ],
           "correctAnswer": 2,
-          "explanation": "Từ 'コンセプト' có từ tiếng Nhật tương đương là 「基本的な考え方」 nhưng dùng từ ngoại lai lại khớp sắc thái hơn -> Thuộc cách thứ 2 trong bài B.<br><b>Đáp án:</b> 2",
+          "explanation": "<b>Dịch câu hỏi:</b> Từ được nêu làm ví dụ ở bài A (「コンセプト」) tương ứng với cách tiếp nhận thứ mấy trong bài B?<br><b>Căn cứ bài đọc:</b> Bài A cho thấy 「コンセプト」 có cách diễn đạt tiếng Nhật tương đương là 「基本的な考え方」 (cách nghĩ cơ bản), nhưng dùng 「コンセプト」 lại khớp sắc thái và dễ hiểu hơn. Bài B nêu loại 2 là: 「ほぼ同じ意味の日本語は存在するが、外来語のほうをよく使う場合…日本語よりもぴったりする」 (có từ tiếng Nhật gần nghĩa nhưng hay dùng từ ngoại lai hơn vì khớp sắc thái hơn).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Cách thứ nhất — Cách 1 là du nhập khái niệm trước đây chưa từng tồn tại (như máy tính, trang chủ), không khớp vì 「コンセプト」 có từ tiếng Nhật tương đương.<br>✅ <b>Đáp án 2 (Đúng):</b> Cách thứ hai — Khớp chính xác với trường hợp có từ tiếng Nhật cùng nghĩa nhưng dùng từ ngoại lai lại chuẩn sắc thái hơn.<br>❌ <b>Đáp án 3 (Sai):</b> Cách thứ ba — Cách 3 là dùng từ ngoại lai mới thay cho từ ngoại lai đã có sẵn (như スイーツ thay cho キャンディー、ケーキ), không khớp.<br>❌ <b>Đáp án 4 (Sai):</b> Không có loại nào tương ứng — Sai vì khớp hoàn toàn với cách thứ hai.",
           "id": 472
         },
         {
@@ -6166,7 +6166,7 @@ window.JLPT_DATA[11] = {
             "逆さまであっても、多数の人が行っていれば、人間はそれを当然のこととして捉えやすいということ"
           ],
           "correctAnswer": 4,
-          "explanation": "Tác giả lấy hình ảnh 'kính đảo ngược' để ẩn dụ rằng con người hiện đại vì thấy số đông đều làm thế nên coi đó là chuyện đương nhiên mà không nhận ra xã hội đang bị đảo ngược.<br><b>Đáp án:</b> 4",
+          "explanation": "<b>Dịch câu hỏi:</b> Tác giả đưa hình ảnh ①「kính đảo ngược (逆さメガネ)」 vào bài văn này để nói lên điều gì?<br><b>Căn cứ bài đọc:</b> Tác giả mượn thí nghiệm kính đảo ngược để ẩn dụ về xã hội hiện đại (đoạn 4, 6, 7): vì não người thích nghi rất giỏi nên dù xã hội bị đảo ngược, người ta vẫn quen và vì thấy số đông đều làm thế (多数の意見だから、みんなと同じだから) nên coi là chuyện đương nhiên mà không nhận ra mình đang đeo kính đảo ngược.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Chiếc kính này đảo ngược trên dưới/trái phải và là dụng cụ thí nghiệm tri giác — Chỉ là phần giải thích nghĩa đen ở đoạn 2–3, không phải mục đích ẩn dụ của tác giả.<br>❌ <b>Đáp án 2 (Sai):</b> Trẻ em linh hoạt hơn người lớn nên đeo kính đảo ngược sẽ quen ngay — Chỉ là chi tiết phụ bổ trợ ở đoạn 4, chưa phải luận điểm chính.<br>❌ <b>Đáp án 3 (Sai):</b> Khả năng thích nghi của não người rất lớn, luyện tập là hoạt động bình thường — Chỉ là tiền đề khoa học để dẫn dắt sang phép ẩn dụ về xã hội.<br>✅ <b>Đáp án 4 (Đúng):</b> Dù có bị đảo ngược, chỉ cần số đông làm theo thì con người dễ coi đó là điều đương nhiên — Khớp chính xác mục đích ẩn dụ của tác giả ở đoạn 6–7.",
           "id": 473
         },
         {
@@ -6180,7 +6180,7 @@ window.JLPT_DATA[11] = {
             "逆さメガネをかけずに、多数決にしたがっている状態"
           ],
           "correctAnswer": 3,
-          "explanation": "Đoạn 5: Không cần đeo kính (bớt phiền phức), nhìn thế giới trực diện bằng mắt thường (裸眼) thì tốt hơn nhiều.<br><b>Đáp án:</b> 3",
+          "explanation": "<b>Dịch câu hỏi:</b> Trạng thái ②「thoải mái/nhẹ nhàng (楽)」 đối với tác giả là trạng thái như thế nào?<br><b>Căn cứ bài đọc:</b> Đoạn 5 viết: 「メガネをかけるというのは、うっとうしいものです。そんなものなしに、裸眼で世界がすなおに見えたら、そのほうがいい」 (Đeo kính rất phiền phức; không cần thứ đó mà nhìn thế giới trực diện bằng mắt thường thì tốt hơn). Đoạn 9 tác giả nói nghĩ theo cách viết trong cuốn sách này thì 「楽」 hơn.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Trạng thái đeo kính đảo ngược và cảm thấy trên dưới/trái phải bị đảo lộn — Trái ý; đeo kính rất phiền phức và khó chịu.<br>❌ <b>Đáp án 2 (Sai):</b> Trạng thái đeo kính đảo ngược và đã quen với sự đảo lộn đó — Đây là trạng thái của số đông xã hội hiện đại mà tác giả đang đặt vấn đề, không phải trạng thái thoải mái tác giả hướng tới.<br>✅ <b>Đáp án 3 (Đúng):</b> Trạng thái không đeo kính đảo ngược mà nhìn thế giới bằng mắt thường (một cách trực diện, tự nhiên) — Khớp hoàn toàn với đoạn 5 「そんなものなしに、裸眼で世界がすなおに見えたら、そのほうがいい」.<br>❌ <b>Đáp án 4 (Sai):</b> Trạng thái không đeo kính đảo ngược và tuân theo quyết định số đông — Sai; việc tác giả tạm theo số đông chỉ là vì xã hội vận hành theo số đông, không phải định nghĩa của 「楽」.",
           "id": 474
         },
         {
@@ -6194,7 +6194,7 @@ window.JLPT_DATA[11] = {
             "世間の人より自分の考えの方がいいと思っている。"
           ],
           "correctAnswer": 2,
-          "explanation": "Câu ngay trước: 'Cứ để nguyên như hiện nay thì không ổn đâu (いまのままでは具合が悪いんじゃないの)'.<br><b>Đáp án:</b> 2",
+          "explanation": "<b>Dịch câu hỏi:</b> ③「Nghĩ giống như tôi (私のように思っている)」 có nghĩa là gì?<br><b>Căn cứ bài đọc:</b> Câu ngay trước đó viết: 「ただ、いまのままでは具合が悪いんじゃないの、と感じることは、世間の人より少し多かったかもしれません」 (Chỉ là tôi có lẽ cảm thấy 「cứ để nguyên như hiện nay thì không ổn đâu」 nhiều hơn người đời một chút).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Nghĩ rằng xã hội cứ giữ nguyên như hiện tại là tốt — Ngược hoàn toàn với cảm nhận của tác giả.<br>✅ <b>Đáp án 2 (Đúng):</b> Cảm thấy cứ để nguyên như hiện tại thì không ổn — Diễn đạt lại trực tiếp câu 「いまのままでは具合が悪いんじゃないの、と感じる」 ngay trước đó.<br>❌ <b>Đáp án 3 (Sai):</b> Nghĩ rằng nên đi theo phía có số đông hơn — Sai; câu trước nói tác giả chỉ 「miễn cưỡng/tạm theo số đông (いちおうは多いほうに従ってきました)」 chứ không chủ trương nên theo số đông.<br>❌ <b>Đáp án 4 (Sai):</b> Nghĩ rằng suy nghĩ của mình tốt hơn người đời — Quá tự cao và không có trong bài; tác giả chỉ nói có những người cùng cảm thấy hiện trạng bất ổn nhưng ngại lên tiếng.",
           "id": 475
         },
         {
@@ -6209,7 +6209,7 @@ window.JLPT_DATA[11] = {
             "③と⑤"
           ],
           "correctAnswer": 2,
-          "explanation": "1 ngày muốn đi tham quan Tokyo có ghé Hoàng cung (皇居) và các điểm chính -> Tour ② (có xuống xe ở 皇居前広場, 浅草, 東京タワー; tour ① không xuống xe). Ngày còn lại muốn đi xa một chút và bạn thích chùa (寺) -> Tour ③ (Nikko Toshogu, đi dạo khuôn viên chùa).<br><b>Đáp án:</b> 2",
+          "explanation": "<b>Dịch câu hỏi:</b> Bạn John sắp có bạn từ quê sang nên muốn đi tour xe buýt tham quan Tokyo 1 ngày (nhất định muốn cho bạn xem Hoàng cung và các điểm nổi tiếng khác của Tokyo). Ngày còn lại muốn đi xa một chút, và người bạn thích chùa chiền. John sẽ chọn hai tour nào?<br><b>Căn cứ bài đọc:</b> Tour ② có xuống xe tham quan Quảng trường trước Hoàng cung (皇居前広場), chùa Asakusa, Tháp Tokyo. Tour ③ đi Nikko (ngoại ô/xa hơn Tokyo), tham quan Nikko Toshogu và đi dạo khuôn viên các ngôi chùa xung quanh (周辺の寺の境内を散策).<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> Tour ① và ③ — Sai ở tour ① vì tour ① chỉ chạy xe ngắm cảnh 1 tiếng, không dừng xuống xe (降車はいたしません) và không nhắc đến việc tham quan Hoàng cung.<br>✅ <b>Đáp án 2 (Đúng):</b> Tour ② và ③ — Tour ② đáp ứng trọn vẹn ngày tham quan Tokyo có Hoàng cung và điểm chính; Tour ③ đáp ứng ngày đi xa và có tham quan chùa chiền.<br>❌ <b>Đáp án 3 (Sai):</b> Tour ① và ④ — Sai cả hai: tour ① không ghé Hoàng cung/không xuống xe, còn tour ④ đi suối nước nóng Hakone và mua sắm, không có chùa.<br>❌ <b>Đáp án 4 (Sai):</b> Tour ③ và ⑤ — Sai ở tour ⑤ vì tour ⑤ là tour ngắm cảnh đêm nhà máy vịnh Tokyo, không có Hoàng cung và các điểm chính ban ngày của Tokyo.",
           "id": 476
         },
         {
@@ -6223,7 +6223,7 @@ window.JLPT_DATA[11] = {
             "19,960円"
           ],
           "correctAnswer": 3,
-          "explanation": "Đi suối nước nóng + mua sắm -> Tour ④ (箱根温泉とアウトレット): Người lớn 9,000 yên x 2 (vợ chồng) = 18,000 yên. Trẻ 7 tuổi (từ 6 đến dưới 12 tuổi) = 7,800 yên. Trẻ 4 tuổi (dưới 6 tuổi) = miễn phí (0 yên). Tổng: 18,000 + 7,800 = <b>25,800 yên</b>.<br><b>Đáp án:</b> 3",
+          "explanation": "<b>Dịch câu hỏi:</b> Gia đình anh Suzuki quyết định đi suối nước nóng gần đó. Theo nguyện vọng của vợ thì nên có chỗ mua sắm nữa. Nhà có 2 con, 4 tuổi và 7 tuổi. Nếu tham gia tour đúng nguyện vọng thì tổng chi phí là bao nhiêu?<br><b>Căn cứ bài đọc:</b> Tour có cả suối nước nóng (温泉) và mua sắm (アウトレットモール) là Tour ④ (箱根温泉とアウトレット): Người lớn 9,000 yên, Trẻ em (6 đến dưới 12 tuổi) 7,800 yên, dưới 6 tuổi miễn phí. Gia đình gồm 2 người lớn (vợ chồng) + 1 trẻ 7 tuổi + 1 trẻ 4 tuổi (miễn phí) = 9,000 × 2 + 7,800 + 0 = 25,800 yên.<br><b>🔍 Phân tích chi tiết 4 đáp án:</b><br>❌ <b>Đáp án 1 (Sai):</b> 33,600 yên — Tính nhầm cả bé 4 tuổi vào giá vé trẻ em (18,000 + 7,800 × 2 = 33,600), quên quy định dưới 6 tuổi miễn phí (6歳未満は無料).<br>❌ <b>Đáp án 2 (Sai):</b> 28,940 yên — Không khớp công thức tính giá của tour ④.<br>✅ <b>Đáp án 3 (Đúng):</b> 25,800 yên — Tính chính xác theo Tour ④: 2 người lớn (18,000 yên) + 1 trẻ 7 tuổi (7,800 yên) + 1 trẻ 4 tuổi (0 yên) = 25,800 yên.<br>❌ <b>Đáp án 4 (Sai):</b> 19,960 yên — Không khớp giá tour ④ (đây là giá 2 người lớn của tour ③: 9,980 × 2 = 19,960 yên, nhầm tour và thiếu vé trẻ em).",
           "id": 477
         }
       ]
