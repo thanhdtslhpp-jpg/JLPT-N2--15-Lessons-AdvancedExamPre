@@ -3506,7 +3506,7 @@ window.JLPT_DATA[11] = {
             4
           ],
           "correctStarOption": 3,
-          "explanation": "Thứ tự đúng: たとえ <b>[どんなに(2)] [★ 反対(3)] [された(1)] [ところで(4)]</b>、私は彼女と結婚するつもりだ。",
+          "explanation": "<b>Thứ tự đúng:</b> たとえ <b>[どんなに(2)] [★ 反対(3)] [された(1)] [ところで(4)]</b>、私は彼女と結婚するつもりだ。<br><b>Dịch nghĩa:</b> Cho dù có bị phản đối đến mức nào đi nữa, tôi vẫn dự định sẽ kết hôn với cô ấy.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• Cặp phó từ và liên từ N2: <i>たとえ ～たところで</i> (cho dù có... đi nữa thì cũng...), thường đi kèm phó từ nhấn mạnh mức độ <i>どんなに</i> (dù đến mức nào) → <i>たとえ</i> + <b>どんなに(2)</b> đứng đầu và <b>ところで(4)</b> đứng cuối vế điều kiện.<br>• Giữa cụm là danh động từ thể bị động: <b>反対(3) + された(1)</b> (bị phản đối; lưu ý <i>された</i> là thể quá khứ bị động, kết hợp chuẩn với <i>たところで</i>).<br>• <i>Bẫy cần tránh:</i> Không nhầm lẫn giữa <i>反対した</i> và bị động <i>反対された</i>; mảnh <i>された</i> bắt buộc theo sau danh từ <i>反対</i> và đứng trước <i>ところで</i>.<br><b>Đáp án dấu sao ★:</b> 3 (反対)",
           "id": 310
         },
         {
@@ -3541,7 +3541,7 @@ window.JLPT_DATA[11] = {
             1
           ],
           "correctStarOption": 2,
-          "explanation": "Thứ tự đúng: 成績が悪いのが <b>[くやしくて(3)] [★ 泣く(2)] [くらい(4)] [なら(1)]</b> もっと勉強すればよいのに。",
+          "explanation": "<b>Thứ tự đúng:</b> 成績が悪いのが <b>[くやしくて(3)] [★ 泣く(2)] [くらい(4)] [なら(1)]</b> もっと勉強すればよいのに。<br><b>Dịch nghĩa:</b> Nếu buồn bực đến mức phải khóc vì thành tích kém như vậy thì đáng lẽ nên học hành chăm chỉ hơn chứ.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>～くらいなら</i>: nếu đến mức phải... thì (thà làm điều khác còn hơn / đáng lẽ nên...). Cấu trúc này nối với vế đề xuất/phê phán ở sau (<i>もっと勉強すればよいのに</i>) → <b>くらい(4) + なら(1)</b> đứng cuối chuỗi.<br>• Trước <i>くらい</i> là động từ nguyên mẫu chỉ mức độ hành động <b>泣く(2)</b> (khóc).<br>• Nguyên nhân của hành động khóc là tính từ thể <i>て</i> đứng ngay sau <i>成績が悪いのが</i> → <b>くやしくて(3)</b> (hậm hực, ấm ức, tức tưởi).<br>• <i>Bẫy cần tránh:</i> Chú ý phân biệt giữa <i>くやしい</i> (nối thể て: <i>くやしくて</i>) là nguyên nhân dẫn tới <i>泣く</i>, không thể đặt <i>泣く</i> trước <i>くやしくて</i>.<br><b>Đáp án dấu sao ★:</b> 2 (泣く)",
           "id": 311
         },
         {
@@ -3576,7 +3576,7 @@ window.JLPT_DATA[11] = {
             2
           ],
           "correctStarOption": 4,
-          "explanation": "Thứ tự đúng: ラジオの <b>[ニュースを(1)] [通じて(3)] [★ 地震の被害の(4)] [大きさを(2)]</b> はじめて知った。",
+          "explanation": "<b>Thứ tự đúng:</b> ラジオの <b>[ニュースを(1)] [通じて(3)] [★ 地震の被害の(4)] [大きさを(2)]</b> はじめて知った。<br><b>Dịch nghĩa:</b> Thông qua bản tin trên đài phát thanh, lần đầu tiên tôi mới biết được mức độ lớn của thiệt hại do trận động đất gây ra.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• Mẫu ngữ pháp N2: <i>N + を通じて</i> (つうじて): thông qua N (phương tiện truyền tin, con người, trung gian). Sau <i>ラジオの</i> (của đài radio) là <b>ニュースを(1) + 通じて(3)</b>.<br>• Vế sau <i>はじめて知った</i> (lần đầu tiên biết được) cần một tân ngữ chỉ đối tượng được biết đến, đi với trợ từ <i>を</i> → <b>地震の被害の(4) + 大きさを(2)</b> (mức độ lớn của thiệt hại động đất).<br>• <i>Bẫy cần tránh:</i> Tránh nhầm lẫn hai trợ từ <i>を</i>; <i>ニュースを</i> đi với <i>通じて</i>, còn <i>大きさを</i> đi với động từ cuối câu <i>知った</i>.<br><b>Đáp án dấu sao ★:</b> 4 (地震の被害の)",
           "id": 312
         },
         {
@@ -3611,7 +3611,7 @@ window.JLPT_DATA[11] = {
             3
           ],
           "correctStarOption": 1,
-          "explanation": "Thứ tự đúng: だれに聞いても <b>[手伝える(2)] [人がいない(4)] [★ と(1)] [なると(3)]</b>、私１人でやるしかない。",
+          "explanation": "<b>Thứ tự đúng:</b> だれに聞いても <b>[手伝える(2)] [人がいない(4)] [★ と(1)] [なると(3)]</b>、私１人でやるしかない。<br><b>Dịch nghĩa:</b> Nếu đã rơi vào tình cảnh mà hỏi ai cũng không có người giúp được thì đành phải tự mình tôi làm một mình thôi.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• Mẫu ngữ pháp N2: <i>V（thể thông thường）+ となると</i>: nếu mà nói là / nếu đã rơi vào tình huống là... → <b>と(1) + なると(3)</b> đứng cuối để nối sang kết luận <i>私１人でやるしかない</i>.<br>• Trước <i>となると</i> là mệnh đề hoàn chỉnh diễn tả tình huống: <b>手伝える(2)</b> (có thể giúp đỡ - bổ nghĩa cho <i>人</i>) + <b>人がいない(4)</b> (không có ai).<br>• <i>Bẫy cần tránh:</i> Cần phân biệt giữa <i>と</i> trích dẫn kết hợp <i>なると</i> (<i>～となると</i>) để không ghép nhầm <i>と</i> vào sau <i>だれに聞いても</i>.<br><b>Đáp án dấu sao ★:</b> 1 (と)",
           "id": 313
         },
         {
@@ -3646,7 +3646,7 @@ window.JLPT_DATA[11] = {
             2
           ],
           "correctStarOption": 3,
-          "explanation": "Thứ tự đúng: いくら <b>[ダイエット中(4)] [でも(1)] [★ 食べない(3)] [では(2)]</b> いられない。",
+          "explanation": "<b>Thứ tự đúng:</b> 目の前にごちそうを出されたら、いくら <b>[ダイエット中(4)] [でも(1)] [★ 食べない(3)] [では(2)]</b> いられない。<br><b>Dịch nghĩa:</b> Nếu bị bày sơn hào hải vị ra trước mắt thì cho dù đang ăn kiêng đến đâu đi nữa cũng không thể kiềm lòng mà không ăn được.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• Cặp cấu trúc 1: <i>いくら N でも</i> (cho dù là N đến thế nào đi nữa thì...). Sau <i>いくら</i> phải là danh từ <b>ダイエット中(4) + でも(1)</b>.<br>• Cặp cấu trúc 2 (N2): <i>V-ないではいられない</i> (không thể không làm V / không thể nhịn được việc làm V). Ghép với <i>いられない</i> ở cuối câu ta có <b>食べない(3) + では(2)</b>.<br>• <i>Bẫy cần tránh:</i> Nhận ra <i>いられない</i> ở cuối là mảnh ghép của <i>～ないではいられない</i> chứ không phải <i>でも</i>, từ đó sắp xếp chính xác <i>では</i> ở vị trí thứ 4.<br><b>Đáp án dấu sao ★:</b> 3 (食べない)",
           "id": 314
         },
         {
@@ -4513,7 +4513,7 @@ window.JLPT_DATA[11] = {
             1
           ],
           "correctStarOption": 2,
-          "explanation": "Thứ tự đúng: 水族館に <b>[行きたい(4)] [と(3)] [★ 言う(2)] [人は(1)]</b>、私のほかには一人もいなかった。",
+          "explanation": "<b>Thứ tự đúng:</b> 水族館に <b>[行きたい(4)] [と(3)] [★ 言う(2)] [人は(1)]</b>、私のほかには一人もいなかった。<br><b>Dịch nghĩa:</b> Người nói rằng muốn đi thủy cung thì ngoài tôi ra không có lấy một ai cả.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• Cụm từ cố định: <i>水族館に行きたい</i> (muốn đi thủy cung - nối tiếp với trợ từ <i>に</i> chỉ đích đến) → <b>行きたい(4)</b> đứng đầu.<br>• Mệnh đề trích dẫn gián tiếp làm định ngữ bổ nghĩa cho danh từ <i>人</i>: <i>～と言う人</i> (người nói rằng...) → <b>と(3) + 言う(2) + 人は(1)</b>.<br>• Chủ ngữ <b>人は(1)</b> kết nối mạch lạc với vị ngữ phủ định hoàn toàn ở cuối câu <i>一人もいなかった</i>.<br>• <i>Bẫy cần tránh:</i> Đừng tách rời <i>と</i> và <i>言う</i>; trợ từ <i>と</i> trích dẫn ý kiến <i>行きたい</i> rồi động từ <i>言う</i> bổ nghĩa trực tiếp cho <i>人</i>.<br><b>Đáp án dấu sao ★:</b> 2 (言う)",
           "id": 372
         },
         {
@@ -4548,7 +4548,7 @@ window.JLPT_DATA[11] = {
             2
           ],
           "correctStarOption": 3,
-          "explanation": "Thứ tự đúng: 商品を多くの <b>[人に(4)] [知ってもらう(1)] [★ には(3)] [テレビで宣伝する(2)]</b> しかない。",
+          "explanation": "<b>Thứ tự đúng:</b> 商品を多くの <b>[人に(4)] [知ってもらう(1)] [★ には(3)] [テレビで宣伝する(2)]</b> しかない。<br><b>Dịch nghĩa:</b> Để nhiều người biết đến sản phẩm thì chỉ còn cách quảng cáo trên truyền hình mà thôi.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• Mẫu ngữ pháp N2: <i>V-る + には ～しかない</i> (để đạt được mục đích V thì chỉ còn cách...).<br>• Mục đích cần đạt được: giúp nhiều người biết đến sản phẩm. Sau tính từ <i>多くの</i> là danh từ <b>人に(4)</b> (chỉ đối tượng hành động trong cấu trúc cho-nhận <i>～てもらう</i>) + <b>知ってもらう(1)</b> + <b>には(3)</b>.<br>• Phương pháp thực hiện đứng ngay trước <i>しかない</i> (chỉ còn cách) là động từ thể từ điển <b>テレビで宣伝する(2)</b>.<br>• <i>Bẫy cần tránh:</i> Chú ý vai trò của trợ từ <i>に</i> trong <i>多くの人に知ってもらう</i> (nhờ nhiều người biết cho / làm cho nhiều người biết) và vị trí của <i>には</i> ngăn cách vế mục đích với giải pháp.<br><b>Đáp án dấu sao ★:</b> 3 (には)",
           "id": 373
         },
         {
@@ -4583,7 +4583,7 @@ window.JLPT_DATA[11] = {
             2
           ],
           "correctStarOption": 3,
-          "explanation": "Thứ tự đúng: 予防注射は、<b>[市内の病院(4)] [なら(1)] [★ どこでも(3)] [受けられる(2)]</b> と思いますよ。",
+          "explanation": "<b>Thứ tự đúng:</b> 予防注射は、<b>[市内の病院(4)] [なら(1)] [★ どこでも(3)] [受けられる(2)]</b> と思いますよ。<br><b>Dịch nghĩa:</b> Tôi nghĩ rằng tiêm phòng thì ở bệnh viện nào trong thành phố cũng có thể tiêm được đấy.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>予防注射（よぼうちゅうしゃ）:</i> tiêm phòng; <i>市内（しない）:</i> trong thành phố.<br>• <i>N + なら:</i> nếu là N thì... (nêu chủ đề điều kiện).<br>• <i>Từ nghi vấn + でも + động từ thể khẳng định:</i> bất cứ đâu cũng... (<i>どこでも受けられる</i>: ở đâu cũng có thể nhận/tiêm được).<br>• <b>Logic ghép nối:</b> Danh từ <i>市内の病院(4)</i> nối trực tiếp với trợ từ điều kiện <i>なら(1)</i>; vế sau mở ra phạm vi <i>どこでも(3)</i> bổ nghĩa cho động từ khả năng <i>受けられる(2)</i> đứng ngay trước <i>と思いますよ</i>.<br><b>Đáp án dấu sao ★:</b> 3 (どこでも)",
           "id": 374
         },
         {
@@ -4618,7 +4618,7 @@ window.JLPT_DATA[11] = {
             1
           ],
           "correctStarOption": 2,
-          "explanation": "Thứ tự đúng: 初心者 <b>[向けの(3)] [講座(4)] [★ とはいえ(2)] [簡単なもの(1)]</b> ではなかった。",
+          "explanation": "<b>Thứ tự đúng:</b> 初心者 <b>[向けの(3)] [講座(4)] [★ とはいえ(2)] [簡単なもの(1)]</b> ではなかった。<br><b>Dịch nghĩa:</b> Tuy nói là khóa học dành cho người mới bắt đầu nhưng nó không phải là thứ đơn giản.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>初心者（しょしんしゃ）:</i> người mới bắt đầu; <i>講座（こうざ）:</i> khóa học.<br>• <i>N + 向け（むけ）の + N:</i> dành cho đối tượng N.<br>• <i>N + とはいえ:</i> tuy nói là N nhưng thực tế lại khác.<br>• <b>Logic ghép nối:</b> Sau <i>初心者</i> phải là hậu tố <i>向けの(3)</i> để bổ nghĩa cho danh từ <i>講座(4)</i>. Cụm danh từ <i>初心者向けの講座</i> đi với mẫu nhượng bộ N2 <i>とはいえ(2)</i>, rồi đến danh từ <i>簡単なもの(1)</i> khớp với cụm phủ định <i>ではなかった</i> ở cuối câu.<br><b>Đáp án dấu sao ★:</b> 2 (とはいえ)",
           "id": 375
         },
         {
@@ -4653,7 +4653,7 @@ window.JLPT_DATA[11] = {
             2
           ],
           "correctStarOption": 4,
-          "explanation": "Thứ tự đúng: 介護ロボットが <b>[あれば(3)] [介護に関する(1)] [★ 仕事はすべて楽になる(4)] [と言いきる(2)]</b> ことはできない。",
+          "explanation": "<b>Thứ tự đúng:</b> 介護ロボットが <b>[あれば(3)] [介護に関する(1)] [★ 仕事はすべて楽になる(4)] [と言いきる(2)]</b> ことはできない。<br><b>Dịch nghĩa:</b> Không thể khẳng định chắc chắn rằng chỉ cần có robot chăm sóc thì mọi công việc liên quan đến chăm sóc đều trở nên nhẹ nhàng.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>介護（かいご）:</i> chăm sóc điều dưỡng; <i>言いきる（いいきる）:</i> khẳng định chắc nịch.<br>• <i>N + に関する（にかんする）+ N:</i> liên quan đến N.<br>• <i>Vる + ことはできない:</i> không thể làm V.<br>• <b>Logic ghép nối:</b> <i>介護ロボットが</i> cần vị ngữ điều kiện <i>あれば(3)</i> (nếu có). Tiếp theo là cụm định ngữ <i>介護に関する(1)</i> bổ nghĩa cho danh từ <i>仕事</i> trong <i>仕事はすべて楽になる(4)</i>. Cuối cùng <i>と言いきる(2)</i> (thể từ điển) gắn trực tiếp với <i>ことはできない</i>.<br><b>Đáp án dấu sao ★:</b> 4 (仕事はすべて楽になる)",
           "id": 376
         },
         {
@@ -5707,7 +5707,7 @@ window.JLPT_DATA[11] = {
             1
           ],
           "correctStarOption": 2,
-          "explanation": "Thứ tự đúng: その上着、<b>[捨てる(3)] [★ くらい(2)] [なら(4)] [私(1)]</b> にください。<br><b>Cấu trúc:</b> Vる + くらいなら (Nếu đến mức phải vứt thì thà cho tôi còn hơn).<br><b>Đáp án chọn:</b> 2",
+          "explanation": "<b>Thứ tự đúng:</b> その上着、<b>[捨てる(3)] [★ くらい(2)] [なら(4)] [私(1)]</b> にください。<br><b>Dịch nghĩa:</b> Cái áo khoác đó, nếu đến mức phải vứt đi thì hãy cho tôi đi.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>上着（うわぎ）:</i> áo khoác; <i>捨てる（すてる）:</i> vứt bỏ.<br>• <i>Vる + くらいなら:</i> nếu đến mức phải làm V thì thà... còn hơn (bày tỏ lựa chọn khác thay cho một hành động đáng tiếc/lãng phí).<br>• <b>Logic ghép nối:</b> Động từ <i>捨てる(3)</i> kết hợp với <i>くらい(2)</i> và <i>なら(4)</i> tạo thành cụm ngữ pháp cố định <i>捨てるくらいなら</i>. Phía sau còn trợ từ <i>にください</i> nên vị trí cuối phải là danh từ chỉ người nhận <i>私(1)</i> (<i>私にください</i>).<br><b>Đáp án dấu sao ★:</b> 2 (くらい)",
           "id": 447
         },
         {
@@ -5742,7 +5742,7 @@ window.JLPT_DATA[11] = {
             4
           ],
           "correctStarOption": 1,
-          "explanation": "Thứ tự đúng: 山田氏は、事故で大けがを <b>[して(2)] [いなければ(3)] [★ 今ごろ(1)] [総理大臣になっていた(4)]</b> に違いない。<br><b>Dịch nghĩa:</b> Nếu ông Yamada không bị thương nặng trong vụ tai nạn thì chắc hẳn giờ này đã trở thành Thủ tướng rồi.<br><b>Đáp án chọn:</b> 1",
+          "explanation": "<b>Thứ tự đúng:</b> 山田氏は、事故で大けがを <b>[して(2)] [いなければ(3)] [★ 今ごろ(1)] [総理大臣になっていた(4)]</b> に違いない。<br><b>Dịch nghĩa:</b> Ông Yamada nếu không bị thương nặng trong vụ tai nạn thì chắc hẳn giờ này đã trở thành Thủ tướng rồi.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>大けが（おおけが）をする:</i> bị thương nặng; <i>総理大臣（そうりだいじん）:</i> Thủ tướng.<br>• <i>Vていなければ ～ Vていたに違いない:</i> câu điều kiện giả định trái với thực tế quá khứ/hiện tại (nếu đã không V thì chắc chắn đã...).<br>• <b>Logic ghép nối:</b> Cụm <i>大けがを</i> cần động từ <i>して(2)</i> nối tiếp với trợ động từ phủ định điều kiện <i>いなければ(3)</i>. Mệnh đề kết quả bắt đầu bằng trạng từ chỉ thời điểm <i>今ごろ(1)</i> (giờ này) và kết bằng <i>総理大臣になっていた(4)</i> để đi với <i>に違いない</i>.<br><b>Đáp án dấu sao ★:</b> 1 (今ごろ)",
           "id": 448
         },
         {
@@ -5777,7 +5777,7 @@ window.JLPT_DATA[11] = {
             3
           ],
           "correctStarOption": 4,
-          "explanation": "Thứ tự đúng: お国のお母さんがどんなに <b>[あなたのこと(2)] [★ を(4)] [心配している(1)] [か(3)]</b> 考えたことがありますか。<br><b>Dịch nghĩa:</b> Bạn đã bao giờ nghĩ xem mẹ ở quê nhà đang lo lắng cho bạn đến nhường nào chưa?<br><b>Đáp án chọn:</b> 4",
+          "explanation": "<b>Thứ tự đúng:</b> お国のお母さんがどんなに <b>[あなたのこと(2)] [★ を(4)] [心配している(1)] [か(3)]</b> 考えたことがありますか。<br><b>Dịch nghĩa:</b> Bạn đã bao giờ nghĩ xem mẹ ở quê nhà đang lo lắng cho bạn đến nhường nào chưa?<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>お国（おくに）:</i> quê hương (cách nói lịch sự); <i>心配（しんぱい）する:</i> lo lắng.<br>• <i>どんなに ～ か + 考える:</i> câu nghi vấn lồng ghép (nghĩ xem ... đến mức nào).<br>• <b>Logic ghép nối:</b> <i>どんなに</i> báo hiệu câu hỏi gián tiếp kết thúc bằng <i>か(3)</i> đứng trước <i>考えたことがありますか</i>. Ở giữa là cụm tân ngữ <i>あなたのこと(2)</i> + trợ từ <i>を(4)</i> đi với động từ <i>心配している(1)</i>. Bẫy thường gặp là đặt <i>か</i> sai vị trí hoặc tách <i>を</i> khỏi <i>心配している</i>.<br><b>Đáp án dấu sao ★:</b> 4 (を)",
           "id": 449
         },
         {
@@ -5847,7 +5847,7 @@ window.JLPT_DATA[11] = {
             2
           ],
           "correctStarOption": 4,
-          "explanation": "Thứ tự đúng: ナイフのような <b>[道具の危険性を(3)] [子供に理解させる(1)] [★ には(4)] [使わせないようにするより(2)]</b> 積極的に使わせるほうがいい。<br><b>Dịch nghĩa:</b> Để giúp trẻ hiểu sự nguy hiểm của các dụng cụ như dao thì thà cho trẻ dùng tích cực còn hơn là cấm không cho dùng.<br><b>Đáp án chọn:</b> 4 (Lưu ý: trên phiếu `best_ans_p01.png` câu 49 tô ô 4).",
+          "explanation": "<b>Thứ tự đúng:</b> ナイフのような <b>[道具の危険性を(3)] [子供に理解させる(1)] [★ には(4)] [使わせないようにするより(2)]</b> 積極的に使わせるほうがいい。<br><b>Dịch nghĩa:</b> Để giúp trẻ hiểu được sự nguy hiểm của các dụng cụ như dao thì thà cho trẻ sử dụng một cách tích cực còn hơn là tìm cách không cho dùng.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>危険性（きけんせい）:</i> tính nguy hiểm; <i>積極的（せっきょくてき）に:</i> một cách tích cực.<br>• <i>Vる + には:</i> để làm được mục đích V thì...<br>• <i>Vる + より ～ ほうがいい:</i> thà làm/lựa chọn phía sau còn hơn phía trước.<br>• <b>Logic ghép nối:</b> Sau <i>ナイフのような</i> phải là danh từ <i>道具の危険性を(3)</i> làm tân ngữ cho động từ sai khiến <i>子供に理解させる(1)</i>. Tiếp đó <i>には(4)</i> chốt mệnh đề mục đích, rồi đến vế so sánh <i>使わせないようにするより(2)</i> đối ứng trực tiếp với <i>積極的に使わせるほうがいい</i>.<br><b>Đáp án dấu sao ★:</b> 4 (には)",
           "id": 451
         },
         {

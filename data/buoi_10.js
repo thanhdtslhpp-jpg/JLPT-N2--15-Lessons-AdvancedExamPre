@@ -3843,7 +3843,7 @@ window.JLPT_DATA[10] = {
             3
           ],
           "correctStarOption": 4,
-          "explanation": "Thứ tự đúng: 野球の <b>[ことと(2)] [★ なると(4)] [人が変わった(1)] [ように(3)]</b> 話し始める。",
+          "explanation": "<b>Thứ tự đúng:</b> いつもは大人しい兄だが、野球の <b>[ことと(2)] [★ なると(4)] [人が変わった(1)] [ように(3)]</b> 話し始める。<br><b>Dịch nghĩa:</b> Bình thường anh trai tôi rất điềm đạm, nhưng hễ nhắc đến chuyện bóng chày là anh ấy bắt đầu nói chuyện như biến thành một con người khác.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>N + のこととなると</i>: hễ động đến chuyện N / hễ nhắc đến N thì... (N2). Sau <i>野球の</i> phải là danh từ <b>ことと(2)</b> rồi nối với <b>なると(4)</b>.<br>• <i>人が変わったように</i> (ひとがかわったように): như thể biến thành người khác. Cụm này làm trạng ngữ bổ nghĩa cho động từ <i>話し始める</i> ở cuối câu → <b>人が変わった(1) + ように(3)</b>.<br>• <i>Bẫy cần tránh:</i> Không nhầm <i>野球のこと</i> nối với <i>ように</i>; cần tách rạch ròi 2 vế: điều kiện <i>野球のこととなると</i> và trạng thái <i>人が変わったように</i>.<br><b>Đáp án dấu sao ★:</b> 4 (なると)",
           "id": 279
         },
         {
@@ -3878,7 +3878,7 @@ window.JLPT_DATA[10] = {
             3
           ],
           "correctStarOption": 1,
-          "explanation": "Thứ tự đúng: 難しい <b>[仕事も多く(2)] [★ 負担が(1)] [増える(4)] [ばかり(3)]</b> である。",
+          "explanation": "<b>Thứ tự đúng:</b> 年末を越したら忙しさが落ち着くと思っていたが、最近は難しい <b>[仕事も多く(2)] [★ 負担が(1)] [増える(4)] [ばかり(3)]</b> である。<br><b>Dịch nghĩa:</b> Tôi cứ nghĩ qua cuối năm thì sự bận rộn sẽ lắng xuống, thế nhưng dạo gần đây công việc khó cũng nhiều lên và gánh nặng chỉ ngày càng tăng thêm mà thôi.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• Trước chỗ trống là tính từ <i>難しい</i> (khó), cần một danh từ phù hợp đứng ngay sau để tạo thành cụm danh từ → <b>仕事も多く(2)</b> (<i>難しい仕事も多い</i>: công việc khó cũng nhiều).<br>• Tiếp theo là một mệnh đề song song nêu thực trạng với mẫu <i>V-るばかりだ</i> (chỉ toàn... / ngày càng... theo chiều hướng không mong muốn): chủ ngữ <b>負担が(1)</b> (ふたん: gánh nặng) + động từ <b>増える(4)</b> + <b>ばかり(3)</b> + <i>である</i>.<br>• <i>Bẫy cần tránh:</i> Đừng ghép <i>難しい負担</i> vì không tự nhiên bằng <i>難しい仕事</i>; đồng thời nhớ <i>V-るばかりだ</i> luôn kết câu trước <i>である</i>.<br><b>Đáp án dấu sao ★:</b> 1 (負担が)",
           "id": 280
         },
         {
@@ -3913,7 +3913,7 @@ window.JLPT_DATA[10] = {
             4
           ],
           "correctStarOption": 3,
-          "explanation": "Thứ tự đúng: 両親に <b>[仕事を辞めて(1)] [★ 大学院に(3)] [進学したいと(2)] [相談したところ(4)]</b>、私の考えを尊重してくれた。",
+          "explanation": "<b>Thứ tự đúng:</b> 両親に <b>[仕事を辞めて(1)] [★ 大学院に(3)] [進学したいと(2)] [相談したところ(4)]</b>、私の考えを尊重してくれた。<br><b>Dịch nghĩa:</b> Khi tôi bàn bạc với bố mẹ rằng mình muốn nghỉ việc để học lên cao học, bố mẹ đã tôn trọng suy nghĩ của tôi.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>V-たところ</i>: khi làm thử V thì... (dùng để kể lại kết quả xảy ra sau một hành động, đi với thì quá khứ <i>尊重してくれた</i>).<br>• Cấu trúc trích dẫn nội dung bàn bạc: <i>両親に「～」と相談したところ</i> → <b>相談したところ(4)</b> phải đứng cuối cụm để nối với vế sau.<br>• Nội dung muốn bàn bạc diễn tả theo trình tự thời gian: nghỉ việc trước rồi mới học lên cao học → <b>仕事を辞めて(1) + 大学院に(3) + 進学したいと(2)</b> (<i>大学院に進学する</i>: học lên cao học, dùng trợ từ <i>に</i> chỉ đích đến).<br>• <i>Bẫy cần tránh:</i> Chú ý cặp động từ và trợ từ cố định <i>大学院に＋進学したい</i> và trợ từ trích dẫn <i>と＋相談する</i>.<br><b>Đáp án dấu sao ★:</b> 3 (大学院に)",
           "id": 281
         },
         {
@@ -3948,7 +3948,7 @@ window.JLPT_DATA[10] = {
             1
           ],
           "correctStarOption": 2,
-          "explanation": "Thứ tự đúng: 住民が <b>[安心して(3)] [道路を(4)] [★ 利用できるように(2)] [してほしいものだ(1)]</b>。",
+          "explanation": "<b>Thứ tự đúng:</b> 来年歩道の整備を行う予定らしいが、早く住民が <b>[安心して(3)] [道路を(4)] [★ 利用できるように(2)] [してほしいものだ(1)]</b>。<br><b>Dịch nghĩa:</b> Nghe nói năm tới họ dự định sẽ tu sửa vỉa hè, nhưng tôi mong sao người dân có thể sớm sử dụng con đường một cách an tâm.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>～ようにしてほしい</i>: mong muốn/hy vọng rằng... (diễn đạt nguyện vọng của người nói đối với sự việc bên ngoài), kết hợp với <i>～ものだ</i> (cảm thán, mong mỏi tha thiết) → <b>利用できるように(2) + してほしいものだ(1)</b>.<br>• Chủ ngữ <i>住民が</i> thực hiện hành động sử dụng đường một cách an tâm: trạng ngữ <b>安心して(3)</b> + tân ngữ <b>道路を(4)</b> + động từ khả năng <b>利用できるように(2)</b>.<br>• <i>Bẫy cần tránh:</i> Nhận diện đúng mẫu <i>V-る（ khả năng ）ようにしてほしいものだ</i> để chốt 2 mảnh cuối là 2 và 1.<br><b>Đáp án dấu sao ★:</b> 2 (利用できるように)",
           "id": 282
         },
         {
@@ -3983,7 +3983,7 @@ window.JLPT_DATA[10] = {
             2
           ],
           "correctStarOption": 1,
-          "explanation": "Thứ tự đúng: <b>[詳しい事情を(3)] [聞いてから(4)] [★ でなければ(1)] [実行するかどうか(2)]</b> 決められません。",
+          "explanation": "<b>Thứ tự đúng:</b> 仕事の依頼があったが、<b>[詳しい事情を(3)] [聞いてから(4)] [★ でなければ(1)] [実行するかどうか(2)]</b> 決められません。<br><b>Dịch nghĩa:</b> Có lời mời nhận việc đấy, nhưng nếu không nghe rõ tình hình chi tiết trước thì tôi không thể quyết định xem có thực hiện hay không được.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• Mẫu ngữ pháp N2: <i>～てからでないと / ～てからでなければ ～ない</i> (nếu không làm A trước thì không thể làm B).<br>• Áp dụng vào câu: nghe tình hình chi tiết trước → <b>詳しい事情を(3) + 聞いてから(4) + でなければ(1)</b>.<br>• Vế sau <i>決められません</i> (không thể quyết định) cần tân ngữ là câu hỏi gián tiếp dạng <i>～かどうか</i> (có... hay không) → <b>実行するかどうか(2)</b> (じっこうする: thực hiện, tiến hành) đứng ngay trước <i>決められません</i>.<br>• <i>Bẫy cần tránh:</i> Không đặt <i>実行するかどうか</i> lên trước <i>聞いてから</i> vì người nói chưa biết nội dung việc cần quyết định là gì trước khi nghe giải thích.<br><b>Đáp án dấu sao ★:</b> 1 (でなければ)",
           "id": 283
         },
         {
@@ -4727,7 +4727,7 @@ window.JLPT_DATA[10] = {
             3
           ],
           "correctStarOption": 1,
-          "explanation": "Thứ tự đúng: 野球の <b>[ことと(2)] [なると(4)] [★ 人が変わった(1)] [ように(3)]</b> 話し始める。",
+          "explanation": "<b>Thứ tự đúng:</b> いつもは大人しい兄だが、野球の <b>[ことと(2)] [なると(4)] [★ 人が変わった(1)] [ように(3)]</b> 話し始める。<br><b>Dịch nghĩa:</b> Bình thường anh trai tôi rất điềm đạm, nhưng hễ nhắc đến chuyện bóng chày là anh ấy bắt đầu nói chuyện như thể biến thành một con người khác.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>N + のこととなると</i>: hễ nói đến chuyện N / hễ động đến N thì... Sau danh từ <i>野球の</i> cần nối với <b>ことと(2) + なると(4)</b>.<br>• <i>人が変わったように</i> (ひとがかわったように): như thể thành một người khác; đóng vai trò phó từ bổ nghĩa cho động từ <i>話し始める</i> ở cuối câu → <b>人が変わった(1) + ように(3)</b>.<br>• <i>Bẫy cần tránh:</i> Đảm bảo cụm <i>野球のこととなると</i> hoàn chỉnh trước khi mở sang cụm ví von <i>人が変わったように</i>.<br><b>Đáp án dấu sao ★:</b> 1 (人が変わった)",
           "id": 333
         },
         {
@@ -4797,7 +4797,7 @@ window.JLPT_DATA[10] = {
             4
           ],
           "correctStarOption": 3,
-          "explanation": "Thứ tự đúng: 両親に <b>[仕事を辞めて(1)] [★ 大学院に(3)] [進学したいと(2)] [相談したところ(4)]</b>、私の考えを尊重してくれた。",
+          "explanation": "<b>Thứ tự đúng:</b> 両親に <b>[仕事を辞めて(1)] [★ 大学院に(3)] [進学したいと(2)] [相談したところ(4)]</b>、私の考えを尊重してくれた。<br><b>Dịch nghĩa:</b> Khi tôi bàn bạc với bố mẹ rằng mình muốn nghỉ việc để học lên cao học, bố mẹ đã tôn trọng suy nghĩ của tôi.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>V-たところ</i>: sau khi làm V thì (nhận được kết quả)... Ở đây <i>両親に～と相談したところ</i> nối trực tiếp với kết quả <i>私の考えを尊重してくれた</i>.<br>• Nội dung lời bàn bạc nối theo trình tự hành động: nghỉ việc (<b>仕事を辞めて(1)</b>) → học lên cao học (<b>大学院に(3) + 進学したいと(2)</b>) → bàn bạc (<b>相談したところ(4)</b>).<br>• <i>Bẫy cần tránh:</i> Động từ <i>進学する</i> (học lên bậc cao hơn) luôn đi với trợ từ chỉ hướng/đích đến <i>に</i> (<i>大学院に進学する</i>).<br><b>Đáp án dấu sao ★:</b> 3 (大学院に)",
           "id": 335
         },
         {
@@ -4832,7 +4832,7 @@ window.JLPT_DATA[10] = {
             1
           ],
           "correctStarOption": 2,
-          "explanation": "Thứ tự đúng: <b>[安心して(3)] [道路を(4)] [★ 利用できるように(2)] [してほしいものだ(1)]</b>。",
+          "explanation": "<b>Thứ tự đúng:</b> 来年歩道の整備を行う予定らしいが、早く住民が <b>[安心して(3)] [道路を(4)] [★ 利用できるように(2)] [してほしいものだ(1)]</b>。<br><b>Dịch nghĩa:</b> Nghe nói năm tới có kế hoạch tu sửa vỉa hè, nhưng tôi mong sao người dân có thể sớm sử dụng con đường một cách an tâm.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• Mẫu câu thể hiện mong ước: <i>～ようにしてほしいものだ</i> (mong muốn sao cho có thể...; trong đó <i>ものだ</i> nhấn mạnh cảm xúc ước mong tự nhiên) → <b>利用できるように(2) + してほしいものだ(1)</b>.<br>• Chủ thể <i>住民が</i> đi với hành động <b>安心して(3) + 道路を(4) + 利用できるように(2)</b> (sử dụng con đường một cách an tâm).<br>• <i>Bẫy cần tránh:</i> Trợ từ <i>を</i> của <i>道路を</i> phải đi liền với ngoại động từ <i>利用する</i> (dạng khả năng <i>利用できる</i>).<br><b>Đáp án dấu sao ★:</b> 2 (利用できるように)",
           "id": 336
         },
         {
@@ -4867,7 +4867,7 @@ window.JLPT_DATA[10] = {
             2
           ],
           "correctStarOption": 4,
-          "explanation": "Thứ tự đúng: <b>[詳しい事情を(3)] [★ 聞いてから(4)] [でなければ(1)] [実行するかどうか(2)]</b> 決められません。",
+          "explanation": "<b>Thứ tự đúng:</b> 仕事の依頼があったが、<b>[詳しい事情を(3)] [★ 聞いてから(4)] [でなければ(1)] [実行するかどうか(2)]</b> 決められません。<br><b>Dịch nghĩa:</b> Có lời đề nghị công việc, nhưng nếu không hỏi rõ tình hình chi tiết trước thì tôi không thể quyết định xem có thực hiện hay không được.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• Ngữ pháp trọng tâm N2: <i>V-てからでなければ ～ない</i> (nếu chưa/không làm V trước thì không thể...). Từ đây xác định chuỗi nối chặt chẽ: <b>詳しい事情を(3) + 聞いてから(4) + でなければ(1)</b>.<br>• Mảnh còn lại <b>実行するかどうか(2)</b> (có thực hiện hay không) làm tân ngữ trực tiếp cho động từ phủ định khả năng ở cuối câu <i>決められません</i>.<br>• <i>Bẫy cần tránh:</i> Nhớ kỹ trật tự của mẫu <i>～てから＋でなければ</i> luôn đứng liền kề nhau.<br><b>Đáp án dấu sao ★:</b> 4 (聞いてから)",
           "id": 337
         },
         {

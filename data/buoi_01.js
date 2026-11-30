@@ -2121,7 +2121,7 @@ window.JLPT_DATA[1] = {
             4
           ],
           "correctStarOption": 2,
-          "explanation": "Thứ tự đúng: そのかばんを <b>[買おうか(3)] [買うまいか(1)] [★ 悩んだ(2)] [あげく(4)]</b>、結局、買わないことにした。<br><b>Cấu trúc:</b> VようかVまいか (nên làm hay không), Vたあげく (sau hồi lâu cân nhắc cuối cùng thì...).<br><b>Đáp án chọn:</b> 2"
+          "explanation": "<b>Thứ tự đúng:</b> そのかばんを <b>[買おうか(3)] [買うまいか(1)] [★ 悩んだ(2)] [あげく(4)]</b>、結局、買わないことにした。<br><b>Dịch nghĩa:</b> Sau một hồi phân vân không biết nên mua chiếc túi đó hay không, cuối cùng tôi đã quyết định không mua nữa.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>～ようか～まいか</i>: nên làm hay không nên làm (diễn tả sự phân vân giữa hai lựa chọn trái ngược). Động từ nhóm I 買う chia thể ý chí thành 買おうか, ghép với thể từ điển + まいか thành 買うまいか.<br>• <i>Vた＋あげく（に）</i>: sau một hồi lâu làm gì đó (thường là suy nghĩ, cãi vã, nỗ lực...) cuối cùng dẫn đến kết quả (thường mang sắc thái tiêu cực hoặc ngoài mong đợi).<br>• <i>～ことにした</i>: đã quyết định...<br>• <i>Logic ghép nối:</i> Sau tân ngữ そのかばんを cần cặp động từ đối lập 買おうか(3) → 買うまいか(1) để nêu nội dung băn khoăn. Tiếp theo nối với động từ 悩んだ(2) (chia thể た để kết hợp với mẫu câu) và chốt bằng あげく(4) dẫn sang kết quả phía sau dấu phẩy.<br><b>Đáp án dấu sao ★:</b> 2 (悩んだ)"
         },
         {
           "id": 167,
@@ -2156,7 +2156,7 @@ window.JLPT_DATA[1] = {
             3
           ],
           "correctStarOption": 1,
-          "explanation": "Thứ tự đúng: <b>[アメリカ(4)] [を(2)] [★ はじめ(1)] [世界の国々(3)]</b> がその国際会議に参加している。<br><b>Cấu trúc:</b> N1をはじめN2 (tiêu biểu là Mỹ cùng các nước trên thế giới).<br><b>Đáp án chọn:</b> 1"
+          "explanation": "<b>Thứ tự đúng:</b> <b>[アメリカ(4)] [を(2)] [★ はじめ(1)] [世界の国々(3)]</b> がその国際会議に参加している。<br><b>Dịch nghĩa:</b> Các quốc gia trên thế giới, tiêu biểu là Mỹ, đang tham gia vào hội nghị quốc tế đó.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>N1＋をはじめ（として）＋N2</i>: lấy N1 làm tiêu biểu/mở đầu, cùng với nhiều N2 khác (tiêu biểu là N1 và các N2...).<br>• <i>Logic ghép nối:</i> Ngay sau chỗ trống là trợ từ chủ ngữ が, nên mảnh cuối cùng phải là một danh từ chỉ tập thể rộng lớn: 世界の国々(3). Theo cấu trúc N1をはじめN2, ta đưa đối tượng tiêu biểu đứng trước là アメリカ(4) → trợ từ を(2) → はじめ(1) → rồi đến danh từ tổng quát 世界の国々(3).<br><b>Đáp án dấu sao ★:</b> 1 (はじめ)"
         },
         {
           "id": 168,
@@ -2191,7 +2191,7 @@ window.JLPT_DATA[1] = {
             2
           ],
           "correctStarOption": 4,
-          "explanation": "Thứ tự đúng: この製品は田中部長 <b>[を(1)] [リーダー(3)] [★ とした(4)] [プロジェクトチーム(2)]</b> で開発されました。<br><b>Cấu trúc:</b> AをBとしたC (nhóm dự án với trưởng nhóm là trưởng phòng Tanaka).<br><b>Đáp án chọn:</b> 4"
+          "explanation": "<b>Thứ tự đúng:</b> この製品は田中部長 <b>[を(1)] [リーダー(3)] [★ とした(4)] [プロジェクトチーム(2)]</b> で開発されました。<br><b>Dịch nghĩa:</b> Sản phẩm này đã được phát triển bởi nhóm dự án với Trưởng phòng Tanaka làm trưởng nhóm.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>A＋を＋B＋とする / とした＋N</i>: lấy A làm B / với A giữ vai trò là B (bổ nghĩa cho danh từ N phía sau).<br>• <i>Logic ghép nối:</i> Sau danh từ chỉ người 田中部長 (A) cần trợ từ を(1), tiếp theo là vai trò/chức danh リーダー(3) (B), rồi đến とした(4) để tạo thành cụm định ngữ bổ nghĩa cho danh từ chỉ tổ chức プロジェクトチーム(2) đứng ngay trước trợ từ で (chỉ chủ thể/phương tiện thực hiện).<br><b>Đáp án dấu sao ★:</b> 4 (とした)"
         },
         {
           "id": 169,
@@ -2226,7 +2226,7 @@ window.JLPT_DATA[1] = {
             1
           ],
           "correctStarOption": 3,
-          "explanation": "Thứ tự đúng: 林先生の本は難しすぎて、<b>[大学院生(2)] [で(4)] [★ さえ(3)] [理解するの(1)]</b> が大変だ。<br><b>Cấu trúc:</b> Nでさえ (ngay cả nghiên cứu sinh cao học cũng khó hiểu nổi).<br><b>Đáp án chọn:</b> 3"
+          "explanation": "<b>Thứ tự đúng:</b> 林先生の本は難しすぎて、<b>[大学院生(2)] [で(4)] [★ さえ(3)] [理解するの(1)]</b> が大変だ。<br><b>Dịch nghĩa:</b> Sách của thầy Hayashi khó quá mức, đến nỗi ngay cả nghiên cứu sinh cao học cũng thấy vất vả để hiểu được.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>N＋でさえ</i>: ngay cả N cũng... (đưa ra một ví dụ ở mức độ cao/ít ngờ tới để nhấn mạnh tính chất cực đoan của sự việc; chú ý trợ từ で đi cùng さえ khi nhấn mạnh chủ thể thực hiện).<br>• <i>Vる＋のが大変だ</i>: việc làm V rất vất vả, khó khăn.<br>• <i>Logic ghép nối:</i> Cuối câu là が大変だ nên mảnh đứng vị trí số 4 phải là cụm danh từ hóa 理解するの(1). Để chỉ đối tượng thực hiện việc \"hiểu\" ở mức độ cao nhằm làm nổi bật độ khó của sách, ta ghép 大学院生(2) + で(4) + さえ(3) đứng trước 理解するの(1).<br><b>Đáp án dấu sao ★:</b> 3 (さえ)"
         },
         {
           "id": 170,
@@ -2261,7 +2261,7 @@ window.JLPT_DATA[1] = {
             1
           ],
           "correctStarOption": 4,
-          "explanation": "Thứ tự đúng: 友達にお金を <b>[借りて(2)] [まで(3)] [★ 車を買う(4)] [必要(1)]</b> はない。<br><b>Cấu trúc:</b> Vてまで (đến mức phải vay tiền bạn để mua xe thì không cần thiết).<br><b>Đáp án chọn:</b> 4"
+          "explanation": "<b>Thứ tự đúng:</b> 友達にお金を <b>[借りて(2)] [まで(3)] [★ 車を買う(4)] [必要(1)]</b> はない。<br><b>Dịch nghĩa:</b> Không cần thiết phải làm đến mức vay tiền bạn bè để mua ô tô đâu.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>Vて＋まで</i>: làm đến mức (vượt quá giới hạn thông thường/cực đoan) để rồi làm hành động phía sau.<br>• <i>Vる＋必要（ひつよう）はない</i>: không cần thiết phải làm V.<br>• <i>Logic ghép nối:</i> Sau 友達にお金を phải là ngoại động từ tác động vào \"tiền\" là 借りて(2). Tiếp đó gắn trợ từ nhấn mạnh mức độ まで(3) (\"đến mức phải vay tiền\"). Mục đích của việc vay tiền là 車を買う(4), đồng thời cụm này bổ nghĩa trực tiếp cho danh từ 必要(1) để khớp với はない ở cuối câu.<br><b>Đáp án dấu sao ★:</b> 4 (車を買う)"
         },
         {
           "id": 171,
@@ -3004,7 +3004,7 @@ window.JLPT_DATA[1] = {
             2
           ],
           "correctStarOption": 4,
-          "explanation": "Thứ tự đúng: 物を置かない <b>[ようにする(3)] [だけで(1)] [★ 広く感じられる(4)] [ようになると(2)]</b> 本に書いてあった。<br><b>Đáp án chọn:</b> 4"
+          "explanation": "<b>Thứ tự đúng:</b> 狭い部屋でもテーブルの上に物を置かない <b>[ようにする(3)] [だけで(1)] [★ 広く感じられる(4)] [ようになると(2)]</b> 本に書いてあった。<br><b>Dịch nghĩa:</b> Trong sách có viết rằng ngay cả với căn phòng chật hẹp, chỉ cần tập thói quen không đặt đồ đạc lên bàn thôi là sẽ trở nên cảm thấy căn phòng rộng rãi hơn.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>Vない＋ようにする</i>: cố gắng, tập thói quen không làm V.<br>• <i>Vる＋だけで</i>: chỉ cần làm V thôi là...<br>• <i>広く感じられる（ひろくかんじられる）</i>: cảm thấy rộng rãi hơn (thể tự phát/khả năng của 感じる).<br>• <i>Vる＋ようになる</i>: trở nên (có sự biến đổi về trạng thái/cảm nhận).<br>• <i>Logic ghép nối:</i> Sau 物を置かない là ようにする(3) để hoàn chỉnh vế thói quen, nối tiếp bằng だけで(1) (\"chỉ cần làm thế thôi\"). Chú ý bẫy giữa ようにする(3) và ようになると(2): vì cuối câu có 本に書いてあった cần trợ từ trích dẫn と, nên ようになると(2) phải đứng cuối, nhận nội dung biến đổi là 広く感じられる(4) đứng ngay trước nó.<br><b>Đáp án dấu sao ★:</b> 4 (広く感じられる)"
         },
         {
           "id": 221,
@@ -3039,7 +3039,7 @@ window.JLPT_DATA[1] = {
             2
           ],
           "correctStarOption": 3,
-          "explanation": "Thứ tự đúng: 始めてから <b>[今日で1年たつのに(1)] [客の注文を間違えた(4)] [★ うえに(3)] [皿を割るという(2)]</b> ミスまでしてしまった。<br><b>Đáp án chọn:</b> 3"
+          "explanation": "<b>Thứ tự đúng:</b> レストランでアルバイトを始めてから <b>[今日で1年たつのに(1)] [客の注文を間違えた(4)] [★ うえに(3)] [皿を割るという(2)]</b> ミスまでしてしまった。<br><b>Dịch nghĩa:</b> Kể từ khi bắt đầu làm thêm ở nhà hàng tính đến hôm nay đã tròn 1 năm rồi vậy mà tôi lại nhầm đơn gọi món của khách, không những thế còn phạm phải lỗi là làm vỡ đĩa nữa.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>～のに</i>: mặc dù... nhưng lại... (chỉ sự tương phản, đáng trách hoặc đáng tiếc).<br>• <i>V（thể thường）＋うえに</i>: không những... mà còn / hơn nữa còn... (liệt kê thêm sự việc cùng chiều).<br>• <i>～という＋N</i>: cái (lỗi) là... / gọi là... (giải thích cụ thể nội dung cho danh từ N).<br>• <i>Logic ghép nối:</i> Sau 始めてから (\"kể từ khi bắt đầu\") nối với mốc thời gian 今日で1年たつのに(1). Tiếp theo nêu lỗi thứ nhất 客の注文を間違えた(4), nối tiếp bằng うえに(3) để bổ sung lỗi thứ hai, và dùng 皿を割るという(2) bổ nghĩa trực tiếp cho danh từ ミス ở cuối câu.<br><b>Đáp án dấu sao ★:</b> 3 (うえに)"
         },
         {
           "id": 222,
@@ -3074,7 +3074,7 @@ window.JLPT_DATA[1] = {
             3
           ],
           "correctStarOption": 1,
-          "explanation": "Thứ tự đúng: 差さずに <b>[帰ったせいか(4)] [治りかけていた(2)] [★ 風邪が(1)] [またひどくなって(3)]</b> 今朝からずっと鼻水が止まらない。<br><b>Đáp án chọn:</b> 1"
+          "explanation": "<b>Thứ tự đúng:</b> 大雨の中を傘を差さずに <b>[帰ったせいか(4)] [治りかけていた(2)] [★ 風邪が(1)] [またひどくなって(3)]</b> 今朝からずっと鼻水が止まらない。<br><b>Dịch nghĩa:</b> Có lẽ tại tôi đã đi về giữa trời mưa to mà không che ô nên cơn cảm vốn đang dần khỏi lại trở nặng hơn, khiến từ sáng nay nước mũi cứ chảy mãi không ngừng.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>Vた＋せいか</i>: có lẽ tại vì đã... (nêu nguyên nhân phỏng đoán dẫn đến kết quả không tốt).<br>• <i>Vます（bỏ ます）＋かける</i>: đang làm dở, sắp sửa (治りかける: đang dần khỏi).<br>• <i>～て、…</i>: nối tiếp nguyên nhân/diễn biến dẫn đến kết quả phía sau.<br>• <i>Logic ghép nối:</i> Sau 傘を差さずに (\"không che ô\") phải là động từ di chuyển 帰ったせいか(4) để khép lại mệnh đề nguyên nhân. Vế kết quả cần chủ ngữ là 風邪が(1) được bổ nghĩa bởi định ngữ đứng ngay trước nó là 治りかけていた(2), và cuối cùng là vị ngữ またひどくなって(3) nối với tình trạng chảy nước mũi ở cuối câu.<br><b>Đáp án dấu sao ★:</b> 1 (風邪が)"
         },
         {
           "id": 223,
@@ -3144,7 +3144,7 @@ window.JLPT_DATA[1] = {
             4
           ],
           "correctStarOption": 2,
-          "explanation": "Thứ tự đúng: 準備には <b>[最低でも(3)] [二日はかかるだろうと思われたが(1)] [★ 多くのボランティアの方の協力で(2)] [一日で終わったので(4)]</b> スケジュールに余裕ができた。<br><b>Đáp án chọn:</b> 2"
+          "explanation": "<b>Thứ tự đúng:</b> イベントの準備には <b>[最低でも(3)] [二日はかかるだろうと思われたが(1)] [★ 多くのボランティアの方の協力で(2)] [一日で終わったので(4)]</b> スケジュールに余裕ができた。<br><b>Dịch nghĩa:</b> Công tác chuẩn bị cho sự kiện ban đầu được cho là ít nhất cũng phải mất hai ngày, nhưng nhờ sự hợp tác của nhiều tình nguyện viên nên đã hoàn thành trong một ngày, giúp lịch trình có thêm thời gian dư dả.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>最低でも（さいていでも）</i>: ít nhất cũng, tối thiểu là.<br>• <i>～だろうと思われたが</i>: vốn đã được dự đoán/cho là sẽ..., nhưng... (tạo sự tương phản với thực tế).<br>• <i>N＋で（nhờ có N）＋～ので（vì nên）</i>: nêu nguyên nhân thuận lợi dẫn đến kết quả tích cực.<br>• <i>Logic ghép nối:</i> Sau 準備には cần phó từ ước lượng mức tối thiểu 最低でも(3) đi cặp với khoảng thời gian 二日はかかるだろうと思われたが(1). Sau liên từ が là diễn biến thực tế đối lập: nhờ phương tiện/sự hỗ trợ 多くのボランティアの方の協力で(2) mà hoàn tất sớm 一日で終わったので(4), dẫn sang hệ quả スケジュールに余裕ができた.<br><b>Đáp án dấu sao ★:</b> 2 (多くのボランティアの方の協力で)"
         },
         {
           "id": 225,

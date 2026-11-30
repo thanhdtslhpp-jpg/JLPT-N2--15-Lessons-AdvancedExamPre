@@ -3217,7 +3217,7 @@ window.JLPT_DATA[8] = {
             1
           ],
           "correctStarOption": 2,
-          "explanation": "Thứ tự: <b>あいさつする(3) という(4) ★ような(2) 身近な(1)</b> ことから. Chọn 2."
+          "explanation": "<b>Thứ tự đúng:</b> 後輩「先輩、職場を楽しくするためにはどうすればいいでしょうか。」<br>先輩「そうだね。まずみんなに <b>あいさつする(3) という(4) ★ような(2) 身近な(1)</b> ことから始めたらどう？」<br><b>Dịch nghĩa:</b> Đàn em: \"Tiền bối ơi, để làm cho nơi làm việc trở nên vui vẻ thì nên làm thế nào ạ?\"<br>Tiền bối: \"Ừ nhỉ. Trước tiên em thử bắt đầu từ những việc gần gũi như là chào hỏi mọi người xem sao?\"<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>Vる + というような + N</i>: những việc đại loại như là V.<br>• <i>身近（みぢか）なこと</i>: những việc gần gũi, thiết thực xung quanh.<br>• <i>Bước 1:</i> Sau đối tượng みんなに (với mọi người) cần động từ hành động <i>あいさつする(3)</i> (chào hỏi mọi người).<br>• <i>Bước 2 & 3:</i> Nối cụm nêu ví dụ tiêu biểu <i>という(4)</i> + <i>ような(2)</i> (như là việc...).<br>• <i>Bước 4:</i> Cụm というような bổ nghĩa cho tính từ đuôi na <i>身近な(1)</i>, rồi ghép tiếp với danh từ こと ở sau (身近なことから).<br><b>Đáp án dấu sao ★:</b> <b>2. ような</b>"
         },
         {
           "id": 240,
@@ -3252,7 +3252,7 @@ window.JLPT_DATA[8] = {
             2
           ],
           "correctStarOption": 4,
-          "explanation": "Thứ tự: スポーツを <b>したいと(3) いったときに(1) ★やらせて(4) やりたい(2)</b> と思ったが. Chọn 4."
+          "explanation": "<b>Thứ tự đúng:</b> この子がスポーツを <b>したいと(3) いったときに(1) ★やらせて(4) やりたい(2)</b> と思ったが、来年受験なのでがまんさせた。<br><b>Dịch nghĩa:</b> Khi đứa trẻ này nói rằng muốn chơi thể thao, tôi đã muốn cho nó chơi, nhưng vì sang năm thi cử nên đành bắt nó nhịn.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>Vたいと言（い）う</i>: nói rằng muốn làm V.<br>• <i>Vさせてやる</i>: cho phép (ai đó dưới mình) làm V (thể sai khiến + てやる; gắn たい thành させてやりたい: muốn cho phép làm).<br>• <i>Bước 1:</i> Sau スポーツを (thể thao) là mong muốn của đứa trẻ: <i>したいと(3)</i>.<br>• <i>Bước 2:</i> Theo sau と là động từ trích dẫn lời nói <i>いったときに(1)</i> (khi đứa trẻ nói rằng...).<br>• <i>Bước 3 & 4:</i> Suy nghĩ của người lớn khi nghe vậy là muốn cho con chơi, ghép thể sai khiến <i>やらせて(4)</i> + bổ trợ <i>やりたい(2)</i> (muốn cho nó chơi) trước と思ったが.<br><b>Đáp án dấu sao ★:</b> <b>4. やらせて</b>"
         },
         {
           "id": 241,
@@ -3287,7 +3287,7 @@ window.JLPT_DATA[8] = {
             1
           ],
           "correctStarOption": 3,
-          "explanation": "Thứ tự: 愛する人のため <b>なら(2) どんな(4) ★くるしみに(3) だって(1)</b> 負けない. Chọn 3."
+          "explanation": "<b>Thứ tự đúng:</b> マンガの世界では「愛する人のため <b>なら(2) どんな(4) ★くるしみに(3) だって(1)</b> 負けない」という主人公が活躍する。<br><b>Dịch nghĩa:</b> Trong thế giới truyện tranh, thường có những nhân vật chính tỏa sáng với tuyên ngôn: \"Nếu là vì người mình yêu thì dù là nỗi khổ đau nào tôi cũng sẽ không chịu thua.\"<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>N + なら</i>: nếu là vì N (giả định nhấn mạnh mục đích).<br>• <i>どんな + N + にだって（負けない）</i>: bất kể là N nào đi nữa cũng (không thua).<br>• <i>Bước 1:</i> Danh từ 愛する人のため nối ngay với trợ từ giả định <i>なら(2)</i> (nếu là vì người yêu).<br>• <i>Bước 2:</i> Mở đầu cụm nhấn mạnh toàn phần bằng nghi vấn từ <i>どんな(4)</i> (bất kỳ... nào).<br>• <i>Bước 3:</i> Danh từ đi sau どんな và khớp với động từ 負けない (không thua trước cái gì) là <i>くるしみに(3)</i> (nỗi khổ đau).<br>• <i>Bước 4:</i> Thêm trợ từ nhấn mạnh <i>だって(1)</i> (dù là...) ngay sau くるしみに để tạo thành くるしみにだって負けない.<br><b>Đáp án dấu sao ★:</b> <b>3. くるしみに</b>"
         },
         {
           "id": 242,
@@ -3322,7 +3322,7 @@ window.JLPT_DATA[8] = {
             2
           ],
           "correctStarOption": 4,
-          "explanation": "Thứ tự: 名前を書く <b>だけ(3) 書いて(1) ★住所はどこかと(4) 聞かれたら(2)</b>. Chọn 4."
+          "explanation": "<b>Thứ tự đúng:</b> A「入国カードに日本での住所を書くことになってるけど、ホテルの住所知ってる？」<br>B「えっ？名前しか知らないけど、どうしよう。」<br>A「じゃあ、ホテルの名前を書く <b>だけ(3) 書いて(1) ★住所はどこかと(4) 聞かれたら(2)</b> 住所までは知らないって言えばいいよ。」<br><b>Dịch nghĩa:</b> A: \"Theo quy định phải ghi địa chỉ ở Nhật vào tờ khai nhập cảnh đấy, cậu có biết địa chỉ khách sạn không?\"<br>B: \"Ủa? Tớ chỉ biết tên thôi, làm sao bây giờ?\"<br>A: \"Vậy thì cứ viết mỗi tên khách sạn vào thôi, rồi nếu bị hỏi địa chỉ ở đâu thì cứ bảo là không biết đến tận địa chỉ là được.\"<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>Vる + だけ + Vて</i>: cứ làm V tạm đến mức đó thôi đã (cách nói nhấn mạnh làm tối thiểu phần biết).<br>• <i>～かと聞（き）かれる</i>: bị hỏi là có phải/ở đâu... không.<br>• <i>Bước 1 & 2:</i> Sau ホテルの名前を書く, ghép cấu trúc lặp động từ <i>だけ(3)</i> + <i>書いて(1)</i> (cứ viết phần tên khách sạn thôi đã).<br>• <i>Bước 3:</i> Chuyển sang tình huống giả định bị hỏi: nội dung câu hỏi là <i>住所はどこかと(4)</i> (địa chỉ ở đâu).<br>• <i>Bước 4:</i> Nối với bị động giả định <i>聞かれたら(2)</i> (nếu bị hỏi thì) để dẫn sang lời khuyên 言えばいいよ ở cuối.<br><b>Đáp án dấu sao ★:</b> <b>4. 住所はどこかと</b>"
         },
         {
           "id": 243,
@@ -3357,7 +3357,7 @@ window.JLPT_DATA[8] = {
             2
           ],
           "correctStarOption": 3,
-          "explanation": "Thứ tự: <b>いろいろな子供がいる(1) のだから(4) ★甘いものが嫌いな(3) 子供がいた(2)</b> としても. Chọn 3."
+          "explanation": "<b>Thứ tự đúng:</b> 子どもは甘いものが好きだといいますが <b>いろいろな子供がいる(1) のだから(4) ★甘いものが嫌いな(3) 子供がいた(2)</b> としてもおかしくはない。<br><b>Dịch nghĩa:</b> Người ta thường nói trẻ con thích đồ ngọt, nhưng vì có nhiều kiểu trẻ em khác nhau nên giả sử có đứa trẻ ghét đồ ngọt thì cũng chẳng có gì lạ.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>～のだから</i>: bởi vì... (nêu lý do mang tính hiển nhiên, thuyết phục).<br>• <i>～としても</i>: giả sử có... đi chăng nữa thì cũng...<br>• <i>Bước 1 & 2:</i> Sau vế nhượng bộ いいますが, nêu thực tế làm căn cứ lý lẽ bằng <i>いろいろな子供がいる(1)</i> + <i>のだから(4)</i> (vì có rất nhiều kiểu trẻ em khác nhau nên...).<br>• <i>Bước 3:</i> Mở đầu vế kết luận đối lập với \"thích đồ ngọt\" bằng định ngữ <i>甘いものが嫌いな(3)</i> (ghét đồ ngọt).<br>• <i>Bước 4:</i> Kết hợp với <i>子供がいた(2)</i> để nối vào としてもおかしくはない (dù có đứa trẻ như vậy cũng không có gì kỳ lạ).<br><b>Đáp án dấu sao ★:</b> <b>3. 甘いものが嫌いな</b>"
         },
         {
           "id": 244,

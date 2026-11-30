@@ -657,7 +657,7 @@ window.JLPT_DATA[9] = {
           ],
           "correctAnswer": 1,
           "correctStarOption": 1,
-          "explanation": "Thứ tự đúng: さんざん(4) 迷った(3) ★あげく(1) 何も(2) 買わずに帰った。<br><b>Cấu trúc:</b> Vた + あげく（に）: sau khi đắn đo mãi cuối cùng lại...<br><b>Đáp án: 1</b>."
+          "explanation": "<b>Thứ tự đúng:</b> 先ほど訪れた客は、どれにするか <b>さんざん(4) 迷った(3) ★あげく(1) 何も(2)</b> 買わずに帰った。<br><b>Dịch nghĩa:</b> Vị khách ghé thăm lúc nãy sau khi đắn đo mãi xem nên chọn cái nào, cuối cùng lại chẳng mua gì mà đi về.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>Vた + あげく（に）</i>: sau khi làm V rất lâu/vất vả, rốt cuộc kết quả lại... (thường mang kết quả không tốt hoặc ngoài ý muốn).<br>• <i>さんざん</i>: hết sức, rất nhiều, mãi (thường đi với động từ mang sắc thái tiêu cực/mệt mỏi như 迷う - phân vân).<br>• <i>Bước 1:</i> Phó từ <i>さんざん(4)</i> (rất lâu/mãi) bổ nghĩa cho hành động phân vân.<br>• <i>Bước 2:</i> Động từ đi cùng là <i>迷った(3)</i> (đã phân vân, chia thể た để nối ngữ pháp).<br>• <i>Bước 3:</i> Nối mẫu câu N2 <i>あげく(1)</i> ngay sau 迷った để diễn tả kết cục.<br>• <i>Bước 4:</i> Phía sau là 買わずに帰った (về mà không mua), nên đặt đại từ phủ định <i>何も(2)</i> ở cuối để tạo thành 何も買わずに.<br><b>Đáp án dấu sao ★:</b> <b>1. あげく</b>"
         },
         {
           "id": 46,
@@ -693,7 +693,7 @@ window.JLPT_DATA[9] = {
           ],
           "correctAnswer": 1,
           "correctStarOption": 1,
-          "explanation": "Thứ tự đúng: こんなに(2) つらい(4) ★思いをする(1) くらいなら(3)。<br><b>Cấu trúc:</b> 〜くらいなら: thà... còn hơn phải chịu khổ sở thế này.<br><b>Đáp án: 1</b>."
+          "explanation": "<b>Thứ tự đúng:</b> 薬を飲んで、 <b>こんなに(2) つらい(4) ★思いをする(1) くらいなら(3)</b> もうこれ以上やせなくてもいい。<br><b>Dịch nghĩa:</b> Nếu phải uống thuốc rồi chịu đựng cảm giác khổ sở thế này, thì thà không cần gầy thêm nữa còn hơn.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>Vる + くらいなら</i>: nếu phải làm đến mức V thì thà... còn hơn (bày tỏ thái độ không muốn chấp nhận tình huống ở vế trước).<br>• <i>つらい思いをする</i>: chịu đựng cảm giác đau khổ/khó chịu.<br>• <i>Bước 1:</i> Phó từ chỉ mức độ <i>こんなに(2)</i> (đến mức này) đứng đầu để nhấn mạnh tính từ.<br>• <i>Bước 2:</i> Tính từ được nhấn mạnh là <i>つらい(4)</i> (khổ sở, vất vả).<br>• <i>Bước 3:</i> Cụm こんなにつらい bổ nghĩa cho danh từ trong quán ngữ <i>思いをする(1)</i> (trải qua cảm giác...).<br>• <i>Bước 4:</i> Nối cấu trúc <i>くらいなら(3)</i> vào cuối để liên kết với vế sau もうこれ以上やせなくてもいい.<br><b>Đáp án dấu sao ★:</b> <b>1. 思いをする</b>"
         },
         {
           "id": 47,
@@ -729,7 +729,7 @@ window.JLPT_DATA[9] = {
           ],
           "correctAnswer": 4,
           "correctStarOption": 4,
-          "explanation": "Thứ tự đúng: 何としてでも(3) 生で(2) ★見たかったので(4) 並んで(1)。<br><b>Đáp án: 4</b>."
+          "explanation": "<b>Thứ tự đúng:</b> この試合は <b>何としてでも(3) 生で(2) ★見たかったので(4) 並んで(1)</b> チケットを買うことにした。<br><b>Dịch nghĩa:</b> Trận đấu này tôi muốn xem trực tiếp bằng mọi giá, nên đã quyết định xếp hàng để mua vé.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>何としてでも（なんとしてでも）</i>: bằng mọi giá, dù thế nào đi nữa.<br>• <i>生で（なまで）</i>: trực tiếp (xem trực tiếp tại sân/hội trường).<br>• <i>Bước 1:</i> Phó từ bày tỏ quyết tâm <i>何としてでも(3)</i> đặt đầu cụm để nhấn mạnh ý chí.<br>• <i>Bước 2:</i> Cách thức xem là <i>生で(2)</i> (xem trực tiếp).<br>• <i>Bước 3:</i> Động từ nêu mong muốn và lý do là <i>見たかったので(4)</i> (vì rất muốn xem nên...).<br>• <i>Bước 4:</i> Sau lý do nên đặt hành động phương tiện <i>並んで(1)</i> (xếp hàng) để nối trơn tru với チケットを買うことにした.<br><b>Đáp án dấu sao ★:</b> <b>4. 見たかったので</b>"
         },
         {
           "id": 48,
@@ -765,7 +765,7 @@ window.JLPT_DATA[9] = {
           ],
           "correctAnswer": 3,
           "correctStarOption": 3,
-          "explanation": "Thứ tự đúng: 少子化や(2) 長引く不況(4) ★といった(3) 数々の問題(1)。<br><b>Đáp án: 3</b>."
+          "explanation": "<b>Thứ tự đúng:</b> 日本社会は、 <b>少子化や(2) 長引く不況(4) ★といった(3) 数々の問題(1)</b> を抱えている。<br><b>Dịch nghĩa:</b> Xã hội Nhật Bản đang ôm lấy hàng loạt vấn đề như là tình trạng ít con và suy thoái kinh tế kéo dài.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>N1 や N2 といった + N chung</i>: hàng loạt N như là N1, N2... (liệt kê ví dụ tiêu biểu).<br>• <i>長引（ながび）く不況（ふきょう）</i>: sự suy thoái kinh tế kéo dài.<br>• <i>Bước 1:</i> Liệt kê ví dụ thứ nhất kèm trợ từ や: <i>少子化や(2)</i>.<br>• <i>Bước 2:</i> Ví dụ thứ hai nối tiếp là <i>長引く不況(4)</i>.<br>• <i>Bước 3:</i> Dùng cấu trúc dẫn ví dụ <i>といった(3)</i> để gom hai ví dụ lại làm định ngữ.<br>• <i>Bước 4:</i> Danh từ tổng hợp nhận định ngữ là <i>数々の問題(1)</i> (hàng loạt vấn đề) để khớp với を抱えている ở cuối câu.<br><b>Đáp án dấu sao ★:</b> <b>3. といった</b>"
         },
         {
           "id": 49,
@@ -801,7 +801,7 @@ window.JLPT_DATA[9] = {
           ],
           "correctAnswer": 1,
           "correctStarOption": 1,
-          "explanation": "Thứ tự đúng: ストレス社会を(3) 生きぬく(2) ★ために(1) 必要な(4)。<br><b>Đáp án: 1</b>."
+          "explanation": "<b>Thứ tự đúng:</b> この本には、 <b>ストレス社会を(3) 生きぬく(2) ★ために(1) 必要な(4)</b> ことが述べられている。<br><b>Dịch nghĩa:</b> Trong cuốn sách này có trình bày những điều cần thiết để sống sót vượt qua xã hội đầy áp lực.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>Vる + ために必要な + N</i>: N cần thiết để làm V.<br>• <i>生（い）きぬく</i>: sống sót vượt qua (khó khăn, thử thách đến cùng).<br>• <i>Bước 1:</i> Tân ngữ đi với trợ từ を là <i>ストレス社会を(3)</i> (xã hội căng thẳng).<br>• <i>Bước 2:</i> Ngoại động từ tác động lên tân ngữ đó là <i>生きぬく(2)</i> (sống vượt qua).<br>• <i>Bước 3:</i> Nối cấu trúc chỉ mục đích <i>ために(1)</i> ngay sau động từ thể từ điển 生きぬく.<br>• <i>Bước 4:</i> Cuối cùng đặt tính từ đuôi na <i>必要な(4)</i> để bổ nghĩa trực tiếp cho danh từ こと phía sau (必要なことが述べられている).<br><b>Đáp án dấu sao ★:</b> <b>1. ために</b>"
         },
         {
           "id": 50,
@@ -2685,7 +2685,7 @@ window.JLPT_DATA[9] = {
             1
           ],
           "correctStarOption": 2,
-          "explanation": "Thứ tự đúng: 母の <b>[ように(3)] [1日も欠かさず(4)] [★ 毎朝お弁当を作る(2)] [ことは(1)]</b>、私にはとてもできないだろう。<br><b>Dịch nghĩa:</b> Việc sáng nào cũng làm cơm hộp không nghỉ một ngày nào như mẹ thì tôi chắc chắn không thể làm nổi.",
+          "explanation": "<b>Thứ tự đúng:</b> 母の <b>[ように(3)] [1日も欠かさず(4)] [★ 毎朝お弁当を作る(2)] [ことは(1)]</b>、私にはとてもできないだろう。<br><b>Dịch nghĩa:</b> Việc sáng nào cũng làm cơm hộp mà không nghỉ một ngày nào như mẹ thì tôi chắc chắn không thể làm nổi đâu.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>N + のように</i>: giống như N (danh từ 母 đi với trợ từ の bắt buộc nối trực tiếp với <b>ように(3)</b>).<br>• <i>1日も欠かさず</i> (いちにちもかかさず): không thiếu/không nghỉ dù chỉ 1 ngày; bổ nghĩa cho động từ <i>作る</i> → <b>1日も欠かさず(4) + 毎朝お弁当を作る(2)</b>.<br>• Cụm động từ đứng trước danh từ hóa <i>こと</i> để làm chủ đề với trợ từ <i>は</i> đối chiếu với <i>私には～できない</i> → <b>毎朝お弁当を作る(2) + ことは(1)</b>.<br>• <i>Bẫy cần tránh:</i> Đừng tách rời <i>母の</i> với <i>ように</i> (nhầm thành <i>母のことは</i> sẽ sai nghĩa vì vế sau nói về hành động tự làm, không phải nói về mẹ).<br><b>Đáp án dấu sao ★:</b> 2 (毎朝お弁当を作る)",
           "id": 199
         },
         {
@@ -2720,7 +2720,7 @@ window.JLPT_DATA[9] = {
             3
           ],
           "correctStarOption": 1,
-          "explanation": "Thứ tự đúng: 仕事がうまくいっているのは、<b>[いつも(2)] [協力してくれる(4)] [★ 仲間の(1)] [おかげで(3)]</b>、僕一人の力ではない。<br><b>Dịch nghĩa:</b> Công việc tiến triển thuận lợi là nhờ vào những người đồng nghiệp luôn giúp đỡ tôi, chứ không phải nhờ sức lực của một mình tôi.",
+          "explanation": "<b>Thứ tự đúng:</b> 仕事がうまくいっているのは、<b>[いつも(2)] [協力してくれる(4)] [★ 仲間の(1)] [おかげで(3)]</b>、僕一人の力ではない。<br><b>Dịch nghĩa:</b> Việc công việc tiến triển thuận lợi là nhờ có những người đồng nghiệp luôn giúp đỡ, chứ không phải do sức lực của một mình tôi.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>～おかげで</i>: nhờ vào... (biểu thị nguyên nhân tích cực, đứng cuối cụm nguyên nhân trước dấu phẩy để nối với vế sau <i>僕一人の力ではない</i>).<br>• Danh từ đứng trước <i>おかげで</i> phải có trợ từ <i>の</i> (hoặc thể thông thường), ở đây có <b>仲間の(1) + おかげで(3)</b>.<br>• Phó từ <i>いつも</i> bổ nghĩa cho động từ <i>協力してくれる</i> (きょうりょくしてくれる: giúp đỡ/hợp tác cho tôi), và cả cụm định ngữ này bổ nghĩa cho danh từ <i>仲間</i> (なかま: đồng nghiệp) → <b>いつも(2) + 協力してくれる(4) + 仲間の(1)</b>.<br>• <i>Bẫy cần tránh:</i> Không đặt <i>いつも</i> trước <i>仲間の</i> mà phải đặt trước động từ <i>協力してくれる</i>.<br><b>Đáp án dấu sao ★:</b> 1 (仲間の)",
           "id": 200
         },
         {
@@ -2755,7 +2755,7 @@ window.JLPT_DATA[9] = {
             3
           ],
           "correctStarOption": 4,
-          "explanation": "Thứ tự đúng: 彼女に本当のことを言って <b>[悲しませるより(2)] [ましだと思って(1)] [★ つい(4)] [嘘をついて(3)]</b> しまった。<br><b>Dịch nghĩa:</b> Nghĩ rằng nói dối còn hơn là nói thật khiến cô ấy buồn nên tôi đã lỡ nói dối mất rồi.",
+          "explanation": "<b>Thứ tự đúng:</b> 彼女に本当のことを言って <b>[悲しませるより(2)] [ましだと思って(1)] [★ つい(4)] [嘘をついて(3)]</b> しまった。<br><b>Dịch nghĩa:</b> Vì nghĩ rằng nói dối còn đỡ tệ hơn là nói thật để làm cô ấy buồn, nên tôi đã lỡ nói dối mất rồi.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>V-るよりましだ</i>: thà... còn hơn là... / còn đỡ hơn là... (cấu trúc so sánh lựa chọn ít tệ hơn). Sau <i>言って</i> (nói thật) là hệ quả <i>悲しませる</i> (làm buồn - thể sai khiến của 悲しむ) → <b>悲しませるより(2) + ましだと思って(1)</b>.<br>• Phó từ <i>つい</i> (lỡ, vô tình) đi cùng cấu trúc <i>V-てしまう</i> ở cuối câu (<i>しまった</i>) để diễn tả hành động lỡ làm ngoài ý muốn → <b>つい(4) + 嘘をついて(3)</b> (うそをつく: nói dối) + <i>しまった</i>.<br>• <i>Bẫy cần tránh:</i> Phải nhận ra cặp <i>つい～てしまった</i> ở cuối câu để đặt <b>嘘をついて(3)</b> sát ngay trước <i>しまった</i>.<br><b>Đáp án dấu sao ★:</b> 4 (つい)",
           "id": 201
         },
         {
@@ -2790,7 +2790,7 @@ window.JLPT_DATA[9] = {
             1
           ],
           "correctStarOption": 3,
-          "explanation": "Thứ tự đúng: <b>[必ず(2)] [といって(4)] [★ いい(3)] [ほど(1)]</b> (～といってもいいほど: đến mức có thể nói là chắc chắn...).<br><b>Dịch nghĩa:</b> Họ của tôi khó đọc đến mức có thể nói là hễ gặp người mới lần đầu là chắc chắn bị hỏi 'Đọc thế nào vậy ạ?'.",
+          "explanation": "<b>Thứ tự đúng:</b> 私の名字は読み方が難しく、<b>[必ず(2)] [といって(4)] [★ いい(3)] [ほど(1)]</b> 初めて会う人には「どう読むんですか。」と聞かれる。<br><b>Dịch nghĩa:</b> Họ của tôi có cách đọc khó đến mức có thể nói rằng hễ là người mới gặp lần đầu thì chắc chắn sẽ hỏi \"Đọc như thế nào vậy ạ?\".<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• Cụm cố định JLPT N2: <i>必ずといっていいほど</i> (かならずといっていいほど): gần như chắc chắn / đến mức có thể nói là chắc chắn... (kết hợp từ mẫu <i>～といってもいい</i> / <i>～といっていいほど</i>: đến mức có thể nói là...).<br>• Theo đúng trật tự cố định của thành ngữ ngữ pháp: <b>必ず(2) + といって(4) + いい(3) + ほど(1)</b>.<br>• <i>Bẫy cần tránh:</i> Lưu ý chữ <i>ほど</i> đứng cuối cụm để biểu thị mức độ cho vế sau <i>聞かれる</i>, không đặt <i>必ず</i> sau <i>ほど</i> (vì nếu tách <i>必ず</i> ra sau <i>ほど</i> thì cụm <i>といっていいほど</i> sẽ thiếu vế đứng trước <i>と</i>).<br><b>Đáp án dấu sao ★:</b> 3 (いい)",
           "id": 202
         },
         {

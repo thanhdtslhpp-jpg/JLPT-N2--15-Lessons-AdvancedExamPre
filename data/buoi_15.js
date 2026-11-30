@@ -1942,7 +1942,7 @@ window.JLPT_DATA[15] = {
             1
           ],
           "correctStarOption": 3,
-          "explanation": "<b>Thứ tự:</b> 確認(2) さえ(4) <b>★しておけば(3)</b> こんなことに(1).<br><b>Cấu trúc:</b> ～さえ～ば (giá mà chỉ cần... thì đã không ra nông nỗi này).",
+          "explanation": "<b>Thứ tự đúng:</b> あの時、事前に <b>[確認(2)] [さえ(4)] [★ しておけば(3)] [こんなことに(1)]</b> はならなかったのに、本当に申し訳ありません。<br><b>Dịch nghĩa:</b> Lúc đó, giá mà chỉ cần xác nhận trước đi thì đã không xảy ra nông nỗi như thế này rồi, tôi thực sự vô cùng xin lỗi.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>N + さえ + Vておけば</i>: giá mà chỉ cần làm sẵn N trước thì... (<i>さえ～ば</i> diễn tả điều kiện tối thiểu, thường đi với hối tiếc ở quá khứ).<br>• <i>こんなことにはならない</i>: không trở thành chuyện như thế này.<br>• <b>Logic ghép câu:</b> Sau trạng từ <i>「事前に」</i> (trước đó/sẵn từ trước), cần một danh động từ nên chọn <i>確認(2)</i> (xác nhận). Trợ từ nhấn mạnh điều kiện <i>さえ(4)</i> gắn ngay sau danh từ <i>確認</i> để nối với động từ điều kiện làm sẵn <i>しておけば(3)</i> thành <i>確認さえしておけば</i>. Mảnh cuối cùng bắt buộc là <i>こんなことに(1)</i> vì kết hợp với <i>はならなかったのに</i> ở phần sau tạo thành cụm cố định <i>こんなことにはならなかったのに</i>.<br><b>Đáp án dấu sao ★:</b> <b>3. しておけば</b>",
           "id": 123
         },
         {
@@ -1977,7 +1977,7 @@ window.JLPT_DATA[15] = {
             4
           ],
           "correctStarOption": 3,
-          "explanation": "<b>Thứ tự:</b> したい(2) と思うことは(1) <b>★やらせて(3)</b> やりたい(4).<br><b>Dịch:</b> Là cha mẹ, điều gì con muốn làm thì cũng muốn cho con làm.",
+          "explanation": "<b>Thứ tự đúng:</b> 親としては、子どもが <b>[したい(2)] [と思うことは(1)] [★ やらせて(3)] [やりたい(4)]</b> ものだ。<br><b>Dịch nghĩa:</b> Là bậc làm cha mẹ, điều gì mà con cái nghĩ là muốn làm thì cũng đều muốn cho con được làm.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>～としては</i>: với tư cách là...<br>• <i>V-(さ)せてやる</i>: cho phép người dưới (con cái) làm V; chuyển sang thể mong muốn thành <i>V-(さ)せてやりたい</i> (muốn cho con làm).<br>• <i>～ものだ</i>: vốn dĩ là, thường là (diễn tả tâm lý tự nhiên, phổ biến của cha mẹ).<br>• <b>Logic ghép câu:</b> Sau chủ ngữ của mệnh đề phụ <i>「子どもが」</i> (con cái), động từ tương ứng là <i>したい(2)</i> (muốn làm). Động từ này nối với phần trích dẫn chủ đề <i>と思うことは(1)</i> (những điều con nghĩ là muốn làm thì...). Hai mảnh còn lại ghép thành cụm vị ngữ sai khiến <i>やらせて(3)</i> + <i>やりたい(4)</i> (muốn cho phép làm) — chú ý bẫy đảo ngược <i>やりたい</i> lên trước <i>やらせて</i> là sai ngữ pháp, vì trợ động từ mong muốn <i>～たい</i> luôn đứng sau động từ sai khiến <i>やらせる</i>.<br><b>Đáp án dấu sao ★:</b> <b>3. やらせて</b>",
           "id": 124
         },
         {
@@ -2047,7 +2047,7 @@ window.JLPT_DATA[15] = {
             3
           ],
           "correctStarOption": 1,
-          "explanation": "<b>Thứ tự:</b> 2台(4) だけ(2) <b>★の(1)</b> ところ(3) — 2台だけのところを見ると (Nhìn cảnh chỉ có 2 chiếc xe đạp thì có vẻ mọi người chưa đến đủ).",
+          "explanation": "<b>Thứ tự đúng:</b> 自転車が <b>[2台(4)] [だけ(2)] [★ の(1)] [ところ(3)]</b> を見ると、まだ全員来ていないようだ。<br><b>Dịch nghĩa:</b> Nhìn vào tình cảnh chỉ có 2 chiếc xe đạp (đang dựng ở đây) thì có vẻ như mọi người vẫn chưa đến đủ.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>～ところを見ると</i>: nhìn vào cảnh tượng/tình huống... thì thấy có vẻ...<br>• <i>N + だけ + の + ところ</i>: trạng thái/cảnh tượng chỉ có N (cần trợ từ <i>の</i> để cụm danh từ bổ nghĩa cho danh từ <i>ところ</i>).<br>• <b>Logic ghép câu:</b> Sau chủ ngữ <i>「自転車が」</i> (xe đạp), lượng từ đếm xe tương ứng phải đi ngay sau là <i>2台(4)</i> (2 chiếc). Giới hạn số lượng bằng trợ từ <i>だけ(2)</i> thành <i>2台だけ</i> (chỉ có 2 chiếc). Để nối cụm danh từ này với danh từ <i>ところ(3)</i> đứng trước <i>を見ると</i>, bắt buộc phải có trợ từ <i>の(1)</i> ở giữa tạo thành <i>2台だけのところ</i>.<br><b>Đáp án dấu sao ★:</b> <b>1. の</b>",
           "id": 126
         },
         {
@@ -2082,7 +2082,7 @@ window.JLPT_DATA[15] = {
             3
           ],
           "correctStarOption": 3,
-          "explanation": "<b>Thứ tự:</b> まさか(2) 会社の社長になる(4) とは(1) <b>★ずいぶん(3)</b>.<br><b>Dịch:</b> Không ngờ cậu ấy lại trở thành giám đốc công ty, thật bất ngờ quá nhỉ.",
+          "explanation": "<b>Thứ tự đúng:</b> A「子どものころあんなにおとなしかった彼が <b>[まさか(2)] [会社の社長になる(4)] [とは(1)] [★ ずいぶん(3)]</b> 驚かされたね。」<br>B「そうだね。きっと努力したんだろうね。」<br><b>Dịch nghĩa:</b> A: \"Cậu ấy hồi nhỏ hiền lành nhút nhát thế mà không ngờ lại trở thành giám đốc công ty, thật làm mình ngạc nhiên quá đi mất.\"<br>B: \"Đúng thế nhỉ. Chắc hẳn cậu ấy đã nỗ lực nhiều lắm.\"<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>まさか～とは</i>: thật không ngờ rằng lại... (phó từ <i>まさか</i> thường hô ứng với <i>とは</i> biểu thị sự kinh ngạc).<br>• <i>ずいぶん + 驚かされた（おどろかされた）</i>: bị làm cho hết sức ngạc nhiên.<br>• <b>Logic ghép câu:</b> Sau chủ ngữ <i>「彼が」</i> (cậu ấy), phó từ cảm thán <i>まさか(2)</i> (không ngờ/chẳng lẽ nào) mở đầu vế bất ngờ, đi kèm với mệnh đề <i>会社の社長になる(4)</i> (trở thành giám đốc công ty). Tiếp theo, dùng <i>とは(1)</i> để khép lại vế ngạc nhiên. Cuối cùng, phó từ chỉ mức độ <i>ずいぶん(3)</i> (rất, vô cùng) đứng ngay trước động từ <i>驚かされたね</i> ở cuối câu để bổ nghĩa cho mức độ ngạc nhiên.<br><b>Đáp án dấu sao ★:</b> <b>3. ずいぶん</b>",
           "id": 127
         },
         {
@@ -3290,7 +3290,7 @@ window.JLPT_DATA[15] = {
             2
           ],
           "correctStarOption": 3,
-          "explanation": "<b>Thứ tự:</b> まるで(4) 芸術家(1) <b>★である(3)</b> かのような(2).<br><b>Cấu trúc:</b> まるで～であるかのような (cứ như thể là nghệ sĩ vậy).",
+          "explanation": "<b>Thứ tự đúng:</b> あの子はまだ小学生なのに、 <b>[まるで(4)] [芸術家(1)] [★ である(3)] [かのような(2)]</b> 絵をかく。<br><b>Dịch nghĩa:</b> Đứa bé đó vẫn chỉ mới là học sinh tiểu học thế mà lại vẽ những bức tranh cứ như thể là của một nghệ sĩ thực thụ vậy.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>まるで～かのような + N</i>: cứ như thể là... vậy (phó từ ví von <i>まるで</i> đi cặp với <i>かのような</i>).<br>• <i>芸術家（げいじゅつか）である</i>: là nghệ sĩ (khi nối danh từ với <i>かのような</i> trong văn viết/trang trọng thường chèn <i>である</i> ở giữa).<br>• <b>Logic ghép câu:</b> Sau <i>「なのに、」</i> (thế mà), phó từ so sánh <i>まるで(4)</i> (cứ như thể) đứng đầu cụm, theo sau là danh từ được ví von <i>芸術家(1)</i> (nghệ sĩ). Vì <i>かのような(2)</i> không đứng trực tiếp sau danh từ trần, ta cần hệ từ dạng từ điển <i>である(3)</i> làm cầu nối giữa <i>芸術家</i> và <i>かのような</i>, tạo thành cụm định ngữ <i>まるで芸術家であるかのような</i> bổ nghĩa cho danh từ <i>絵</i> phía sau.<br><b>Đáp án dấu sao ★:</b> <b>3. である</b>",
           "id": 209
         },
         {
@@ -3325,7 +3325,7 @@ window.JLPT_DATA[15] = {
             4
           ],
           "correctStarOption": 1,
-          "explanation": "<b>Thứ tự:</b> 説明を(2) 聞いて(3) <b>★みない(1)</b> ことには(4).<br><b>Cấu trúc:</b> ～てみないことには～ない (nếu chưa nghe thử thì chưa thể nói trước được).",
+          "explanation": "<b>Thứ tự đúng:</b> 多くの人がその案に賛成しているようだが、くわしく <b>[説明を(2)] [聞いて(3)] [★ みない(1)] [ことには(4)]</b> 何とも言えない。<br><b>Dịch nghĩa:</b> Có vẻ như nhiều người đang tán thành phương án đó, nhưng nếu chưa thử nghe giải thích chi tiết thì cũng chưa thể nói trước được điều gì.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>～てみないことには～ない</i>: nếu chưa thử làm... thì không thể... (diễn tả điều kiện cần thiết trước khi đưa ra kết luận; ở đây vế sau là <i>何とも言えない</i> - chưa thể nói gì được).<br>• <b>Logic ghép câu:</b> Sau phó từ <i>「くわしく」</i> (một cách chi tiết), ta cần tân ngữ và động từ tương ứng là <i>説明を(2)</i> (lời giải thích) đi với <i>聞いて(3)</i> (nghe). Tiếp theo, thể <i>て</i> kết hợp với trợ động từ phủ định <i>みない(1)</i> thành <i>聞いてみない</i> (chưa nghe thử), rồi ghép với đuôi điều kiện <i>ことには(4)</i> ở cuối để hoàn thành cấu trúc <i>～てみないことには</i> nối trực tiếp vào <i>何とも言えない</i>.<br><b>Đáp án dấu sao ★:</b> <b>1. みない</b>",
           "id": 210
         },
         {
@@ -3395,7 +3395,7 @@ window.JLPT_DATA[15] = {
             3
           ],
           "correctStarOption": 1,
-          "explanation": "<b>Thứ tự:</b> 持って(2) <b>★きた(1)</b> ときに(4) 限って(3).<br><b>Cấu trúc:</b> ～ときに限って (cứ đúng lúc mang ô theo thì trời lại nắng).",
+          "explanation": "<b>Thứ tự đúng:</b> A「今朝の予報で雨が降るって言ってたけど、いい天気ですね。」<br>B「ぼくが傘を <b>[持って(2)] [★ きた(1)] [ときに(4)] [限って(3)]</b> 晴れるんだから。」<br><b>Dịch nghĩa:</b> A: \"Dự báo thời tiết sáng nay nói là trời sẽ mưa mà giờ lại nắng đẹp quá nhỉ.\"<br>B: \"Cứ đúng những lúc tôi mang theo ô thì trời lại nắng lên đấy chứ.\"<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>～ときに限って（にかぎって）</i>: cứ đúng vào lúc... thì lại... (diễn tả sự trùng hợp trớ trêu, éo le trái với mong đợi).<br>• <i>持ってくる（もってくる）</i>: mang theo đến.<br>• <b>Logic ghép câu:</b> Sau <i>「ぼくが傘を」</i> (tôi ... ô), động từ đi liền phải là <i>持って(2)</i> nối với trợ động từ chỉ hướng <i>きた(1)</i> thành <i>持ってきた</i> (đã mang theo đến). Cụm động từ này bổ nghĩa cho danh từ chỉ thời điểm <i>ときに(4)</i> (vào lúc), rồi gắn tiếp <i>限って(3)</i> ngay sau để tạo thành mẫu ngữ pháp <i>～ときに限って</i> dẫn vào <i>晴れるんだから</i>.<br><b>Đáp án dấu sao ★:</b> <b>1. きた</b>",
           "id": 212
         },
         {
@@ -3430,7 +3430,7 @@ window.JLPT_DATA[15] = {
             2
           ],
           "correctStarOption": 3,
-          "explanation": "<b>Thứ tự:</b> 安い(4) 旅行プラン(1) <b>★を作ること(3)</b> にかけては(2).<br><b>Cấu trúc:</b> ～にかけては (nói về mặt lập kế hoạch du lịch giá rẻ thì giỏi hơn ai hết).",
+          "explanation": "<b>Thứ tự đúng:</b> 旅行に慣れている山本くんは、 <b>[安い(4)] [旅行プラン(1)] [★ を作ること(3)] [にかけては(2)]</b> だれよりもうまい。<br><b>Dịch nghĩa:</b> Anh Yamamoto vốn quen đi du lịch rồi, nên nói về khoản lên kế hoạch du lịch giá rẻ thì anh ấy giỏi hơn bất kỳ ai.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>～にかけては</i>: về mặt..., nói đến lĩnh vực... thì (thường đi với nhận xét vượt trội như <i>だれよりもうまい</i> - giỏi hơn ai hết).<br>• <i>旅行プランを作る</i>: lập kế hoạch du lịch.<br>• <b>Logic ghép câu:</b> Trước hết, tính từ <i>安い(4)</i> (giá rẻ) phải đứng trước bổ nghĩa cho danh từ <i>旅行プラン(1)</i> (kế hoạch du lịch). Sau đó, cụm danh từ này đóng vai trò tân ngữ nên nối với <i>を作ること(3)</i> (việc lập kế hoạch...). Cuối cùng, cấu trúc <i>にかけては(2)</i> gắn sau danh từ hóa <i>こと</i> để kết nối tự nhiên với vế đánh giá năng lực <i>だれよりもうまい</i> ở cuối câu.<br><b>Đáp án dấu sao ★:</b> <b>3. を作ること</b>",
           "id": 213
         }
       ]
@@ -4098,7 +4098,7 @@ window.JLPT_DATA[15] = {
             2
           ],
           "correctStarOption": 3,
-          "explanation": "<b>Thứ tự:</b> こちらに(4) お見え(1) <b>★の(3)</b> 予定(2).<br><b>Dịch:</b> Ngày mai trưởng phòng Tanaka có lịch đến đây ạ.",
+          "explanation": "<b>Thứ tự đúng:</b> 社長「明日の予定は？」<br>部下「はい。明日はサクラ商事の田中部長が <b>[こちらに(4)] [お見え(1)] [★ の(3)] [予定(2)]</b> でございますが、いかが致しましょうか。」<br><b>Dịch nghĩa:</b> Giám đốc: \"Lịch trình ngày mai thế nào?\"<br>Cấp dưới: \"Dạ vâng. Ngày mai Trưởng phòng Tanaka của công ty thương mại Sakura dự kiến sẽ đến bên mình ạ, không biết chúng ta nên sắp xếp thế nào ạ?\"<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>お見え（おみえ）</i>: cách nói tôn kính ngữ của <i>来る</i> (đến), có thể dùng như danh từ trong cụm <i>お見えになる</i> hoặc <i>お見えの予定</i>.<br>• <i>こちら</i>: phía chúng tôi / bên này (cách nói lịch sự của <i>ここ</i>).<br>• <i>～予定でございます</i>: dự kiến / có lịch trình là...<br>• <b>Logic ghép câu:</b> Sau chủ ngữ <i>「田中部長が」</i>, ta cần cụm chỉ địa điểm/phương hướng nên chọn <i>こちらに(4)</i> (đến bên này). Đi với phương hướng <i>に</i> là tôn kính ngữ chỉ việc đến nơi <i>お見え(1)</i>. Vì <i>お見え</i> là danh từ, để bổ nghĩa cho danh từ <i>予定(2)</i> đứng ngay trước <i>でございますが</i>, bắt buộc phải chèn trợ từ <i>の(3)</i> ở giữa tạo thành <i>お見えの予定</i>.<br><b>Đáp án dấu sao ★:</b> <b>3. の</b>",
           "id": 258
         },
         {
@@ -4133,7 +4133,7 @@ window.JLPT_DATA[15] = {
             3
           ],
           "correctStarOption": 1,
-          "explanation": "<b>Thứ tự:</b> 平気で(2) 遊んでいられる(4) <b>★のは(1)</b> 田中さんぐらい(3).<br><b>Cấu trúc:</b> ～のは～ぐらいのものだ (chỉ có mỗi anh Tanaka mới...).",
+          "explanation": "<b>Thứ tự đúng:</b> こんなに大変な時期に <b>[平気で(2)] [遊んでいられる(4)] [★ のは(1)] [田中さんぐらい(3)]</b> のものだ。<br><b>Dịch nghĩa:</b> Vào thời điểm khó khăn vất vả thế này mà vẫn có thể thản nhiên đi chơi được thì chắc chỉ có mỗi anh Tanaka mà thôi.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>平気で（へいきで）</i>: một cách thản nhiên, tỉnh bơ như không có chuyện gì.<br>• <i>～のは～ぐらいのものだ</i>: chỉ có mỗi... mới là... thôi (nhấn mạnh trường hợp cá biệt duy nhất, thường mang sắc thái kinh ngạc hoặc phê phán nhẹ).<br>• <b>Logic ghép câu:</b> Sau cụm thời gian <i>「こんなに大変な時期に」</i>, phó từ trạng thái <i>平気で(2)</i> (thản nhiên) đứng trước bổ nghĩa cho động từ khả năng <i>遊んでいられる(4)</i> (có thể chơi bời được). Tiếp theo, dùng trợ từ danh hóa <i>のは(1)</i> để biến cả cụm động từ trên thành chủ ngữ, rồi ghép với <i>田中さんぐらい(3)</i> ở vị trí cuối cùng nhằm nối khít vào <i>のものだ</i> ở phần sau.<br><b>Đáp án dấu sao ★:</b> <b>1. のは</b>",
           "id": 259
         },
         {
@@ -4168,7 +4168,7 @@ window.JLPT_DATA[15] = {
             4
           ],
           "correctStarOption": 2,
-          "explanation": "<b>Thứ tự:</b> 帰って来ず(3) 心配したが(1) <b>★警察に連絡せずに(2)</b> すんで(4).<br><b>Cấu trúc:</b> ～ずにすむ (thoát khỏi việc phải làm gì).",
+          "explanation": "<b>Thứ tự đúng:</b> 娘が夜遅くまで <b>[帰って来ず(3)] [心配したが(1)] [★ 警察に連絡せずに(2)] [すんで(4)]</b> ほっとした。<br><b>Dịch nghĩa:</b> Con gái tôi đến tận đêm khuya vẫn chưa về làm tôi lo lắng lắm, nhưng may mà không đến mức phải báo cảnh sát nên tôi đã thở phào nhẹ nhõm.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>V-ず</i> (<i>帰って来ず・かえってこず</i>): không làm V rồi... (dạng nối vế phủ định tương đương <i>～ないで</i> trong văn viết; chú ý <i>来る</i> chia thành <i>来ず</i>).<br>• <i>V-ずにすむ</i> (<i>すんで</i>): thoát khỏi việc phải làm V, không cần đến mức phải làm V.<br>• <i>ほっとする</i>: thở phào nhẹ nhõm.<br>• <b>Logic ghép câu:</b> Sau <i>「娘が夜遅くまで」</i> (con gái đến tận đêm khuya mà...), động từ tiếp nối hợp nghĩa là <i>帰って来ず(3)</i> (không về nhà). Sự việc này là nguyên nhân dẫn đến hành động <i>心配したが(1)</i> (đã lo lắng nhưng...). Sau liên từ nghịch tiếp <i>が</i>, vế kết quả nhẹ nhõm dùng cấu trúc cố định <i>～ずにすむ</i>: ghép <i>警察に連絡せずに(2)</i> với <i>すんで(4)</i> rồi nối trực tiếp vào <i>ほっとした</i>.<br><b>Đáp án dấu sao ★:</b> <b>2. 警察に連絡せずに</b>",
           "id": 260
         },
         {
@@ -4203,7 +4203,7 @@ window.JLPT_DATA[15] = {
             4
           ],
           "correctStarOption": 1,
-          "explanation": "<b>Thứ tự:</b> どんなに(3) 苦しいか(2) <b>★経験したことのない人(1)</b> は(4).<br><b>Dịch:</b> Người chưa từng trải qua thì không thể hiểu bệnh của anh ấy đau đớn thế nào đâu.",
+          "explanation": "<b>Thứ tự đúng:</b> 彼の病気が <b>[どんなに(3)] [苦しいか(2)] [★ 経験したことのない人(1)] [は(4)]</b> 分からないだろう。<br><b>Dịch nghĩa:</b> Căn bệnh của anh ấy đau đớn đến nhường nào thì có lẽ những người chưa từng trải qua sẽ không thể nào hiểu được đâu.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>どんなに～か</i>: biết bao nhiêu / đến mức nào (tạo thành câu hỏi gián tiếp đi với động từ nhận thức như <i>分かる</i>).<br>• <i>経験したことのない人</i>: người chưa từng trải qua (trong mệnh đề định ngữ, trợ từ <i>が</i> của <i>ことがない</i> thường chuyển thành <i>の</i>).<br>• <b>Logic ghép câu:</b> Sau <i>「彼の病気が」</i> (căn bệnh của anh ấy), cần hoàn thành ngay cụm nghi vấn gián tiếp bằng phó từ mức độ <i>どんなに(3)</i> (đến mức nào) đi với tính từ <i>苦しいか(2)</i> (đau đớn thế nào). Sau đó mới đặt chủ thể của động từ <i>分からないだろう</i> ở cuối câu là <i>経験したことのない人(1)</i> (người chưa từng trải qua) kèm trợ từ chủ đề <i>は(4)</i>.<br><b>Đáp án dấu sao ★:</b> <b>1. 経験したことのない人</b>",
           "id": 261
         },
         {
@@ -4238,7 +4238,7 @@ window.JLPT_DATA[15] = {
             4
           ],
           "correctStarOption": 1,
-          "explanation": "<b>Thứ tự:</b> とっくに(2) 結婚している(3) <b>★ものと(1)</b> ばかり(4).<br><b>Cấu trúc:</b> ～ものとばかり思っていた (cứ đinh ninh rằng...).",
+          "explanation": "<b>Thứ tự đúng:</b> 彼は、彼女はもう <b>[とっくに(2)] [結婚している(3)] [★ ものと(1)] [ばかり(4)]</b> 思っていた。<br><b>Dịch nghĩa:</b> Anh ấy cứ đinh ninh rằng cô ấy đã kết hôn từ lâu lắm rồi.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>とっくに</i>: từ lâu rồi (thường đi kèm với <i>もう</i> để nhấn mạnh sự việc đã xảy ra rất lâu trước đó).<br>• <i>～ものとばかり思っていた</i>: cứ tưởng chắc chắn rằng / cứ đinh ninh rằng... (thường ngụ ý thực tế trái ngược với suy nghĩ đó).<br>• <b>Logic ghép câu:</b> Sau <i>「彼女はもう」</i> (cô ấy đã...), phó từ <i>とっくに(2)</i> (từ lâu rồi) đứng ngay sau <i>もう</i> để bổ nghĩa cho động từ trạng thái <i>結婚している(3)</i> (đã kết hôn). Tiếp đó là cụm ngữ pháp cố định <i>ものと(1)</i> đi trước <i>ばかり(4)</i> nối thẳng vào <i>思っていた</i> — lưu ý tránh nhầm đảo <i>ばかり</i> lên trước <i>ものと</i> vì cấu trúc chuẩn luôn là <i>ものとばかり思う</i>.<br><b>Đáp án dấu sao ★:</b> <b>1. ものと</b>",
           "id": 262
         },
         {
@@ -4981,7 +4981,7 @@ window.JLPT_DATA[15] = {
             1
           ],
           "correctStarOption": 2,
-          "explanation": "<b>Thứ tự:</b> さすが(3) 世界でいちばん(4) <b>★使われている(2)</b> だけ(1).<br><b>Cấu trúc:</b> さすが～だけのことはある (đúng là xứng đáng với danh hiệu...).",
+          "explanation": "<b>Thứ tự đúng:</b> A社のパソコンは本当に使いやすい。 <b>[さすが(3)] [世界でいちばん(4)] [★ 使われている(2)] [だけ(1)]</b> のことはある。<br><b>Dịch nghĩa:</b> Máy tính của công ty A thực sự rất dễ sử dụng. Quả nhiên là xứng đáng với danh hiệu được sử dụng nhiều nhất trên thế giới.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>さすが～だけのことはある</i>: quả nhiên là xứng đáng với việc... / đúng là danh bất hư truyền (phó từ <i>さすが</i> hô ứng với đuôi <i>だけのことはある</i>).<br>• <b>Logic ghép câu:</b> Mở đầu câu khen ngợi bằng phó từ <i>さすが(3)</i> (quả nhiên là). Tiếp theo, cụm chỉ mức độ <i>世界でいちばん(4)</i> (nhất trên thế giới) đứng trước bổ nghĩa cho động từ bị động <i>使われている(2)</i> (được sử dụng). Cuối cùng, gắn <i>だけ(1)</i> để ghép khít với phần <i>のことはある</i> ở cuối câu thành <i>だけのことはある</i>.<br><b>Đáp án dấu sao ★:</b> <b>2. 使われている</b>",
           "id": 312
         },
         {
@@ -5016,7 +5016,7 @@ window.JLPT_DATA[15] = {
             3
           ],
           "correctStarOption": 1,
-          "explanation": "<b>Thứ tự:</b> ごちそうになった(4) ばかりか(2) <b>★おみやげ(1)</b> まで(3).<br><b>Cấu trúc:</b> ～ばかりか～まで (không chỉ được đãi bữa tối mà còn được nhận quà mang về).",
+          "explanation": "<b>Thứ tự đúng:</b> 昨日、上司の家を訪問したら、夕食を <b>[ごちそうになった(4)] [ばかりか(2)] [★ おみやげ(1)] [まで(3)]</b> いただいた。<br><b>Dịch nghĩa:</b> Hôm qua khi đến thăm nhà cấp trên, tôi không những được thết đãi bữa tối mà thậm chí còn được tặng cả quà mang về nữa.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>～ばかりか～まで</i>: không chỉ... mà thậm chí còn... (diễn tả mức độ tăng tiến ngoài mong đợi).<br>• <i>ごちそうになる</i>: được chiêu đãi (cách nói lịch sự/khiêm nhường).<br>• <b>Logic ghép câu:</b> Sau tân ngữ <i>「夕食を」</i> (bữa tối), động từ tương ứng là <i>ごちそうになった(4)</i> (được thết đãi). Tiếp theo gắn liên từ tăng tiến <i>ばかりか(2)</i> (không những...). Vế tăng tiến tiếp theo là danh từ <i>おみやげ(1)</i> (quà mang về) đi kèm trợ từ nhấn mạnh <i>まで(3)</i> (đến cả... cũng) nối trực tiếp với khiêm nhường ngữ <i>いただいた</i>.<br><b>Đáp án dấu sao ★:</b> <b>1. おみやげ</b>",
           "id": 313
         },
         {
@@ -5051,7 +5051,7 @@ window.JLPT_DATA[15] = {
             1
           ],
           "correctStarOption": 3,
-          "explanation": "<b>Thứ tự:</b> 混んでさえ(2) <b>★いなければ(3)</b> 途中で休憩(4) しても(1).<br><b>Cấu trúc:</b> ～てさえいなければ (miễn là đường cao tốc không bị tắc thì...).",
+          "explanation": "<b>Thứ tự đúng:</b> 高速道路が <b>[混んでさえ(2)] [★ いなければ(3)] [途中で休憩(4)] [しても(1)]</b> 4時間くらいで到着できると思います。<br><b>Dịch nghĩa:</b> Miễn là đường cao tốc không bị tắc, thì cho dù có nghỉ ngơi dọc đường đi nữa tôi nghĩ chúng ta vẫn có thể đến nơi trong khoảng 4 tiếng.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>～てさえいなければ</i>: miễn là không đang... (phủ định giả định của <i>～てさえいれば</i>: chèn trợ từ <i>さえ</i> vào giữa động từ thể <i>て</i> và <i>いなければ</i>).<br>• <i>～ても</i>: cho dù có... đi nữa.<br>• <b>Logic ghép câu:</b> Sau chủ ngữ <i>「高速道路が」</i> (đường cao tốc), động từ phù hợp nhất là <i>混んでさえ(2)</i> (tắc đường) kết hợp ngay với trợ động từ phủ định giả định <i>いなければ(3)</i> thành cấu trúc <i>混んでさえいなければ</i> (miễn là không bị kẹt xe). Tiếp theo là vế nhượng bộ <i>途中で休憩(4)</i> (nghỉ giữa đường) nối với <i>しても(1)</i> (cho dù có nghỉ thì vẫn...) dẫn vào vế sau.<br><b>Đáp án dấu sao ★:</b> <b>3. いなければ</b>",
           "id": 314
         },
         {
@@ -5086,7 +5086,7 @@ window.JLPT_DATA[15] = {
             1
           ],
           "correctStarOption": 2,
-          "explanation": "<b>Thứ tự:</b> する(3) <b>★しないに(2)</b> かかわらず(4) 必ず(1).<br><b>Cấu trúc:</b> Vる・Vないにかかわらず (bất kể có tham gia hay không).",
+          "explanation": "<b>Thứ tự đúng:</b> A「いつまでにお返事をすればいいですか。」<br>B「参加 <b>[する(3)] [★ しないに(2)] [かかわらず(4)] [必ず(1)]</b> 来週の土曜日までにお返事をください。」<br><b>Dịch nghĩa:</b> A: \"Tôi phải trả lời trước khi nào thì được ạ?\"<br>B: \"Bất kể là có tham gia hay không tham gia, nhất định hãy phản hồi cho tôi chậm nhất là đến thứ Bảy tuần sau nhé.\"<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>Vる・Vないにかかわらず</i>: bất kể có V hay không V (luôn dùng cặp khẳng định + phủ định của cùng một động từ trước <i>にかかわらず</i>).<br>• <i>必ず（かならず）</i>: nhất định (thường đi với câu yêu cầu, mệnh lệnh <i>～てください</i>).<br>• <b>Logic ghép câu:</b> Sau danh động từ <i>「参加」</i> (tham gia), ghép cặp khẳng định và phủ định <i>する(3)</i> + <i>しないに(2)</i> (có tham gia hay không) rồi nối ngay với <i>にかかわらず</i> (ở đây <i>に</i> nằm ở cuối mảnh 2) là <i>かかわらず(4)</i>. Cuối cùng, phó từ <i>必ず(1)</i> (nhất định) đứng đầu vế yêu cầu để nhấn mạnh cho cụm <i>来週の土曜日までにお返事をください</i>.<br><b>Đáp án dấu sao ★:</b> <b>2. しないに</b>",
           "id": 315
         },
         {
@@ -5121,7 +5121,7 @@ window.JLPT_DATA[15] = {
             4
           ],
           "correctStarOption": 1,
-          "explanation": "<b>Thứ tự:</b> がんばった(2) <b>★かい(1)</b> があって(3) やっと(4).<br><b>Cấu trúc:</b> ～かいがあって (nhờ công sức cố gắng bao năm...).",
+          "explanation": "<b>Thứ tự đúng:</b> 長年 <b>[がんばった(2)] [★ かい(1)] [があって(3)] [やっと(4)]</b> 教師の試験に合格することができた。<br><b>Dịch nghĩa:</b> Bõ công nỗ lực suốt nhiều năm trời, cuối cùng tôi cũng đã có thể thi đỗ kỳ thi giáo viên.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>Vた + かいがあって</i>: nhờ công sức đã V / bõ công đã V nên... (kết quả tốt đẹp đạt được xứng đáng với nỗ lực bỏ ra).<br>• <i>やっと</i>: cuối cùng thì cũng... (đi với kết quả đạt được sau nhiều vất vả).<br>• <b>Logic ghép câu:</b> Sau trạng từ thời gian <i>「長年」</i> (nhiều năm), cần động từ quá khứ <i>がんばった(2)</i> (đã cố gắng) để bổ nghĩa cho danh từ <i>かい(1)</i> (công sức/giá trị), rồi nối với <i>があって(3)</i> tạo thành cụm hoàn chỉnh <i>がんばったかいがあって</i> (bõ công đã cố gắng). Cuối cùng, phó từ <i>やっと(4)</i> (cuối cùng cũng) đứng đầu vế kết quả ngay trước cụm <i>教師の試験に合格することができた</i>.<br><b>Đáp án dấu sao ★:</b> <b>1. かい</b>",
           "id": 316
         },
         {
@@ -5899,7 +5899,7 @@ window.JLPT_DATA[15] = {
             3
           ],
           "correctStarOption": 1,
-          "explanation": "<b>Thứ tự:</b> どれに(2) しようか(4) <b>★迷った(1)</b> あげく(3).<br><b>Cấu trúc:</b> Vたあげく (sau một hồi phân vân cuối cùng chẳng mua gì).",
+          "explanation": "<b>Thứ tự đúng:</b> 服を買いに行ったが、どれに(2) しようか(4) <b>★ 迷った(1)</b> あげく(3) 何も買わなかった。<br><b>Dịch nghĩa:</b> Tôi đã đi mua quần áo, nhưng sau một hồi phân vân không biết nên chọn cái nào thì cuối cùng lại chẳng mua gì cả.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>- <i>～あげく（に）</i> (Vた / Nの + あげく): sau một hồi làm gì đó (thường tốn nhiều thời gian, công sức hoặc do dự), cuối cùng dẫn đến một kết quả không như ý hoặc tiêu cực.<br>- <i>どれにしようか迷う（まよう）</i>: phân vân xem nên chọn cái nào (<i>～にする</i>: chọn, quyết định chọn; <i>～ようか</i>: tự hỏi/do dự).<br>- <b>Cách nối:</b> Sau dấu phẩy cần bắt đầu cụm nghi vấn gián tiếp <i>どれに(2) + しようか(4)</i> (\"nên chọn cái nào\"). Cụm câu hỏi này đi trực tiếp trước động từ <i>迷った(1)</i> (phân vân điều gì). Cuối cùng, động từ thể た <i>迷った</i> kết hợp với <i>あげく(3)</i> để dẫn sang kết quả tiêu cực phía sau là <i>何も買わなかった</i>.<br><b>Đáp án dấu sao ★:</b> 1 (迷った)",
           "id": 367
         },
         {
@@ -5934,7 +5934,7 @@ window.JLPT_DATA[15] = {
             2
           ],
           "correctStarOption": 3,
-          "explanation": "<b>Thứ tự:</b> 思ったら(4) 暑すぎて(1) <b>★ランニング(3)</b> どころじゃ(2).<br><b>Cấu trúc:</b> ～どころじゃなくなった.",
+          "explanation": "<b>Thứ tự đúng:</b> やっと梅雨が明けて、ようやく外で運動できると 思ったら(4) 暑すぎて(1) <b>★ ランニング(3)</b> どころじゃ(2) なくなった。<br><b>Dịch nghĩa:</b> Cuối cùng mùa mưa cũng dứt, tôi vừa mới nghĩ rằng rốt cuộc đã có thể ra ngoài vận động rồi thì trời lại nóng quá mức, khiến cho chẳng còn tâm trạng đâu mà chạy bộ nữa.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>- <i>～と思ったら（とおもったら）</i>: vừa mới nghĩ rằng / cứ tưởng là... thì (ngay sau đó xảy ra tình huống trái ngược hoặc ngoài dự kiến).<br>- <i>～すぎる</i> (<i>暑すぎて</i> - あつすぎて): quá nóng đến mức... (diễn tả nguyên nhân dẫn đến kết quả ở vế sau).<br>- <i>N + どころではない / どころじゃなくなる</i>: không còn ở trong tình trạng, tâm trạng hay điều kiện để làm N nữa (tình thế không cho phép).<br>- <b>Cách nối:</b> Trước chỗ trống kết thúc bằng trợ từ trích dẫn <i>と</i> (<i>運動できると</i>), nên mảnh đầu tiên bắt buộc phải là động từ nhận thức/suy nghĩ <i>思ったら(4)</i>. Tiếp theo nêu nguyên nhân bất ngờ khiến dự định không thành là <i>暑すぎて(1)</i>. Cuối cùng ghép danh từ <i>ランニング(3)</i> (chạy bộ) vào trước <i>どころじゃ(2)</i> để nối khớp hoàn chỉnh với <i>なくなった。</i> ở cuối câu.<br><b>Đáp án dấu sao ★:</b> 3 (ランニング)",
           "id": 368
         },
         {
@@ -5969,7 +5969,7 @@ window.JLPT_DATA[15] = {
             1
           ],
           "correctStarOption": 3,
-          "explanation": "<b>Thứ tự:</b> くらい(4) なら(2) <b>★独身で(3)</b> いたほう(1).<br><b>Cấu trúc:</b> Vるくらいなら～たほうがましだ (thà ở độc thân còn hơn là...).",
+          "explanation": "<b>Thứ tự đúng:</b> 結婚して自分が稼いだお金を自由に使えなくなる くらい(4) なら(2) <b>★ 独身で(3)</b> いたほう(1) がましだ。<br><b>Dịch nghĩa:</b> Nếu kết hôn mà đến mức không thể tự do tiêu số tiền do chính mình kiếm được thì thà cứ sống độc thân như thế còn hơn.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>- <i>Vる + くらいなら ～ たほうがましだ</i>: nếu phải làm đến mức (tệ hại) như vế trước thì thà chọn làm vế sau (dù không phải hoàn hảo nhất) còn hơn.<br>- <i>独身でいる（どくしんでいる）</i>: duy trì trạng thái độc thân (<i>独身</i>: độc thân, kết hợp với <i>でいる</i> chỉ trạng thái tiếp diễn).<br>- <i>稼ぐ（かせぐ）</i>: kiếm tiền.<br>- <b>Cách nối:</b> Trước chỗ trống là động từ thể từ điển <i>使えなくなる</i>, kết hợp ngay với <i>くらい(4) + なら(2)</i> để tạo thành vế điều kiện cực đoan <i>〜くらいなら</i>. Ở vế lựa chọn còn hơn, ghép trạng từ/danh từ chỉ trạng thái <i>独身で(3)</i> với động từ chia thể た <i>いたほう(1)</i> để nối mượt mà vào phần đuôi <i>がましだ。</i> phía sau.<br><b>Đáp án dấu sao ★:</b> 3 (独身で)",
           "id": 369
         },
         {
@@ -6004,7 +6004,7 @@ window.JLPT_DATA[15] = {
             4
           ],
           "correctStarOption": 1,
-          "explanation": "<b>Thứ tự:</b> のぼりきった(2) ところで(3) <b>★言葉にできないほど(1)</b> 美しい景色が(4).<br><b>Dịch:</b> Khi leo lên hết đỉnh núi, cảnh đẹp không thốt nên lời hiện ra.",
+          "explanation": "<b>Thứ tự đúng:</b> 山を のぼりきった(2) ところで(3) <b>★ 言葉にできないほど(1)</b> 美しい景色が(4) 見え、感動のあまり涙が出ました。<br><b>Dịch nghĩa:</b> Đúng lúc vừa leo lên đến đỉnh núi, một khung cảnh đẹp đến mức không thể diễn tả thành lời hiện ra trước mắt khiến tôi xúc động đến trào nước mắt.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>- <i>Vます + きる</i> (<i>のぼりきる</i> / 登り切る): làm việc gì đó đến hết, hoàn toàn (leo lên tới tận đỉnh núi).<br>- <i>Vた + ところで</i>: đúng lúc vừa mới hoàn thành hành động gì thì sự việc khác xảy ra ngay tại thời điểm/địa điểm đó.<br>- <i>言葉にできないほど（ことばにできないほど）</i>: đến mức không thể diễn tả bằng lời, bổ nghĩa mức độ cho tính từ <i>美しい</i>.<br>- <i>～のあまり</i> (<i>感動のあまり</i>): vì quá xúc động nên (dẫn đến phản ứng tự nhiên).<br>- <b>Cách nối:</b> Trước chỗ trống có <i>山を</i> nên cần tha động từ chỉ hành động với ngọn núi là <i>のぼりきった(2)</i>. Sau dạng <i>Vた</i> nối ngay với <i>ところで(3)</i> để mở ra cảnh tượng ngay khi lên tới đỉnh. Tiếp theo, cụm chỉ mức độ <i>言葉にできないほど(1)</i> đứng trước để bổ nghĩa cho tính từ <i>美しい</i> trong <i>美しい景色が(4)</i>, và trợ từ <i>が</i> ở cuối mảnh 4 nối trực tiếp với động từ <i>見え、</i> (hiện ra, trông thấy).<br><b>Đáp án dấu sao ★:</b> 1 (言葉にできないほど)",
           "id": 370
         },
         {

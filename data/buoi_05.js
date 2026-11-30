@@ -3140,7 +3140,7 @@ window.JLPT_DATA[5] = {
             4
           ],
           "correctStarOption": 1,
-          "explanation": "Thứ tự: 育てる <b>うえで(2) 何を(3) ★してはいけないか(1) といえば(4)</b>. Chọn 1."
+          "explanation": "<b>Thứ tự đúng:</b> 動物を育てる <b>[うえで(2)] [何を(3)] [★ してはいけないか(1)] [といえば(4)]</b> 動物も同じ考えだと決めてしまうことです。<br><b>Dịch nghĩa:</b> Khi nuôi dưỡng động vật, nếu hỏi điều gì là không được làm thì đó là việc cứ mặc định rằng động vật cũng có suy nghĩ giống như con người.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>Vる＋うえで</i>: khi làm V / trên phương diện làm V.<br>• <i>Vてはいけない</i>: không được phép làm V.<br>• <i>Câu nghi vấn＋といえば</i>: nếu hỏi / nói về việc ... thì đó là... (dùng để nêu chủ đề rồi giải thích ở vế sau).<br>• <i>Logic ghép nối:</i> Sau 動物を育てる cần từ nối chỉ bối cảnh/phương diện là うえで(2). Sau đó đặt câu hỏi dẫn dắt chủ đề bằng 何を(3) + してはいけないか(1) (\"điều gì không được làm\") và chốt lại bằng といえば(4) để mở ra câu trả lời ở phần sau.<br><b>Đáp án dấu sao ★:</b> 1 (してはいけないか)"
         },
         {
           "id": 512,
@@ -3175,7 +3175,7 @@ window.JLPT_DATA[5] = {
             1
           ],
           "correctStarOption": 4,
-          "explanation": "Thứ tự: 市役所か <b>どこかで(2) 大きな地震が(3) ★起きた時(4) どうすれば(1)</b>. Chọn 4."
+          "explanation": "<b>Thứ tự đúng:</b> 確か市役所か <b>[どこかで(2)] [大きな地震が(3)] [★ 起きた時(4)] [どうすれば(1)]</b> いいかについて説明会があるらしい。<br><b>Dịch nghĩa:</b> Hình như ở tòa thị chính hay một nơi nào đó sắp có buổi thuyết minh về việc phải làm thế nào khi có trận động đất lớn xảy ra.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>N＋か＋どこか</i>: N hay một nơi nào đó (diễn đạt sự không nhớ chính xác địa điểm).<br>• <i>～時、どうすればいいかについて</i>: về việc nên làm thế nào khi ～.<br>• <i>Logic ghép nối:</i> Sau 市役所か (\"ở tòa thị chính hay...\") cần một đại từ chỉ địa điểm không xác định là どこかで(2). Tiếp theo là nội dung buổi thuyết minh: chủ ngữ 大きな地震が(3) + động từ 起きた時(4) (\"khi động đất lớn xảy ra\"), và cuối cùng là どうすれば(1) nối trực tiếp vào いいかについて ở cuối câu.<br><b>Đáp án dấu sao ★:</b> 4 (起きた時)"
         },
         {
           "id": 513,
@@ -3210,7 +3210,7 @@ window.JLPT_DATA[5] = {
             2
           ],
           "correctStarOption": 1,
-          "explanation": "Thứ tự: <b>本当は(4) 時間がない(3) ★のではなく(1) 時間を作らない(2)</b>. Chọn 1."
+          "explanation": "<b>Thứ tự đúng:</b> よく時間がなくてできないという人がいるが <b>[本当は(4)] [時間がない(3)] [★ のではなく(1)] [時間を作らない(2)]</b> だけのことなので、まず時間を作る努力をしてみよう。<br><b>Dịch nghĩa:</b> Thường có nhiều người nói rằng không có thời gian nên không làm được, nhưng thực ra không phải là không có thời gian mà chỉ là họ không chịu sắp xếp thời gian thôi, nên trước tiên hãy thử nỗ lực tạo ra thời gian xem sao.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>～のではなく、～だけのことだ</i>: không phải là ～, mà chỉ là ～ thôi (phủ nhận lý do bề ngoài để chỉ ra bản chất thật sự).<br>• <i>Logic ghép nối:</i> Sau vế dẫn và liên từ đối lập が là phó từ 本当は(4) (\"thực ra thì\"). Kế tiếp đặt mệnh đề bị bác bỏ 時間がない(3) đi với のではなく(1), rồi nối ngay mệnh đề nêu bản chất thật 時間を作らない(2) vào trước だけのことなので.<br><b>Đáp án dấu sao ★:</b> 1 (のではなく)"
         },
         {
           "id": 514,
@@ -3245,7 +3245,7 @@ window.JLPT_DATA[5] = {
             1
           ],
           "correctStarOption": 3,
-          "explanation": "Thứ tự: 泣くこと <b>なんて(4) 今まで(2) ★一度(3) も(1)</b>. Chọn 3."
+          "explanation": "<b>Thứ tự đúng:</b> 兄が家族の前で泣くこと <b>[なんて(4)] [今まで(2)] [★ 一度(3)] [も(1)]</b> なかった。<br><b>Dịch nghĩa:</b> Chuyện anh trai tôi khóc trước mặt gia đình cho đến tận bây giờ chưa từng có lấy một lần.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>N＋なんて</i>: chuyện như là N / cái thứ như N (nhấn mạnh sự ngạc nhiên, coi sự việc là hiếm có hoặc khó tin).<br>• <i>一度も（いちども）～ない</i>: chưa từng một lần nào / không hề một lần nào.<br>• <i>Logic ghép nối:</i> Sau cụm danh từ 泣くこと gắn trợ từ nhấn mạnh なんて(4) để làm chủ đề gây ngạc nhiên. Tiếp theo là mốc thời gian 今まで(2) (\"cho đến bây giờ\"), và cuối cùng ghép cặp từ nhấn mạnh phủ định hoàn toàn 一度(3) + も(1) đứng ngay trước なかった.<br><b>Đáp án dấu sao ★:</b> 3 (一度)"
         },
         {
           "id": 515,
@@ -3280,7 +3280,7 @@ window.JLPT_DATA[5] = {
             4
           ],
           "correctStarOption": 3,
-          "explanation": "Thứ tự: わかる <b>ものなら(2) いくら(1) ★古くなった(3) ものでも(4)</b>. Chọn 3."
+          "explanation": "<b>Thứ tự đúng:</b> 私は切手集めが趣味で、特に日本文化がわかる <b>[ものなら(2)] [いくら(1)] [★ 古くなった(3)] [ものでも(4)]</b> 必ず買うことにしている。<br><b>Dịch nghĩa:</b> Sở thích của tôi là sưu tầm tem, đặc biệt nếu là loại tem có thể giúp hiểu về văn hóa Nhật Bản thì dù có cũ đến mấy đi nữa tôi cũng nhất định mua.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>Vる＋ものなら</i>: nếu là thứ/cái mà có thể V (đặt điều kiện giả định cho danh từ).<br>• <i>いくら＋～ても/でも</i>: cho dù có... đến mấy đi chăng nữa.<br>• <i>Vる＋ことにしている</i>: tự đặt ra thói quen, quy tắc cho bản thân là làm V.<br>• <i>Logic ghép nối:</i> Sau cụm định ngữ 日本文化がわかる (\"hiểu được văn hóa Nhật\") là ものなら(2) để chỉ điều kiện của con tem. Tiếp đó mở vế nhượng bộ bằng phó từ いくら(1) (\"dù có... đến đâu\"), đi cùng tính chất 古くなった(3) bổ nghĩa cho ものでも(4) (\"ngay cả thứ đã cũ\") trước khi nối vào 必ず買うことにしている.<br><b>Đáp án dấu sao ★:</b> 3 (古くなった)"
         },
         {
           "id": 516,
@@ -3315,7 +3315,7 @@ window.JLPT_DATA[5] = {
             1
           ],
           "correctStarOption": 2,
-          "explanation": "Thứ tự: 読む <b>につれて(3) ★理解できるようになる(2) のは(4) どうして(1)</b>. Chọn 2."
+          "explanation": "<b>Thứ tự đúng:</b> 初めて読んだ時は難しいと思った本も、何回か読む <b>[につれて(3)] [★ 理解できるようになる(2)] [のは(4)] [どうして(1)]</b> なのか考えてみた。<br><b>Dịch nghĩa:</b> Ngay cả những cuốn sách mà lần đầu đọc tôi thấy khó, càng đọc nhiều lần lại càng trở nên hiểu được; tôi đã thử suy nghĩ xem tại sao lại như vậy.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>Vる＋につれて</i>: cùng với việc V / càng V thì... (diễn tả sự thay đổi kéo theo song song).<br>• <i>Vる＋ようになる</i>: trở nên (có thể/trạng thái mới).<br>• <i>～のはどうしてなのか</i>: tại sao lại ～ vậy nhỉ (câu hỏi lồng ghép làm tân ngữ cho 考えてみた).<br>• <i>Logic ghép nối:</i> Sau 何回か読む là につれて(3) (\"càng đọc nhiều lần\"). Kết quả biến đổi đi kèm là 理解できるようになる(2), sau đó danh từ hóa cụm này bằng のは(4) để làm chủ ngữ cho từ để hỏi どうして(1) đứng ngay trước なのか考えてみた.<br><b>Đáp án dấu sao ★:</b> 2 (理解できるようになる)"
         },
         {
           "id": 517,
@@ -3350,7 +3350,7 @@ window.JLPT_DATA[5] = {
             1
           ],
           "correctStarOption": 3,
-          "explanation": "Thứ tự: 住む <b>という(2) ことは(4) ★夢の(3) ような(1)</b> 話だ. Chọn 3."
+          "explanation": "<b>Thứ tự đúng:</b> 普通のサラリーマンの感覚からすれば、プール付きの家に住む <b>という(2) ことは(4) ★ 夢の(3) ような(1)</b> 話だ。<br><b>Dịch nghĩa:</b> Xét theo cảm giác của một nhân viên văn phòng bình thường, việc sống trong một ngôi nhà có hồ bơi giống như một câu chuyện trong mơ vậy.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>- <i>～ということ</i>: dùng để danh từ hóa một vế câu/hành động (\"việc rằng...\"). Cụm <i>住む(Vる) + という(2) + ことは(4)</i> tạo thành chủ ngữ của câu.<br>- <i>N1 + のような + N2</i>: mang nghĩa \"N2 giống như N1\". Dựa vào danh từ <i>話だ</i> ở sau chỗ trống, ta ghép <i>夢の(3) + ような(1)</i> để tạo thành cụm <i>夢のような話だ</i> (\"câu chuyện như mơ\").<br><b>Đáp án dấu sao ★:</b> Đáp án <b>3</b> (夢の)"
         },
         {
           "id": 518,
@@ -3385,7 +3385,7 @@ window.JLPT_DATA[5] = {
             3
           ],
           "correctStarOption": 2,
-          "explanation": "Thứ tự: 3つの <b>区域があり(1) 立体映画館を(4) ★はじめとした(2) 最新の施設を(3)</b>. Chọn 2."
+          "explanation": "<b>Thứ tự đúng:</b> レジャーランドには3つの <b>区域があり(1) 立体映画館を(4) ★ はじめとした(2) 最新の施設を(3)</b> 備えて、子供から大人まで一日中遊べる。<br><b>Dịch nghĩa:</b> Công viên giải trí có 3 khu vực, được trang bị các cơ sở vật chất hiện đại nhất tiêu biểu như rạp chiếu phim 3D, nên từ trẻ em đến người lớn đều có thể vui chơi suốt cả ngày.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>- Trước chỗ trống là số đếm <i>3つの</i> nên cần điền ngay danh từ đi kèm là <i>区域があり(1)</i> (\"có 3 khu vực\").<br>- Cấu trúc <i>N1 + をはじめとした + N2</i>: \"những N2 mà tiêu biểu/đầu tiên phải kể đến là N1\". Từ đó ghép <i>立体映画館を(4)</i> (rạp chiếu phim lập thể/3D) + <i>はじめとした(2)</i> + <i>最新の施設を(3)</i>, tạo thành tân ngữ cho động từ <i>備えて</i> (そなえて: trang bị) ở phía sau.<br><b>Đáp án dấu sao ★:</b> Đáp án <b>2</b> (はじめとした)"
         },
         {
           "id": 519,
@@ -3420,7 +3420,7 @@ window.JLPT_DATA[5] = {
             3
           ],
           "correctStarOption": 1,
-          "explanation": "Thứ tự: どんな <b>言葉を(4) 選択するか(2) ★によって(1) その人の心を(3)</b>. Chọn 1."
+          "explanation": "<b>Thứ tự đúng:</b> お願いを断る時、どんな <b>言葉を(4) 選択するか(2) ★ によって(1) その人の心を(3)</b> 傷つけることがあるので慎重にしたい。<br><b>Dịch nghĩa:</b> Khi từ chối lời nhờ vả, tùy thuộc vào việc lựa chọn từ ngữ như thế nào mà có thể làm tổn thương trái tim người đó, nên tôi muốn cẩn trọng.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>- <i>どんな</i> là từ để hỏi cần một danh từ theo sau, nên phải nối ngay với <i>言葉を(4)</i>, rồi đến động từ <i>選択するか(2)</i> (\"lựa chọn từ ngữ nào\").<br>- Cấu trúc <i>[Từ nghi vấn ～か] + によって</i>: \"tùy thuộc vào việc...\". Do đó <i>によって(1)</i> đứng ngay sau <i>選択するか(2)</i>.<br>- Cuối cùng, <i>その人の心を(3)</i> làm tân ngữ nối trực tiếp với động từ <i>傷つける</i> (làm tổn thương) ở cuối câu.<br><b>Đáp án dấu sao ★:</b> Đáp án <b>1</b> (によって)"
         },
         {
           "id": 520,
@@ -3455,7 +3455,7 @@ window.JLPT_DATA[5] = {
             1
           ],
           "correctStarOption": 3,
-          "explanation": "Thứ tự: 運動が <b>老化の防止に(2) 欠かせないのは(4) ★もちろんだが(3) 無理しないで(1)</b>. Chọn 3."
+          "explanation": "<b>Thứ tự đúng:</b> 毎日の適度な運動が <b>老化の防止に(2) 欠かせないのは(4) ★ もちろんだが(3) 無理しないで(1)</b> それを長く続けることが必要だ。<br><b>Dịch nghĩa:</b> Việc vận động điều độ mỗi ngày là điều không thể thiếu để phòng chống lão hóa là lẽ dĩ nhiên, nhưng điều cần thiết là phải duy trì việc đó lâu dài mà không gắng sức quá mức.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>- Cụm <i>老化の防止に(2) + 欠かせないのは(4)</i> (\"điều không thể thiếu cho việc phòng chống lão hóa\") nối tiếp chủ ngữ <i>毎日の適度な運動が</i>.<br>- Cấu trúc <i>～のはもちろんだが、～</i> (\"việc ~ là đương nhiên rồi, nhưng...\"), nên <i>もちろんだが(3)</i> đi ngay sau <i>欠かせないのは(4)</i>.<br>- Mảnh <i>無理しないで(1)</i> (\"mà không gắng sức quá mức\") bổ nghĩa cho vế sau <i>それを長く続けることが必要だ</i>.<br><b>Đáp án dấu sao ★:</b> Đáp án <b>3</b> (もちろんだが)"
         },
         {
           "id": 521,
@@ -3490,7 +3490,7 @@ window.JLPT_DATA[5] = {
             1
           ],
           "correctStarOption": 4,
-          "explanation": "Thứ tự: 成功させる <b>のに(2) 効果的なやり方は何か(3) ★いろいろな人に聞いた(4) 末に(1)</b>. Chọn 4."
+          "explanation": "<b>Thứ tự đúng:</b> 無理しないでダイエットを成功させる <b>のに(2) 効果的なやり方は何か(3) ★ いろいろな人に聞いた(4) 末に(1)</b> 食事と運動のバランスに注意することにした。<br><b>Dịch nghĩa:</b> Để giảm cân thành công mà không phải ép bản thân quá sức, sau khi hỏi nhiều người xem cách làm hiệu quả là gì, tôi đã quyết định chú ý đến sự cân bằng giữa ăn uống và vận động.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>- Cấu trúc <i>Vる + のに</i>: \"để làm V / trong việc làm V\". Nối sau <i>成功させる</i> là <i>のに(2)</i>.<br>- Mệnh đề nghi vấn gián tiếp <i>効果的なやり方は何か(3)</i> (\"cách làm hiệu quả là gì\") làm nội dung cho động từ <i>いろいろな人に聞いた(4)</i> (\"đã hỏi nhiều người\").<br>- Cấu trúc <i>Vた + 末に</i> (すえに): \"sau một quá trình làm V thì cuối cùng dẫn đến kết quả...\", nên <i>末に(1)</i> đứng cuối để nối với quyết định ở vế sau.<br><b>Đáp án dấu sao ★:</b> Đáp án <b>4</b> (いろいろな人に聞いた)"
         },
         {
           "id": 522,
@@ -3525,7 +3525,7 @@ window.JLPT_DATA[5] = {
             2
           ],
           "correctStarOption": 1,
-          "explanation": "Thứ tự: 見つからない <b>なら(3) あきらめる(4) ★より(1) ほか(2)</b>. Chọn 1."
+          "explanation": "<b>Thứ tự đúng:</b> どこを探しても見つからない <b>なら(3) あきらめる(4) ★ より(1) ほか(2)</b> ないだろう。<br><b>Dịch nghĩa:</b> Nếu tìm khắp nơi rồi mà vẫn không thấy thì chắc là không còn cách nào khác ngoài việc bỏ cuộc thôi.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>- Thể điều kiện <i>Vない + なら</i>: \"nếu đã không thấy thì...\". Nối sau <i>見つからない</i> là <i>なら(3)</i>.<br>- Cấu trúc N2 kinh điển <i>Vる + よりほか（は）ない</i>: \"không còn cách nào khác ngoài việc phải V\". Ta ghép lần lượt <i>あきらめる(4) + より(1) + ほか(2)</i> để nối với <i>ないだろう</i> ở sau.<br><b>Đáp án dấu sao ★:</b> Đáp án <b>1</b> (より)"
         },
         {
           "id": 523,
@@ -3560,7 +3560,7 @@ window.JLPT_DATA[5] = {
             1
           ],
           "correctStarOption": 3,
-          "explanation": "Thứ tự: <b>あきらめてしまう(4) 前に(2) ★最善を尽くした(3) かどうか(1)</b>. Chọn 3."
+          "explanation": "<b>Thứ tự đúng:</b> 失敗しても次に成功するためには <b>あきらめてしまう(4) 前に(2) ★ 最善を尽くした(3) かどうか(1)</b> を反省しなくてはならない。<br><b>Dịch nghĩa:</b> Dù thất bại nhưng để lần sau thành công, trước khi bỏ cuộc thì chúng ta phải tự kiểm điểm xem bản thân đã nỗ lực hết sức hay chưa.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>- Cấu trúc <i>Vる + 前に</i>: \"trước khi làm V\". Ta ghép <i>あきらめてしまう(4) + 前に(2)</i> (\"trước khi từ bỏ hoàn toàn\").<br>- Cấu trúc <i>Thể thông thường + かどうか</i>: \"liệu có ~ hay không\". Vì phía sau có trợ từ <i>を</i> (<i>を反省しなくてはならない</i>), nên <i>最善を尽くした(3) + かどうか(1)</i> tạo thành cụm danh từ làm tân ngữ cho động từ \"tự kiểm điểm/nhìn lại\".<br><b>Đáp án dấu sao ★:</b> Đáp án <b>3</b> (最善を尽くした)"
         },
         {
           "id": 524,
@@ -3595,7 +3595,7 @@ window.JLPT_DATA[5] = {
             1
           ],
           "correctStarOption": 4,
-          "explanation": "Thứ tự: <b>そんなに(2) ★心配する(4) までも(3) ない(1)</b>. Chọn 4."
+          "explanation": "<b>Thứ tự đúng:</b> 試験はやさしいそうだから、<b>そんなに(2) ★ 心配する(4) までも(3) ない(1)</b> と思いますよ。<br><b>Dịch nghĩa:</b> Nghe nói kỳ thi dễ lắm nên tôi nghĩ không cần thiết phải lo lắng đến thế đâu.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>- Cấu trúc N2 <i>Vる + までもない</i>: \"không cần thiết đến mức phải V\".<br>- Phó từ mức độ <i>そんなに(2)</i> thường đi kèm dạng phủ định ở cuối câu (<i>そんなに～ない</i>: \"không đến mức như thế\"). Ta ghép <i>そんなに(2)</i> + động từ <i>心配する(4)</i> + <i>までも(3) + ない(1)</i> để nối tự nhiên vào <i>と思いますよ</i>.<br><b>Đáp án dấu sao ★:</b> Đáp án <b>4</b> (心配する)"
         },
         {
           "id": 525,
@@ -3630,7 +3630,7 @@ window.JLPT_DATA[5] = {
             1
           ],
           "correctStarOption": 2,
-          "explanation": "Thứ tự: 風が <b>吹いていたせいか(3) 咲きかけていた(4) ★桜の花が(2) 小さく縮んで(1)</b>. Chọn 2."
+          "explanation": "<b>Thứ tự đúng:</b> もうすぐ4月だというのに冷たい風が <b>吹いていたせいか(3) 咲きかけていた(4) ★ 桜の花が(2) 小さく縮んで(1)</b> 冬に戻ったように感じられる。<br><b>Dịch nghĩa:</b> Dù sắp sang tháng 4 rồi nhưng có lẽ do gió lạnh thổi nên những bông hoa anh đào đang chớm nở cũng co cụm nhỏ lại, khiến người ta cảm thấy như đã quay trở lại mùa đông.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>- Danh từ <i>冷たい風が</i> đi với động từ <i>吹いていた</i> cùng cấu trúc <i>～せいか</i> (\"có lẽ vì ~ nên...\"), tạo thành <i>吹いていたせいか(3)</i>.<br>- Cấu trúc <i>Vます + かける</i>: diễn tả hành động \"đang bắt đầu / sắp sửa / làm dở\", nên <i>咲きかけていた(4)</i> (\"đang chớm nở\") bổ nghĩa cho danh từ <i>桜の花が(2)</i>.<br>- Cuối cùng <i>小さく縮んで(1)</i> (ちぢんで: co lại) diễn tả trạng thái của hoa anh đào trước khi chuyển sang cảm nhận ở vế sau.<br><b>Đáp án dấu sao ★:</b> Đáp án <b>2</b> (桜の花が)"
         },
         {
           "id": 526,
@@ -3665,7 +3665,7 @@ window.JLPT_DATA[5] = {
             4
           ],
           "correctStarOption": 3,
-          "explanation": "Thứ tự: <b>学生時代だったら(2) ばかにしていた(1) ★ところだったけど(3) 社会人になった(4)</b>. Chọn 3."
+          "explanation": "<b>Thứ tự đúng:</b> A「会社は、やっぱり安定しているところが一番だよ。」<br>B「うん、<b>学生時代だったら(2) ばかにしていた(1) ★ ところだったけど(3) 社会人になった(4)</b> 今なら、その気持ち痛いほどわかるよ。」<br><b>Dịch nghĩa:</b> A: \"Công ty thì quả nhiên những chỗ ổn định vẫn là nhất nhỉ.\"<br>B: \"Ừ, nếu là thời sinh viên thì có lẽ tớ đã coi thường suy nghĩ đó rồi, nhưng giờ đã đi làm rồi thì tớ hiểu sâu sắc cảm giác đó đấy.\"<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>- Cấu trúc giả định <i>N + だったら + Vていたところだった</i>: \"nếu là lúc N thì suýt nữa/có lẽ đã làm V rồi\". Ta ghép <i>学生時代だったら(2) + ばかにしていた(1) + ところだったけど(3)</i> để tạo vế tương phản quá khứ.<br>- Mảnh <i>社会人になった(4)</i> bổ nghĩa trực tiếp cho danh từ chỉ thời điểm <i>今なら</i> ở sau chỗ trống (\"bây giờ khi đã trở thành người đi làm\").<br><b>Đáp án dấu sao ★:</b> Đáp án <b>3</b> (ところだったけど)"
         },
         {
           "id": 527,
@@ -3700,7 +3700,7 @@ window.JLPT_DATA[5] = {
             1
           ],
           "correctStarOption": 2,
-          "explanation": "Thứ tự: <b>暑さは(3) 峠を(4) ★越えた(2) とはいうものの(1)</b>. Chọn 2."
+          "explanation": "<b>Thứ tự đúng:</b> 9月に入り、<b>暑さは(3) 峠を(4) ★ 越えた(2) とはいうものの(1)</b> やはりまだまだ暑い。<br><b>Dịch nghĩa:</b> Bước sang tháng 9, tuy nói là cái nóng đã qua đỉnh điểm rồi nhưng quả thực vẫn còn nóng lắm.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>- Thành ngữ quán dụng <i>峠を越える</i> (とうげをこえる): \"vượt qua đỉnh điểm / qua giai đoạn cao trào nhất\". Ta ghép chủ ngữ <i>暑さは(3) + 峠を(4) + 越えた(2)</i>.<br>- Cấu trúc N2 <i>～とはいうものの</i>: \"tuy nói là ~ nhưng thực tế thì...\", nối trực tiếp sau <i>越えた(2)</i> để mở ra vế tương phản <i>やはりまだまだ暑い</i>.<br><b>Đáp án dấu sao ★:</b> Đáp án <b>2</b> (越えた)"
         },
         {
           "id": 528,
@@ -3735,7 +3735,7 @@ window.JLPT_DATA[5] = {
             1
           ],
           "correctStarOption": 4,
-          "explanation": "Thứ tự: 描いた <b>「モナリザ」という絵の(3) すばらしさのために(2) ★世界中から(4) 観光客が訪れる(1)</b>. Chọn 4."
+          "explanation": "<b>Thứ tự đúng:</b> レオナルド・ダ・ヴィンチの描いた <b>「モナリザ」という絵の(3) すばらしさのために(2) ★ 世界中から(4) 観光客が訪れる(1)</b> という。<br><b>Dịch nghĩa:</b> Nghe nói rằng vì vẻ tuyệt mỹ của bức tranh mang tên \"Mona Lisa\" do Leonardo da Vinci vẽ mà du khách từ khắp nơi trên thế giới đều tìm đến tham quan.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>- Cụm định ngữ <i>レオナルド・ダ・ヴィンチの描いた</i> bổ nghĩa trực tiếp cho danh từ <i>「モナリザ」という絵の(3)</i>.<br>- Trợ từ <i>の</i> cuối mảnh (3) cần một danh từ theo sau, đó là <i>すばらしさのために(2)</i> (\"vì sự tuyệt vời của bức tranh...\").<br>- Vế kết quả đi sau: <i>世界中から(4) + 観光客が訪れる(1)</i> (\"du khách từ khắp thế giới đến thăm\") để nối với <i>という</i> (\"nghe nói là\").<br><b>Đáp án dấu sao ★:</b> Đáp án <b>4</b> (世界中から)"
         },
         {
           "id": 529,
@@ -3770,7 +3770,7 @@ window.JLPT_DATA[5] = {
             3
           ],
           "correctStarOption": 4,
-          "explanation": "Thứ tự: 彼は、<b>元新聞記者(1) というより(2) ★作家として(4) 人々に知られて(3)</b> いる. Chọn 4."
+          "explanation": "<b>Thứ tự đúng:</b> 彼は、<b>元新聞記者(1) というより(2) ★ 作家として(4) 人々に知られて(3)</b> いる。<br><b>Dịch nghĩa:</b> Anh ấy được mọi người biết đến với tư cách là một nhà văn hơn là một cựu phóng viên báo chí.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>- Cấu trúc so sánh <i>AというよりB</i>: \"nói là B thì đúng hơn là A\". Ta ghép <i>元新聞記者(1) + というより(2) + 作家として(4)</i>.<br>- Cấu trúc <i>N + として</i>: \"với tư cách là N\". Cuối cùng, <i>人々に知られて(3)</i> nối với <i>いる</i> ở sau thành thể bị động trạng thái <i>知られている</i> (\"được mọi người biết đến\").<br><b>Đáp án dấu sao ★:</b> Đáp án <b>4</b> (作家として)"
         },
         {
           "id": 530,
@@ -3805,7 +3805,7 @@ window.JLPT_DATA[5] = {
             4
           ],
           "correctStarOption": 1,
-          "explanation": "Thứ tự: 食べる <b>話ばかり(3) で恐縮だが(2) ★これがいちばん(1) 無難(4)</b> な話題. Chọn 1."
+          "explanation": "<b>Thứ tự đúng:</b> 食べる <b>話ばかり(3) で恐縮だが(2) ★ これがいちばん(1) 無難(4)</b> な話題なのである。<br><b>Dịch nghĩa:</b> Thật ngại vì toàn nói chuyện ăn uống, nhưng đây lại là chủ đề an toàn nhất.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>- Động từ <i>食べる</i> bổ nghĩa cho danh từ <i>話ばかり(3)</i> (\"toàn chuyện ăn uống\").<br>- Mẫu câu khiêm tốn/mào đầu <i>N + で恐縮（きょうしゅく）だが</i>: \"xin lỗi/thật ngại vì ~ nhưng...\". Nối <i>話ばかり(3) + で恐縮だが(2)</i>.<br>- Phía sau chỗ trống có trợ từ <i>な話題</i> nên ngay trước <i>な</i> bắt buộc phải là tính từ đuôi な là <i>無難(4)</i> (ぶなん: an toàn, vô hại), đứng sau <i>これがいちばん(1)</i>.<br><b>Đáp án dấu sao ★:</b> Đáp án <b>1</b> (これがいちばん)"
         },
         {
           "id": 531,
@@ -3840,7 +3840,7 @@ window.JLPT_DATA[5] = {
             3
           ],
           "correctStarOption": 1,
-          "explanation": "Thứ tự: <b>歴史に(4) かかわる(2) ★ものを正しく(1) 評価するのは(3)</b> 難しい. Chọn 1."
+          "explanation": "<b>Thứ tự đúng:</b> 芸術にしても学問にしても、<b>歴史に(4) かかわる(2) ★ ものを正しく(1) 評価するのは(3)</b> 難しい。<br><b>Dịch nghĩa:</b> Dù là nghệ thuật hay học thuật đi chăng nữa, việc đánh giá đúng đắn những thứ liên quan đến lịch sử là rất khó.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>- Cụm động từ <i>Nにかかわる</i> (\"liên quan đến N\"): ghép <i>歴史に(4) + かかわる(2)</i> để làm định ngữ bổ nghĩa cho danh từ <i>もの</i> ở mảnh <i>ものを正しく(1)</i>.<br>- Cuối cùng, <i>正しく(1)</i> (một cách đúng đắn) bổ nghĩa cho động từ <i>評価するのは(3)</i> (\"việc đánh giá...\") làm chủ ngữ cho tính từ <i>難しい</i>.<br><b>Đáp án dấu sao ★:</b> Đáp án <b>1</b> (ものを正しく)"
         },
         {
           "id": 532,
@@ -3875,7 +3875,7 @@ window.JLPT_DATA[5] = {
             2
           ],
           "correctStarOption": 3,
-          "explanation": "Thứ tự: メロディは <b>知って(4) いながら(1) ★正しい題名は(3) 知られていない(2)</b> 歌. Chọn 3."
+          "explanation": "<b>Thứ tự đúng:</b> だれもがそのメロディは <b>知って(4) いながら(1) ★ 正しい題名は(3) 知られていない(2)</b> 歌がある。<br><b>Dịch nghĩa:</b> Có những bài hát mà ai cũng biết giai điệu, nhưng tên bài hát chính xác thì lại không được biết đến.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>- Cấu trúc nghịch tiếp <i>Vて + いながら</i>: \"mặc dù đang V nhưng lại...\". Ghép sau <i>メロディは</i> là <i>知って(4) + いながら(1)</i>.<br>- Vế tương phản phía sau dùng cặp đối lập <i>は</i>: <i>正しい題名は(3) + 知られていない(2)</i> (thể bị động của 知る), cả cụm dài bổ nghĩa trực tiếp cho danh từ <i>歌がある</i> ở cuối câu.<br><b>Đáp án dấu sao ★:</b> Đáp án <b>3</b> (正しい題名は)"
         },
         {
           "id": 533,
@@ -3910,7 +3910,7 @@ window.JLPT_DATA[5] = {
             4
           ],
           "correctStarOption": 1,
-          "explanation": "Thứ tự: <b>自分を表現できない(2) と思った(3) ★からこそ(1) 彼はその道に(4)</b>. Chọn 1."
+          "explanation": "<b>Thứ tự đúng:</b> ダンスでなければ、<b>自分を表現できない(2) と思った(3) ★ からこそ(1) 彼はその道に(4)</b> 進んだのだ。<br><b>Dịch nghĩa:</b> Chính bởi vì anh ấy nghĩ rằng nếu không phải là nhảy múa thì không thể thể hiện bản thân nên mới bước vào con đường đó.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>- Cấu trúc <i>～でなければ～ない</i>: \"nếu không phải là ~ thì không thể ~\". Sau <i>ダンスでなければ</i> là <i>自分を表現できない(2)</i>.<br>- Nối tiếp bằng <i>と思った(3)</i> và mẫu nhấn mạnh nguyên nhân N2 <i>～からこそ(1)</i> (\"chính vì nghĩ như vậy nên mới...\").<br>- Mảnh <i>彼はその道に(4)</i> nối trực tiếp với động từ <i>進んだのだ</i> (\"bước vào con đường đó\") ở cuối câu.<br><b>Đáp án dấu sao ★:</b> Đáp án <b>1</b> (からこそ)"
         },
         {
           "id": 534,
@@ -3945,7 +3945,7 @@ window.JLPT_DATA[5] = {
             1
           ],
           "correctStarOption": 2,
-          "explanation": "Thứ tự: 彼女の <b>意見(3) について(4) ★部分的には賛同できる(2) 点(1)</b>. Chọn 2."
+          "explanation": "<b>Thứ tự đúng:</b> 彼女の <b>意見(3) について(4) ★ 部分的には賛同できる(2) 点(1)</b> も少なくない。<br><b>Dịch nghĩa:</b> Về ý kiến của cô ấy, cũng có không ít điểm có thể tán thành một phần.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>- Sau sở hữu cách <i>彼女の</i> phải là một danh từ, kết hợp với cấu trúc <i>Nについて</i> (\"về vấn đề N\"): ta ghép <i>意見(3) + について(4)</i>.<br>- Cụm động từ <i>部分的には賛同できる(2)</i> (\"có thể tán thành một phần\") đóng vai trò làm định ngữ bổ nghĩa cho danh từ <i>点(1)</i> (\"điểm\"), để nối liền với <i>も少なくない</i> (\"cũng không ít\") ở cuối câu.<br><b>Đáp án dấu sao ★:</b> Đáp án <b>2</b> (部分的には賛同できる)"
         },
         {
           "id": 535,
@@ -3980,7 +3980,7 @@ window.JLPT_DATA[5] = {
             2
           ],
           "correctStarOption": 3,
-          "explanation": "Thứ tự: 子どもを <b>どれだけ(1) 深く(4) ★愛していても(3) 子どもに(2)</b>. Chọn 3."
+          "explanation": "<b>Thứ tự đúng:</b> 親が子どもを <b>どれだけ(1) 深く(4) ★ 愛していても(3) 子どもに(2)</b> 伝わらないこともある。<br><b>Dịch nghĩa:</b> Cha mẹ dù có yêu thương con sâu sắc đến đâu đi nữa thì cũng có lúc tình cảm đó không truyền đạt tới được con cái.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>- Cấu trúc nhượng bộ <i>どれだけ + ～ても</i>: \"dù ~ đến mức nào đi nữa\". Ta ghép phó từ nghi vấn <i>どれだけ(1)</i> + phó từ chỉ mức độ <i>深く(4)</i> + động từ <i>愛していても(3)</i> (chia về thể <i>～ていても</i> để nối sau tân ngữ <i>子どもを</i>).<br>- Mảnh <i>子どもに(2)</i> đứng cuối làm bổ ngữ chỉ đối tượng cho động từ tự động từ <i>伝わらないこともある</i> (\"cũng có lúc không truyền đạt tới con\").<br><b>Đáp án dấu sao ★:</b> Đáp án <b>3</b> (愛していても)"
         },
         {
           "id": 536,
@@ -4015,7 +4015,7 @@ window.JLPT_DATA[5] = {
             4
           ],
           "correctStarOption": 1,
-          "explanation": "Thứ tự: 従業員を <b>現在の(2) 3分の2に(3) ★減らさなければ(1) 倒産(4)</b>. Chọn 1."
+          "explanation": "<b>Thứ tự đúng:</b> 我が社は、従業員を <b>現在の(2) 3分の2に(3) ★ 減らさなければ(1) 倒産(4)</b> を避けられない。<br><b>Dịch nghĩa:</b> Công ty chúng tôi nếu không cắt giảm số lượng nhân viên xuống còn 2/3 so với hiện tại thì sẽ không thể tránh khỏi phá sản.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>- Cụm danh từ <i>現在の(2) + 3分の2に(3)</i> (\"xuống còn 2/3 của hiện tại\") đi với <i>従業員を ... 減らさなければ(1)</i> (\"nếu không cắt giảm nhân viên xuống còn...\").<br>- Vì ngay sau chỗ trống có trợ từ <i>を避けられない</i> (\"không thể tránh khỏi cái gì\"), nên vị trí cuối cùng bắt buộc phải là danh từ <i>倒産(4)</i> (とうさん: phá sản).<br><b>Đáp án dấu sao ★:</b> Đáp án <b>1</b> (減らさなければ)"
         },
         {
           "id": 537,
@@ -4050,7 +4050,7 @@ window.JLPT_DATA[5] = {
             2
           ],
           "correctStarOption": 1,
-          "explanation": "Thứ tự: 英語に <b>ついての(3) 能力の測定(4) ★のみならず(1) 就職や昇進(2)</b>. Chọn 1."
+          "explanation": "<b>Thứ tự đúng:</b> この試験は、英語に <b>ついての(3) 能力の測定(4) ★のみならず(1) 就職や昇進(2)</b> にも活用されるようになった。<br><b>Dịch nghĩa:</b> Kỳ thi này không chỉ được dùng để đo lường năng lực tiếng Anh mà còn được ứng dụng vào việc tuyển dụng và thăng tiến.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>N + についての + N</i>: về (chủ đề gì).<br>• <i>～のみならず～（も）</i>: không chỉ... mà còn... (ngữ pháp N2, trang trọng hơn だけでなく).<br>• <i>Bước 1:</i> Phía trước chỗ trống có trợ từ に (英語に), đi ngay với <i>ついての(3)</i> tạo thành cụm định ngữ 英語についての.<br>• <i>Bước 2:</i> Danh từ được bổ nghĩa là <i>能力の測定(4)</i> (việc đo lường năng lực).<br>• <i>Bước 3:</i> Phía sau chỗ trống có にも活用される (cũng được ứng dụng vào...), tạo cặp đối ứng với cấu trúc <i>のみならず(1)</i> (không chỉ... mà còn...).<br>• <i>Bước 4:</i> Sau のみならず nối với danh từ <i>就職や昇進(2)</i> để đi trực tiếp trước にも (就職や昇進にも).<br><b>Đáp án dấu sao ★:</b> <b>1. のみならず</b>"
         },
         {
           "id": 538,
@@ -4085,7 +4085,7 @@ window.JLPT_DATA[5] = {
             4
           ],
           "correctStarOption": 2,
-          "explanation": "Thứ tự: シンガポール <b>を例にして(3) 現代の(1) ★都市国家の成り立ち(2) を見ていく(4)</b>. Chọn 2."
+          "explanation": "<b>Thứ tự đúng:</b> 最初にシンガポール <b>を例にして(3) 現代の(1) ★都市国家の成り立ち(2) を見ていく(4)</b> ことにしましょう。<br><b>Dịch nghĩa:</b> Trước hết, chúng ta hãy lấy Singapore làm ví dụ để cùng tìm hiểu về sự hình thành của quốc gia thành bang hiện đại.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>N + を例（れい）にして</i>: lấy N làm ví dụ.<br>• <i>Vる + ことにする</i>: quyết định làm gì (～ことにしましょう: chúng ta hãy cùng...).<br>• <i>成り立ち（なりたち）</i>: sự hình thành, nguồn gốc.<br>• <i>Bước 1:</i> Phía trước có danh từ riêng シンガポール, nối ngay với <i>を例にして(3)</i> (lấy Singapore làm ví dụ).<br>• <i>Bước 2:</i> Tiếp theo là cụm danh từ làm tân ngữ cho động từ 見ていく, mở đầu bằng định ngữ <i>現代の(1)</i> (của thời hiện đại).<br>• <i>Bước 3:</i> Danh từ chính đi sau 現代の là <i>都市国家の成り立ち(2)</i> (sự hình thành của quốc gia thành bang).<br>• <i>Bước 4:</i> Cụm danh từ này kết thúc bằng <i>を見ていく(4)</i> để nối tự nhiên vào ことにしましょう ở cuối câu.<br><b>Đáp án dấu sao ★:</b> <b>2. 都市国家の成り立ち</b>"
         },
         {
           "id": 539,
@@ -4120,7 +4120,7 @@ window.JLPT_DATA[5] = {
             2
           ],
           "correctStarOption": 4,
-          "explanation": "Thứ tự: <b>ビジネスは(3) 生きがい(1) ★ではなく(4) 単なるゲーム(2)</b> にすぎない. Chọn 4."
+          "explanation": "<b>Thứ tự đúng:</b> 彼にとって <b>ビジネスは(3) 生きがい(1) ★ではなく(4) 単なるゲーム(2)</b> にすぎない。<br><b>Dịch nghĩa:</b> Đối với anh ấy, kinh doanh không phải là lẽ sống mà chỉ đơn thuần là một trò chơi.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>A ではなく B</i>: không phải A mà là B.<br>• <i>単（たん）なる + N + にすぎない</i>: chỉ đơn thuần là N, chẳng qua chỉ là N (ngữ pháp N2 mang sắc thái coi nhẹ/giới hạn).<br>• <i>Bước 1:</i> Sau 彼にとって (đối với anh ấy) cần có chủ ngữ của câu, nên đặt <i>ビジネスは(3)</i> lên đầu.<br>• <i>Bước 2 & 3:</i> Ghép vế phủ định trước khi nêu bản chất thật: <i>生きがい(1)</i> (lẽ sống) đi với <i>ではなく(4)</i> (không phải là).<br>• <i>Bước 4:</i> Cuối cùng là <i>単なるゲーム(2)</i> (một trò chơi đơn thuần) để khớp hoàn chỉnh với にすぎない ở phần sau (cẩn thận bẫy đảo ngược 2 và 1 sẽ sai nghĩa với にすぎない).<br><b>Đáp án dấu sao ★:</b> <b>4. ではなく</b>"
         },
         {
           "id": 540,
@@ -4155,7 +4155,7 @@ window.JLPT_DATA[5] = {
             4
           ],
           "correctStarOption": 3,
-          "explanation": "Thứ tự: すべての <b>ひらがなは(2) 漢字を(1) ★もとにして(3) 生まれて(4)</b> います. Chọn 3."
+          "explanation": "<b>Thứ tự đúng:</b> すべての <b>ひらがなは(2) 漢字を(1) ★もとにして(3) 生まれて(4)</b> います。<br><b>Dịch nghĩa:</b> Tất cả các chữ Hiragana đều được sinh ra dựa trên nền tảng là chữ Hán.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>N + をもとにして</i>: dựa trên N, lấy N làm gốc/cơ sở.<br>• <i>生（う）まれています</i>: đã được sinh ra, hình thành (trạng thái kết quả).<br>• <i>Bước 1:</i> Sau định ngữ すべての (tất cả), chọn danh từ làm chủ ngữ <i>ひらがなは(2)</i> (không thể là 漢字を vì phía sau có います dạng tự động từ 生まれる).<br>• <i>Bước 2 & 3:</i> Nối cấu trúc <i>漢字を(1)</i> + <i>もとにして(3)</i> (dựa trên chữ Hán).<br>• <i>Bước 4:</i> Kết thúc bằng động từ <i>生まれて(4)</i> để ghép với trợ động từ います ở cuối câu.<br><b>Đáp án dấu sao ★:</b> <b>3. もとにして</b>"
         },
         {
           "id": 541,
@@ -4190,7 +4190,7 @@ window.JLPT_DATA[5] = {
             4
           ],
           "correctStarOption": 1,
-          "explanation": "Thứ tự: <b>という(2) ような(3) ★意味だった(1) と思う(4)</b>. Chọn 1."
+          "explanation": "<b>Thứ tự đúng:</b> A「この『<ruby>若干<rt>じゃっかん</rt></ruby>』という言葉の意味がわからないんですが。」<br>B「『少しだけ』 <b>という(2) ような(3) ★意味だった(1) と思う(4)</b> んですけど。」<br><b>Dịch nghĩa:</b> A: \"Tôi không hiểu nghĩa của từ 'jakkan' này lắm...\"<br>B: \"Tôi nhớ hình như nó có nghĩa đại loại là 'chỉ một chút thôi' đấy.\"<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>～というような + N</i>: N có nội dung đại loại như là...<br>• <i>～と思うんですけど</i>: tôi nghĩ là... (dùng んです để giải thích nhẹ nhàng).<br>• <i>Bước 1:</i> Trích dẫn giải thích 『少しだけ』 đi ngay với <i>という(2)</i> để dẫn nghĩa.<br>• <i>Bước 2:</i> Sau という nối với <i>ような(3)</i> nhằm làm mềm cách giải thích (\"đại loại như là\").<br>• <i>Bước 3:</i> Cụm というような bổ nghĩa cho danh từ <i>意味だった(1)</i> (đã có nghĩa là).<br>• <i>Bước 4:</i> Cuối cùng nối với <i>と思う(4)</i> để kết hợp với んですけど ở cuối câu (chú ý 意味だった là thể thông thường đứng trước と思う).<br><b>Đáp án dấu sao ★:</b> <b>1. 意味だった</b>"
         }
       ]
     },

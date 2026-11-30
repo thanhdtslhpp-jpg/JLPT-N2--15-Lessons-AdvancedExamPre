@@ -3634,7 +3634,7 @@ window.JLPT_DATA[7] = {
             4
           ],
           "correctStarOption": 2,
-          "explanation": "Thứ tự: 汗をかく <b>と(1) 体温が下がる(3) ★のも(2) その性質による(4)</b> ものです。Chọn 2."
+          "explanation": "<b>Thứ tự đúng:</b> 水は蒸発するときに周囲の<ruby>熱<rt>ねつ</rt></ruby>を<ruby>奪<rt>うば</rt></ruby>うという性質を持っています。汗をかく <b>と(1) 体温が下がる(3) ★のも(2) その性質による(4)</b> ものです。<br><b>Dịch nghĩa:</b> Nước có tính chất hấp thụ nhiệt xung quanh khi bay hơi. Việc đổ mồ hôi khiến nhiệt độ cơ thể hạ xuống cũng là nhờ vào tính chất đó.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>Vる + と</i>: hễ làm V thì... (quy luật tự nhiên).<br>• <i>Vる + のも + Nによるものだ</i>: việc V cũng là do N / nhờ N mà ra.<br>• <i>Bước 1:</i> Động từ 汗をかく (đổ mồ hôi) ở cuối phần trước cần trợ từ điều kiện <i>と(1)</i> để chỉ kết quả tự nhiên.<br>• <i>Bước 2:</i> Kết quả của việc đổ mồ hôi là <i>体温が下がる(3)</i> (thân nhiệt hạ xuống).<br>• <i>Bước 3:</i> Dùng danh từ hóa <i>のも(2)</i> để biến cả mệnh đề 汗をかくと体温が下がる thành chủ ngữ (\"việc... cũng\").<br>• <i>Bước 4:</i> Giải thích nguyên nhân bằng <i>その性質による(4)</i> để nối với ものです ở cuối câu.<br><b>Đáp án dấu sao ★:</b> <b>2. のも</b>"
         },
         {
           "id": 315,
@@ -3669,7 +3669,7 @@ window.JLPT_DATA[7] = {
             2
           ],
           "correctStarOption": 3,
-          "explanation": "Thứ tự: なるべく <b>きちんと(4) 食べるようにしているが(1) ★時間がなくて(3) 牛乳だけで(2)</b> 済ませて... Chọn 3."
+          "explanation": "<b>Thứ tự đúng:</b> 朝ご飯はなるべく <b>きちんと(4) 食べるようにしているが(1) ★時間がなくて(3) 牛乳だけで(2)</b> 済ませてしまうこともある。<br><b>Dịch nghĩa:</b> Bữa sáng tôi cố gắng ăn uống đàng hoàng hết mức có thể, nhưng cũng có lúc không có thời gian nên đành giải quyết qua loa chỉ bằng sữa tươi.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>なるべく + Vるようにしている</i>: cố gắng duy trì thói quen làm V hết mức có thể.<br>• <i>Vてしまう</i>: lỡ / đành làm gì (hàm ý không như ý muốn).<br>• <i>Bước 1:</i> Phó từ なるべく (cố gắng hết mức) bổ nghĩa trực tiếp cho phó từ <i>きちんと(4)</i> (đàng hoàng, đầy đủ).<br>• <i>Bước 2:</i> Nối tiếp động từ <i>食べるようにしているが(1)</i> (cố gắng ăn nhưng...).<br>• <i>Bước 3:</i> Sau liên từ nghịch ý が là lý do cho vế đối lập: <i>時間がなくて(3)</i> (vì không có thời gian).<br>• <i>Bước 4:</i> Phương thức thay thế là <i>牛乳だけで(2)</i> (chỉ với sữa) để đi với động từ 済ませてしまう (giải quyết xong xuôi/qua loa).<br><b>Đáp án dấu sao ★:</b> <b>3. 時間がなくて</b>"
         },
         {
           "id": 316,
@@ -3704,7 +3704,7 @@ window.JLPT_DATA[7] = {
             3
           ],
           "correctStarOption": 2,
-          "explanation": "Thứ tự: <b>会議室に(1) 入っていったきり(4) ★一度も出てこないまま(2) 2時間が(3)</b> たとうとしている。Chọn 2."
+          "explanation": "<b>Thứ tự đúng:</b> <ruby>慌<rt>あわ</rt></ruby>てた様子で部長と課長が <b>会議室に(1) 入っていったきり(4) ★一度も出てこないまま(2) 2時間が(3)</b> たとうとしている。何があったのだろうか。<br><b>Dịch nghĩa:</b> Trưởng phòng và tổ trưởng đã hốt hoảng bước vào phòng họp, kể từ lúc đó không hề bước ra lần nào và sắp trôi qua 2 tiếng đồng hồ rồi. Không biết đã có chuyện gì xảy ra vậy.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>Vた + きり</i>: kể từ sau khi làm V thì cứ giữ nguyên trạng thái đó (không có động thái tiếp theo).<br>• <i>Vない + まま</i>: cứ giữ nguyên trạng thái không làm V.<br>• <i>時間がたつ</i>: thời gian trôi qua (～たとうとしている: sắp trôi qua).<br>• <i>Bước 1:</i> Địa điểm hướng đến của hành động vào phòng là <i>会議室に(1)</i>.<br>• <i>Bước 2:</i> Động từ đi kèm là <i>入っていったきり(4)</i> (vào trong đó rồi biệt tăm luôn).<br>• <i>Bước 3:</i> Diễn tả trạng thái tiếp diễn sau đó là <i>一度も出てこないまま(2)</i> (mãi mà chẳng bước ra một lần nào).<br>• <i>Bước 4:</i> Chủ ngữ của động từ たとうとしている ở cuối là <i>2時間が(3)</i>.<br><b>Đáp án dấu sao ★:</b> <b>2. 一度も出てこないまま</b>"
         },
         {
           "id": 317,
@@ -3739,7 +3739,7 @@ window.JLPT_DATA[7] = {
             2
           ],
           "correctStarOption": 1,
-          "explanation": "Thứ tự: いくつ <b>あるか(3) わからないぐらい(4) ★たくさんの種類の(1) 定食が(2)</b> あって... Chọn 1."
+          "explanation": "<b>Thứ tự đúng:</b> 私がお昼によく行く定食屋は、全部でいくつ <b>あるか(3) わからないぐらい(4) ★たくさんの種類の(1) 定食が(2)</b> あって、いつも迷う。<br><b>Dịch nghĩa:</b> Quán cơm phần mà tôi hay đến vào buổi trưa có nhiều loại suất ăn đến mức không biết tổng cộng có bao nhiêu món, nên lúc nào tôi cũng phân vân.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>Từ nghi vấn + か + わからないぐらい</i>: đến mức không biết là bao nhiêu/như thế nào (cách nói nhấn mạnh số lượng lớn).<br>• <i>Bước 1:</i> Từ nghi vấn いくつ (bao nhiêu) phải đi với câu hỏi gián tiếp <i>あるか(3)</i> (có bao nhiêu).<br>• <i>Bước 2:</i> Theo sau là <i>わからないぐらい(4)</i> để tạo thành cụm phó từ chỉ mức độ (\"đến mức không biết...\").<br>• <i>Bước 3:</i> Cụm chỉ mức độ này bổ nghĩa cho số lượng nhiều: <i>たくさんの種類の(1)</i> (rất nhiều loại).<br>• <i>Bước 4:</i> Danh từ chính làm chủ ngữ cho động từ あって phía sau là <i>定食が(2)</i>.<br><b>Đáp án dấu sao ★:</b> <b>1. たくさんの種類の</b>"
         },
         {
           "id": 318,
@@ -3774,7 +3774,7 @@ window.JLPT_DATA[7] = {
             3
           ],
           "correctStarOption": 4,
-          "explanation": "Thứ tự: いつかまた <b>着るかもしれない(2) と思って(1) ★捨てられずにいる(4) 古い服が(3)</b> たくさん... Chọn 4."
+          "explanation": "<b>Thứ tự đúng:</b> 私の部屋のたんすには、いつかまた <b>着るかもしれない(2) と思って(1) ★捨てられずにいる(4) 古い服が(3)</b> たくさんしまってある。<br><b>Dịch nghĩa:</b> Trong tủ quần áo phòng tôi cất rất nhiều bộ đồ cũ mà tôi nghĩ rằng biết đâu một lúc nào đó mình sẽ mặc lại nên không nỡ vứt đi.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>Vる + かもしれないと思って</i>: vì nghĩ rằng có lẽ sẽ V.<br>• <i>Vずにいる</i>: tiếp tục ở trong trạng thái không làm V (捨てられずにいる: cứ mãi không thể vứt được).<br>• <i>Bước 1:</i> Phó từ いつかまた (biết đâu một ngày nào đó lại) nối tự nhiên với <i>着るかもしれない(2)</i> (có thể sẽ mặc).<br>• <i>Bước 2:</i> Theo sau là <i>と思って(1)</i> để chỉ suy nghĩ dẫn đến hành động.<br>• <i>Bước 3:</i> Kết quả của suy nghĩ đó là trạng thái <i>捨てられずにいる(4)</i> (không thể vứt đi được), đóng vai trò mệnh đề định ngữ.<br>• <i>Bước 4:</i> Danh từ được định ngữ bổ nghĩa là <i>古い服が(3)</i> (quần áo cũ) để nối với たくさんしまってある (được cất rất nhiều).<br><b>Đáp án dấu sao ★:</b> <b>4. 捨てられずにいる</b>"
         },
         {
           "id": 319,

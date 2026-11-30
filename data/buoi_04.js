@@ -2929,7 +2929,7 @@ window.JLPT_DATA[4] = {
             1
           ],
           "correctStarOption": 3,
-          "explanation": "Thứ tự đúng: 何か <b>[につけ(2)] [私(4)] [★ に対して(3)] [文句(1)]</b> を言う。<br><b>Cấu trúc:</b> 何かにつけ (hễ có chuyện gì là lại...), ～に対して文句を言う (phàn nàn đối với ai).<br><b>Đáp án chọn:</b> 3"
+          "explanation": "<b>Thứ tự đúng:</b> 姉は細かいことが気になる性格で、子供のころから何か <b>[につけ(2)] [私(4)] [★ に対して(3)] [文句(1)]</b> を言う。<br><b>Dịch nghĩa:</b> Chị gái tôi có tính cách hay để ý tiểu tiết, nên từ hồi nhỏ hễ có chuyện gì là lại càu nhàu với tôi.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>何かにつけ（なにかにつけ）</i>: hễ có chuyện gì là lại, nhân bất cứ dịp nào cũng.<br>• <i>N＋に対して（にたいして）</i>: đối với N (hướng hành động/thái độ về phía ai).<br>• <i>文句（もんく）を言う</i>: phàn nàn, cằn nhằn, trách móc.<br>• <i>Logic ghép nối:</i> Sau 何か phải gắn ngay につけ(2) để tạo thành cụm cố định 何かにつけ. Trước を言う ở cuối câu bắt buộc là danh từ 文句(1) tạo thành cụm động từ 文句を言う. Còn lại đối tượng chịu lời phàn nàn là 私(4) kết hợp với に対して(3) nằm ở giữa.<br><b>Đáp án dấu sao ★:</b> 3 (に対して)"
         },
         {
           "id": 199,
@@ -2964,7 +2964,7 @@ window.JLPT_DATA[4] = {
             3
           ],
           "correctStarOption": 1,
-          "explanation": "Thứ tự đúng: <b>[どれに(2)] [しようか(4)] [★ 迷った(1)] [あげく(3)]</b> 何も買わなかった。<br><b>Cấu trúc:</b> V-た + あげく (sau một hồi... thì cuối cùng...).<br><b>Đáp án chọn:</b> 1"
+          "explanation": "<b>Thứ tự đúng:</b> 服を買いに行ったが、<b>[どれに(2)] [しようか(4)] [★ 迷った(1)] [あげく(3)]</b> 何も買わなかった。<br><b>Dịch nghĩa:</b> Tôi đã đi mua quần áo, nhưng sau một hồi phân vân không biết nên chọn cái nào thì cuối cùng lại chẳng mua gì cả.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>どれにしようか</i>: nên chọn cái nào đây (mẫu câu N＋にする dùng để quyết định lựa chọn, kết hợp dạng ý chí しようか thể hiện sự tự hỏi).<br>• <i>Vた＋あげく</i>: sau một hồi lâu (băn khoăn, do dự...) cuối cùng dẫn đến kết quả (thường là không như ý hoặc công cốc).<br>• <i>Logic ghép nối:</i> Mở đầu cụm phân vân bằng đại từ nghi vấn どれに(2) đi với しようか(4). Cụm câu hỏi này làm nội dung cho động từ chỉ sự lưỡng lự 迷った(1) (chia thể た) để nối trực tiếp vào あげく(3), dẫn tới kết quả 何も買わなかった.<br><b>Đáp án dấu sao ★:</b> 1 (迷った)"
         },
         {
           "id": 200,
@@ -2999,7 +2999,7 @@ window.JLPT_DATA[4] = {
             2
           ],
           "correctStarOption": 3,
-          "explanation": "Thứ tự đúng: 運動できると <b>[思ったら(4)] [暑すぎて(1)] [★ ランニング(3)] [どころじゃ(2)]</b> なくなった。<br><b>Cấu trúc:</b> ～と思ったら (vừa mới nghĩ rằng... thì...), N + どころじゃなくなる (không còn tâm trí/điều kiện để...).<br><b>Đáp án chọn:</b> 3"
+          "explanation": "<b>Thứ tự đúng:</b> やっと梅雨が明けて、ようやく外で運動できると <b>[思ったら(4)] [暑すぎて(1)] [★ ランニング(3)] [どころじゃ(2)]</b> なくなった。<br><b>Dịch nghĩa:</b> Cuối cùng mùa mưa cũng dứt, vừa mới nghĩ rằng rốt cuộc đã có thể ra ngoài tập thể dục thì trời lại nóng quá mức nên chẳng còn tâm trí/điều kiện để chạy bộ nữa.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>～と思ったら</i>: vừa mới nghĩ rằng... thì (ngay sau đó xảy ra tình huống bất ngờ/trái ngược).<br>• <i>Aい（bỏ い）＋すぎる</i>: quá... (暑すぎて: vì quá nóng nên...).<br>• <i>N＋どころではない / どころじゃなくなる</i>: không còn tâm trí, điều kiện hay hoàn cảnh để làm N nữa.<br>• <i>Logic ghép nối:</i> Sau dấu trích dẫn と ở cuối vế trước phải là động từ nhận thức 思ったら(4). Tiếp theo nêu nguyên nhân cản trở 暑すぎて(1), rồi ghép danh từ chỉ môn thể thao ランニング(3) với どころじゃ(2) để nối chuẩn xác vào なくなった ở cuối câu.<br><b>Đáp án dấu sao ★:</b> 3 (ランニング)"
         },
         {
           "id": 201,
@@ -3034,7 +3034,7 @@ window.JLPT_DATA[4] = {
             1
           ],
           "correctStarOption": 3,
-          "explanation": "Thứ tự đúng: 使えなくなる <b>[くらい(4)] [なら(2)] [★ 独身で(3)] [いたほう(1)]</b> がましだ。<br><b>Cấu trúc:</b> V-る + くらいなら、～ほうがましだ (thà... còn hơn là...).<br><b>Đáp án chọn:</b> 3"
+          "explanation": "<b>Thứ tự đúng:</b> 結婚して自分が<ruby>稼<rt>かせ</rt></ruby>いだお金を自由に使えなくなる <b>[くらい(4)] [なら(2)] [★ 独身で(3)] [いたほう(1)]</b> がましだ。<br><b>Dịch nghĩa:</b> Nếu kết hôn rồi đến mức không thể tự do tiêu số tiền mình tự kiếm được thì thà cứ sống độc thân còn hơn.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>Vる＋くらいなら、～ほうがましだ</i>: nếu đến mức phải chịu V thì thà ～ còn hơn (so sánh hai trạng thái đều không hoàn hảo, nhưng chọn phương án đỡ tệ hơn).<br>• <i>Logic ghép nối:</i> Ngay sau động từ 使えなくなる là くらい(4) + なら(2) để hoàn thiện vế điều kiện cực đoan (\"nếu đến mức không dùng được tự do...\"). Vế sau nối với がましだ cần cụm danh từ chỉ trạng thái so sánh là 独身で(3) + いたほう(1) (\"cái việc cứ ở trạng thái độc thân\").<br><b>Đáp án dấu sao ★:</b> 3 (独身で)"
         },
         {
           "id": 202,
@@ -3069,7 +3069,7 @@ window.JLPT_DATA[4] = {
             4
           ],
           "correctStarOption": 3,
-          "explanation": "Thứ tự đúng: 山を <b>[のぼりきった(2)] [★ ところで(3)] [言葉にできないほど(1)] [美しい景色が(4)]</b> 見え...<br><b>Cấu trúc:</b> V-きったところで (đúng lúc leo lên hết đỉnh núi thì...).<br><b>Đáp án chọn:</b> 3"
+          "explanation": "<b>Thứ tự đúng:</b> 山を <b>[のぼりきった(2)] [★ ところで(3)] [言葉にできないほど(1)] [美しい景色が(4)]</b> 見え、感動のあまり涙が出ました。<br><b>Dịch nghĩa:</b> Đúng lúc vừa leo lên hết đỉnh núi thì một khung cảnh đẹp đến mức không thể diễn tả thành lời hiện ra trước mắt, khiến tôi xúc động đến rơi nước mắt.<br><b>Cấu trúc ngữ pháp & Cách nối câu:</b><br>• <i>Vます（bỏ ます）＋きる</i>: làm việc gì đó hoàn toàn, đến tận cùng (のぼりきる: leo lên hết đỉnh).<br>• <i>Vた＋ところで</i>: đúng vào lúc vừa hoàn tất V thì... (dẫn đến cảnh tượng/sự việc xuất hiện ngay lúc đó).<br>• <i>言葉にできないほど</i>: đến mức không thể nói thành lời.<br>• <i>Logic ghép nối:</i> Sau 山を phải là động từ tác động lên ngọn núi là のぼりきった(2), nối với ところで(3) để xác định thời điểm. Trước động từ 見え (\"nhìn thấy/hiện ra\") cần một cụm chủ ngữ đi với が, nên đặt 言葉にできないほど(1) bổ nghĩa mức độ cho 美しい景色が(4).<br><b>Đáp án dấu sao ★:</b> 3 (ところで)"
         },
         {
           "id": 203,
