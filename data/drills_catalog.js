@@ -123,8 +123,8 @@ window.JLPT_CHEATSHEETS = [
   },
   {
     "id": "cs_dong_tu",
-    "title": "Động Từ Đa Nghĩa N2 (16 Trang Gốc)",
-    "subtitle": "Trọn bộ 17 động từ đa nghĩa then chốt (訴える, 押さえる, 傾く, 刻む, 稼ぐ, つぶれる, 扱う...) kèm ví dụ song ngữ",
+    "title": "Động Từ Đa Nghĩa N2 (Trọn Bộ Phần 1 & 2 - 27 Trang)",
+    "subtitle": "Trọn bộ 23 động từ đa nghĩa then chốt (訴える, 押さえる, 傾く, つかむ, 招く, 積む, 握る, 迫る, 備える...) kèm ví dụ song ngữ",
     "icon": "fa-book-open",
     "color": "#ec4899"
   },
@@ -162,5 +162,33 @@ window.JLPT_CHEATSHEETS = [
     "subtitle": "Phân bổ 60 phút, thứ tự làm bài & chiến thuật giải nhanh 5 dạng bài Đọc hiểu",
     "icon": "fa-book-reader",
     "color": "#10b981"
+  },
+  {
+    "id": "cs_ngoai_shinkanzen",
+    "title": "Ngữ Pháp N2 Ngoài Shinkanzen Master (31 Trang)",
+    "subtitle": "31 mẫu ngữ pháp quan trọng hay xuất hiện trong đề thi thật N2 nhưng không có trong giáo trình Shinkanzen",
+    "icon": "fa-star",
+    "color": "#7c3aed"
+  },
+  {
+    "id": "cs_he_thong_np_n2",
+    "title": "Hệ Thống Ngữ Pháp N2 & List N3–N2 Cơ Bản (15 Trang)",
+    "subtitle": "153 mẫu câu phân theo 17 nhóm chức năng cốt lõi (Ý chí, Phán đoán, Phủ định, Nhấn mạnh & Nền tảng N3–N2)",
+    "icon": "fa-sitemap",
+    "color": "#2563eb"
+  },
+  {
+    "id": "cs_dong_tu_phuc",
+    "title": "Sổ Tay Lý Thuyết Động Từ Phức N2 – N3 (22 Trang)",
+    "subtitle": "10 quy tắc hậu tố V2 cốt lõi & 162 động từ phức trọng điểm (～込む, ～出す, ～切る, ～直す, 受け～, 取り～...)",
+    "icon": "fa-puzzle-piece",
+    "color": "#0ea5e9"
+  },
+  {
+    "id": "cs_thu_mail_thong_bao",
+    "title": "Mẹo Làm Bài Thư, Mail & Thông Báo N2 (5 Trang)",
+    "subtitle": "3 sơ đồ chuẩn (ビジネスレター, お知らせ文, 募集広告), bộ từ khóa chốt ý chính & bẫy chú thích ※/★",
+    "icon": "fa-envelope-open-text",
+    "color": "#f97316"
   }
 ];

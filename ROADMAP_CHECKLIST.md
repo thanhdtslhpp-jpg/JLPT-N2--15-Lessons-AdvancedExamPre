@@ -22,15 +22,15 @@
 
 ---
 
-## 📘 GIAI ĐOẠN 2 (P2): Hoàn thiện Cẩm nang lý thuyết từ `BÍ KÍP LUYỆN ĐỀ N2`
+## ✅ GIAI ĐOẠN 2 (P2): Hoàn thiện Cẩm nang lý thuyết từ `BÍ KÍP LUYỆN ĐỀ N2` *(Hoàn thành 5/5)*
 
 | Mã | Trạng thái | Công việc | Nguồn trên ổ `G:` |
 | :---: | :---: | :--- | :--- |
-| **P2-01** | ☐ | Số hóa Cẩm nang **Ngữ pháp N2 ngoài Shinkanzen** | `BÍ KÍP\KỸ NĂNG TỔNG HỢP\文法 ngu phap khong co trong shinkanzen.pdf` |
-| **P2-02** | ☐ | Số hóa Cẩm nang **Hệ thống Ngữ pháp N2 & List N3–N2 cơ bản** | `HỆ THỐNG NGỮ PHÁP N2.pdf`, `List ngữ pháp N3, N2 cơ bản.pdf` |
-| **P2-03** | ☐ | Bổ sung **Động từ đa nghĩa N2 (Phần 2)** vào Cẩm nang | `(Mai Lan ss - KOSEI) ĐỘNG TỪ ĐA NGHĨA N3-N2\ĐỘNG TỪ ĐA NGHĨA N2(2).pdf` |
-| **P2-04** | ☐ | Số hóa Cẩm nang lý thuyết **Động từ phức (N2 & N3)** | `ĐỘNG TỪ PHỨC.pdf`, `Động từ phức cơ bản.pdf`, `Động từ phức N3.pdf` |
-| **P2-05** | ☐ | Số hóa Cẩm nang mẹo làm bài **Thư, Mail, Thông báo** | `DẤU SAO\Thư, mail, thông báo.pdf` |
+| **P2-01** | ☑ | ~~Số hóa Cẩm nang **Ngữ pháp N2 ngoài Shinkanzen**~~ *(31 mẫu / 5 nhóm → `cs_ngoai_shinkanzen`)* | `BÍ KÍP\KỸ NĂNG TỔNG HỢP\文法 ngu phap khong co trong shinkanzen.pdf` |
+| **P2-02** | ☑ | ~~Số hóa Cẩm nang **Hệ thống Ngữ pháp N2 & List N3–N2 cơ bản**~~ *(153 mẫu / 17 nhóm → `cs_he_thong_np_n2`)* | `HỆ THỐNG NGỮ PHÁP N2.pdf`, `List ngữ pháp N3, N2 cơ bản.pdf` |
+| **P2-03** | ☑ | ~~Bổ sung **Động từ đa nghĩa N2 (Phần 2)** vào Cẩm nang~~ *(+6 động từ / 19 nét nghĩa → 23 từ trong `cs_dong_tu`)* | `(Mai Lan ss - KOSEI) ĐỘNG TỪ ĐA NGHĨA N3-N2\ĐỘNG TỪ ĐA NGHĨA N2(2).pdf` |
+| **P2-04** | ☑ | ~~Số hóa Cẩm nang lý thuyết **Động từ phức (N2 & N3)**~~ *(172 mục / 11 nhóm → `cs_dong_tu_phuc`)* | `ĐỘNG TỪ PHỨC.pdf`, `Động từ phức cơ bản.pdf`, `Động từ phức N3.pdf` |
+| **P2-05** | ☑ | ~~Số hóa Cẩm nang mẹo làm bài **Thư, Mail, Thông báo**~~ *(6 mục / 30 điểm + 3 sơ đồ → `cs_thu_mail_thong_bao`)* | `DẤU SAO\Thư, mail, thông báo.pdf` |
 
 ---
 
