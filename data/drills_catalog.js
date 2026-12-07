@@ -105,6 +105,45 @@ window.JLPT_DRILLS = [
     }
   },
   {
+    "id": "drill_doc_hieu_bo_sung",
+    "title": "Chuyên Đề 9: Đọc Hiểu Đoản/Trung Văn & TKTT Mondai 14 Mở Rộng",
+    "badge": "Dokkai +29",
+    "badgeColor": "#0d9488",
+    "description": "Tuyển chọn 29 câu Đọc hiểu chuyên sâu (10 câu Đoản/Trung văn Khởi động + 19 câu Tìm kiếm thông tin Mondai 14 từ Best Sougou & Bộ TKTT) giải thích đủ 4 phương án Đúng/Sai.",
+    "ready": true,
+    "file": "data/chuyende_doc_hieu_bo_sung.js",
+    "stats": {
+      "totalQuestions": 29,
+      "type": "reading"
+    }
+  },
+  {
+    "id": "drill_nghe_hieu_bo_sung",
+    "title": "Chuyên Đề 10: Nghe Hiểu Tách Mondai 1–5 Chuyên Sâu (63 Câu)",
+    "badge": "Choukai +63",
+    "badgeColor": "#0284c7",
+    "description": "63 câu luyện nghe tách kỹ năng (58 track Audio chuẩn: Khởi động, Moshi Test 1/3, Super 1, 5 bộ Mondai 5 Tổng hợp & Mondai 2–3) kèm Script Nhật–Việt 5 khối.",
+    "ready": true,
+    "file": "data/chuyende_nghe_hieu_bo_sung.js",
+    "stats": {
+      "totalQuestions": 63,
+      "type": "listening"
+    }
+  },
+  {
+    "id": "drill_tien_to_bo_sung",
+    "title": "Chuyên Đề 11: Tiền Tố – Hậu Tố Mondai 3 Bổ Sung (76 Câu)",
+    "badge": "Mondai 3 +76",
+    "badgeColor": "#0ea5e9",
+    "description": "76 câu bài tập cấu tạo từ ghép Mondai 3 mới hoàn toàn (Bộ 1–3 + Yosou) kèm phân tích gốc Hán tự, sắc thái ghép từ và dịch nghĩa chi tiết.",
+    "ready": true,
+    "file": "data/chuyende_tien_to_bo_sung.js",
+    "stats": {
+      "totalQuestions": 76,
+      "type": "vocab"
+    }
+  },
+  {
     "id": "de_that_2025_12",
     "title": "Đề Thi Thật JLPT N2 — Tháng 12/2025 (Full 4 Kỹ Năng)",
     "badge": "Đề Thật 12/2025",
@@ -335,5 +374,26 @@ window.JLPT_CHEATSHEETS = [
     "subtitle": "200 cặp từ đồng nghĩa trọng điểm Mondai 5 (5 nhóm chuyên sâu + ứng dụng thực tế trong câu)",
     "icon": "fa-exchange-alt",
     "color": "#10b981"
+  },
+  {
+    "id": "cs_tu_noi_doc_hieu",
+    "title": "Từ Nối — Chìa Khóa Làm Bài Đọc Hiểu N2 (20 Trang)",
+    "subtitle": "68 liên từ trọng điểm (8 nhóm: Nguyên nhân, Nghịch tiếp, Tóm tắt, Chốt ý tác giả) giúp đọc lướt cực nhanh",
+    "icon": "fa-link",
+    "color": "#0d9488"
+  },
+  {
+    "id": "cs_bi_kip_tktt",
+    "title": "Bí Kíp Ẵm Trọn Điểm Tìm Kiếm Thông Tin — Mondai 14 (8 Slide)",
+    "subtitle": "6 bộ quy tắc né bẫy Thời gian, Số lượng, Giảm giá, Dấu hoa thị (*) & đếm số người (～人で vs ～人と)",
+    "icon": "fa-bullseye",
+    "color": "#ea580c"
+  },
+  {
+    "id": "cs_dich_cau_n2",
+    "title": "Phương Pháp Dịch Câu Dài & Bắt Bệnh Đọc Hiểu N2 (10 Trang)",
+    "subtitle": "4 kỹ thuật cốt lõi: Tách Chủ–Vị, né cụm từ dễ nhầm, xử lý từ lạ và tránh suy diễn quá mức",
+    "icon": "fa-language",
+    "color": "#4f46e5"
   }
 ];

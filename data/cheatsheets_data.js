@@ -8845,5 +8845,666 @@ window.JLPT_CHEATSHEETS_DATA = {
         ]
       }
     ]
+  },
+  "cs_tu_noi_doc_hieu": {
+    "id": "cs_tu_noi_doc_hieu",
+    "title": "Từ Nối — Chìa Khóa Làm Bài Đọc Hiểu N2 (20 Trang)",
+    "subtitle": "Hệ thống toàn bộ liên từ (Nghịch tiếp, Nhân quả, Bổ sung, Tóm tắt, Đổi chủ đề...) giúp đọc lướt bắt trọn ý tác giả",
+    "color": "#0d9488",
+    "groups": [
+      {
+        "groupTitle": "Nhóm 1: Nguyên Nhân — Kết Quả & Lý Do (原因・理由)",
+        "color": "#0d9488",
+        "items": [
+          {
+            "pattern": "だから",
+            "connection": "Đầu câu 2 (Vế 1: Nguyên nhân → だから → Vế 2: Kết quả / Kết luận)",
+            "meaning": "Vì vậy, cho nên, do vậy",
+            "note": "Thường dùng trong văn nói hoặc văn phong thân mật. Trong đọc hiểu, vế sau だから thường là kết luận hoặc chủ trương trực tiếp của tác giả.",
+            "example": "私は中国に長い間住んでいました。だから、中国語が分かります。(Tôi đã sống ở Trung Quốc trong thời gian dài. Vì vậy, tôi hiểu tiếng Trung.)"
+          },
+          {
+            "pattern": "それで",
+            "connection": "Đầu câu 2 (Vế 1: Nguyên nhân khách quan → それで → Vế 2: Kết quả thực tế)",
+            "meaning": "Vì vậy, chính vì thế (trong giao tiếp thường rút gọn thành で)",
+            "note": "Diễn tả kết quả xảy ra tự nhiên từ nguyên nhân trước đó; vế sau thường là sự việc đã/đang xảy ra, không dùng cho mệnh lệnh hay ý chí mạnh như だから.",
+            "example": "前の駅で人身事故がありました。それで、電車が止まっています。(Ở ga trước có tai nạn đường sắt. Chính vì thế, tàu điện đang dừng lại.)"
+          },
+          {
+            "pattern": "そのため",
+            "connection": "Đầu câu 2 (Văn viết / trang trọng; tương đương それで・だから)",
+            "meaning": "Vì thế, do đó",
+            "note": "Rất hay xuất hiện trong các bài đọc hiểu dạng thông báo, báo chí, giải thích khoa học (Mondai 10, 11, 13). Đánh dấu mối quan hệ nhân quả rõ ràng.",
+            "example": "台風が接近しています。そのため、明日の旅行は中止となりました。(Bão đang tiến lại gần. Vì thế, chuyến du lịch ngày mai đã bị hủy.)"
+          },
+          {
+            "pattern": "したがって",
+            "connection": "Đầu câu 2 (Văn viết trang trọng của だから)",
+            "meaning": "Do đó, theo đó, vì vậy",
+            "note": "Mang sắc thái logic chặt chẽ (tiền đề → hệ quả tất yếu). Khi thấy したがって trong bài nghị luận, vế sau gần như chắc chắn là câu chốt kết luận.",
+            "example": "ダム建設に賛成23票、反対11票。したがって、ダム建設は承認された。(23 phiếu tán thành, 11 phiếu phản đối việc xây đập. Do đó, việc xây đập đã được phê duyệt.)"
+          },
+          {
+            "pattern": "その結果",
+            "connection": "Đầu câu 2 (Vế 1: Hành động / Quá trình → その結果 → Vế 2: Kết quả)",
+            "meaning": "Kết quả là, hệ quả là",
+            "note": "Giúp nhanh chóng khoanh vùng hậu quả/thành quả của một sự kiện hoặc thí nghiệm được mô tả ở đoạn trước.",
+            "example": "毎日欠かさず練習を続けた。その結果、大会で優勝することができた。(Tôi đã kiên trì luyện tập mỗi ngày không nghỉ. Kết quả là tôi đã giành chức vô địch tại đại hội.)"
+          },
+          {
+            "pattern": "ゆえに",
+            "connection": "Đầu câu 2 hoặc giữa câu (Văn viết học thuật, luận văn)",
+            "meaning": "Bởi vậy, do đó, chính vì lẽ đó",
+            "note": "Rất trang trọng, hay gặp trong bài trường văn (Mondai 13) mang tính triết lý hoặc học thuật. Nối lập luận chặt chẽ tới kết luận.",
+            "example": "彼は常に相手の立場で考える。ゆえに、周囲から厚い信頼を得ている。(Anh ấy luôn suy nghĩ trên lập trường của đối phương. Chính vì lẽ đó, anh ấy nhận được sự tin tưởng sâu sắc từ mọi người xung quanh.)"
+          },
+          {
+            "pattern": "というのは～（からだ）",
+            "connection": "Đầu câu 2 (Vế 1: Kết luận → というのは → Vế 2: Giải thích nguyên nhân)",
+            "meaning": "Nói như vậy là vì..., sở dĩ như thế là bởi...",
+            "note": "Cực kỳ quan trọng cho dạng câu hỏi 「なぜ〜か」 (Tại sao...?): đáp án nằm ngay sau というのは.",
+            "example": "私は家から出ることができません。というのは、一か月前にけがをしたからです。(Tôi không thể ra khỏi nhà. Nói như vậy là vì tôi đã bị thương cách đây một tháng.)"
+          },
+          {
+            "pattern": "なぜなら～からだ",
+            "connection": "Đầu câu 2 (Văn viết trang trọng; đối lập văn phong với だって)",
+            "meaning": "Nếu hỏi tại sao thì là bởi vì..., sở dĩ như vậy là vì...",
+            "note": "Cặp hô ứng kinh điển なぜなら...からだ. Khi đề hỏi lý do của câu trước, chỉ cần đọc câu chứa なぜなら là lấy trọn điểm.",
+            "example": "彼は肉は食べません。なぜなら、アレルギーがあるからです。(Anh ấy không ăn thịt. Bởi vì anh ấy bị dị ứng.)"
+          },
+          {
+            "pattern": "なぜかというと～からだ",
+            "connection": "Đầu câu 2 (Giải thích trực tiếp lý do cho nhận định phía trước)",
+            "meaning": "Sở dĩ như vậy là vì..., lý do là bởi...",
+            "note": "Biến thể tự nhiên của なぜなら～からだ, thường dùng trong bài phỏng vấn, bài luận nhẹ nhàng hoặc thuyết trình. Đánh dấu chính xác vị trí câu trả lời cho câu hỏi nguyên nhân.",
+            "example": "この店には毎日行列ができる。なぜかというと、安くて美味しいからだ。(Quán này ngày nào cũng có người xếp hàng dài. Lý do là vì đồ ăn vừa rẻ vừa ngon.)"
+          },
+          {
+            "pattern": "だって",
+            "connection": "Đầu câu đáp (Văn nói thân mật của なぜなら)",
+            "meaning": "Chả là vì..., tại vì... (thường mang sắc thái biện minh)",
+            "note": "Chủ yếu xuất hiện trong hội thoại, thư từ thân mật hoặc bài nghe hiểu (Choukai) khi người nói giải thích/thanh minh lý do.",
+            "example": "A: どうして食べないの？ B: だって、おいしくないんだもん。(A: Sao cậu không ăn? B: Tại vì nó chẳng ngon chút nào mà.)"
+          },
+          {
+            "pattern": "～から",
+            "connection": "Nối 2 vế trong 1 câu (Vế 1 + から + Vế 2)",
+            "meaning": "Vì..., do...",
+            "note": "Nhấn mạnh lý do mang tính chủ quan của người nói; vế sau có thể đi kèm ý chí, đề nghị, mệnh lệnh.",
+            "example": "今回はあまり勉強しなかったから、テストの点が悪かった。(Lần này vì tôi không học mấy nên điểm bài kiểm tra bị kém.)"
+          },
+          {
+            "pattern": "～ので",
+            "connection": "Nối 2 vế trong 1 câu (Thể thông thường / Na-adjな / Nな + ので)",
+            "meaning": "Vì..., do... (khách quan, lịch sự)",
+            "note": "Diễn tả nguyên nhân khách quan, mềm mại và lịch sự hơn から. Thường gặp trong thông báo, email công việc (Mondai 10, 14).",
+            "example": "明日は朝、面接があるので、早く寝ます。(Vì sáng mai có buổi phỏng vấn nên tôi sẽ đi ngủ sớm.)"
+          }
+        ]
+      },
+      {
+        "groupTitle": "Nhóm 2: Nghịch Tiếp — Đối Lập (逆接・対立)",
+        "color": "#dc2626",
+        "items": [
+          {
+            "pattern": "しかし",
+            "connection": "Đầu câu 2 (Văn viết / trung tính, tần suất cao nhất trong JLPT)",
+            "meaning": "Tuy nhiên, nhưng mà",
+            "note": "TỪ KHÓA VÀNG TRONG ĐỌC HIỂU: Tác giả thường nêu quan điểm chung ở vế trước rồi lật ngược bằng しかし — ý chính tác giả muốn nói nằm ở vế SAU しかし!",
+            "example": "彼女は美しくて勉強もできる。しかし、性格があまり良くない。(Cô ấy vừa xinh đẹp lại vừa học giỏi. Tuy nhiên, tính cách lại không được tốt lắm.)"
+          },
+          {
+            "pattern": "だが",
+            "connection": "Đầu câu 2 (Văn viết mạnh, dứt khoát; tương đương しかし)",
+            "meaning": "Nhưng, tuy nhiên",
+            "note": "Giống しかし, xuất hiện nhiều trong bài luận và báo chí. Luôn chú ý kỹ câu ngay sau だが để nắm luận điểm phản biện của tác giả.",
+            "example": "彼女はダイエットした。だが、ちっともやせなかったそうだ。(Cô ấy đã ăn kiêng. Nhưng nghe nói chẳng gầy đi chút nào.)"
+          },
+          {
+            "pattern": "けれども",
+            "connection": "Đầu câu 2 hoặc cuối vế 1 (Mềm mại hơn しかし; = しかし・だけど)",
+            "meaning": "Tuy nhiên, thế nhưng",
+            "note": "Nối hai mặt trái ngược nhau một cách nhẹ nhàng. Vế sau vẫn là trọng tâm đánh giá của người viết.",
+            "example": "アカギのスーツはかなり安い。けれども、あまり丈夫ではない。(Bộ vest của hãng Akagi khá rẻ. Tuy nhiên, nó không được bền lắm.)"
+          },
+          {
+            "pattern": "だけど",
+            "connection": "Đầu câu 2 (Văn nói thân mật của しかし・けれども)",
+            "meaning": "Thế nhưng, nhưng mà",
+            "note": "Thường gặp trong bài hội thoại, tản văn nhẹ hoặc Nghe hiểu. Biểu thị sự tương phản hoặc trở ngại ở vế sau.",
+            "example": "ハワイ旅行に行きたいな。だけど、お金がないんだよ。(Tôi muốn đi du lịch Hawaii quá. Thế nhưng tôi lại không có tiền.)"
+          },
+          {
+            "pattern": "でも",
+            "connection": "Đầu câu 2 (Văn nói phổ biến, gần gũi)",
+            "meaning": "Nhưng, tuy nhiên, mặc dù vậy",
+            "note": "Thường dùng để đưa ra lý do từ chối hoặc mặt trái ngay sau một mong muốn/nhận xét tích cực.",
+            "example": "映画も見たいし、美術館へも行きたい。でも、時間がなくて、無理。(Tôi vừa muốn xem phim vừa muốn đi bảo tàng mỹ thuật. Nhưng không có thời gian nên đành chịu.)"
+          },
+          {
+            "pattern": "それでも",
+            "connection": "Đầu câu 2 (Thừa nhận thực tế ở vế 1 nhưng vế 2 vẫn không đổi)",
+            "meaning": "Mặc dù vậy, dù thế đi nữa vẫn...",
+            "note": "Nhấn mạnh ý chí kiên định hoặc tình trạng bất chấp trở ngại ở vế trước. Rất hay xuất hiện ở đoạn kết bài tản văn để chốt quan điểm sống của tác giả.",
+            "example": "医者にタバコを止めるように言われた。それでもタバコは止められない。(Bác sĩ đã khuyên tôi bỏ thuốc lá. Mặc dù vậy, tôi vẫn không thể bỏ được.)"
+          },
+          {
+            "pattern": "ところが",
+            "connection": "Đầu câu 2 (Vế 2 hoàn toàn trái với dự đoán / kỳ vọng ở vế 1)",
+            "meaning": "Vậy mà, thế nhưng (bất ngờ, ngoài dự đoán)",
+            "note": "Báo hiệu bước ngoặt bất ngờ trong câu chuyện hoặc kết quả thí nghiệm đi ngược lại giả thuyết ban đầu.",
+            "example": "A：彼、国へ帰ってお父さんの会社に入ったかな。B：ところが、あの会社、倒産しちゃったんだって。(A: Cậu ấy về nước rồi vào công ty của bố nhỉ? B: Vậy mà nghe đâu công ty đó phá sản mất rồi.)"
+          },
+          {
+            "pattern": "それなのに",
+            "connection": "Đầu câu 2 (Nghịch tiếp kèm sắc thái bất mãn, trách móc, ngạc nhiên)",
+            "meaning": "Ấy vậy mà, thế mà",
+            "note": "Giúp nhận diện thái độ không hài lòng hoặc phê phán của tác giả đối với hành vi/sự việc ở vế sau.",
+            "example": "彼は必ず来ると約束した。それなのに、いくら待っても来なかった。(Anh ấy đã hứa chắc chắn sẽ đến. Ấy vậy mà tôi đợi mãi anh ấy vẫn không tới.)"
+          },
+          {
+            "pattern": "～のに",
+            "connection": "Nối 2 vế trong 1 câu (Thể thông thường / Na-adjな / Nな + のに)",
+            "meaning": "Mặc dù... nhưng mà... (trái kỳ vọng, tiếc nuối, trách móc)",
+            "note": "Cảnh báo cảm xúc hụt hẫng hoặc mâu thuẫn thực tế. Lưu ý phân biệt với のに chỉ mục đích (Để làm...).",
+            "example": "一生懸命準備したのに、当日は雨でイベントが中止になった。(Mặc dù đã chuẩn bị hết sức nhưng hôm đó trời mưa nên sự kiện bị hủy.)"
+          },
+          {
+            "pattern": "にもかかわらず",
+            "connection": "Đầu câu 2 (それにもかかわらず) hoặc sau N / Thể thông thường",
+            "meaning": "Bất chấp, mặc dù... thế nhưng vẫn...",
+            "note": "Mức độ đối lập mạnh và trang trọng hơn のに・それなのに. Rất phổ biến trong đề thi đọc hiểu N2.",
+            "example": "大雨警報が出ている。それにもかかわらず、多くの人が川辺に集まっていた。(Cảnh báo mưa lớn đã được ban bố. Bất chấp điều đó, rất nhiều người vẫn tụ tập bên bờ sông.)"
+          },
+          {
+            "pattern": "逆に",
+            "connection": "Đầu câu 2 hoặc giữa câu (Đảo ngược chiều suy luận / kết quả)",
+            "meaning": "Ngược lại, trái lại",
+            "note": "Báo hiệu tác giả sắp đưa ra một góc nhìn hoặc tác dụng ngược hoàn toàn với lẽ thường (rất hay bị hỏi trong câu tìm ý đúng/sai).",
+            "example": "親切のつもりで言ったことが、逆に相手を傷つけてしまった。(Điều tôi nói với ý tốt ngược lại đã làm tổn thương đối phương.)"
+          },
+          {
+            "pattern": "だからといって",
+            "connection": "Đầu câu 2 (Thường đi với vế sau phủ định: ～わけではない・～とは限らない)",
+            "meaning": "Tuy nói vậy nhưng không có nghĩa là...",
+            "note": "Cấu trúc phản biện kinh điển trong Đọc hiểu N2: tác giả công nhận vế 1 đúng, nhưng bác bỏ sự suy diễn cực đoan ở vế 2.",
+            "example": "人工知能は便利だ。だからといって、人間の仕事がすべてなくなるわけではない。(Trí tuệ nhân tạo rất tiện lợi. Tuy nói vậy nhưng không có nghĩa là mọi công việc của con người đều biến mất.)"
+          }
+        ]
+      },
+      {
+        "groupTitle": "Nhóm 3: Bổ Sung — Liệt Kê Thông Tin (添加・並列)",
+        "color": "#2563eb",
+        "items": [
+          {
+            "pattern": "そして",
+            "connection": "Đầu câu 2 (Liệt kê song song hoặc diễn biến nối tiếp)",
+            "meaning": "Và, rồi thì",
+            "note": "Liên từ bổ sung cơ bản nhất; vế 1 và vế 2 cùng chiều đánh giá (cùng tích cực hoặc cùng tiêu cực).",
+            "example": "日本の地下鉄はとてもきれいです。そして、便利です。(Tàu điện ngầm Nhật Bản rất sạch sẽ. Và rất tiện lợi.)"
+          },
+          {
+            "pattern": "また",
+            "connection": "Đầu câu 2 hoặc giữa câu (Văn viết liệt kê thêm luận điểm)",
+            "meaning": "Hơn nữa, ngoài ra, và lại còn",
+            "note": "Rất hay dùng khi tác giả liệt kê lý do thứ 2, ví dụ thứ 2 hoặc tính năng thứ 2. Giúp tách cấu trúc đoạn văn nhanh khi đọc lướt.",
+            "example": "彼女は妻であり、母親であり、また芸術家でもある。(Cô ấy là một người vợ, một người mẹ, và lại còn là một nghệ sĩ.)"
+          },
+          {
+            "pattern": "それに",
+            "connection": "Đầu câu 2 (Bổ sung thêm lý do/tính chất cùng chiều; = しかも・そのうえ)",
+            "meaning": "Hơn nữa, thêm vào đó",
+            "note": "Thường dùng trong văn nói hoặc văn trung tính để cộng dồn thêm điểm tốt hoặc điểm xấu.",
+            "example": "せきも出るし、鼻水も出る。それに、熱もある。(Vừa ho vừa sổ mũi. Hơn nữa, lại còn bị sốt nữa.)"
+          },
+          {
+            "pattern": "さらに",
+            "connection": "Đầu câu 2 hoặc bổ nghĩa cho động/tính từ (Tăng tiến mức độ)",
+            "meaning": "Hơn nữa, thêm nữa, càng... hơn",
+            "note": "Mang sắc thái tăng tiến (thêm một nấc mạnh hơn vế trước). Rất thường gặp trong văn nghị luận N2.",
+            "example": "人口減少が進んでいる。さらに、高齢化も深刻な問題となっている。(Tình trạng giảm dân số đang tiến triển. Hơn nữa, già hóa dân số cũng đang trở thành vấn đề nghiêm trọng.)"
+          },
+          {
+            "pattern": "しかも",
+            "connection": "Đầu câu 2 (Bổ sung thông tin khiến mức độ gây ấn tượng/ngạc nhiên mạnh hơn)",
+            "meaning": "Hơn nữa, không những thế mà còn",
+            "note": "Dùng khi thông tin thêm vào càng làm nổi bật sự tốt đẹp hoặc sự tệ hại của vế trước.",
+            "example": "このレストランは料理が美味しい。しかも、値段も手頃だ。(Nhà hàng này món ăn rất ngon. Không những thế, giá cả lại còn phải chăng.)"
+          },
+          {
+            "pattern": "そのうえ",
+            "connection": "Đầu câu 2 (Chồng thêm tình huống cùng chiều lên tình huống đã có)",
+            "meaning": "Ngoài ra còn, hơn nữa, đã vậy lại còn",
+            "note": "Thường nhấn mạnh sự tích tụ liên tiếp của nhiều ưu điểm hoặc nhiều rắc rối cùng lúc.",
+            "example": "風邪をひいて、頭が痛い。そのうえ、熱まで出てきた。(Bị cảm nên đầu đau nhức. Đã vậy lại còn phát sốt nữa.)"
+          },
+          {
+            "pattern": "そればかりでなく",
+            "connection": "Đầu câu 2 (Phủ định giới hạn ở vế 1 để mở rộng sang vế 2 lớn hơn)",
+            "meaning": "Không chỉ có vậy mà còn...",
+            "note": "Tác giả dùng để mở rộng phạm vi tác động/lợi ích/hậu quả từ điểm A sang điểm B quan trọng hơn.",
+            "example": "運動は体力を向上させる。そればかりでなく、ストレス解消にも効果がある。(Vận động giúp nâng cao thể lực. Không chỉ có vậy mà còn có hiệu quả trong việc giải tỏa căng thẳng.)"
+          },
+          {
+            "pattern": "あと",
+            "connection": "Đầu câu 2 (Văn nói thân mật, liệt kê bổ sung)",
+            "meaning": "Thêm nữa, ngoài ra còn",
+            "note": "Chủ yếu xuất hiện trong hội thoại, lời nhắn, email thân mật hoặc bài Nghe hiểu khi nhắc thêm món đồ/yêu cầu.",
+            "example": "卵を買ってきてください。あと、牛乳もお願いします。(Hãy mua giúp tôi trứng nhé. Thêm nữa, nhờ mua cả sữa tươi nữa.)"
+          },
+          {
+            "pattern": "それから",
+            "connection": "Đầu câu 2 (Vừa dùng để bổ sung liệt kê, vừa chỉ trình tự thời gian)",
+            "meaning": "Thêm nữa, ngoài ra / Sau đó",
+            "note": "Có 2 chức năng: (1) Liệt kê bổ sung (biết đàn piano, thêm nữa biết violin); (2) Trình tự hành động trước - sau (ăn tối, sau đó xem phim).",
+            "example": "彼はピアノが弾けます。それから、バイオリンも弾けます。／友達と食事をしました。それから、映画を見ました。(Anh ấy chơi được piano. Thêm nữa còn chơi được violin. / Tôi đã ăn tối cùng bạn. Sau đó, chúng tôi đi xem phim.)"
+          },
+          {
+            "pattern": "および",
+            "connection": "Giữa 2 danh từ (A および B — dạng văn viết trang trọng của と)",
+            "meaning": "Và, cùng với",
+            "note": "Cực kỳ hay gặp trong tờ rơi, thông báo hành chính, điều lệ (Mondai 14 — Tìm kiếm thông tin). Đánh dấu các mục bắt buộc đi kèm nhau.",
+            "example": "ビザおよびパスポートについては、以下をご覧ください。(Về thị thực và hộ chiếu, xin vui lòng xem thông tin dưới đây.)"
+          }
+        ]
+      },
+      {
+        "groupTitle": "Nhóm 4: Bổ Nghĩa — Ngoại Lệ & Chỉnh Sửa (補足・制限)",
+        "color": "#d97706",
+        "items": [
+          {
+            "pattern": "ただ",
+            "connection": "Đầu câu 2 (Bổ sung 1 điểm hạn chế/lưu ý nhỏ, không bác bỏ vế trước)",
+            "meaning": "Chỉ có điều là, ngoại trừ một điểm là",
+            "note": "Khác với しかし (phủ định/đối lập mạnh), ただ giữ nguyên giá trị vế trước và chỉ gắn thêm 1 điều kiện hoặc khuyết điểm nhỏ.",
+            "example": "彼は頭がよくて、ハンサムで、そのうえ性格もいい。ただ、びんぼうなんだ。(Anh ấy thông minh, đẹp trai, hơn nữa tính cách cũng tốt. Chỉ có điều là hơi nghèo thôi.)"
+          },
+          {
+            "pattern": "ただし",
+            "connection": "Đầu câu 2 (Nêu quy định ngoại lệ / điều kiện giới hạn cho quy tắc ở vế 1)",
+            "meaning": "Tuy nhiên (chỉ ngoại lệ), ngoại trừ trường hợp...",
+            "note": "BẪY KINH ĐIỂN CỦA MONDAI 14 (Tìm kiếm thông tin): Đề bài rất hay hỏi trường hợp đặc biệt/ngoại lệ — đáp án luôn nằm ngay sau ただし!",
+            "example": "ここは駐車禁止です。ただし、事前に許可が取ってある場合は別です。(Ở đây cấm đỗ xe. Tuy nhiên, trường hợp đã xin phép trước thì là ngoại lệ.)"
+          },
+          {
+            "pattern": "もっとも",
+            "connection": "Đầu câu 2 (Đính chính hoặc giảm nhẹ một phần nhận định vừa nêu)",
+            "meaning": "Tuy nhiên, dĩ nhiên là (bổ sung ngoại lệ hợp lý)",
+            "note": "Tác giả tự điều chỉnh lại phát ngôn trước cho chặt chẽ, khách quan hơn (phủ định 1 phần nhỏ). Rất hay gặp trong bài luận N2.",
+            "example": "明日の会議には全員出席すること。もっとも、インフルエンザの場合は別ですが。(Cuộc họp ngày mai toàn bộ phải có mặt. Tuy nhiên, trường hợp bị cúm thì tất nhiên là ngoại lệ.)"
+          },
+          {
+            "pattern": "なお",
+            "connection": "Đầu câu cuối đoạn hoặc ghi chú bổ sung (Văn viết hành chính, thông báo)",
+            "meaning": "Ngoài ra, xin lưu ý thêm rằng",
+            "note": "Luôn xuất hiện ở phần ghi chú quan trọng cuối thông báo/email (Mondai 10, 14). Đừng bao giờ bỏ qua câu bắt đầu bằng なお khi dò điều kiện!",
+            "example": "製品に関する説明は以上です。なお、詳細は説明書をご覧ください。(Phần giải thích về sản phẩm đến đây là hết. Ngoài ra, xin vui lòng xem chi tiết trong sách hướng dẫn.)"
+          }
+        ]
+      },
+      {
+        "groupTitle": "Nhóm 5: Diễn Đạt Lại — Tóm Tắt & Kết Luận (言い換え・要約)",
+        "color": "#7c3aed",
+        "items": [
+          {
+            "pattern": "つまり",
+            "connection": "Đầu câu 2 hoặc giữa câu (A ＝ つまり ＝ B)",
+            "meaning": "Tức là, nói cách khác, tóm lại có nghĩa là",
+            "note": "CHÌA KHÓA PARAPHRASE TRONG ĐỌC HIỂU: Khi câu trước quá khó hiểu hoặc ẩn dụ, hãy đọc ngay vế sau つまり vì tác giả tự giải thích lại bằng cách dễ hiểu hơn!",
+            "example": "昨日の出席者は5人、つまり、3人欠席だったんです。(Hôm qua có 5 người tham dự, tức là có 3 người vắng mặt.)"
+          },
+          {
+            "pattern": "すなわち",
+            "connection": "Giữa câu hoặc đầu câu 2 (Văn viết trang trọng; A ＝ B tương đương tuyệt đối)",
+            "meaning": "Tức là, nói cách khác, chính là",
+            "note": "Dùng để định nghĩa hoặc quy đổi tương đương 1-1 (không dùng để tóm tắt dài dòng mà dùng để đồng nhất khái niệm A = B).",
+            "example": "小学生、すなわち6歳以上の子供は有料になる。(Học sinh tiểu học, tức là trẻ em từ 6 tuổi trở lên, sẽ mất phí.)"
+          },
+          {
+            "pattern": "言い換えると",
+            "connection": "Đầu câu 2 (Có dạng văn viết là 言い換えれば)",
+            "meaning": "Nói một cách khác thì...",
+            "note": "Tín hiệu vàng cho câu hỏi gạch chân 「〜とはどういうことか」 (Câu gạch chân có nghĩa là gì?): câu sau 言い換えると chính là bản giải nghĩa chuẩn của tác giả.",
+            "example": "失敗は成功の母だ。言い換えると、失敗を恐れず挑戦することが大切だ。(Thất bại là mẹ thành công. Nói một cách khác, điều quan trọng là dám thử thách mà không sợ thất bại.)"
+          },
+          {
+            "pattern": "要するに",
+            "connection": "Đầu câu 2 (Rút gọn nhiều chi tiết/ý kiến phức tạp thành 1 ý cốt lõi)",
+            "meaning": "Nói ngắn gọn là, tóm lại là",
+            "note": "Đánh dấu câu tóm tắt toàn bộ đoạn văn trước đó. Cực kỳ hữu ích cho câu hỏi chủ đề chính (筆者が最も言いたいこと).",
+            "example": "色々な意見が出たが、要するに皆、私の意見に反対なのだ。(Có nhiều ý kiến được đưa ra, nhưng nói ngắn gọn là mọi người đều phản đối ý kiến của tôi.)"
+          },
+          {
+            "pattern": "結局",
+            "connection": "Đầu câu 2 hoặc đầu mệnh đề (Chốt kết cục cuối cùng sau nhiều diễn biến)",
+            "meaning": "Rốt cuộc thì, cuối cùng thì",
+            "note": "Dù quá trình có dài dòng hay tranh cãi thế nào, kết quả thực tế cuối cùng nằm ngay sau 結局.",
+            "example": "長時間議論を続けたが、結局、結論は出なかった。(Chúng tôi đã thảo luận trong thời gian dài, nhưng rốt cuộc vẫn không đưa ra được kết luận.)"
+          },
+          {
+            "pattern": "このように",
+            "connection": "Đầu câu kết đoạn (Tổng kết toàn bộ các ví dụ / dẫn chứng vừa nêu)",
+            "meaning": "Như vậy đó, theo cách này",
+            "note": "Chỉ thị ngữ 「この」 gom toàn bộ nội dung đoạn trước lại để dẫn tới kết luận khái quát ở câu kết. Đọc câu chứa このように giúp nắm trọn ý cả đoạn!",
+            "example": "このように、小さな工夫の積み重ねが大きな成果につながるのである。(Như vậy đó, việc tích lũy những sáng kiến nhỏ sẽ dẫn đến thành quả lớn.)"
+          }
+        ]
+      },
+      {
+        "groupTitle": "Nhóm 6: So Sánh — Đối Chiếu & Lựa Chọn (対比・選択)",
+        "color": "#0891b2",
+        "items": [
+          {
+            "pattern": "一方",
+            "connection": "Đầu câu 2 (一方 / 一方で — so sánh 2 mặt song song hoặc trái ngược)",
+            "meaning": "Mặt khác, trái lại",
+            "note": "Rất hay xuất hiện trong Mondai 12 (So sánh 2 bài A-B) và bài phân tích ưu/nhược điểm. Giúp phân tách rõ vế A và vế B.",
+            "example": "インターネットは情報を素早く得られる。一方、誤った情報も広がりやすい。(Internet giúp thu thập thông tin nhanh chóng. Mặt khác, thông tin sai lệch cũng dễ lan truyền.)"
+          },
+          {
+            "pattern": "それに対して",
+            "connection": "Đầu câu 2 (Đặt đối tượng B đối lập trực tiếp với đối tượng A vừa nêu)",
+            "meaning": "Trái lại với điều đó, đối lập với điều đó",
+            "note": "Nhấn mạnh sự tương phản trực diện giữa 2 đối tượng (ví dụ: Nhật Bản vs nước ngoài, quá khứ vs hiện tại). Rất hay ra câu hỏi so sánh.",
+            "example": "兄は社交的な性格だ。それに対して、弟は静かで内向的だ。(Anh trai có tính cách hòa đồng. Trái lại với điều đó, em trai lại trầm tính và hướng nội.)"
+          },
+          {
+            "pattern": "A それとも B",
+            "connection": "Chỉ dùng trong câu nghi vấn (Chọn 1 trong 2: A hay là B?)",
+            "meaning": "Hay là",
+            "note": "Khác với あるいは・または, それとも chỉ dùng trong câu hỏi yêu cầu đối phương chọn duy nhất 1 phương án.",
+            "example": "コーヒーがいいですか。それとも、紅茶がいいですか。(Bạn muốn dùng cà phê? Hay là trà đen?)"
+          },
+          {
+            "pattern": "A あるいは B",
+            "connection": "Giữa 2 danh từ hoặc đầu câu (Văn viết; = または, chọn A hoặc B đều được)",
+            "meaning": "Hoặc, hay là",
+            "note": "Thường dùng trong văn bản hướng dẫn, bài luận khi đưa ra các phương án thay thế ngang hàng nhau.",
+            "example": "奈良へは新幹線、あるいは高速バスで行くことができます。(Để đến Nara, bạn có thể đi bằng Shinkansen hoặc xe buýt cao tốc.)"
+          },
+          {
+            "pattern": "A または B",
+            "connection": "Giữa 2 danh từ/mệnh đề (Văn bản hành chính, đề thi; = あるいは)",
+            "meaning": "Hoặc, hay là",
+            "note": "Rất hay gặp trong quy định hồ sơ, điều kiện đăng ký (Mondai 14): chỉ cần thỏa mãn 1 trong 2 điều kiện A hoặc B là đạt.",
+            "example": "黒、または青のボールペンで記入してください。(Xin vui lòng điền bằng bút bi màu đen hoặc màu xanh.)"
+          }
+        ]
+      },
+      {
+        "groupTitle": "Nhóm 7: Diễn Tiến Tiếp Theo — Điều Kiện & Đổi Chủ Đề (展開・条件・転換)",
+        "color": "#059669",
+        "items": [
+          {
+            "pattern": "すると",
+            "connection": "Đầu câu 2 (Vế 1: Hành động → すると → Vế 2: Sự việc bất ngờ xảy ra ngay lập tức)",
+            "meaning": "Khi đó ngay lập tức, và thế là, rồi thì...",
+            "note": "Bẫy ngữ pháp & đọc hiểu: Vế sau すると KHÔNG biểu thị ý chí của người nói, mà là phát hiện/hiện tượng khách quan xảy ra ngay sau hành động vế 1.",
+            "example": "ドアを叩く音がしたので開けた。すると、知らない女の人が立っていた。(Vì có tiếng gõ cửa nên tôi mở ra. Rồi thì có một người phụ nữ lạ mặt đang đứng đó.)"
+          },
+          {
+            "pattern": "そこで",
+            "connection": "Đầu câu 2 (Vế 1: Vấn đề nảy sinh → そこで → Vế 2: Hành động có ý chí giải quyết)",
+            "meaning": "Do vậy, thế nên, nhân đó (đưa ra giải pháp)",
+            "note": "Phân biệt với それで: A そこで B luôn là gặp vấn đề A → chủ thể quyết định làm B (vế sau mang ý chí/giải pháp). Rất hay gặp trong bài đọc về nghiên cứu/cải tiến!",
+            "example": "事故で電車が止まった。そこで、タクシーに乗ることにした。(Vì tai nạn nên tàu dừng. Thế nên tôi quyết định đi taxi.)"
+          },
+          {
+            "pattern": "で（それで）",
+            "connection": "Đầu câu hỏi trong hội thoại (Dạng rút gọn của それで để thúc đẩy câu chuyện)",
+            "meaning": "Rồi sao nữa?, Thế rồi...?",
+            "note": "Dùng trong giao tiếp (Choukai & hội thoại) để hối thúc đối phương kể tiếp diễn biến tiếp theo.",
+            "example": "「わたし、結婚するの。」「で、相手はどんな人なの？」(「Tớ sắp kết hôn đấy.」「Thế rồi, đối phương là người như thế nào?」)"
+          },
+          {
+            "pattern": "では／じゃ",
+            "connection": "Đầu câu (Chuyển sang giai đoạn mới hoặc kết thúc vấn đề)",
+            "meaning": "Vậy thì..., ngay sau đây...",
+            "note": "Dùng khi tổng kết để chuyển bước (kết thúc buổi học, bắt đầu nội dung chính). Trong hội thoại thường rút gọn thành じゃ.",
+            "example": "今日の授業はここまでです。では、終わりにしましょう。(Buổi học hôm nay đến đây là hết. Vậy thì chúng ta kết thúc nhé.)"
+          },
+          {
+            "pattern": "それでは／それじゃ",
+            "connection": "Đầu câu đáp (Chuyển hướng đề xuất dựa trên phản ứng của đối phương)",
+            "meaning": "Vậy thì... (chuyển hướng / đề xuất phương án khác)",
+            "note": "Rất phổ biến trong bài Nghe hiểu xử lý tình huống (Choukai Mondai 1) khi nhân viên hoặc bạn bè đề xuất phương án thay thế.",
+            "example": "A: このスカートはちょっと・・・ B: それでは、こちらはいかがですか。(A: Chiếc váy này hơi... B: Vậy thì, chiếc này thế nào ạ?)"
+          },
+          {
+            "pattern": "それなら",
+            "connection": "Đầu câu đáp (Dựa vào điều kiện/thông tin đối phương vừa nói để gợi ý)",
+            "meaning": "Nếu thế thì..., nếu vậy thì...",
+            "note": "Vế sau thường đi với lời khuyên, gợi ý hoặc phán đoán (～がいいですよ, ～たらどうですか).",
+            "example": "A: 温泉に行きたいんですが・・・。 B: それなら、箱根がいいですよ。(A: Tôi muốn đi suối nước nóng... B: Nếu vậy thì Hakone rất tuyệt đấy.)"
+          },
+          {
+            "pattern": "ところで",
+            "connection": "Đầu câu (Chuyển đột ngột sang chủ đề hoàn toàn khác)",
+            "meaning": "À này, mà này, nhân đây, chuyển sang chuyện khác",
+            "note": "Báo hiệu chủ đề trước đã kết thúc; trong đọc hiểu/thư từ, ý chính hoặc yêu cầu thật sự thường bắt đầu từ sau ところで.",
+            "example": "もうすぐ冬休みだね。ところで、君、今年で何歳になるんだったっけ。(Sắp đến kỳ nghỉ đông rồi nhỉ. À này, năm nay cậu bao nhiêu tuổi rồi ấy nhỉ?)"
+          },
+          {
+            "pattern": "さて",
+            "connection": "Đầu câu hoặc đầu đoạn mới (Vào thẳng nội dung chính sau phần mở đầu)",
+            "meaning": "Nào, và sau đây, bây giờ thì...",
+            "note": "Trong bài viết và bài giảng, さて đánh dấu thời điểm tác giả kết thúc phần dẫn dắt/ví dụ để bước sang trọng tâm chính của bài.",
+            "example": "やっと仕事が終わった。さて、今日の晩ご飯は何にしようかな。(Cuối cùng công việc cũng xong. Nào, tối nay ăn gì đây nhỉ?)"
+          },
+          {
+            "pattern": "そういえば",
+            "connection": "Đầu câu (Sực nhớ ra chuyện liên quan tới điều vừa nói)",
+            "meaning": "Nhắc mới nhớ..., nói mới nhớ...",
+            "note": "Dùng trong hội thoại hoặc tản văn để nối sang một kỷ niệm hoặc sự việc bị quên lãng vừa chợt nảy ra.",
+            "example": "あ、いけない。そういえば今日は妻の誕生日だった。(Á, chết rồi! Nhắc mới nhớ hôm nay là sinh nhật vợ tôi.)"
+          },
+          {
+            "pattern": "～こそ",
+            "connection": "Danh từ / Cụm từ + こそ (Trợ từ nhấn mạnh đặc biệt)",
+            "meaning": "Chính là... (chứ không phải cái khác)",
+            "note": "Tín hiệu nhấn mạnh cực mạnh trong bài đọc hiểu: danh từ đứng trước こそ thường là yếu tố cốt lõi nhất mà tác giả muốn khẳng định.",
+            "example": "今年こそ世界一周旅行に行きたい。(Chính năm nay tôi nhất định muốn đi du lịch vòng quanh thế giới.)"
+          }
+        ]
+      },
+      {
+        "groupTitle": "Nhóm 8: Cách Diễn Đạt Thể Hiện Ý Kiến Tác Giả (筆者の主張 — Chốt Đáp Án Đọc Hiểu)",
+        "color": "#e11d48",
+        "items": [
+          {
+            "pattern": "～だろうか",
+            "connection": "Cuối câu (Thể thông thường + だろうか)",
+            "meaning": "Liệu có phải là... không nhỉ?",
+            "note": "Thường dùng để đặt câu hỏi tu từ mở vấn đề ở đầu đoạn hoặc nêu sự hoài nghi của tác giả về một quan niệm phổ biến.",
+            "example": "本当に効率だけを追求することが幸せにつながるのだろうか。(Liệu việc chỉ theo đuổi mỗi hiệu suất có thực sự dẫn đến hạnh phúc không nhỉ?)"
+          },
+          {
+            "pattern": "～ではないだろうか",
+            "connection": "Cuối câu (Thể thông thường + のではないか／ではないだろうか)",
+            "meaning": "Chẳng phải là... sao? / Tôi cho rằng có lẽ là...",
+            "note": "CẤU TRÚC CHỐT ĐÁP ÁN SỐ 1 CỦA JLPT N2! Người Nhật dùng câu hỏi phủ định để khẳng định quan điểm của mình một cách khiêm tốn — 90% đáp án câu hỏi ý tác giả nằm ở câu này.",
+            "example": "相手を思いやる心こそが、コミュニケーションの基本ではないだろうか。(Chẳng phải tấm lòng quan tâm đến đối phương mới chính là nền tảng của giao tiếp sao?)"
+          },
+          {
+            "pattern": "～ではないでしょうか",
+            "connection": "Cuối câu (Dạng lịch sự của ～ではないだろうか)",
+            "meaning": "Chẳng phải là... hay sao ạ? (Khẳng định mềm mại)",
+            "note": "Tương đương ～ではないだろうか nhưng ở thể lịch sự (です・ます), rất hay xuất hiện trong bài phát biểu, bài luận xã hội và thư góp ý.",
+            "example": "まずは身近なところから環境保護を始めるべきではないでしょうか。(Trước hết, chẳng phải chúng ta nên bắt đầu bảo vệ môi trường từ những điều gần gũi nhất sao?)"
+          },
+          {
+            "pattern": "～じゃないですか",
+            "connection": "Cuối câu (Văn nói thân mật, kêu gọi sự đồng tình của người nghe)",
+            "meaning": "Chẳng phải là... sao? / Đúng không nào?",
+            "note": "Dùng trong bài phỏng vấn, tản văn gần gũi hoặc hội thoại để nhấn mạnh ý kiến hiển nhiên mà người nói muốn đối phương đồng tình.",
+            "example": "失敗しても、そこから学べばいいじゃないですか。(Dù có thất bại, chỉ cần học hỏi từ đó là được rồi, đúng không nào?)"
+          },
+          {
+            "pattern": "～と思う",
+            "connection": "Cuối câu (Thể thông thường + と思う／と思います)",
+            "meaning": "Tôi nghĩ rằng..., tôi cho rằng...",
+            "note": "Biểu đạt trực tiếp suy nghĩ cá nhân của tác giả. Luôn đối chiếu nội dung trước と思う với 4 phương án trả lời.",
+            "example": "多様な価値観を認め合う社会を作る必要があると思う。(Tôi nghĩ rằng cần thiết phải xây dựng một xã hội tôn trọng lẫn nhau các giá trị quan đa dạng.)"
+          },
+          {
+            "pattern": "～と考えている",
+            "connection": "Cuối câu (Thể thông thường + と考えている)",
+            "meaning": "Tôi đang suy nghĩ rằng..., tôi có quan điểm rằng...",
+            "note": "Thể hiện lập trường kiên định, đã suy ngẫm kỹ lưỡng và duy trì lâu dài của tác giả (chắc chắn hơn と思う).",
+            "example": "私は、読書は人生を豊かにする最も有効な手段だと考えている。(Tôi có quan điểm rằng đọc sách là phương tiện hữu hiệu nhất giúp làm phong phú cuộc sống.)"
+          },
+          {
+            "pattern": "～と期待している",
+            "connection": "Cuối câu (Thể thông thường + と期待している)",
+            "meaning": "Tôi kỳ vọng rằng..., tôi mong đợi rằng...",
+            "note": "Thường nằm ở câu kết của bài nghị luận/khoa học để thể hiện hy vọng của tác giả về tương lai của vấn đề đang bàn luận.",
+            "example": "若い世代が新しい発想で地域を活性化してくれると期待している。(Tôi kỳ vọng rằng thế hệ trẻ sẽ làm sôi động địa phương bằng những ý tưởng mới mẻ.)"
+          },
+          {
+            "pattern": "～たい／～てほしい",
+            "connection": "Cuối câu (Vます + たい / Vて + ほしい)",
+            "meaning": "Tôi muốn... / Tôi mong muốn (ai đó) hãy...",
+            "note": "Thể hiện trực tiếp mong muốn hoặc lời kêu gọi của tác giả gửi đến người đọc (đặc biệt là ～てほしい: điều tác giả nhắn nhủ độc giả làm).",
+            "example": "結果だけでなく、努力の過程にも目を向けてほしい。(Tôi mong muốn mọi người đừng chỉ nhìn vào kết quả mà hãy chú ý cả quá trình nỗ lực nữa.)"
+          },
+          {
+            "pattern": "～べきだ",
+            "connection": "Cuối câu (Vる + べきだ; する → すべきだ)",
+            "meaning": "Nên..., đáng lẽ phải...",
+            "note": "Thể hiện chủ trương mạnh mẽ, đề xuất mang tính nghĩa vụ/trách nhiệm của tác giả. Khi thấy ～べきだ ở cuối đoạn, đó chắc chắn là luận điểm trọng tâm!",
+            "example": "便利な技術に頼り切るのではなく、自分で考える力を鍛えるべきだ。(Thay vì phụ thuộc hoàn toàn vào công nghệ tiện lợi, chúng ta nên rèn luyện năng lực tự suy nghĩ.)"
+          }
+        ]
+      }
+    ]
+  },
+  "cs_bi_kip_tktt": {
+    "id": "cs_bi_kip_tktt",
+    "title": "Bí Kíp Ẵm Trọn Điểm Tìm Kiếm Thông Tin — Mondai 14 (8 Slide)",
+    "subtitle": "Quy trình quét bảng biểu, lọc điều kiện loại trừ, từ khóa bẫy (※, 除く, 限り) để làm đúng 100% Mondai 14 trong 3 phút",
+    "color": "#ea580c",
+    "sections": [
+      {
+        "title": "1. Từ khóa bẫy Thời gian & Hạn chót (Slide 2–5)",
+        "badge": "Thời gian & Mốc ngày",
+        "color": "#ea580c",
+        "summary": "Phân biệt chính xác giữa mốc thời hạn (期限), khoảng thời gian (期間), hạn cuối (締め切り), đúng ngày (当日) và từ ngày hôm sau trở đi (翌日以降) để không bị đánh lừa ở các mốc ngày tháng.",
+        "points": [
+          "<b>[1] 申し込み期限 (Thời hạn đăng ký — Slide 2):</b> Là <b>1 mốc thời gian</b> cố định, không phải 1 khoảng thời gian. Ví dụ: a. <code>7月1日</code> (✅ Đúng) vs b. <code>7月1日～7月15日</code> (❌ Sai).",
+          "<b>[5] 受付期間 (Thời gian tiếp nhận — Slide 3):</b> Là <b>1 khoảng thời gian</b> kéo dài từ ngày nào đến ngày nào, không phải thời hạn/hạn cuối (phân biệt rõ <code>期間</code> với <code>期限</code>). Ví dụ: a. <code>3月10日</code> (❌ Sai) vs b. <code>3月10日～3月24日</code> (✅ Đúng).",
+          "<b>[6] 締め切り（しめきり — Hạn cuối cùng, Slide 4):</b> Mang nghĩa hạn chót <b>cho đến ngày đó</b> (<code>～まで</code>), không phải từ ngày đó trở đi (<code>～から</code>). Ví dụ: a. <code>5月15日まで</code> (✅ Đúng) vs b. <code>5月15日から</code> (❌ Sai).",
+          "<b>[7] 当日 (Đúng ngày đó — Slide 4):</b> Chỉ chính xác ngày diễn ra sự kiện. Ví dụ: <code>カラオケ大会当日 ［カラオケ大会：4月12日］</code> → a. <code>4月11日</code> (❌ Sai) vs b. <code>4月12日</code> (✅ Đúng).",
+          "<b>[9] 翌日以降 (Từ ngày tiếp theo trở đi — Slide 5):</b> Bắt đầu tính từ ngày hôm sau, <b>không tính ngày đăng ký</b>. Ví dụ: <code>申し込み日の翌日以降 ［申し込み日：6月1日］</code> → a. <code>6月1日から</code> (❌ Sai) vs b. <code>6月2日から</code> (✅ Đúng)."
+        ]
+      },
+      {
+        "title": "2. Từ khóa bẫy Số lượng, Độ tuổi & Thứ tự (Slide 2, 3, 5)",
+        "badge": "Điều kiện số học",
+        "color": "#d97706",
+        "summary": "Nhận diện nhanh đơn vị đo sức chứa (定員), ranh giới độ tuổi (未満 vs 以下) và quy tắc ưu tiên tiếp nhận (先着順).",
+        "points": [
+          "<b>[2] 定員 (Sức chứa hội trường, khán phòng, lớp học — Slide 2):</b> Luôn chỉ <b>số người</b> (đơn vị <code>名</code> / <code>人</code>), không phải số lần (<code>回</code>). Ví dụ: a. <code>20回</code> (❌ Sai) vs b. <code>20名</code> (✅ Đúng).",
+          "<b>[4] 未満 vs 以下 (Dưới vs Từ... trở xuống — Slide 3):</b> <code>18歳未満</code> nghĩa là <b>dưới 18 tuổi</b> (tính từ 17 tuổi trở xuống, <b>không tính 18</b>); khác với <code>18歳以下</code> là <b>từ 18 tuổi trở xuống</b> (<b>tính cả 18</b>). Ví dụ <code>18歳未満</code>: a. <code>18歳</code> (❌ Sai) vs b. <code>17歳</code> (✅ Đúng).",
+          "<b>[10] 先着順 (Thứ tự đến trước — Slide 5):</b> <code>受付は先着順です。</code> = Ưu tiên, <b>ai đến sớm / đăng ký sớm thì được</b>, không phải chọn ngẫu nhiên từ tất cả người đăng ký. Ví dụ: a. <code>申し込んだ人の全員の中から選ぶ</code> (❌ Sai) vs b. <code>早く申し込んだ人から受け付ける</code> (✅ Đúng)."
+        ]
+      },
+      {
+        "title": "3. Từ khóa bẫy Tiền bạc & Giảm giá (Slide 2, 4)",
+        "badge": "Tính toán chi phí",
+        "color": "#dc2626",
+        "summary": "Tính chuẩn mức chiết khấu phần trăm (割引 / 割) và tổng chi phí theo đầu người (合計金額 / 1人につき) để không mất điểm oan ở câu hỏi tính tiền.",
+        "points": [
+          "<b>[3] 20％割引 & Quy đổi 割 (Slide 2):</b> Ghi nhớ quy tắc <code>10% = 1割</code> (20% = 2割). Giảm 20% tức là trừ đi 20% giá gốc (còn 80%). Ví dụ: a. <code>2,000円 → 1,600円</code> (✅ Đúng, giảm 400円) vs b. <code>2,000円 → 1,800円</code> (❌ Sai, đây là giảm 10%).",
+          "<b>[8] 合計金額 & 1人につき (Tổng số tiền — Slide 4):</b> Luôn kiểm tra xem giá niêm yết là giá của 1 người (<code>1人につき500円</code>) hay trọn gói, rồi nhân với tổng số người sử dụng (<code>利用する人：4人</code>). Tổng của 4 người = <code>4 × 500 = 2,000円</code> → a. <code>500円</code> (❌ Sai) vs b. <code>2,000円</code> (✅ Đúng)."
+        ]
+      },
+      {
+        "title": "4. Bẫy Chú thích dấu hoa thị (*) & Ngoại lệ 対象外 (Slide 6)",
+        "badge": "Điều kiện loại trừ",
+        "color": "#9333ea",
+        "summary": "Các dòng chú thích có dấu hoa thị (*) hoặc (※) ở cuối bảng luôn chứa điều kiện loại trừ quyết định đáp án, đặc biệt là cụm từ 対象外 (ngoài đối tượng).",
+        "points": [
+          "<b>Chú ý phương thức thanh toán giới hạn (<code>現金のみ</code>):</b> Ví dụ thực tế: <code>*入会金と初回手数料、初回分の会費のお支払いは現金のみとさせていただきます。</code> → Phí nhập hội, phí thủ tục lần đầu và hội phí kỳ đầu <b>chỉ chấp nhận tiền mặt</b>.",
+          "<b>Chú ý đối tượng được áp dụng (<code>適用されます</code>):</b> <code>*本キャンペーン特典①～③は、初めて入会される方と退会後1年以上経った方に適用されます。</code> → Ưu đãi ①～③ chỉ áp dụng cho người lần đầu nhập hội và người đã rời hội <b>từ 1 năm trở lên</b> (<code>1年以上</code>).",
+          "<b>Bẫy loại trừ <code>対象外</code> (Ngoài đối tượng):</b> <code>*退会後1年未満で再入会される方は、本キャンペーン特典①～③の対象外です。</code> → Người tái nhập hội khi <b>chưa đủ 1 năm</b> sau khi rời hội (<code>1年未満</code>) thuộc <b>ngoài đối tượng</b> xác định trong chiến dịch này → <b>Không tính ưu đãi giảm giá hay miễn phí</b> cho đối tượng này."
+        ]
+      },
+      {
+        "title": "5. Bẫy đếm số người tham gia: ～人で vs ～人と (Slide 7)",
+        "badge": "Bẫy trợ từ cực hiểm",
+        "color": "#0284c7",
+        "summary": "Xác định chính xác tổng số người và độ tuổi từng người tham gia qua sự khác biệt giữa trợ từ で (tổng cộng) và と (đi cùng thêm).",
+        "points": [
+          "<b>Câu hỏi mẫu thực chiến:</b> <code>チャンさんは3歳の子供と5歳の子供と夫と4人で「人形作り」に参加したいと思っている。参加費はいくらになるか。</code> (Chị Trang muốn cùng con 3 tuổi, con 5 tuổi và chồng — tổng 4 người — tham gia làm búp bê. Phí tham gia là bao nhiêu?).",
+          "<b>Phân tích thành phần & độ tuổi:</b> Tách rõ từng người để đối chiếu bảng giá theo lứa tuổi: Chị Trang (người lớn) + 1 con 3 tuổi + 1 con 5 tuổi + 1 anh chồng (người lớn) = <b>Tổng cộng 4 người</b>.",
+          "<b>Phân biệt bẫy trợ từ <code>4人で</code> vs <code>4人と</code>:</b> <code>4人で</code> = <b>Tổng cộng là 4 người</b> (đã bao gồm chủ ngữ); trong khi <code>4人と</code> = <b>Đi cùng 4 người khác</b> → <b>Tổng cộng là 5 người</b> (chủ ngữ + 4 người)."
+        ]
+      },
+      {
+        "title": "6. Hai nguyên tắc vàng làm bài Tìm kiếm thông tin (Slide 8)",
+        "badge": "Chiến thuật Mondai 14",
+        "color": "#059669",
+        "summary": "Áp dụng đồng bộ 2 thói quen đọc đề và soi chú thích để loại trừ phương án nhiễu nhanh chóng và đạt điểm tuyệt đối phần Mondai 14.",
+        "points": [
+          "<b>Nguyên tắc 1 — Đọc kỹ & gạch chân tình huống câu hỏi trước:</b> Cần đọc kỹ, gạch chân rõ xem nhân vật trong đề là ai, là nhân viên đã đi làm hay học sinh/sinh viên, bao nhiêu tuổi, sống ở đâu, mong muốn và nguyện vọng cụ thể là gì để đối chiếu trực tiếp với khung thông tin.",
+          "<b>Nguyên tắc 2 — Luôn soi các phần chú thích nhỏ trong bài:</b> Tạo thói quen kiểm tra tất cả các phần có <b>dấu sao, dấu hoa thị (* / ※), mục chú ý, chữ in đậm, in nghiêng, chữ nho nhỏ</b> ở trong bài — vì điều kiện loại trừ và bẫy lừa đảo luôn nằm ở đây."
+        ]
+      }
+    ]
+  },
+  "cs_dich_cau_n2": {
+    "id": "cs_dich_cau_n2",
+    "title": "Phương Pháp Dịch Câu Dài & Bắt Bệnh Đọc Hiểu N2 (10 Trang)",
+    "subtitle": "Bí quyết Đọc hiểu JLPT N3–N2 (Kosei): xác định chủ ngữ – vị ngữ, tách câu dài, xử lý cụm từ dễ nhầm, vượt qua từ mới và bám sát ý tác giả",
+    "color": "#4f46e5",
+    "sections": [
+      {
+        "title": "1. Bắt Bệnh Dịch Sai Câu — Xác Định Chủ–Vị & Tách Câu Dài",
+        "badge": "Kỹ thuật dịch câu",
+        "color": "#4f46e5",
+        "summary": "Nguyên tắc dịch đúng câu văn dài tiếng Nhật: tìm đúng chủ ngữ chính, dịch bộ khung Chủ ngữ → Vị ngữ trước rồi mới ghép định ngữ/bổ ngữ, và ngắt câu theo các dấu hiệu ngữ pháp.",
+        "points": [
+          "<b>Bước 1 — Xác định đúng chủ ngữ:</b> Chủ ngữ thường đi với các trợ từ <code>は</code>、<code>が</code>、<code>も</code>. Nếu trong cùng một câu có cả 3 trợ từ này thì <b>chủ ngữ chính thường đi với <code>は</code></b>.",
+          "<b>Bước 2 — Dịch khung câu trước:</b> Dịch ý chính cốt lõi trước theo trục <b>Chủ ngữ (ai, cái gì) → Vị ngữ (làm gì, thế nào...)</b>, sau đó mới dịch bổ sung vào các bộ phận bổ ngữ, định ngữ cho các danh từ.",
+          "<b>Bước 3 — Chia nhỏ câu dài, nhiều thành phần:</b> Chủ động ngắt câu dài thành các vế nhỏ dựa vào các dấu hiệu ngắt câu như <b>dấu phẩy (、)</b> và các cấu trúc ngữ pháp nối vế: <code>て</code>・<code>たら</code>・<code>ば</code>・<code>のに</code>・<code>ので</code>..."
+        ]
+      },
+      {
+        "title": "2. Bắt Bệnh Dịch Sai Khi Gặp Cụm Từ Dễ Nhầm",
+        "badge": "Cụm từ bẫy",
+        "color": "#7c3aed",
+        "summary": "Nhận diện 6 cụm từ và trợ từ cực kỳ hay gây dịch ngược nghĩa trong Đọc hiểu N3–N2 (đuôi phủ định/nhấn mạnh cuối câu và cách phân biệt trợ từ が trước dấu phẩy).",
+        "points": [
+          "<b>1. Cụm nêu chủ trương tác giả — <code>のではないか</code>・<code>のではないだろうか</code>・<code>のではないでしょうか</code>・<code>のではあるまいか</code> (のではまいか):</b> Mang nghĩa <i>\"Chẳng phải là... hay sao\"</i>. Cần tập trung dịch kỹ vế đứng trước cụm từ này vì đây là nơi <b>xuất hiện ý kiến, chủ trương của tác giả</b>.",
+          "<b>2. Cụm phủ định một phần/toàn bộ — <code>わけではない</code>・<code>とは限らない</code>:</b> Phủ định một phần hoặc toàn bộ nội dung đứng trước nó (<i>không hẳn là / không nhất thiết là</i>). Vì cách diễn đạt này hay đứng ở cuối câu nên <b>phải nhớ dịch từ cuối lên</b> để đảm bảo hiểu đúng nghĩa.",
+          "<b>3. Cụm nhấn mạnh giới hạn — <code>しか～ない</code>:</b> Mang nghĩa <i>\"chỉ mỗi...\"</i> (không dịch rời rạc thành phủ định thông thường mà phải ghép cặp <code>しか</code> với <code>ない</code> ở cuối câu).",
+          "<b>4. Cảnh giác trợ từ <code>が</code> đứng trước dấu phẩy (<code>～が、...</code>):</b> Người học rất dễ có xu hướng dịch mọi trường hợp là <i>\"tuy nhiên, nhưng...\"</i> — tuy nhiên <b>không phải mọi trường hợp đều dịch như vậy</b>, cần nhìn từ loại đứng ngay trước <code>が</code>.",
+          "<b>5. Trước <code>が</code> là thể thông thường (<code>～だが、</code><code>～であるが、</code><code>V普通形＋が、</code>...):</b> Đây là liên từ nối vế tương phản → dịch là <b>\"tuy... nhưng...\"</b>.",
+          "<b>6. Trước <code>が</code> là 1 danh từ (<code>Nが、</code><code>ことが、</code><code>のが、</code>...):</b> Đây là trợ từ đánh dấu chủ ngữ → phải dịch là <b>\"việc này, người này, chỗ này, cái này... thì...\"</b> (tuyệt đối không dịch là \"nhưng\")."
+        ]
+      },
+      {
+        "title": "3. Bắt Bệnh Lớ Ngớ Gặp Từ Mới, Từ Lạ",
+        "badge": "Xử lý từ mới",
+        "color": "#0891b2",
+        "summary": "Đơn thuốc hằng ngày giúp giữ nhịp đọc ổn định khi gặp từ vựng chưa biết: đoán theo văn cảnh, không sa đà phân tâm, và tận dụng chú thích lẫn các cụm giải thích có sẵn trong bài.",
+        "points": [
+          "<b>1. Đoán nghĩa theo văn cảnh hoặc mạnh dạn bỏ qua:</b> Tạo thói quen đoán nghĩa của từ khi đặt trong văn cảnh của câu, của đoạn. Nếu khó đoán quá thì <b>mạnh dạn bỏ qua</b> để không làm đứt mạch đọc.",
+          "<b>2. Tập trung suy nghĩ, không để phân tâm:</b> Tránh bị cuốn vào một từ lạ mà mất tập trung, nếu không thì bao nhiêu ý nghĩa của đoạn trước, câu trước có khi cũng sẽ trôi đi theo luôn.",
+          "<b>3. Tận dụng chú thích và dấu hiệu giải thích ngay trong bài:</b> Nếu là từ đóng vai trò quan trọng, chắc chắn sẽ có giải thích ý nghĩa ở phần <code>注1</code>、<code>注2</code>... phía dưới bài đọc; hoặc tác giả sẽ giải thích ngay trong bài sau các dấu hiệu: <code>これは</code>・<code>とは</code>・<code>というのは</code>・<code>つまり</code>・<code>すなわち</code>・<code>言い換えれば</code>..., hay diễn tả dễ hình dung hơn sau ví dụ <code>例えば</code>."
+        ]
+      },
+      {
+        "title": "4. Bắt Bệnh \"Suy Bụng Ta Ra Bụng Tác Giả\"",
+        "badge": "Bám sát ý tác giả",
+        "color": "#d97706",
+        "summary": "Nguyên tắc tối thượng khi chọn đáp án Đọc hiểu: tách biệt quan điểm cá nhân khỏi văn bản, bám sát ngôn từ tác giả và nhận diện cách diễn đạt tương đồng (paraphrase).",
+        "points": [
+          "<b>Xác định rõ mục tiêu câu hỏi:</b> Đề thi Đọc hiểu luôn <b>hỏi ý của tác giả</b>, tuyệt đối không hỏi bản thân mình nghĩ gì hay kiến thức ngoài bài.",
+          "<b>Bám sát câu chữ trong bài:</b> Hãy dựa vào đúng những từ ngữ, cách diễn đạt của tác giả xuất hiện trong bài để lựa chọn đáp án theo đúng ý tác giả.",
+          "<b>Nhận diện cách diễn đạt tương đồng (Paraphrase):</b> Có thể trong phương án lựa chọn đúng không lặp lại nguyên văn từ ngữ trong bài; khi đó hãy để ý đối chiếu những <b>cách diễn đạt tương đồng về nghĩa</b>."
+        ]
+      }
+    ]
   }
 };
