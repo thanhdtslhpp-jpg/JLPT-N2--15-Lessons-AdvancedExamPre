@@ -5820,6 +5820,390 @@ window.JLPT_CHEATSHEETS_DATA = {
             "example": "ご飯を食べ終わったら、すぐ食器を片付けた。(Ăn cơm xong, tôi dọn dẹp bát đũa ngay.)"
           }
         ]
+      },
+      {
+        "groupTitle": "Nhóm Bổ Sung (Slide): Tổng Hợp Động Từ Phức Trọng Điểm",
+        "color": "#0284c7",
+        "items": [
+          {
+            "pattern": "当てはまる（あてはまる）",
+            "connection": "条件・規則＋に＋当てはまる（Tự động từ）",
+            "meaning": "Phù hợp, tương thích với (điều kiện, tiêu chuẩn)",
+            "note": "Nhóm 当て (あて). Đi với trợ từ に, mang nghĩa tự bản thân khớp với điều kiện/quy tắc.",
+            "example": "この条件に当てはまる人は応募できます。(Những người phù hợp với điều kiện này có thể ứng tuyển.)"
+          },
+          {
+            "pattern": "当てはめる（あてはめる）",
+            "connection": "AをBに＋当てはめる（Tha động từ）",
+            "meaning": "Làm cho phù hợp, áp dụng vào, ghép vào",
+            "note": "Nhóm 当て (あて). Cặp tha động từ của 当てはまる.",
+            "example": "公式に数字を当てはめて計算する。(Áp dụng các con số vào công thức để tính toán.)"
+          },
+          {
+            "pattern": "受け取る（うけとる）",
+            "connection": "荷物・手紙・意味＋を＋受け取る",
+            "meaning": "Nhận đồ, nhận hàng, tiếp nhận (hoặc hiểu theo nghĩa nào đó)",
+            "note": "Nhóm 受け (うけ).",
+            "example": "宅配便の荷物を受け取った。(Tôi đã nhận kiện hàng giao tận nhà.)"
+          },
+          {
+            "pattern": "受け持つ（うけもつ）",
+            "connection": "クラス・仕事・担当＋を＋受け持つ",
+            "meaning": "Đảm nhận, phụ trách",
+            "note": "Nhóm 受け (うけ). Thường dùng cho việc phụ trách lớp học, mảng công việc cụ thể.",
+            "example": "今年から新入社員の教育を受け持つことになった。(Từ năm nay tôi được giao phụ trách đào tạo nhân viên mới.)"
+          },
+          {
+            "pattern": "受け止める（うけとめる）",
+            "connection": "結果・批判・失敗＋を＋受け止める",
+            "meaning": "Đón nhận, chấp nhận (vấn đề, thất bại, lời phê bình...)",
+            "note": "Nhóm 受け (うけ). Nghĩa gốc là đỡ/chặn lại một vật đang lao tới, mở rộng thành nghiêm túc tiếp nhận sự thật.",
+            "example": "今回の失敗を真摯に受け止めて、次に生かしたい。(Tôi muốn nghiêm túc chấp nhận thất bại lần này để rút kinh nghiệm cho lần sau.)"
+          },
+          {
+            "pattern": "打ち合わせる（うちあわせる）",
+            "connection": "予定・詳細＋を＋打ち合わせる",
+            "meaning": "Gặp mặt, trao đổi, bàn bạc trước",
+            "note": "Nhóm 打ち (うち). Danh từ hóa rất hay gặp là 打ち合わせ (cuộc họp trao đổi công việc).",
+            "example": "イベントの前に、スタッフ全員で手順を打ち合わせた。(Trước sự kiện, toàn bộ nhân viên đã gặp mặt trao đổi quy trình.)"
+          },
+          {
+            "pattern": "打ちのめす（うちのめす）",
+            "connection": "相手・心＋を＋打ちのめす",
+            "meaning": "Vùi dập, đánh gục hoàn toàn (thường dùng ở thể bị động 打ちのめされる)",
+            "note": "Nhóm 打ち (うち).",
+            "example": "予想外の敗北に、チーム全体が打ちのめされた。(Trước thất bại ngoài dự đoán, cả đội đã bị vùi dập tinh thần.)"
+          },
+          {
+            "pattern": "打ち消す（うちけす）",
+            "connection": "うわさ・報道・不安＋を＋打ち消す",
+            "meaning": "Phủ nhận, bác bỏ (lời đồn, tin tức, nghi ngờ)",
+            "note": "Nhóm 打ち (うち).",
+            "example": "会社側は事実無根のうわさをきっぱりと打ち消した。(Phía công ty đã dứt khoát bác bỏ lời đồn vô căn cứ.)"
+          },
+          {
+            "pattern": "売り切れる（うりきれる）",
+            "connection": "商品・チケット＋が＋売り切れる",
+            "meaning": "Bán hết sạch, cháy hàng",
+            "note": "Nhóm 売り (うり). Tự động từ, hay dùng dạng 売り切れた / 売り切れ.",
+            "example": "人気のコンサートのチケットは発売から5分で売り切れた。(Vé buổi hòa nhạc nổi tiếng đã bán hết sạch chỉ sau 5 phút mở bán.)"
+          },
+          {
+            "pattern": "売り出す（うりだす）",
+            "connection": "新商品＋を＋売り出す",
+            "meaning": "Bán ra thị trường, tung ra bán",
+            "note": "Nhóm 売り (うり). Mang sắc thái bắt đầu mở bán rộng rãi sản phẩm mới.",
+            "example": "来月から新しいデザインのスマートフォンを売り出す予定だ。(Dự kiến từ tháng sau sẽ tung ra thị trường mẫu điện thoại thiết kế mới.)"
+          },
+          {
+            "pattern": "追いかける（おいかける）",
+            "connection": "人・夢＋を＋追いかける",
+            "meaning": "Đuổi theo (người, phương tiện, ước mơ)",
+            "note": "Nhóm 追い (おい).",
+            "example": "忘れ物を渡すために、友人の後ろを追いかけた。(Để đưa đồ bỏ quên, tôi đã chạy đuổi theo sau bạn mình.)"
+          },
+          {
+            "pattern": "追いつく（おいつく）",
+            "connection": "人・レベル＋に＋追いつく",
+            "meaning": "Đuổi kịp, bắt kịp",
+            "note": "Nhóm 追い (おい). Lưu ý đi với trợ từ に.",
+            "example": "遅刻しそうだったので走って、やっと前のグループに追いついた。(Vì suýt trễ nên tôi đã chạy và cuối cùng cũng đuổi kịp nhóm phía trước.)"
+          },
+          {
+            "pattern": "追い越す（おいこす）",
+            "connection": "前の車・選手＋を＋追い越す",
+            "meaning": "Chạy vượt qua, vượt mặt",
+            "note": "Nhóm 追い (おい). So sánh: 追いつく (đuổi kịp ngang bằng) → 追い越す (vượt lên phía trước).",
+            "example": "最後のカーブで前の選手を追い越して1位になった。(Ở khúc cua cuối, tôi đã vượt qua vận động viên phía trước để về nhất.)"
+          },
+          {
+            "pattern": "追い出す（おいだす）",
+            "connection": "部屋・家から＋追い出す",
+            "meaning": "Đuổi ra, lùa ra ngoài",
+            "note": "Nhóm 追い (おい).",
+            "example": "家賃を滞納し続けたため、アパートから追い出された。(Vì liên tục nợ tiền nhà nên anh ta bị đuổi ra khỏi căn hộ.)"
+          },
+          {
+            "pattern": "追い込む（おいこむ）",
+            "connection": "相手・自分を＋Aに＋追い込む",
+            "meaning": "Lùa vào, dồn vào (thế bí, góc tường)",
+            "note": "Nhóm 追い (おい). Hay gặp trong cụm 窮地に追い込む (dồn vào bước đường cùng).",
+            "example": "自分をあまり追い込まないで、少し休んだほうがいいよ。(Đừng tự dồn ép bản thân quá mức, cậu nên nghỉ ngơi một chút đi.)"
+          },
+          {
+            "pattern": "思いつめる（おもいつめる）",
+            "connection": "一人で＋思いつめる",
+            "meaning": "Suy nghĩ đăm chiêu, nghĩ quẩn, lo nghĩ quá mức về một chuyện",
+            "note": "Nhóm 思い (おもい). Thường mang sắc thái tiêu cực, nặng nề.",
+            "example": "そんなに一人で思いつめないで、誰かに相談しなさい。(Đừng suy nghĩ nặng nề một mình như thế, hãy tâm sự với ai đó đi.)"
+          },
+          {
+            "pattern": "思い込む（おもいこむ）",
+            "connection": "〜と＋思い込む",
+            "meaning": "Cứ đinh ninh, tin chắc rằng (thường là hiểu nhầm hoặc chủ quan)",
+            "note": "Nhóm 思い (おもい).",
+            "example": "会議は明日だと思い込んでいたので、準備が間に合わなかった。(Vì cứ đinh ninh cuộc họp diễn ra vào ngày mai nên tôi chuẩn bị không kịp.)"
+          },
+          {
+            "pattern": "思いつく（おもいつく）",
+            "connection": "アイデア・良い案＋を/が＋思いつく",
+            "meaning": "Nghĩ ra, nảy ra (ý tưởng, sáng kiến)",
+            "note": "Nhóm 思い (おもい).",
+            "example": "散歩しているときに、いいアイデアを思いついた。(Lúc đang đi dạo, tôi đã nảy ra một ý tưởng hay.)"
+          },
+          {
+            "pattern": "書き込む（かきこむ）",
+            "connection": "書類・掲示板＋に＋書き込む",
+            "meaning": "Điền vào (giấy tờ, sổ), đăng tải bình luận (lên mạng/diễn đàn)",
+            "note": "Nhóm 書き (かき).",
+            "example": "申込用紙の空欄に必要事項を書き込んでください。(Hãy điền các thông tin cần thiết vào chỗ trống trên đơn đăng ký.)"
+          },
+          {
+            "pattern": "書き写す（かきうつす）",
+            "connection": "黒板・ノート＋を＋書き写す",
+            "meaning": "Chép lại (nguyên văn từ bản gốc)",
+            "note": "Nhóm 書き (かき).",
+            "example": "黒板に書かれた例文をノートに書き写した。(Tôi đã chép lại câu ví dụ viết trên bảng vào vở.)"
+          },
+          {
+            "pattern": "書き止める（かきとめる）",
+            "connection": "メモ・要点＋を＋書き止める",
+            "meaning": "Ghi chép lại, ghi chú lại để khỏi quên",
+            "note": "Nhóm 書き (かき). Slide gốc in nhầm chữ Hán thành 格止める, chữ chuẩn là 書き止める (hoặc 書き留める).",
+            "example": "忘れないうちに、思いついたことを手帳に書き止めておいた。(Tranh thủ lúc chưa quên, tôi đã ghi chú lại những điều vừa nghĩ ra vào sổ tay.)"
+          },
+          {
+            "pattern": "書き上げる（かきあげる）",
+            "connection": "レポート・小説＋を＋書き上げる",
+            "meaning": "Viết xong, hoàn thành (bài viết, báo cáo, tác phẩm)",
+            "note": "Nhóm 書き (かき). Hậu tố 〜上げる biểu thị hoàn thành trọn vẹn công việc.",
+            "example": "徹夜して、なんとか卒業論文を書き上げた。(Tôi đã thức trắng đêm và bằng cách nào đó viết xong luận văn tốt nghiệp.)"
+          },
+          {
+            "pattern": "組み合わせる（くみあわせる）",
+            "connection": "AとBを＋組み合わせる",
+            "meaning": "Kết hợp, phối hợp (nhiều yếu tố với nhau)",
+            "note": "Nhóm 組み (くみ).",
+            "example": "色と素材を上手に組み合わせると、おしゃれに見える。(Nếu phối hợp khéo léo màu sắc và chất liệu thì trông sẽ rất thời trang.)"
+          },
+          {
+            "pattern": "組みつく（くみつく）",
+            "connection": "Aに＋組みつく",
+            "meaning": "Lắp, móc vào; bám chặt lấy, ôm ghì vào",
+            "note": "Nhóm 組み (くみ).",
+            "example": "部品がしっかり枠に組みつくまで押し込んでください。(Hãy ấn vào cho đến khi linh kiện khớp móc chặt vào khung.)"
+          },
+          {
+            "pattern": "組み込む（くみこむ）",
+            "connection": "予算・計画＋に＋組み込む",
+            "meaning": "Tích hợp vào, đưa vào, cho vào (trong ngân sách, kế hoạch, hệ thống)",
+            "note": "Nhóm 組み (くみ).",
+            "example": "来年度の予算に新しい設備の導入費を組み込んだ。(Chúng tôi đã đưa chi phí lắp đặt thiết bị mới vào ngân sách năm tài chính tới.)"
+          },
+          {
+            "pattern": "組み立てる（くみたてる）",
+            "connection": "家具・計画・文章＋を＋組み立てる",
+            "meaning": "Lắp ráp (đồ đạc, máy móc); xây dựng, cấu trúc (kế hoạch, lập luận)",
+            "note": "Nhóm 組み (くみ).",
+            "example": "説明書を見ながら、自分で本棚を組み立てた。(Tôi vừa xem sách hướng dẫn vừa tự lắp ráp giá sách.)"
+          },
+          {
+            "pattern": "立ち止まる（たちどまる）",
+            "connection": "道の途中で＋立ち止まる",
+            "meaning": "Đứng lại, dừng bước",
+            "note": "Nhóm 立ち (たち).",
+            "example": "美しい夕日を見て、思わず立ち止まった。(Nhìn thấy hoàng hôn tuyệt đẹp, tôi bất giác dừng bước lại.)"
+          },
+          {
+            "pattern": "立ち直る（たちなおる）",
+            "connection": "ショック・失敗から＋立ち直る",
+            "meaning": "Hồi phục, vực dậy tinh thần, làm lại cuộc đời",
+            "note": "Nhóm 立ち (たち).",
+            "example": "大きなショックを受けたが、家族の支えでようやく立ち直った。(Tuy bị cú sốc lớn nhưng nhờ sự động viên của gia đình, tôi cuối cùng cũng đã vực dậy được.)"
+          },
+          {
+            "pattern": "立ち上がる（たちあがる）",
+            "connection": "いすから・システムが＋立ち上がる",
+            "meaning": "Đứng lên; khởi động (máy tính, hệ thống); đứng lên hành động",
+            "note": "Nhóm 立ち (たち).",
+            "example": "パソコンの電源を入れたが、なかなか立ち上がらない。(Tôi đã bật nguồn máy tính nhưng mãi không thấy khởi động lên.)"
+          },
+          {
+            "pattern": "立てこもる（たてこもる）",
+            "connection": "部屋・建物に＋立てこもる",
+            "meaning": "Cố thủ, khép mình (đóng kín cửa ở lỳ bên trong)",
+            "note": "Nhóm 立て (たて).",
+            "example": "犯人は人質を取ってビルの中に立てこもっている。(Hung thủ bắt giữ con tin và đang cố thủ bên trong tòa nhà.)"
+          },
+          {
+            "pattern": "立て替える（たてかえる）",
+            "connection": "お金・代金＋を＋立て替える",
+            "meaning": "Thanh toán hộ, trả hộ ai đó tiền (ứng tiền trước rồi lấy lại sau)",
+            "note": "Nhóm 立て (たて). Rất hay xuất hiện trong đề từ vựng N2.",
+            "example": "財布を忘れたので、友達に昼食代を立て替えてもらった。(Vì quên ví nên tôi đã nhờ bạn trả hộ tiền ăn trưa trước.)"
+          },
+          {
+            "pattern": "取り上げる（とりあげる）",
+            "connection": "問題・話題＋を＋取り上げる",
+            "meaning": "Nêu lên, đưa ra (vấn đề, chủ đề để bàn luận/đưa tin); thu hồi, tước bỏ",
+            "note": "Nhóm 取り (とり).",
+            "example": "今日のニュースでは、少子化問題が大きく取り上げられていた。(Trong bản tin hôm nay, vấn đề giảm tỷ lệ sinh được nêu lên rất nổi bật.)"
+          },
+          {
+            "pattern": "取り扱う（とりあつかう）",
+            "connection": "個人情報・商品＋を＋取り扱う",
+            "meaning": "Sử dụng, đối xử, xử lý, kinh doanh (mặt hàng/dữ liệu)",
+            "note": "Nhóm 取り (とり). Hay gặp trong hướng dẫn sử dụng (取扱説明書).",
+            "example": "この機械は精密なので、丁寧に取り扱ってください。(Cỗ máy này có độ chính xác cao nên xin hãy sử dụng cẩn thận.)"
+          },
+          {
+            "pattern": "取り入れる（とりいれる）",
+            "connection": "新しい技術・意見＋を＋取り入れる",
+            "meaning": "Áp dụng, tiếp thu, đưa vào sử dụng",
+            "note": "Nhóm 取り (とり).",
+            "example": "顧客の意見を積極的に取り入れて、サービスを改善した。(Chúng tôi đã tích cực tiếp thu ý kiến khách hàng để cải thiện dịch vụ.)"
+          },
+          {
+            "pattern": "取り組む（とりくむ）",
+            "connection": "課題・仕事＋に＋取り組む",
+            "meaning": "Chuyên tâm, nỗ lực, bắt tay vào giải quyết",
+            "note": "Nhóm 取り (とり). Lưu ý đi với trợ từ に.",
+            "example": "社員全員が一丸となって環境問題に取り組んでいる。(Toàn thể nhân viên đang đồng lòng nỗ lực giải quyết vấn đề môi trường.)"
+          },
+          {
+            "pattern": "乗り切る（のりきる）",
+            "connection": "危機・夏・困難＋を＋乗り切る",
+            "meaning": "Vượt qua khó khăn trở ngại, chiến thắng nó đến cùng",
+            "note": "Nhóm 乗り (のり). Nhấn mạnh việc trụ vững và vượt qua trọn vẹn giai đoạn gian nan.",
+            "example": "みんなで協力して、この経営危機を乗り切ろう。(Hãy cùng nhau hợp sức để vượt qua cuộc khủng hoảng kinh doanh này.)"
+          },
+          {
+            "pattern": "乗り越える（のりこえる）",
+            "connection": "壁・困難・悲しみ＋を＋乗り越える",
+            "meaning": "Vượt qua tình thế khó khăn, trèo qua (chướng ngại vật)",
+            "note": "Nhóm 乗り (のり).",
+            "example": "数々の困難を乗り越えて、ようやく夢を叶えた。(Vượt qua biết bao tình thế khó khăn, cuối cùng tôi cũng thực hiện được ước mơ.)"
+          },
+          {
+            "pattern": "乗り越す（のりこす）",
+            "connection": "駅・目的地＋を＋乗り越す",
+            "meaning": "Đi quá bến dừng, đi lố ga (bằng tàu/xe buýt)",
+            "note": "Nhóm 乗り (のり). Đồng nghĩa gần với 乗り過ごす; còn có nghĩa mở rộng là đi thêm chặng vượt quá vé đã mua.",
+            "example": "本に夢中になって、降りる駅を乗り越してしまった。(Mải mê đọc sách quá nên tôi đã đi quá ga cần xuống.)"
+          },
+          {
+            "pattern": "乗り過ごす（のりすごす）",
+            "connection": "駅・バス停＋を＋乗り過ごす",
+            "meaning": "Lỡ đi quá bến (do ngủ quên, không để ý)",
+            "note": "Nhóm 乗り (のり). Nhấn mạnh sự sơ suất lỡ bến.",
+            "example": "電車の中でうっかり寝てしまい、目的の駅を乗り過ごした。(Tôi vô ý ngủ quên trên tàu nên lỡ đi quá ga đích.)"
+          },
+          {
+            "pattern": "引きずる（ひきずる）",
+            "connection": "足・過去・失敗＋を＋引きずる",
+            "meaning": "Kéo lê (chân/vật nặng); lưu luyến kỷ niệm, ám ảnh quá khứ không dứt ra được",
+            "note": "Nhóm 引き (ひき).",
+            "example": "過去の失恋をいつまでも引きずっていてはいけない。(Không nên cứ mãi lưu luyến, day dứt chuyện thất tình trong quá khứ.)"
+          },
+          {
+            "pattern": "引き起こす（ひきおこす）",
+            "connection": "事故・問題・混乱＋を＋引き起こす",
+            "meaning": "Dẫn tới, khơi mào, gây ra (thường là hậu quả xấu/sự cố)",
+            "note": "Nhóm 引き (ひき).",
+            "example": "ちょっとした不注意が大きな事故を引き起こすことがある。(Một chút bất cẩn nhỏ đôi khi có thể gây ra tai nạn lớn.)"
+          },
+          {
+            "pattern": "引き受ける（ひきうける）",
+            "connection": "仕事・依頼・責任＋を＋引き受ける",
+            "meaning": "Tiếp nhận (công việc, lời nhờ vả), đứng ra đảm nhận",
+            "note": "Nhóm 引き (ひき).",
+            "example": "忙しい中、快く司会の役を引き受けてくれた。(Dù đang bận nhưng anh ấy vẫn vui vẻ nhận lời làm người dẫn chương trình.)"
+          },
+          {
+            "pattern": "引き止める（ひきとめる）",
+            "connection": "帰ろうとする人・退職者＋を＋引き止める",
+            "meaning": "Giữ lại, níu kéo lại (người định rời đi hoặc bỏ việc)",
+            "note": "Nhóm 引き (ひき).",
+            "example": "会社を辞めたいと言ったが、上司に強く引き止められた。(Tôi nói muốn nghỉ việc nhưng đã bị cấp trên hết sức giữ lại.)"
+          },
+          {
+            "pattern": "見当たらない（みあたらない）",
+            "connection": "鍵・財布＋が＋見当たらない",
+            "meaning": "Không có, không thấy (tìm kiếm mà không thấy đâu)",
+            "note": "Nhóm 見 (み). Hầu như luôn dùng ở thể phủ định 見当たらない.",
+            "example": "さっきまで机の上にあったはずの鍵が見当たらない。(Chiếc chìa khóa đáng lẽ vừa nãy còn ở trên bàn giờ tìm không thấy đâu cả.)"
+          },
+          {
+            "pattern": "見かける（みかける）",
+            "connection": "人・店＋を＋見かける",
+            "meaning": "Bắt gặp, tình cờ nhìn thấy",
+            "note": "Nhóm 見 (み).",
+            "example": "昨日、駅前で高校時代の同級生を見かけた。(Hôm qua tôi tình cờ bắt gặp bạn cùng lớp hồi cấp ba ở trước nhà ga.)"
+          },
+          {
+            "pattern": "見慣れる（みなれる）",
+            "connection": "風景・顔・字＋を/に＋見慣れる",
+            "meaning": "Nhìn thấy quen thuộc, quen mắt",
+            "note": "Nhóm 見 (み). Hay dùng dạng 見慣れた〜 (〜quen thuộc) hoặc 見慣れない〜 (〜lạ mắt).",
+            "example": "毎日通っている道なので、見慣れた風景ばかりだ。(Vì là con đường đi qua mỗi ngày nên toàn là khung cảnh quen mắt.)"
+          },
+          {
+            "pattern": "見送る（みおくる）",
+            "connection": "友達・計画＋を＋見送る",
+            "meaning": "Tiễn đưa (người đi xa); gác lại, hoãn lại (kế hoạch/dự án)",
+            "note": "Nhóm 見 (み).",
+            "example": "留学する友人を空港まで見送りに行った。(Tôi đã ra tận sân bay tiễn người bạn đi du học.)"
+          },
+          {
+            "pattern": "見つめる（みつめる）",
+            "connection": "顔・写真・将来＋を＋見つめる",
+            "meaning": "Nhìn chằm chằm, nhìn chăm chú; nhìn nhận sâu sắc",
+            "note": "Nhóm 見 (み).",
+            "example": "赤ちゃんが不思議そうに私の顔をじっと見つめている。(Em bé đang nhìn chằm chằm vào mặt tôi một cách đầy tò mò.)"
+          },
+          {
+            "pattern": "やり直す（やりなおす）",
+            "connection": "最初から・計算＋を＋やり直す",
+            "meaning": "Làm lại (từ đầu)",
+            "note": "Nhóm やり. Slide gốc in nhầm thành やる直す, dạng chuẩn của động từ phức là やり直す (Vます + 直す).",
+            "example": "データに間違いが見つかったので、最初からやり直すことにした。(Vì phát hiện lỗi sai trong dữ liệu nên tôi quyết định làm lại từ đầu.)"
+          },
+          {
+            "pattern": "やり通す（やりとおす）",
+            "connection": "決めたこと・仕事＋を＋やり通す",
+            "meaning": "Làm đến cùng, kiên trì thực hiện cho tới phút cuối",
+            "note": "Nhóm やり. Hậu tố 〜通す nhấn mạnh sự bền bỉ xuyên suốt quá trình.",
+            "example": "一度自分で決めたことは、最後までやり通したい。(Một khi đã tự quyết định điều gì, tôi muốn làm đến cùng.)"
+          },
+          {
+            "pattern": "やり遂げる（やりとげる）",
+            "connection": "大きな目標・任務＋を＋やり遂げる",
+            "meaning": "Làm tới nơi tới chốn, hoàn thành xuất sắc (mục tiêu khó khăn)",
+            "note": "Nhóm やり. Nhấn mạnh thành quả hoàn thành trọn vẹn sau nhiều nỗ lực.",
+            "example": "どんなに大変でも、このプロジェクトを必ずやり遂げてみせる。(Dù vất vả đến đâu, tôi nhất định sẽ hoàn thành xuất sắc dự án này.)"
+          },
+          {
+            "pattern": "呼びかける（よびかける）",
+            "connection": "周囲・市民に＋Nを＋呼びかける",
+            "meaning": "Kêu gọi (hành động, hợp tác); gọi lớn để thu hút sự chú ý",
+            "note": "Nhóm 呼び (よび).",
+            "example": "市役所は住民に節電への協力を呼びかけている。(Tòa thị chính đang kêu gọi người dân hợp tác tiết kiệm điện.)"
+          },
+          {
+            "pattern": "呼び出す（よびだす）",
+            "connection": "人＋を＋場所へ＋呼び出す",
+            "meaning": "Gọi ra, triệu tập (đến một địa điểm cụ thể)",
+            "note": "Nhóm 呼び (よび).",
+            "example": "部長に会議室へ呼び出されて、新しい仕事を任された。(Tôi bị trưởng phòng gọi ra phòng họp và giao cho công việc mới.)"
+          },
+          {
+            "pattern": "呼び起こす（よびおこす）",
+            "connection": "記憶・感動・興味＋を＋呼び起こす",
+            "meaning": "Khơi dậy, làm sống dậy (ký ức, cảm xúc, sự chú ý)",
+            "note": "Nhóm 呼び (よび).",
+            "example": "この懐かしい音楽を聴くと、子どもの頃の記憶が呼び起こされる。(Mỗi khi nghe bản nhạc hoài niệm này, ký ức thời thơ ấu lại được khơi dậy.)"
+          }
+        ]
       }
     ]
   },
@@ -5905,6 +6289,2559 @@ window.JLPT_CHEATSHEETS_DATA = {
           "<b>Đọc thật kỹ sau 「なお／また／但し」:</b> Các đáp án gây nhiễu thường đúng với phần thân bài chính nhưng lại vi phạm điều kiện ngoại lệ được cài cắm ngay sau chữ なお hoặc 但し.",
           "<b>Săn ngay các ký hiệu dấu sao, hoa thị (※, ＊, ★):</b> Những lưu ý bổ sung đánh dấu bằng ※, ＊, ★ ở cuối thư/tờ rơi thường chứa ngoại lệ về miễn phí, hủy lịch khi trời mưa, hạn nộp hồ sơ riêng hoặc đối tượng đặc biệt.",
           "<b>Kiểm tra sự thay đổi (変更):</b> Khi thư nói về thay đổi thời gian, địa điểm hoặc nội dung, luôn tách rõ 2 cột trong đầu: <b>Thông tin cũ (trước khi đổi)</b> vs <b>Thông tin mới (sau khi đổi)</b> để không chọn nhầm phương án cũ."
+        ]
+      }
+    ]
+  },
+  "cs_tips_doc_hieu": {
+    "id": "cs_tips_doc_hieu",
+    "title": "Tips & Chiến Thuật Đọc Hiểu N2 (11 Slide Gốc)",
+    "subtitle": "Tuyệt chiêu đọc lướt, nhận diện từ nối, cấu trúc đoạn văn và tránh bẫy Đọc hiểu JLPT N2",
+    "color": "#059669",
+    "sections": [
+      {
+        "title": "1. Mối quan hệ trái nghĩa (Nghịch tiếp)",
+        "badge": "Mối quan hệ trong 1 câu",
+        "color": "#059669",
+        "summary": "Nhận diện các từ nối đối lập để xác định trọng tâm ý tác giả nằm ở vế sau.",
+        "points": [
+          "<b>Nhóm từ nối cơ bản:</b> が、だが、しかし、でも、けれども、だけど (Nhưng, tuy nhiên).",
+          "<b>Nhóm từ nối nhấn mạnh nghịch tiếp:</b> ところが、とはいえ、それでも、それなのに・・・ (Thế nhưng mà, nói vậy nhưng, dù vậy vẫn, ấy thế mà).",
+          "<b>Chiến thuật đọc hiểu:</b> Trong bài đọc N2, khi tác giả dùng từ nối trái nghĩa, nội dung đứng <b>phía sau</b> từ nối mới là lập luận chính hoặc điều tác giả thực sự muốn nhấn mạnh.",
+          "<b>Ví dụ:</b> 便利な機能は多い。<b>しかし</b>、使い方が複雑すぎる。(Có nhiều tính năng tiện lợi. <b>Tuy nhiên</b>, cách sử dụng lại quá phức tạp.)"
+        ]
+      },
+      {
+        "title": "2. Mối quan hệ tăng tiến, bổ sung thêm thông tin",
+        "badge": "Mối quan hệ trong 1 câu",
+        "color": "#059669",
+        "summary": "Các từ nối mở rộng, bổ sung luận điểm cùng chiều và tăng dần mức độ nhấn mạnh.",
+        "points": [
+          "<b>Nhóm liệt kê & bổ sung:</b> そして、それから、それに、また、しかも (Và rồi, sau đó, hơn nữa, lại còn, hơn thế nữa).",
+          "<b>Nhóm tăng tiến (văn viết):</b> その上、さらに、なお、および・・・ (Thêm vào đó, hơn nữa, xin lưu ý thêm, và).",
+          "<b>Chiến thuật đọc hiểu:</b> Hai vế nối với nhau cùng hướng đánh giá (cùng tích cực hoặc cùng tiêu cực). Khi đề hỏi liệt kê đủ lý do hoặc đặc điểm, cần đọc kỹ cả vế trước lẫn vế sau các từ này.",
+          "<b>Ví dụ:</b> この仕事はやりがいがある。<b>さらに</b>、将来の成長にもつながる。(Công việc này rất đáng làm. <b>Hơn nữa</b>, nó còn gắn liền với sự phát triển trong tương lai.)"
+        ]
+      },
+      {
+        "title": "3. Mối quan hệ nguyên nhân, kết quả, giải thích lý do",
+        "badge": "Mối quan hệ trong 1 câu",
+        "color": "#059669",
+        "summary": "Dấu hiệu vàng để khoanh vùng nhanh đáp án cho các câu hỏi lý do (なぜか / 理由は何か).",
+        "points": [
+          "<b>Chỉ nguyên nhân trực tiếp:</b> から・ので・で・おかげで (Vì, do, nhờ có) / によって (Do, bởi vì).",
+          "<b>Chỉ nguyên nhân – hệ quả:</b> ために・そのため (Vì thế, do đó) / そこで・それで (Vì vậy nên) / だから・したがって・ゆえに (Do đó, vì thế, cho nên).",
+          "<b>Cấu trúc giải thích lý do ở cuối câu:</b> わけだ・のだ・からだ (Là bởi vì, thảo nào mà, chính vì vậy).",
+          "<b>Cấu trúc nhấn mạnh lý do:</b> なぜか・というと・からだ → なぜかというと〜からだ (Sở dĩ như vậy là bởi vì ~).",
+          "<b>Ví dụ:</b> 彼が成功できたのは、諦めなかった<b>からだ</b>。(Sở dĩ anh ấy có thể thành công <b>là bởi vì</b> đã không bỏ cuộc.)"
+        ]
+      },
+      {
+        "title": "4. Dạng diễn đạt Điều kiện & Giả định hay dùng",
+        "badge": "Các dạng diễn đạt",
+        "color": "#0d9488",
+        "summary": "Nhận diện câu điều kiện và giả định để không nhầm lẫn giữa tình huống giả thiết với sự thật trong bài.",
+        "points": [
+          "<b>Điều kiện cơ bản:</b> 〜と・たら・ば (Nếu ~ thì, hễ ~ thì).",
+          "<b>Điều kiện theo chủ đề/bối cảnh:</b> 〜なら (Nếu là ~ thì).",
+          "<b>Giả định tình huống:</b> 〜とすると・とすれば・としたら (Giả sử nếu ~ thì).",
+          "<b>Chiến thuật đọc hiểu:</b> Chú ý phần kết quả đi sau giả định, đồng thời cẩn thận bẫy đáp án biến điều kiện giả định (nếu có) thành sự thật hiển nhiên đã xảy ra.",
+          "<b>Ví dụ:</b> この計画が実現する<b>とすれば</b>、多くの人の生活が変わるだろう。(<b>Giả sử nếu</b> kế hoạch này trở thành hiện thực, cuộc sống của nhiều người hẳn sẽ thay đổi.)"
+        ]
+      },
+      {
+        "title": "5. Mối quan hệ lựa chọn 1 trong 2: Hoặc",
+        "badge": "Mối quan hệ trong 1 câu",
+        "color": "#059669",
+        "summary": "Các từ nối biểu thị sự lựa chọn hoặc phương án thay thế giữa hai đối tượng.",
+        "points": [
+          "<b>Từ nối văn viết/trang trọng:</b> または (Hoặc là) / あるいは (Hoặc là, hay là) / もしくは (Hoặc là — trang trọng, hay gặp trong thông báo, quy định).",
+          "<b>Từ nối nghi vấn lựa chọn:</b> それとも (Hay là — thường dùng trong câu hỏi lựa chọn A hay B).",
+          "<b>Chiến thuật đọc hiểu:</b> Đặc biệt hay xuất hiện trong Mondai 14 (Tìm kiếm thông tin) để quy định điều kiện chỉ cần đáp ứng <b>1 trong 2</b> tiêu chí (khác với điều kiện bắt buộc cả 2).",
+          "<b>Ví dụ:</b> 申込書はメール<b>または</b>郵送でお送りください。(Vui lòng gửi đơn đăng ký qua email <b>hoặc</b> đường bưu điện.)"
+        ]
+      },
+      {
+        "title": "6. Chuyển đổi nội dung, chủ đề (Slide 7)",
+        "badge": "Mối quan hệ trong 1 câu",
+        "color": "#059669",
+        "summary": "Dấu mốc đánh dấu đoạn chuyển ý giúp chia bố cục bài đọc và định vị thông tin nhanh.",
+        "points": [
+          "<b>Chuyển sang chuyện khác:</b> ところで (Nhân tiện, chuyển sang chuyện khác).",
+          "<b>Bắt đầu nội dung chính / chuyển bước:</b> さて (Nào, bây giờ hãy xét đến) / では、それでは (Vậy thì, tiếp theo đây).",
+          "<b>Liệt kê bước kế tiếp:</b> 次に (Tiếp theo là).",
+          "<b>Chiến thuật đọc hiểu:</b> Khi gặp các từ này, tác giả đã kết thúc ý trước và mở sang một luận điểm/vấn đề mới — rất hữu ích khi đọc lướt (skimming) tìm đoạn chứa từ khóa câu hỏi.",
+          "<b>Ví dụ:</b> <b>次に</b>、この方法が持つ問題点について考えてみよう。(<b>Tiếp theo</b>, hãy thử suy nghĩ về những điểm bất cập của phương pháp này.)"
+        ]
+      },
+      {
+        "title": "7. Diễn đạt Ý kiến tác giả qua câu hỏi tu từ (Slide 8)",
+        "badge": "Tips Trọng Tâm",
+        "color": "#dc2626",
+        "summary": "Cụm đuôi câu hỏi tu từ 'Chẳng phải là ~ hay sao' là tín hiệu trực tiếp báo hiệu chủ trương của tác giả.",
+        "points": [
+          "<b>4 mẫu câu cốt lõi:</b> 〜のではないでしょうか。 / 〜のではないだろうか。 / 〜のではないか。 / 〜のではあるまいか。",
+          "<b>Nghĩa tiếng Việt:</b> → <b>Chẳng phải là ~ hay sao</b> (Cách nói mềm mỏng nhưng thực chất là khẳng định quan điểm của người viết).",
+          "<b>TIPS VÀNG:</b> <b>Nội dung nằm trước cụm này chính là ý kiến của tác giả.</b> Khi gặp câu hỏi 「筆者の考えはどれか」(Ý kiến của tác giả là gì?), hãy quét ngay các câu kết thúc bằng cụm này.",
+          "<b>Ví dụ:</b> まずは相手を理解することが大切<b>なのではないだろうか</b>。(<b>Chẳng phải là</b> trước hết việc hiểu đối phương mới quan trọng <b>hay sao</b>? → Tác giả cho rằng hiểu đối phương là điều quan trọng.)"
+        ]
+      },
+      {
+        "title": "8. Diễn đạt Phủ định một phần (Slide 9)",
+        "badge": "Tips Trọng Tâm",
+        "color": "#dc2626",
+        "summary": "Nhận diện mẫu phủ định một phần 'Không hẳn là ~' để đọc kỹ phần giải thích thực sự ở vế sau.",
+        "points": [
+          "<b>4 mẫu câu cốt lõi:</b> わけではない。 / というわけではない。 / とは限らない。 / というものではない。",
+          "<b>Nghĩa tiếng Việt:</b> → <b>Không hẳn là ~, không phải là ~</b> (Phủ định sự tuyệt đối hóa, không phải phủ định hoàn toàn).",
+          "<b>TIPS VÀNG:</b> <b>Tập trung đọc vào vế sau cụm này</b> (vì tác giả sẽ làm rõ bản chất thực sự ngay sau khi bác bỏ cách hiểu máy móc). Đồng thời loại bỏ các đáp án bẫy dùng từ tuyệt đối như 「全く〜ない」「必ず〜」.",
+          "<b>Ví dụ:</b> 高ければいい<b>というわけではない</b>。大切なのは使いやすさだ。(<b>Không hẳn là</b> cứ đắt thì tốt. Điều quan trọng là sự dễ sử dụng.)"
+        ]
+      },
+      {
+        "title": "9. Diễn đạt Quan điểm chung / Dẫn ý (Slide 10a)",
+        "badge": "Các dạng diễn đạt",
+        "color": "#0d9488",
+        "summary": "Phân biệt nhận định phổ biến của mọi người với lập luận riêng của tác giả.",
+        "points": [
+          "<b>4 mẫu câu cốt lõi:</b> 〜と考えられる / 〜と思われている / 〜と感じられる / 〜と言われている。",
+          "<b>Nghĩa tiếng Việt:</b> → <b>Được cho rằng, được xem rằng, được nói rằng là...</b>",
+          "<b>Chiến thuật đọc hiểu:</b> Cụm 「〜と言われている / 〜と思われている」 ở đầu bài thường dùng để dẫn ra <b>định kiến phổ biến</b>, sau đó tác giả sẽ lật ngược lại bằng 「しかし」. Trong khi đó, 「〜と考えられる / 感じられる」 thường thể hiện suy luận khách quan của tác giả.",
+          "<b>Ví dụ:</b> 運動は健康に良い<b>と言われている</b>が、やりすぎは逆効果だ。(<b>Người ta vẫn nói rằng</b> vận động tốt cho sức khỏe, nhưng tập quá mức lại phản tác dụng.)"
+        ]
+      },
+      {
+        "title": "10. Diễn đạt Tần suất, Kinh nghiệm & Liệt kê một phần (Slide 10b)",
+        "badge": "Các dạng diễn đạt",
+        "color": "#0d9488",
+        "summary": "Nắm chắc sắc thái mức độ để không sập bẫy 'đánh tráo phạm vi' trong đáp án trắc nghiệm.",
+        "points": [
+          "<b>〜ことが多い：</b> Đa phần là..., thường hay... (chỉ phần lớn, không phải 100%).",
+          "<b>〜Vることがある：</b> Đôi khi là..., có lúc... (chỉ khả năng thỉnh thoảng xảy ra).",
+          "<b>〜Vたことがある：</b> Đã từng có lúc... (chỉ kinh nghiệm trong quá khứ).",
+          "<b>〜の一つです：</b> Là một trong những... (chỉ một yếu tố trong nhiều yếu tố, không phải duy nhất).",
+          "<b>Chiến thuật tránh bẫy:</b> Đề JLPT rất hay biến 「〜ことが多い / 〜の一つ」 trong bài thành đáp án sai mang nghĩa 'tất cả / luôn luôn / duy nhất'."
+        ]
+      },
+      {
+        "title": "11. Mạch lập luận Nhượng bộ → Phản biện (Slide 11)",
+        "badge": "Tips Trọng Tâm",
+        "color": "#dc2626",
+        "summary": "Công thức vàng 3 bước trong văn nghị luận N2: Giả định/Nhượng bộ → Thừa nhận một phần → Lật ý chốt luận điểm.",
+        "points": [
+          "<b>Bước 1 — 〜かもしれません：</b> Có thể rằng là... (Đưa ra khả năng hoặc ý kiến khác).",
+          "<b>Bước 2 — 確かに：</b> Quả đúng vậy... (Tác giả nhượng bộ, thừa nhận một phần hợp lý của ý kiến đó).",
+          "<b>Bước 3 — しかし：</b> Tuy nhiên... <b>(Nội dung tác giả thực sự muốn nói nằm sau cụm này)</b>.",
+          "<b>Chiến thuật đọc hiểu:</b> Khi thấy chuỗi 「〜かもしれません → 確かに〜 → しかし〜」, đừng dừng lại ở phần nhượng bộ vì đó thường là <b>đáp án bẫy</b>; hãy đọc thật kỹ câu đứng ngay sau 「しかし」.",
+          "<b>Ví dụ:</b> <b>確かに</b>AIは便利<b>かもしれません</b>。<b>しかし</b>、最後に判断するのは人間だ。(<b>Quả đúng</b> là AI <b>có thể</b> tiện lợi. <b>Tuy nhiên</b>, người đưa ra phán đoán cuối cùng vẫn là con người.)"
+        ]
+      }
+    ]
+  },
+  "cs_tips_dau_sao": {
+    "id": "cs_tips_dau_sao",
+    "title": "Bí Kíp & Tips Hái Sao ★ Mondai 8 (16 Slide Gốc)",
+    "subtitle": "Quy tắc ghép cụm từ, cặp phó từ – đuôi câu, trật tự bổ nghĩa & mẹo xử lý nhanh bài tập Dấu sao ★",
+    "color": "#8b5cf6",
+    "sections": [
+      {
+        "title": "1. Quy trình 3 bước & 9 quy tắc kết hợp từ loại cốt lõi",
+        "badge": "Mẹo Hái Sao ★",
+        "color": "#8b5cf6",
+        "summary": "Thành thạo 3 bước ghép cụm và 9 quy tắc nối từ loại cơ bản (Slide 1.jpg – 5.jpg) để khoanh vùng vị trí các mảnh ghép ngay từ cái nhìn đầu tiên.",
+        "points": [
+          "<b>Quy trình 3 bước hái sao chuẩn:</b> ① Dựa vào <b>ngữ pháp</b> tìm các cặp ghép chắc chắn đi liền nhau → ② Dựa vào <b>ngữ nghĩa</b> ghép các cặp nhỏ thành câu hoàn chỉnh → ③ <b>Kiểm tra lại</b> toàn câu xem có tự nhiên và đúng mạch nghĩa hay không.",
+          "<b>Quy tắc 1 – Bổ nghĩa trực tiếp cho danh từ:</b> Luôn tìm các cụm <code>NのN</code>, <code>Aい + N</code>, <code>Aな + N</code>, <code>普通形 (thể thông thường) + N</code>.",
+          "<b>Quy tắc 2 – Danh từ hóa động từ:</b> Dạng <code>V (thể thường) + こと</code> (Ví dụ: <code>毎日練習すること</code> – việc luyện tập mỗi ngày).",
+          "<b>Quy tắc 3 – Tính từ làm phó từ:</b> Tính từ chia sang dạng <code>Aな → Aに</code>, <code>Aい → Aく</code> thì đi liền sau nó <b>chắc chắn phải là 1 động từ</b> (Ví dụ: <code>静かに話す</code> – nói khẽ; <code>早く帰る</code> – về sớm).",
+          "<b>Quy tắc 4 – Đứng sau Vて:</b> Luôn tìm các trợ động từ đi kèm như <code>いく、くる、いる、ある、しまう、おく、もらう、いただく、あげる、くれる…</code>",
+          "<b>Quy tắc 5 – Đứng trước なる:</b> Hầu hết là dạng biến đổi trạng thái <code>～くなる</code> (tính từ đuôi い) hoặc <code>～になる</code> (danh từ / tính từ đuôi な).",
+          "<b>Quy tắc 6 – Đứng trước động từ suy nghĩ/truyền đạt:</b> Trước <code>思う・注意する・言う・頼む…</code> thường là <code>普通形 + と / ように / ようにと / よう</code>.",
+          "<b>Quy tắc 7 – Phân biệt Nを và Nが:</b> Phía sau <code>Nを</code> hãy tìm <b>tha động từ</b> (động từ tác động lên tân ngữ); phía sau <code>Nが</code> sẽ là <b>tính từ</b> hoặc <b>tự động từ</b>.",
+          "<b>Quy tắc 8 – Động từ chỉ sự di chuyển:</b> Khi có <code>行く・来る…</code>, hãy tìm ngay danh từ chỉ <b>địa điểm hoặc mục đích</b> đi kèm trợ từ <code>に</code> hoặc <code>へ</code> (Ví dụ: <code>東京へ行く</code> – đi đến Tokyo; <code>買い物に行く</code> – đi mua sắm).",
+          "<b>Quy tắc 9 – Động từ tồn tại/khả năng:</b> Khi thấy <code>できる・ある・ない…</code>, hãy bắt đầu bằng việc kết hợp với các cụm mang trợ từ <code>は、が、も</code> đứng trước."
+        ]
+      },
+      {
+        "title": "2. 6 cặp phó từ – đuôi câu & cấu trúc ngữ pháp cố định",
+        "badge": "Phó Từ Hô Ứng",
+        "color": "#7c3aed",
+        "summary": "Nhận diện nhanh các cặp từ hô ứng bắt buộc để chốt vị trí đầu – cuối câu mà không cần dịch hết toàn bộ câu.",
+        "points": [
+          "<b>さえ ～ ば:</b> Sau <code>さえ</code> thường là thể điều kiện <code>～ば</code> (Chỉ cần… thì…). Ví dụ: <code>時間さえあれば、旅行に行きたい</code> (Chỉ cần có thời gian thì tôi muốn đi du lịch).",
+          "<b>たとえ ～ ても:</b> Sau <code>たとえ</code> thường là dạng nhượng bộ <code>～ても</code> (Cho dù… đi nữa). Ví dụ: <code>たとえ雨が降っても、試合は行われる</code> (Cho dù trời mưa, trận đấu vẫn diễn ra).",
+          "<b>なぜなら ～ からだ:</b> Sau <code>なぜなら</code> <i>(slide gốc in nhầm là なぜから)</i> thường chốt đuôi câu bằng <code>～からだ</code> (Bởi vì… là do…). Ví dụ: <code>彼を選んだ。なぜなら、一番経験が豊富だからだ</code> (Tôi chọn anh ấy. Bởi vì anh ấy giàu kinh nghiệm nhất).",
+          "<b>決して / めったに ～ ない:</b> Sau <code>決して</code> (quyết không) hoặc <code>めったに</code> (hiếm khi) bắt buộc đi với thể phủ định <code>～ない</code>. Ví dụ: <code>約束は決して忘れない</code> (Tôi quyết không bao giờ quên lời hứa).",
+          "<b>Cảm xúc + ～あまり:</b> Trước <code>～あまり</code> thường là từ chỉ cảm xúc mạnh như <code>心配する・うれしさ…</code> (Vì quá…). Ví dụ: <code>うれしさのあまり、涙が出た</code> (Vì quá vui mừng nên tôi đã bật khóc).",
+          "<b>Vる + ほかない / よりほかない:</b> Trước <code>ほかない・よりほかない…</code> thường là động từ nguyên thể <code>Vる</code> (Không còn cách nào khác ngoài…). Ví dụ: <code>あきらめるよりほかない</code> (Đành phải từ bỏ chứ không còn cách nào khác)."
+        ]
+      },
+      {
+        "title": "3. Mẫu câu trích dẫn, truyền đạt & mệnh lệnh",
+        "badge": "Cụm Trích Dẫn",
+        "color": "#6d28d9",
+        "summary": "Công thức 3 vế cực hay xuất hiện trong Mondai 8: [Dạng động từ] + [Trợ từ trích dẫn] + [Động từ nói/nghĩ/nhắc nhở] (Slide 1).",
+        "points": [
+          "<b>Vế 1 (Nội dung trích dẫn):</b> Thường chia ở <code>普通形</code> (thể thông thường), <code>禁止形</code> (thể cấm chỉ: <code>Vるな</code>), hoặc <code>命令形</code> (thể mệnh lệnh).",
+          "<b>Vế 2 (Cầu nối trích dẫn):</b> Đi với một trong 4 dạng <code>と</code>, <code>ように</code>, <code>ようにと</code>, <code>よう</code>.",
+          "<b>Vế 3 (Động từ chính cuối câu):</b> Kết thúc bằng các động từ như <code>思う</code> (nghĩ), <code>言う</code> (nói), <code>注意する</code> (nhắc nhở/chú ý), <code>頼む</code> (nhờ vả)...",
+          "<b>Ví dụ ứng dụng:</b> <code>遅れないようにと注意された</code> (Tôi bị nhắc nhở là đừng đến muộn) / <code>もっと気をつけるよう言われた</code> (Tôi được dặn là hãy cẩn thận hơn nữa)."
+        ]
+      },
+      {
+        "title": "4. Cạm bẫy sau「Nを」: Đừng chỉ tìm tha động từ trực tiếp!",
+        "badge": "Bẫy Mondai 8",
+        "color": "#8b5cf6",
+        "summary": "Khi thấy Nを, phản xạ tự nhiên là tìm ngay tha động từ (NをV), nhưng đề N2 rất hay gài các mẫu ngữ pháp「Nを～にして」 (Slide 2).",
+        "points": [
+          "<b>～をもとにして:</b> Dựa trên, lấy… làm nền tảng/nguyên liệu. Ví dụ: <code>実話をもとにして映画を作る</code> (Làm phim dựa trên câu chuyện có thật).",
+          "<b>～を中心にして:</b> Lấy… làm trung tâm. Ví dụ: <code>若者を中心にして人気が広がっている</code> (Sự nổi tiếng đang lan rộng với trung tâm là giới trẻ).",
+          "<b>～をきっかけにして:</b> Nhân dịp, lấy… làm bước ngoặt/cơ hội. Ví dụ: <code>留学をきっかけにして考えが変わった</code> (Nhân dịp đi du học mà suy nghĩ của tôi đã thay đổi).",
+          "<b>～をはじめにして:</b> Tiêu biểu là, đứng đầu là…. Ví dụ: <code>社長をはじめにして、社員全員が参加した</code> (Đứng đầu là giám đốc, toàn thể nhân viên đều tham gia).",
+          "<b>～をリーダーにして:</b> Lấy ai làm trưởng nhóm / người dẫn đầu. Ví dụ: <code>田中さんをリーダーにしてチームを組む</code> (Lập nhóm với anh Tanaka làm trưởng nhóm)."
+        ]
+      },
+      {
+        "title": "5. Chiến thuật xử lý「Vて」: Cho–Nhận & Mẫu cảm xúc N2",
+        "badge": "Cụm Động Từ Vて",
+        "color": "#7c3aed",
+        "summary": "Khi đề cho mảnh ghép có Vて, ngoài các trợ động từ và dạng cho–nhận quen thuộc, phải kiểm tra ngay nhóm mẫu câu biểu thị mức độ cảm xúc N2 (Slide 3 & Slide 4).",
+        "points": [
+          "<b>Nhóm 1 – Trợ động từ trạng thái & hành động:</b> <code>Vて + いる・ある・おく・しまう・行く・来る</code> (đang làm / có sẵn / làm sẵn / lỡ làm mất / tiếp diễn…).",
+          "<b>Nhóm 2 – Dạng Cho – Nhận (rất hay bẫy chủ ngữ):</b> <code>Vて + もらう・いただく</code> (nhận được ai làm cho), <code>Vて + くれる・くださる</code> (ai đó làm cho mình), <code>Vて + あげる・やる</code> (mình làm cho ai).",
+          "<b>Nhóm 3 – Mẫu N2 dễ bị bỏ sót「Vて（は）＋ならない」:</b> Hết sức, vô cùng… (cảm xúc tự nhiên trào dâng không kìm được). Ví dụ: <code>故郷の家族が恋しくてならない</code> (Nhớ gia đình ở quê nhà vô cùng).",
+          "<b>Nhóm 4 – Bộ ba「Vて＋たまらない / しかたがない / しょうがない」:</b> Rất, quá chừng, không kìm nén được. Ví dụ: <code>結果が気になってたまらない / しかたがない / しょうがない</code> (Lo lắng/tò mò về kết quả đến không chịu nổi)."
+        ]
+      },
+      {
+        "title": "6. Quy tắc ghép cụm với「なる」và「ある・ない」",
+        "badge": "Động Từ Chốt Đuôi",
+        "color": "#6d28d9",
+        "summary": "Cách bắt cặp tức thì khi thấy các biến thể của なる và ある・ない trong 4 đáp án (Slide 5).",
+        "points": [
+          "<b>Nhóm「なる（ならない・なった・なって…）」:</b> Thông thường phía trước bắt buộc đi với <code>～く</code> (tính từ đuôi い) hoặc <code>～に</code> (danh từ / tính từ đuôi な). Ví dụ: <code>寒くなってきた</code> (Trời bắt đầu trở lạnh).",
+          "<b>Ngoại lệ cực hay gặp của「ならない」:</b> Đừng quên mẫu <code>Vて（は）＋ならない</code> (Hết sức, vô cùng…) hoặc <code>Vてはならない</code> (Không được phép làm…) — lúc này phía trước là <code>Vて</code> chứ không phải <code>く・に</code>.",
+          "<b>Nhóm「ある・ない・あった・なかった…」:</b> Luôn tìm vế trước là các danh từ/cụm từ đi kèm trợ từ <code>は・が・も</code> (Ví dụ: <code>時間がない</code> – không có thời gian; <code>問題もある</code> – cũng có vấn đề)."
+        ]
+      },
+      {
+        "title": "7. Danh từ hình thức & Các mẫu câu lặp lại 2 động từ",
+        "badge": "Cấu Trúc N2",
+        "color": "#8b5cf6",
+        "summary": "Nhận diện cách nối trước こと・もの・わけ・のは và thứ tự chia 2 động từ lặp lại trong đề thi (Slide 6 & Slide 7).",
+        "points": [
+          "<b>Quy tắc nối trước danh từ hình thức (こと・もの・わけ・のは・のが):</b> Liền kề phía trước thường là <code>普通形</code> (hay gặp nhất là <code>Vた・Vない・Vる</code>) hoặc chia giống như bổ nghĩa cho danh từ: <code>Nの</code>, <code>Aな</code>, <code>Aい</code>.",
+          "<b>4 cụm danh từ hình thức trọng tâm:</b> <code>～こと（ことか・ことに・ことが…）</code>, <code>～わけ（わけがない・わけにはいかない…）</code>, <code>～のは・のが</code>, <code>～もの（ものがある・ものの…）</code>.",
+          "<b>Mẫu lặp động từ 1 –「～ば～ほど」:</b> Càng… càng… (Thể điều kiện <code>～ば</code> đi trước, thể từ điển <code>～ほど</code> đi sau). Ví dụ: <code>考えれば考えるほど分からなくなる</code> (Càng nghĩ càng thấy không hiểu).",
+          "<b>Mẫu lặp động từ 2 –「～か～ないかのうちに」:</b> Chưa gì đã… / Vừa mới… đã… (Vế 1 là <code>Vる/Vた + か</code>, vế 2 là <code>Vない + かのうちに</code>). Ví dụ: <code>授業が終わるか終わらないかのうちに飛び出した</code> (Tiết học vừa mới kết thúc chưa kịp gì đã lao ra ngoài).",
+          "<b>Mẫu lặp động từ 3 –「～ようか～まいか」:</b> Làm hay không làm… (Thể ý chí <code>Vようか</code> đi trước, <code>Vる/Vない + まいか</code> đi sau). Ví dụ: <code>留学しようかしまいか迷っている</code> (Đang phân vân không biết có nên đi du học hay không)."
+        ]
+      },
+      {
+        "title": "8. Bổ nghĩa cho danh từ (1): Trợ từ + の + N",
+        "badge": "Bổ Nghĩa Danh Từ",
+        "color": "#7c3aed",
+        "summary": "Bổ nghĩa cho danh từ không chỉ có NのN, AなN, AいN — đề N2 cực hay dùng công thức「Trợ từ + の + N」 (Slide 8).",
+        "points": [
+          "<b>～までの + N (đến…):</b> <code>東京駅までの切符</code> (Vé tàu đi đến ga Tokyo).",
+          "<b>～での + N (tại / ở…):</b> <code>踏み切りでの事故</code> (Vụ tai nạn xảy ra ở chỗ đường chắn tàu).",
+          "<b>～との + N (với…):</b> <code>両親との話し合い</code> (Cuộc bàn bạc/thảo luận với bố mẹ).",
+          "<b>～への + N (gửi tới / hướng tới…):</b> <code>母への贈り物</code> (Món quà gửi tặng mẹ).",
+          "<b>Mẹo nhận diện:</b> Nếu thấy mảnh ghép kết thúc bằng <code>までの / での / との / への / からの</code> thì mảnh ghép đứng liền sau <b>chắc chắn phải là một Danh từ (N)</b>."
+        ]
+      },
+      {
+        "title": "9. Bổ nghĩa cho danh từ (2): Mẫu ngữ pháp + の + N",
+        "badge": "Bổ Nghĩa Danh Từ",
+        "color": "#6d28d9",
+        "summary": "5 mẫu ngữ pháp N2 khi đứng trước bổ nghĩa trực tiếp cho danh từ sẽ thêm trợ từ「の」vào sau (Slide 9).",
+        "points": [
+          "<b>～にあたって → ～にあたってのN:</b> Nhân dịp / Trước thềm…. Ví dụ: <code>就職するにあたっての準備</code> (Sự chuẩn bị trước khi đi xin việc).",
+          "<b>～に際して → ～に際してのN:</b> Khi / Nhân lúc…. Ví dụ: <code>試験開始に際しての注意事項</code> (Những điểm cần lưu ý khi bắt đầu kỳ thi).",
+          "<b>～のもとで → ～のもとでのN:</b> Dưới sự (hướng dẫn/ảnh hưởng) của…. Ví dụ: <code>新しい監督のもとでの練習</code> (Buổi luyện tập dưới sự dẫn dắt của huấn luyện viên mới).",
+          "<b>～を通じて → ～を通じてのN:</b> Thông qua…. Ví dụ: <code>大使館を通じての連絡</code> (Việc liên lạc thông qua đại sứ quán).",
+          "<b>～として → ～としてのN:</b> Với tư cách là…. Ví dụ: <code>親としての責任</code> (Trách nhiệm với tư cách là cha mẹ)."
+        ]
+      },
+      {
+        "title": "10. Bổ nghĩa cho danh từ (3 & 4): Mẫu câu chia thể「～たN」&「～るN」",
+        "badge": "Bổ Nghĩa Danh Từ",
+        "color": "#8b5cf6",
+        "summary": "Nhóm mẫu ngữ pháp N2 không thêm「の」mà biến đổi trực tiếp sang thể「た」hoặc thể「る」để bổ nghĩa cho danh từ phía sau (Slide 10 & Slide 11).",
+        "points": [
+          "<b>[Nhóm chia thể た] ～をもとにして → ～をもとにしたN:</b> Dựa trên…. Ví dụ: <code>民謡を基にした歌</code> (Bài hát được sáng tác dựa trên dân ca).",
+          "<b>[Nhóm chia thể た] ～に沿って → ～に沿ったN:</b> Dọc theo / Bám sát…. Ví dụ: <code>計画票に沿った作業の進行</code> (Sự tiến hành công việc bám sát bảng kế hoạch).",
+          "<b>[Nhóm chia thể た] ～に応じて → ～に応じたN:</b> Tùy theo / Phù hợp với…. Ví dụ: <code>年齢に応じた運動量</code> (Lượng vận động phù hợp theo độ tuổi).",
+          "<b>[Nhóm chia thể た] ～に基づいて → ～に基づいたN:</b> Căn cứ vào / Dựa trên…. Ví dụ: <code>経験に基づいた判断</code> (Phán đoán dựa trên kinh nghiệm).",
+          "<b>[Nhóm chia thể る] ～にわたって → ～にわたるN:</b> Trải dài / Kéo dài suốt…. Ví dụ: <code>5年にわたる工事</code> (Công trình kéo dài suốt 5 năm).",
+          "<b>[Nhóm chia thể る] ～に関して → ～に関するN:</b> Liên quan đến…. Ví dụ: <code>事故原因に関する調査</code> (Cuộc điều tra liên quan đến nguyên nhân vụ tai nạn).",
+          "<b>[Nhóm chia thể る] ～に対して → ～に対するN:</b> Đối với…. Ví dụ: <code>目上の人に対する礼儀</code> (Lễ nghi đối với người bề trên).",
+          "<b>[Nhóm chia thể る] ～に応えて → ～に応えるN:</b> Đáp ứng / Đáp lại…. Ví dụ: <code>要望に応える予算の組み換え</code> (Việc điều chỉnh ngân sách nhằm đáp ứng yêu cầu).",
+          "<b>[Nhóm chia thể る] ～によって → ～によるN:</b> Do / Bởi / Thông qua…. Ví dụ: <code>地震による津波</code> (Sóng thần do động đất gây ra).",
+          "<b>[Nhóm chia thể る] ～において → ～におけるN:</b> Tại / Trong lĩnh vực…. Ví dụ: <code>京都における会議</code> (Cuộc họp diễn ra tại Kyoto)."
+        ]
+      }
+    ]
+  },
+  "cs_tien_to_hau_to": {
+    "id": "cs_tien_to_hau_to",
+    "title": "Sổ Tay Tiền Tố – Hậu Tố N2 Cần Ghi Nhớ (86 Slide Gốc)",
+    "subtitle": "Tổng hợp trọn bộ 109 tiền tố & hậu tố thông dụng + khó trong JLPT N2 kèm quy tắc ghép và hàng trăm từ ví dụ",
+    "color": "#0284c7",
+    "groups": [
+      {
+        "groupTitle": "Phần 1: Tiền tố thông dụng N2 (Nhóm 1 — Phủ định, Toàn thể, Tương phản & Tiền nhiệm)",
+        "color": "#0ea5e9",
+        "items": [
+          {
+            "pattern": "不～ (ふ～)",
+            "connection": "不 + Danh từ / Tính từ đuôi な (từ Hán)",
+            "meaning": "Bất ~, không ~ (mang nghĩa phủ định, trái ngược hoặc không tốt)",
+            "note": "Thường gắn trước danh từ gốc Hán hoặc tính từ な để phủ định trạng thái/tính chất.",
+            "example": "不注意（ふちゅうい：bất cẩn, không chú ý）、不健康（ふけんこう：không khỏe mạnh）、不自然（ふしぜん：không tự nhiên）、不規則（ふきそく：bất quy tắc）、不可能（ふかのう：không thể）、不景気（ふけいき：kinh tế suy thoái）"
+          },
+          {
+            "pattern": "未～ (み～)",
+            "connection": "未 + Danh từ (từ Hán)",
+            "meaning": "Vị ~, chưa ~ (biểu thị trạng thái chưa xảy ra, chưa hoàn tất)",
+            "note": "Nhấn mạnh việc chưa đạt đến mốc hoàn thành hay xác nhận tính tới thời điểm hiện tại.",
+            "example": "未確認（みかくにん：chưa xác nhận）、未完成（みかんせい：chưa hoàn thành）、未成年（みせいねん：vị thành niên）、未解決（みかいけつ：chưa được giải quyết）"
+          },
+          {
+            "pattern": "総～ (そう～)",
+            "connection": "総 + Danh từ (từ Hán)",
+            "meaning": "Tổng ~ (gộp chung tất cả lại thành tổng thể)",
+            "note": "Thường đi với các danh từ chỉ số lượng, quy mô, thu nhập hoặc sự kiện toàn diện.",
+            "example": "総人口（そうじんこう：tổng dân số）、総人数（そうにんずう：tổng số người）、総選挙（そうせんきょ：tổng tuyển cử）、総収入（そうしゅうにゅう：tổng thu nhập）"
+          },
+          {
+            "pattern": "全～ (ぜん～)",
+            "connection": "全 + Danh từ (từ Hán)",
+            "meaning": "Toàn ~, hoàn toàn ~ (bao trùm toàn bộ không ngoại lệ)",
+            "note": "Biểu thị phạm vi bao quát 100% đối tượng hoặc mức độ hoàn toàn.",
+            "example": "全世界（ぜんせかい：toàn thế giới）、全国民（ぜんこくみん：toàn dân）、全自動（ぜんじどう：hoàn toàn tự động）"
+          },
+          {
+            "pattern": "各～ (かく～)",
+            "connection": "各 + Danh từ (từ Hán)",
+            "meaning": "Các ~, mỗi ~, từng ~ (chỉ từng đơn vị riêng lẻ trong tập thể)",
+            "note": "Dùng trong văn viết trang trọng, thông báo, tin tức để chỉ từng đối tượng riêng biệt.",
+            "example": "各家庭（かくかてい：các hộ gia đình）、各地域（かくちいき：các khu vực）、各方面（かくほうめん：các bên）"
+          },
+          {
+            "pattern": "諸～ (しょ～)",
+            "connection": "諸 + Danh từ (từ Hán)",
+            "meaning": "Chư ~, nhiều ~, những ~ (biểu thị số nhiều, đa dạng nhiều loại)",
+            "note": "Mang sắc thái trang trọng, văn viết, thường đi với các danh từ trừu tượng hoặc quốc gia.",
+            "example": "諸外国（しょがいこく：nhiều nước）、諸問題（しょもんだい：những vấn đề）、諸条件（しょじょうけん：những điều kiện）"
+          },
+          {
+            "pattern": "元～ (もと～)",
+            "connection": "元 + Danh từ chỉ chức vụ, nghề nghiệp",
+            "meaning": "Nguyên ~, cựu ~, từng làm ~ (chỉ nghề nghiệp/vị trí trong quá khứ)",
+            "note": "Khác với 前～ (ngay liền trước), 元～ chỉ chung người từng giữ vị trí/nghề đó trước đây (không nhất thiết là người ngay trước hiện tại).",
+            "example": "元首相（もとしゅしょう：nguyên thủ tướng）、元歌手（もとかしゅ：từng làm ca sỹ）、元スポーツ選手（もとスポーツせんしゅ：từng làm VĐV thể thao）"
+          },
+          {
+            "pattern": "真～ (ま～)",
+            "connection": "真 + Danh từ chỉ vị trí, phương hướng, thời gian, màu sắc",
+            "meaning": "Chính giữa ~, ngay ~, đúng ~ (nhấn mạnh mức độ tuyệt đối, chính xác)",
+            "note": "Thường gây biến âm (thêm っ hoặc ん ở một số từ như 真っ白, 真ん中), hoặc đọc thẳng ま～ như các ví dụ bên dưới.",
+            "example": "真夜中（まよなか：giữa nửa đêm）、真正面（ましょうめん：ngay đối diện）、真後ろ（まうしろ：ngay phía sau）、真夏日（まなつび：ngày hè nóng nực nhất）"
+          },
+          {
+            "pattern": "正～ (せい～)",
+            "connection": "正 + Danh từ (từ Hán)",
+            "meaning": "Chính ~, hoàn toàn ~, đều ~ (đúng chuẩn, chuẩn xác, đối lập hoàn toàn)",
+            "note": "Biểu thị sự đúng đắn, chính quy, đều nhau hoặc đối ngược hoàn toàn (正反対).",
+            "example": "正反対（せいはんたい：trái ngược hoàn toàn）、正三角形（せいさんかっけい：tam giác đều）"
+          },
+          {
+            "pattern": "逆～ (ぎゃく～)",
+            "connection": "逆 + Danh từ (từ Hán)",
+            "meaning": "Nghịch ~, ngược ~, phản ~ (đi ngược lại chiều hướng hoặc kỳ vọng)",
+            "note": "Diễn tả kết quả, hướng đi trái ngược với bình thường hoặc mong muốn.",
+            "example": "逆効果（ぎゃくこうか：phản tác dụng）、逆方向（ぎゃくほうこう：ngược hướng）"
+          },
+          {
+            "pattern": "反～ (はん～)",
+            "connection": "反 + Danh từ / Tính từ đuôi な (từ Hán)",
+            "meaning": "Phản ~, chống đối ~, trái với ~",
+            "note": "Mang sắc thái chống lại, đi ngược lại chuẩn mực, chính quyền hoặc trào lưu nào đó.",
+            "example": "反政府（はんせいふ：chống đối chính phủ）、反社会的（はんしゃかいてき：trái với đạo đức chuẩn mực xã hội）"
+          },
+          {
+            "pattern": "異～ (い～)",
+            "connection": "異 + Danh từ (từ Hán)",
+            "meaning": "Dị ~, khác biệt ~, khác ~",
+            "note": "Chỉ sự khác nhau về bản chất, văn hóa, dân tộc hoặc chủng loại.",
+            "example": "異文化（いぶんか：những văn hóa khác biệt）、異民族（いみんぞく：những dân tộc khác）"
+          },
+          {
+            "pattern": "無～ (む～)",
+            "connection": "無 + Danh từ (từ Hán)",
+            "meaning": "Vô ~, không có ~, mất ~",
+            "note": "Biểu thị sự hoàn toàn vắng mặt, không tồn tại của danh từ theo sau (mạnh hơn 不～ về mặt 'không có').",
+            "example": "無責任（むせきにん：vô trách nhiệm）、無関係（むかんけい：không có liên quan, không có quan hệ）、無関心（むかんしん：không quan tâm）、無反応（むはんのう：không có phản ứng）、無意識（むいしき：bất tỉnh, mất ý thức）"
+          },
+          {
+            "pattern": "前～ (ぜん～)",
+            "connection": "前 + Danh từ chỉ chức vụ, nhiệm kỳ",
+            "meaning": "Tiền ~, tiền nhiệm (người giữ chức vụ ngay trước người đương nhiệm)",
+            "note": "Chỉ người đảm nhiệm vị trí ngay liền trước đó (phân biệt với 元～ chỉ chung người từng làm).",
+            "example": "前大統領（ぜんだいとうりょう：tổng thống tiền nhiệm）、前社長（ぜんしゃちょう：giám đốc tiền nhiệm）"
+          }
+        ]
+      },
+      {
+        "groupTitle": "Phần 2: Tiền tố thông dụng N2 (Nhóm 2 — Quy mô, Mức độ, Thời gian & Đặc tính)",
+        "color": "#6366f1",
+        "items": [
+          {
+            "pattern": "大～ (だい～)",
+            "connection": "大 + Danh từ (từ Hán)",
+            "meaning": "Đại ~, lớn, cực kỳ ~ (nhấn mạnh quy mô hoặc mức độ rất lớn)",
+            "note": "Dùng để phóng đại quy mô, tầm ảnh hưởng hoặc mức độ thành công/thịnh hành.",
+            "example": "大家族（だいかぞく：đại gia đình, gia đình nhiều thế hệ）、大人気（だいにんき：cực kỳ được yêu thích）、大成功（だいせいこう：thành công lớn）、大問題（だいもんだい：vấn đề lớn）、大流行（だいりゅうこう：cực kỳ thịnh hành, hot）"
+          },
+          {
+            "pattern": "高～ (こう～)",
+            "connection": "高 + Danh từ (từ Hán)",
+            "meaning": "Cao ~ (chỉ mức độ, chất lượng, giá trị hoặc chỉ số cao)",
+            "note": "Trái nghĩa với 低～ (てい～).",
+            "example": "高収入（こうしゅうにゅう：thu nhập cao）、高学歴（こうがくれき：học vấn cao）、高血圧（こうけつあつ：huyết áp cao）、高性能（こうせいのう：tính năng cao）"
+          },
+          {
+            "pattern": "低～ (てい～)",
+            "connection": "低 + Danh từ (từ Hán / ngoại lai Katakana)",
+            "meaning": "Thấp ~ (chỉ mức độ, giá cả, hàm lượng thấp)",
+            "note": "Trái nghĩa với 高～ (こう～). Có thể ghép với cả từ mượn Katakana như 低カロリー.",
+            "example": "低価格（ていかかく：giá thấp）、低カロリー（ていカロリー：lượng calo thấp）"
+          },
+          {
+            "pattern": "多～ (た～)",
+            "connection": "多 + Danh từ (từ Hán)",
+            "meaning": "Đa ~, nhiều ~ (chỉ số lượng, chủng loại, tính năng phong phú)",
+            "note": "Trái nghĩa với 少～ (しょう～).",
+            "example": "多目的（たもくてき：nhiều mục đích）、多用途（たようと：nhiều cách sử dụng）、多機能（たきのう：nhiều chức năng）、多人数（たにんずう：nhiều người）"
+          },
+          {
+            "pattern": "少～ (しょう～)",
+            "connection": "少 + Danh từ (từ Hán)",
+            "meaning": "Thiểu ~, ít ~ (chỉ số lượng ít)",
+            "note": "Trái nghĩa với 多～ (た～).",
+            "example": "少人数（しょうにんずう：ít người）"
+          },
+          {
+            "pattern": "重～ (じゅう～)",
+            "connection": "重 + Danh từ (từ Hán)",
+            "meaning": "Trọng ~, nặng, nặng nhọc (chỉ mức độ nặng nề, quy mô lớn)",
+            "note": "Trái nghĩa với 軽～ (けい～).",
+            "example": "重労働（じゅうろうどう：lao động nặng nhọc）、重工業（じゅうこうぎょう：công nghiệp nặng）"
+          },
+          {
+            "pattern": "軽～ (けい～)",
+            "connection": "軽 + Danh từ (từ Hán)",
+            "meaning": "Khinh ~, nhẹ, cỡ nhẹ (chỉ mức độ nhẹ, trọng lượng/quy mô nhỏ)",
+            "note": "Trái nghĩa với 重～ (じゅう～).",
+            "example": "軽自動車（けいじどうしゃ：xe ô tô cỡ nhẹ）、軽工業（けいこうぎょう：công nghiệp nhẹ）、軽犯罪（けいはんざい：tội nhẹ）"
+          },
+          {
+            "pattern": "悪～ (あく～)",
+            "connection": "悪 + Danh từ (từ Hán)",
+            "meaning": "Ác ~, xấu, không tốt (chỉ tình trạng/tác động tiêu cực)",
+            "note": "Trái nghĩa với 好～ (こう～).",
+            "example": "悪天候（あくてんこう：thời tiết xấu）、悪影響（あくえいきょう：ảnh hưởng xấu）、悪条件（あくじょうけん：điều kiện không tốt）"
+          },
+          {
+            "pattern": "好～ (こう～)",
+            "connection": "好 + Danh từ (từ Hán)",
+            "meaning": "Hảo ~, tốt, thuận lợi (chỉ tình trạng/kết quả tích cực)",
+            "note": "Trái nghĩa với 悪～ (あく～).",
+            "example": "好条件（こうじょうけん：điều kiện tốt）、好成績（こうせいせき：thành tích tốt）、好景気（こうけいき：tình hình kinh tế tốt）、好印象（こういんしょう：ấn tượng tốt）"
+          },
+          {
+            "pattern": "新～ (しん～)",
+            "connection": "新 + Danh từ (từ Hán)",
+            "meaning": "Tân ~, mới (chỉ cái mới xuất hiện, mới thành lập hoặc mới xác lập)",
+            "note": "Trái nghĩa với 旧～ (きゅう～).",
+            "example": "新政府（しんせいふ：chính phủ mới）、新学期（しんがっき：học kỳ mới）、新記録（しんきろく：kỷ lục mới）、新政権（しんせいけん：chính quyền mới）、新体制（しんたいせい：thể chế mới）"
+          },
+          {
+            "pattern": "古～ (ふる～)",
+            "connection": "古 + Danh từ chỉ đồ vật",
+            "meaning": "Cũ ~, đồ đã qua sử dụng",
+            "note": "Đọc theo âm Kun (ふる～), dùng cho các đồ vật cụ thể đã cũ hoặc đã qua sử dụng.",
+            "example": "古新聞（ふるしんぶん：báo cũ）、古本（ふるほん：sách cũ）、古時計（ふるどけい：đồng hồ cũ）"
+          },
+          {
+            "pattern": "旧～ (きゅう～)",
+            "connection": "旧 + Danh từ (từ Hán)",
+            "meaning": "Cựu ~, cũ, cổ, trước đây",
+            "note": "Đọc theo âm On (きゅう～), mang sắc thái trang trọng, chỉ chế độ, lịch, khu phố hoặc tên họ trước khi thay đổi (trái nghĩa với 新～).",
+            "example": "旧体制（きゅうたいせい：thể chế cũ）、旧正月（きゅうしょうがつ：Tết âm lịch）、旧市街（きゅうしがい：khu phố cổ）、旧姓（きゅうせい：họ cũ）"
+          },
+          {
+            "pattern": "初～ (はつ～)",
+            "connection": "初 + Danh từ",
+            "meaning": "Lần đầu tiên ~",
+            "note": "Biểu thị sự việc diễn ra hoặc đạt được lần đầu tiên.",
+            "example": "初登場（はつとうじょう：lần đầu xuất hiện trên sân khấu）、初体験（はつたいけん：trải nghiệm lần đầu tiên）、初優勝（はつゆうしょう：lần đầu vô địch）"
+          },
+          {
+            "pattern": "再～ (さい～)",
+            "connection": "再 + Danh từ / Danh động từ (từ Hán)",
+            "meaning": "Tái ~, ~ lại (làm lại lần nữa)",
+            "note": "Biểu thị hành động lặp lại thêm một lần nữa.",
+            "example": "再試験（さいしけん：thi lại）、再開発（さいかいはつ：tái phát triển）、再利用（さいりよう：tái sử dụng）、再放送（さいほうそう：phát sóng lại）、再確認（さいかくにん：xác nhận lại）"
+          },
+          {
+            "pattern": "主～ (しゅ～)",
+            "connection": "主 + Danh từ (từ Hán)",
+            "meaning": "Chủ yếu ~, chính ~",
+            "note": "Chỉ yếu tố quan trọng nhất, chiếm tỷ trọng chính.",
+            "example": "主原料（しゅげんりょう：nguyên liệu chủ yếu）、主成分（しゅせいぶん：thành phần chủ yếu）、主産地（しゅさんち：vùng sản xuất chủ yếu (nông nghiệp)）"
+          },
+          {
+            "pattern": "名～ (めい～)",
+            "connection": "名 + Danh từ (từ Hán)",
+            "meaning": "Danh ~, nổi tiếng, xuất sắc, hay",
+            "note": "Dùng để ca ngợi người, tác phẩm, cảnh tượng nổi tiếng hoặc ý kiến xuất sắc.",
+            "example": "名女優（めいじょゆう：nữ diễn viên nổi tiếng）、名場面（めいばめん：cảnh phim nổi tiếng）、名曲（めいきょく：ca khúc nổi tiếng）、名案（めいあん：ý kiến hay）"
+          },
+          {
+            "pattern": "生～ (なま～)",
+            "connection": "生 + Danh từ",
+            "meaning": "Trực tiếp ~, sống, diễn live (không qua thu sẵn/chế biến)",
+            "note": "Trong bối cảnh truyền thông/biểu diễn, chỉ việc phát sóng hoặc trình diễn trực tiếp tại chỗ.",
+            "example": "生放送（なまほうそう：phát sóng trực tiếp）、生演奏（なまえんそう：diễn live）"
+          }
+        ]
+      },
+      {
+        "groupTitle": "Phần 3A: Hậu tố chỉ nghề nghiệp, chức vụ & ngành nghề",
+        "color": "#0284c7",
+        "items": [
+          {
+            "pattern": "～者 (しゃ)",
+            "connection": "N (lĩnh vực / hành động) + 者",
+            "meaning": "Người làm công việc, người thực hiện hành động hoặc thuộc đối tượng nào đó",
+            "note": "Thường dùng trong văn viết và từ Hán - Nhật chỉ nghề nghiệp, đối tượng xã hội.",
+            "example": "技術者（ぎじゅつしゃ：kỹ thuật viên, kỹ sư） / 科学者（かがくしゃ：nhà khoa học） / 編集者（へんしゅうしゃ：người biên soạn） / 労働者（ろうどうしゃ：người lao động）"
+          },
+          {
+            "pattern": "～家 (か)",
+            "connection": "N (nghệ thuật / học thuật / chuyên môn) + 家",
+            "meaning": "Nhà ~, chuyên gia trong lĩnh vực nghệ thuật, chính trị, học thuật",
+            "note": "Mang sắc thái tôn trọng, chỉ người hoạt động sáng tạo hoặc có chuyên môn cao.",
+            "example": "小説家（しょうせつか：tiểu thuyết gia） / 芸術家（げいじゅつか：nghệ sỹ） / 政治家（せいじか：chính trị gia） / 建築家（けんちくか：kiến trúc sư） / 評論家（ひょうろんか：nhà bình luận） / 写真家（しゃしんか：nhiếp ảnh gia） / 専門家（せんもんか：nhà chuyên gia）"
+          },
+          {
+            "pattern": "～士 (し)",
+            "connection": "N (nghiệp vụ chuyên môn) + 士",
+            "meaning": "Người hành nghề có bằng cấp, chứng chỉ chuyên môn",
+            "note": "Hay dùng cho các nghề đòi hỏi chứng chỉ quốc gia hoặc kỹ năng đặc thù.",
+            "example": "運転士（うんてんし：tài xế） / 弁護士（べんごし：luật sư） / 会計士（かいけいし：kế toán） / 消防士（しょうぼうし：nhân viên, cảnh sát PCCC） / 栄養士（えいようし：chuyên viên dinh dưỡng）"
+          },
+          {
+            "pattern": "～員 (いん)",
+            "connection": "N (cơ quan / bộ phận / nghiệp vụ) + 員",
+            "meaning": "Nhân viên, thành viên thuộc một tổ chức, cơ quan",
+            "note": "Chỉ tư cách thành viên hoặc người làm việc trong một tập thể, tổ chức cụ thể.",
+            "example": "研究員（けんきゅういん：nhân viên nghiên cứu） / 公務員（こうむいん：công chức viên chức） / 警備員（けいびいん：nhân viên an ninh）"
+          },
+          {
+            "pattern": "～師 (し)",
+            "connection": "N (kỹ năng / nghề nghiệp) + 師",
+            "meaning": "Thợ chuyên nghiệp, chuyên viên, người hành nghề có tay nghề chuyên môn",
+            "note": "Phân biệt chữ Hán với ～士 (cùng đọc し); ～師 hay dùng cho nghề nấu ăn, làm đẹp, y tế...",
+            "example": "調理師（ちょうりし：đầu bếp） / 美容師（びようし：chuyên viên làm đẹp） / 看護師（かんごし：y tá）"
+          },
+          {
+            "pattern": "～業 (ぎょう)",
+            "connection": "N (lĩnh vực kinh doanh / sản xuất) + 業",
+            "meaning": "Ngành ~, lĩnh vực kinh doanh / công nghiệp",
+            "note": "Có thể ghép với cả từ Hán - Nhật lẫn từ ngoại lai Katakana (VD: サービス業).",
+            "example": "観光業（かんこうぎょう：ngành du lịch） / サービス業（サービスぎょう：ngành dịch vụ） / 建設業（けんせつぎょう：ngành xây dựng） / 製造業（せいぞうぎょう：ngành chế tạo） / 印刷業（いんさつぎょう：ngành in ấn）"
+          },
+          {
+            "pattern": "～官 (かん)",
+            "connection": "N (công vụ nhà nước) + 官",
+            "meaning": "Quan chức, cán bộ, viên chức thực thi công vụ nhà nước",
+            "note": "Dùng cho các chức danh thuộc cơ quan công quyền, pháp luật, ngoại giao, khảo thí.",
+            "example": "警察官（けいさつかん：cảnh sát） / 試験官（しけんかん：giám thị, hội đồng thi） / 裁判官（さいばんかん：người điều hành tòa án） / 外交官（がいこうかん：nhân viên bộ ngoại giao）"
+          }
+        ]
+      },
+      {
+        "groupTitle": "Phần 3B: Hậu tố chỉ chi phí, tiền bạc",
+        "color": "#059669",
+        "items": [
+          {
+            "pattern": "～料 (りょう)",
+            "connection": "N (dịch vụ / cơ sở vật chất) + 料",
+            "meaning": "Tiền phí, lệ phí sử dụng dịch vụ hoặc tiện ích",
+            "note": "Thường dùng cho phí dịch vụ, vé vào cửa, học phí, bảo hiểm, lưu trú.",
+            "example": "入場料（にゅうじょうりょう：tiền vé vào cửa） / 手数料（てすうりょう：chi phí dịch vụ） / 授業料（じゅぎょうりょう：học phí） / 使用料（しようりょう：phí sử dụng） / 保険料（ほけんりょう：tiền bảo hiểm） / 宿泊料（しゅくはくりょう：tiền trọ）"
+          },
+          {
+            "pattern": "～代 (だい)",
+            "connection": "N (hàng hóa / tiện ích sinh hoạt) + 代",
+            "meaning": "Tiền ~ (chi trả cho đồ ăn, điện, gas, điện thoại, sửa chữa...)",
+            "note": "Thường dùng cho các khoản thanh toán sinh hoạt hàng ngày, gần gũi hơn ～料 và ～費.",
+            "example": "食事代（しょくじだい：tiền ăn uống） / ガス代（ガスだい：tiền gas） / 電気代（でんきだい：tiền điện） / 電話代（でんわだい：tiền điện thoại） / 部屋代（へやだい：tiền nhà ở） / 修理代（しゅうりだい：tiền sửa chữa）"
+          },
+          {
+            "pattern": "～費 (ひ)",
+            "connection": "N (mục đích / hạng mục chi tiêu) + 費",
+            "meaning": "Chi phí, kinh phí dùng cho một mục đích hay hoạt động nhất định",
+            "note": "Mang tính tổng quát theo hạng mục ngân sách (đi lại, sinh hoạt, quảng cáo, ngoại giao...).",
+            "example": "交通費（こうつうひ：tiền đi lại） / 交際費（こうさいひ：tiền duy trì các mối quan hệ） / 宣伝費（せんでんひ：tiền làm quảng cáo） / 生活費（せいかつひ：tiền sinh hoạt） / 光熱費（こうねつひ：tiền điện）"
+          },
+          {
+            "pattern": "～金 (きん)",
+            "connection": "N (khoản tiền / mục đích tài chính) + 金",
+            "meaning": "Khoản tiền ~ (học bổng, nhập học, quyên góp...)",
+            "note": "Thường chỉ một khoản tiền trọn gói có mục đích đặc thù (không phải phí sử dụng dịch vụ định kỳ).",
+            "example": "奨学金（しょうがくきん：tiền học bổng） / 入学金（にゅうがくきん：tiền nhập học） / 寄付金（きふきん：tiền quyên góp）"
+          },
+          {
+            "pattern": "～賃 (ちん)",
+            "connection": "N (thuê mướn / vận chuyển) + 賃",
+            "meaning": "Tiền thuê, tiền cước phí vận chuyển",
+            "note": "Rất hay gặp trong 2 từ cốt lõi của JLPT N2 là 家賃 (tiền thuê nhà) và 運賃 (tiền vé tàu/xe).",
+            "example": "家賃（やちん：tiền thuê nhà） / 運賃（うんちん：tiền vé tàu）"
+          }
+        ]
+      },
+      {
+        "groupTitle": "Phần 3C: Hậu tố chỉ địa điểm, cơ sở & dụng cụ",
+        "color": "#7c3aed",
+        "items": [
+          {
+            "pattern": "～地 (ち)",
+            "connection": "N + 地",
+            "meaning": "Vùng đất, địa điểm, nơi ~",
+            "note": "Chỉ khu vực địa lý hoặc vị trí gắn với một đặc điểm/mục đích (du lịch, quê quán, sản xuất, làm việc).",
+            "example": "観光地（かんこうち：địa điểm du lịch） / 出身地（しゅっしんち：nơi xuất thân, quê quán） / 生産地（せいさんち：nơi sản xuất） / 目的地（もくてきち：đích đến） / 勤務地（きんむち：nơi làm việc）"
+          },
+          {
+            "pattern": "～場 (じょう)",
+            "connection": "N + 場",
+            "meaning": "Bãi ~, sân ~, địa điểm tổ chức sự kiện hoặc hoạt động",
+            "note": "Chỉ không gian rộng lớn dành riêng cho một hoạt động cụ thể (đỗ xe, thể thao, cưới hỏi, trượt tuyết).",
+            "example": "駐車場（ちゅうしゃじょう：bãi đỗ xe） / 運動場（うんどうじょう：sân vận động） / 競技場（きょうぎじょう：nhà thi đấu, sân vận động） / 結婚式場（けっこんしきじょう：nơi tổ chức đám cưới） / スキー場（スキーじょう：địa điểm trượt tuyết）"
+          },
+          {
+            "pattern": "～所 (じょ / しょ)",
+            "connection": "N + 所",
+            "meaning": "Viện, cơ sở, phòng, nhà máy thực hiện chức năng chuyên biệt",
+            "note": "Chú ý cách đọc biến âm tùy từ: じょ (保育所・保健所・洗面所) hoặc しょ (発電所; 研究所 có thể đọc けんきゅうじょ/けんきゅうしょ).",
+            "example": "研究所（けんきゅうじょ：viện nghiên cứu） / 保育所（ほいくじょ：nhà trông trẻ） / 保健所（ほけんじょ：phòng chăm sóc sức khỏe） / 洗面所（せんめんじょ：nhà tắm） / 発電所（はつでんしょ：nhà máy điện）"
+          },
+          {
+            "pattern": "～署 (しょ)",
+            "connection": "N (cơ quan công quyền) + 署",
+            "meaning": "Sở, đồn, cơ quan hành chính nhà nước",
+            "note": "Dùng cho các cơ quan công quyền địa phương như cảnh sát, phòng cháy chữa cháy, thuế vụ.",
+            "example": "消防署（しょうぼうしょ：sở cảnh sát phòng cháy chữa cháy） / 警察署（けいさつしょ：sở cảnh sát） / 税務署（ぜいむしょ：sở thuế）"
+          },
+          {
+            "pattern": "～街 (がい)",
+            "connection": "N + 街",
+            "meaning": "Khu phố ~, khu vực tập trung đặc trưng trong đô thị",
+            "note": "Chỉ một khu vực phố xá tập trung nhiều nhà ở, cửa hàng hoặc văn phòng.",
+            "example": "住宅街（じゅうたくがい：khu dân cư） / 商店街（しょうてんがい：khu mua sắm） / 官庁街（かんちょうがい：khu văn phòng nhà nước） / オフィス街（オフィスがい：khu văn phòng các tòa nhà）"
+          },
+          {
+            "pattern": "～区 (く)",
+            "connection": "N + 区",
+            "meaning": "Khu vực được phân chia, khoanh vùng quản lý",
+            "note": "Thường chỉ đơn vị hành chính (quận) hoặc khu vực khoanh vùng bảo tồn.",
+            "example": "（自然）保護区（（しぜん）ほごく：khu bảo tồn thiên nhiên）"
+          },
+          {
+            "pattern": "～圏 (けん)",
+            "connection": "N (địa danh / trung tâm) + 圏",
+            "meaning": "Vùng, phạm vi xung quanh một trung tâm",
+            "note": "Chỉ phạm vi ảnh hưởng hoặc khu vực đô thị vệ tinh xoay quanh trung tâm.",
+            "example": "首都圏（しゅとけん：vùng xung quanh thủ đô）"
+          },
+          {
+            "pattern": "～器 (き)",
+            "connection": "N (chức năng / thao tác) + 器",
+            "meaning": "Thiết bị, dụng cụ, máy móc cỡ nhỏ có công dụng cụ thể",
+            "note": "Khác với ～機 (máy móc lớn, phức tạp), ～器 thường là vật dụng/thiết bị cầm tay hoặc cấu tạo gọn.",
+            "example": "受話器（じゅわき：ống nghe điện thoại） / 注射器（ちゅうしゃき：ống tiêm） / 充電器（じゅうでんき：thiết bị sạc điện） / 消火器（しょうかき：bình chữa cháy）"
+          },
+          {
+            "pattern": "～具 (ぐ)",
+            "connection": "N (mục đích sử dụng) + 具",
+            "meaning": "Dụng cụ, đồ dùng nói chung phục vụ một hoạt động",
+            "note": "Thường gọi chung cả nhóm vật dụng cùng công năng (bút thước mực, ô áo mưa ủng...).",
+            "example": "筆記具（ひっきぐ：dụng cụ ghi chép - bút, thước, mực,...） / 雨具（あまぐ：dụng cụ đi mưa - ô, áo mưa, ủng,...）"
+          }
+        ]
+      },
+      {
+        "groupTitle": "Phần 4A: Hậu tố chỉ phong cách, mục đích, xuất xứ & nhóm/tâm lý",
+        "color": "#d97706",
+        "items": [
+          {
+            "pattern": "～風 (ふう)",
+            "connection": "N (quốc gia / thời đại / phong cách) + 風",
+            "meaning": "Phong cách ~, kiểu ~",
+            "note": "Diễn tả diện mạo, bầu không khí hoặc kiểu dáng mang nét đặc trưng của N.",
+            "example": "日本風（にほんふう：phong cách Nhật Bản） / 中華風（ちゅうかふう：phong cách Trung Hoa） / 西洋風（せいようふう：phong cách phương Tây） / 現代風（げんだいふう：phong cách hiện đại） / アジア風（アジアふう：phong cách Châu Á）"
+          },
+          {
+            "pattern": "～用 (よう)",
+            "connection": "N (đối tượng / phạm vi sử dụng) + 用",
+            "meaning": "Dùng cho ~, dành riêng cho ~",
+            "note": "Chỉ rõ mục đích hoặc đối tượng sử dụng của sản phẩm, vật dụng.",
+            "example": "家庭用（かていよう：dùng trong gia đình） / 医療用（いりょうよう：dùng trong y tế） / 携帯用（けいたいよう：có thể mang theo） / 男性用（だんせいよう：dùng cho nam）"
+          },
+          {
+            "pattern": "～式 (しき)",
+            "connection": "N (phương thức / cách thức) + 式",
+            "meaning": "Kiểu ~, dạng ~, phương thức hoạt động ~",
+            "note": "Chỉ cơ chế vận hành, hình thức thi cử hoặc kiểu cách tổ chức.",
+            "example": "移動式（いどうしき：có thể di chuyển） / 組立式（くみたてしき：có thể lắp ráp） / 充電式（じゅうでんしき：có thể sạc điện） / 選択式（せんたくしき：dạng bài lựa chọn đáp án） / 日本式（にほんしき：hoạt động kiểu Nhật）"
+          },
+          {
+            "pattern": "～製 (せい)",
+            "connection": "N (quốc gia / chất liệu) + 製",
+            "meaning": "Sản xuất tại ~ / làm từ chất liệu ~",
+            "note": "Dùng cho sản phẩm công nghiệp/chế tác; phân biệt với ～産 (dùng cho nông sản, đặc sản tự nhiên).",
+            "example": "ベトナム製（ベトナムせい：sản xuất tại Việt Nam） / プラスチック製（プラスチックせい：làm từ nhựa） / 金属製（きんぞくせい：làm từ kim loại）"
+          },
+          {
+            "pattern": "～産 (さん)",
+            "connection": "N (quốc gia / vùng miền) + 産",
+            "meaning": "Xuất xứ từ ~, sản sinh tại ~",
+            "note": "Thường dùng để chỉ nguồn gốc xuất xứ của nông sản, thực phẩm, tài nguyên địa phương.",
+            "example": "ベトナム産（ベトナムさん：xuất xứ từ Việt Nam） / 日本産（にほんさん：xuất xứ từ Nhật） / 北海道産（ほっかいどうさん：xuất xứ từ Hokkaido）"
+          },
+          {
+            "pattern": "～派 (は)",
+            "connection": "N (quan điểm / đối tượng yêu thích) + 派",
+            "meaning": "Phe ~, đảng ~, nhóm người ủng hộ hoặc yêu thích ~",
+            "note": "Dùng được cả trong chính trị/xã hội (thiểu số, đa số, bảo thủ) lẫn đời sống thường ngày (phe thích mèo/chó).",
+            "example": "少数派（しょうすうは：phe thiểu số） / 多数派（たすうは：phe đa số） / 保守派（ほしゅは：phe/đảng bảo thủ） / 猫派（ねこは：nhóm người thích mèo） / 犬派（いぬは：nhóm người thích chó）"
+          },
+          {
+            "pattern": "～心 (しん)",
+            "connection": "N (cảm xúc / thái độ) + 心",
+            "meaning": "Tâm lý ~, tinh thần ~, tính ~, nỗi ~",
+            "note": "Biểu thị trạng thái tâm lý, ý thức hoặc tình cảm bên trong con người.",
+            "example": "競争心（きょうそうしん：tinh thần cạnh tranh） / 恐怖心（きょうふしん：nỗi sợ hãi） / 独立心（どくりつしん：tính tự lập） / 好奇心（こうきしん：tính tò mò, hiếu kỳ）"
+          }
+        ]
+      },
+      {
+        "groupTitle": "Phần 4: Hậu Tố Danh Từ Hóa, Giấy Tờ, Phân Loại & Thuộc Tính",
+        "color": "#0369a1",
+        "items": [
+          {
+            "pattern": "～感 (かん)",
+            "connection": "N + 感",
+            "meaning": "Cảm giác ~",
+            "note": "Biểu thị cảm giác, trạng thái cảm xúc mang lại từ danh từ đi kèm.",
+            "example": "安定感（あんていかん: cảm giác ổn định）、安心感（あんしんかん: cảm giác an tâm）、満足感（まんぞくかん: cảm giác hài lòng）、責任感（せきにんかん: cảm giác có tinh thần trách nhiệm）、緊張感（きんちょうかん: cảm giác căng thẳng）、危機感（ききかん: cảm giác lo lắng）"
+          },
+          {
+            "pattern": "～力 (りょく)",
+            "connection": "N + 力",
+            "meaning": "Khả năng ~, năng lực ~, sức ~",
+            "note": "Biểu thị năng lực, sức mạnh hoặc tầm ảnh hưởng.",
+            "example": "集中力（しゅうちゅうりょく: khả năng tập trung）、判断力（はんだんりょく: khả năng phán đoán）、想像力（そうぞうりょく: trí tưởng tượng）、影響力（えいきょうりょく: tầm ảnh hưởng）"
+          },
+          {
+            "pattern": "～観 (かん)",
+            "connection": "N + 観",
+            "meaning": "Quan điểm về ~, ~ quan",
+            "note": "Chỉ góc nhìn, quan niệm, cách nhìn nhận về giá trị hay cuộc đời.",
+            "example": "価値観（かちかん: giá trị quan）、人生観（じんせいかん: quan điểm về cuộc đời）"
+          },
+          {
+            "pattern": "～制 (せい)",
+            "connection": "N + 制",
+            "meaning": "Chế độ ~, thể chế ~",
+            "note": "Chỉ chế độ, hệ thống, thể chế quản lý hoặc chính trị.",
+            "example": "会員制（かいいんせい: chế độ hội viên）、天皇制（てんのうせい: thể chế chính trị vẫn còn thiên hoàng）"
+          },
+          {
+            "pattern": "～法 (ほう)",
+            "connection": "N + 法",
+            "meaning": "Phương pháp ~; Luật ~",
+            "note": "Gồm 2 nét nghĩa chính: phương pháp/cách thức thực hiện và luật/pháp luật.",
+            "example": "使用法（しようほう: phương pháp sử dụng）、学習法（がくしゅうほう: phương pháp học tập）、予防法（よぼうほう: phương pháp phòng ngừa）、解決法（かいけつほう: phương pháp giải quyết）、労働法（ろうどうほう: luật lao động）、国際法（こくさいほう: luật quốc tế）"
+          },
+          {
+            "pattern": "～状 (じょう)",
+            "connection": "N + 状",
+            "meaning": "Thư ~, thiệp ~, giấy thông báo ~",
+            "note": "Chỉ các loại thư từ, thiệp mời, giấy thông báo mang tính trang trọng.",
+            "example": "招待状（しょうたいじょう: thư mời）、紹介状（しょうかいじょう: thư giới thiệu）、案内状（あんないじょう: giấy thông báo hướng dẫn）、年賀状（ねんがじょう: thiệp chúc mừng năm mới）、挑戦状（ちょうせんじょう: thư mời thách đấu）"
+          },
+          {
+            "pattern": "～証 (しょう)",
+            "connection": "N + 証",
+            "meaning": "Thẻ ~, giấy chứng nhận ~, bằng ~",
+            "note": "Chỉ giấy tờ chứng minh tư cách, quyền hạn hoặc nhân thân.",
+            "example": "学生証（がくせいしょう: thẻ học sinh, sinh viên）、免許証（めんきょしょう: bằng lái）、許可証（きょかしょう: giấy cho phép）、身分証（みぶんしょう: chứng minh thư）"
+          },
+          {
+            "pattern": "～届 (とどけ)",
+            "connection": "N + 届",
+            "meaning": "Đơn xin ~, giấy báo ~, giấy khai ~",
+            "note": "Chỉ giấy tờ, đơn từ khai báo nộp cho cơ quan hành chính, công ty hoặc trường học.",
+            "example": "離婚届（りこんとどけ: giấy báo ly hôn）、欠席届（けっせきとどけ: đơn xin vắng mặt）、退職届（たいしょくとどけ: đơn xin nghỉ việc）、死亡届（しぼうとどけ: giấy báo tử）、出産届（しゅっさんとどけ: giấy khai sinh）"
+          },
+          {
+            "pattern": "～帳 (ちょう)",
+            "connection": "N + 帳",
+            "meaning": "Sổ ~",
+            "note": "Chỉ các loại sổ ghi chép, danh bạ.",
+            "example": "日記帳（にっきちょう: sổ nhật ký）、電話帳（でんわちょう: sổ danh bạ điện thoại）、アドレス帳（アドレスちょう: sổ địa chỉ liên hệ）"
+          },
+          {
+            "pattern": "～版 (ばん)",
+            "connection": "N + 版",
+            "meaning": "Phiên bản ~, ấn bản ~",
+            "note": "Chỉ phiên bản xuất bản, bản in hoặc phiên bản phát hành.",
+            "example": "英語版（えいごばん: bản tiếng Anh）、最新版（さいしんばん: bản mới nhất）、カラー版（カラーばん: bản có màu）、限定版（げんていばん: bản giới hạn）、改訂版（かいていばん: bản được sửa lại）"
+          },
+          {
+            "pattern": "～別 (べつ)",
+            "connection": "N + 別",
+            "meaning": "Phân biệt ~, sự khác biệt theo ~",
+            "note": "Biểu thị sự phân loại hoặc sự khác biệt dựa theo một tiêu chí nhất định.",
+            "example": "男女別（だんじょべつ: phân biệt nam nữ）、年齢別（ねんれいべつ: sự khác biệt lứa tuổi）、職業別（しょくぎょうべつ: sự khác biệt nghề nghiệp）、地域別（ちいきべつ: sự khác biệt khu vực）、種類別（しゅるいべつ: sự khác biệt chủng loại）"
+          },
+          {
+            "pattern": "～差 (さ)",
+            "connection": "N + 差",
+            "meaning": "Sự chênh lệch về ~, sự khác biệt về ~",
+            "note": "Chỉ độ chênh lệch, khoảng cách khác nhau giữa các đối tượng.",
+            "example": "身長差（しんちょうさ: sự chênh lệch về chiều cao）、気温差（きおんさ: sự chênh lệch về nhiệt độ）、実力差（じつりょくさ: sự chênh lệch về năng lực）、個人差（こじんさ: sự khác biệt về cá nhân）、年齢差（ねんれいさ: sự chênh lệch về tuổi tác）"
+          },
+          {
+            "pattern": "～量 (りょう)",
+            "connection": "N + 量",
+            "meaning": "Lượng ~",
+            "note": "Chỉ khối lượng, dung lượng hoặc sản lượng.",
+            "example": "使用量（しようりょう: lượng sử dụng）、収穫量（しゅうかくりょう: lượng thu hoạch）"
+          },
+          {
+            "pattern": "～率 (りつ)",
+            "connection": "N + 率",
+            "meaning": "Tỉ lệ ~",
+            "note": "Chỉ tỉ suất, phần trăm của một hiện tượng hay kết quả.",
+            "example": "死亡率（しぼうりつ: tỉ lệ tử vong）、合格率（ごうかくりつ: tỉ lệ đỗ）、失業率（しつぎょうりつ: tỉ lệ thất nghiệp）"
+          },
+          {
+            "pattern": "～度 (ど)",
+            "connection": "N + 度",
+            "meaning": "Mức độ ~",
+            "note": "Chỉ cấp độ, thang đo mức độ của trạng thái hoặc tính chất.",
+            "example": "満足度（まんぞくど: mức độ hài lòng）、優先度（ゆうせんど: mức độ ưu tiên）、完成度（かんせいど: mức độ hoàn thành）、自由度（じゆうど: mức độ tự do）"
+          },
+          {
+            "pattern": "～的 (てき)",
+            "connection": "N + 的 (な)",
+            "meaning": "Tính ~, mang tính ~, thuộc ~",
+            "note": "Biến danh từ thành tính từ đuôi な (形容動詞).",
+            "example": "基本的（きほんてき: tính cơ bản）、一般的（いっぱんてき: tính thông thường）、経済的（けいざいてき: tính kinh tế, thuộc kinh tế）、国際的（こくさいてき: tính quốc tế）、具体的（ぐたいてき: tính cụ thể）"
+          },
+          {
+            "pattern": "～性 (せい)",
+            "connection": "N / Tính từ + 性",
+            "meaning": "Tính ~, đặc tính ~",
+            "note": "Danh từ hóa để biểu thị tính chất, đặc tính vốn có.",
+            "example": "可能性（かのうせい: tính khả thi）、重要性（じゅうようせい: tính quan trọng）、安全性（あんぜんせい: tính an toàn）、危険性（きけんせい: tính nguy hiểm）"
+          },
+          {
+            "pattern": "～化 (か)",
+            "connection": "N + 化",
+            "meaning": "~ hóa, sự biến đổi thành ~",
+            "note": "Biểu thị quá trình chuyển hóa, thay đổi sang một trạng thái hoặc xu hướng mới.",
+            "example": "工業化（こうぎょうか: công nghiệp hóa）、国際化（こくさいか: quốc tế hóa）、映画化（えいがか: điện ảnh hóa）、高齢化（こうれいか: sự già hóa dân số）、少子化（しょうしか: tỉ lệ sinh giảm）、温暖化（おんだんか: sự nóng lên toàn cầu）"
+          }
+        ]
+      },
+      {
+        "groupTitle": "Tiền Tố Khó Trong N2 (Nhất Định Cần Ghi Nhớ)",
+        "color": "#0284c7",
+        "items": [
+          {
+            "pattern": "薄～ (うす)",
+            "connection": "薄 + Tính từ / N",
+            "meaning": "Hơi ~, nhạt ~, mờ ~",
+            "note": "Diễn tả mức độ nhẹ, mờ nhạt, thoang thoảng.",
+            "example": "薄暗い（うすぐらい: âm u, hơi tăm tối）、薄笑い（うすわらい: cười nhạt）、薄化粧（うすげしょう: trang điểm nhạt）"
+          },
+          {
+            "pattern": "旧～ (きゅう)",
+            "connection": "旧 + N",
+            "meaning": "Cũ, cổ, trước đây (cựu)",
+            "note": "Chỉ sự vật, chế độ hoặc lịch thuộc về trước đây.",
+            "example": "旧校舎（きゅうこうしゃ: khu học xá cũ）、旧制度（きゅうせいど: chế độ cũ）、旧正月（きゅうしょうがつ: Tết âm）"
+          },
+          {
+            "pattern": "準～ (じゅん)",
+            "connection": "準 + N",
+            "meaning": "Bán ~, á ~, đứng thứ 2 / kế cận ~",
+            "note": "Chỉ cấp độ đứng ngay sau mức cao nhất hoặc gần tương đương.",
+            "example": "準決勝（じゅんけっしょう: trận bán kết）、準グランプリ（じゅんグランプリ: giải thưởng lớn thứ 2）、準優勝（じゅんゆうしょう: á quân）"
+          },
+          {
+            "pattern": "諸～ (しょ)",
+            "connection": "諸 + N",
+            "meaning": "Các ~, nhiều ~",
+            "note": "Chỉ số nhiều, nhiều loại khác nhau (mang sắc thái trang trọng).",
+            "example": "諸問題（しょもんだい: các vấn đề）、諸事情（しょじじょう: nhiều sự tình, nội tình）、諸外国（しょがいこく: các quốc gia）"
+          },
+          {
+            "pattern": "前～ (ぜん)",
+            "connection": "前 + N (chức vụ)",
+            "meaning": "Nguyên ~, cựu ~ (tiền nhiệm ngay trước)",
+            "note": "Chỉ người đảm nhiệm chức vụ ngay trước người đương nhiệm.",
+            "example": "前社長（ぜんしゃちょう: nguyên giám đốc）、前町長（ぜんちょうちょう: nguyên thị trưởng thị trấn）、前大統領（ぜんだいとうりょう: nguyên tổng thống）"
+          },
+          {
+            "pattern": "半～ (はん)",
+            "connection": "半 + N / V-masu",
+            "meaning": "Bán ~, một nửa, hơi ~, he hé ~",
+            "note": "Chỉ trạng thái một nửa, chưa hoàn toàn hoặc gần đạt mức đó.",
+            "example": "半永久（はんえいきゅう: lâu bền）、半透明（はんとうめい: kính 1 chiều - từ ngoài không nhìn được vào trong / bán trong suốt）、半開き（はんびらき: he hé, khép hờ đôi mi）"
+          },
+          {
+            "pattern": "真～ (ま)",
+            "connection": "真 + Tính từ / N (vị trí, thời gian)",
+            "meaning": "Chính giữa ~, ngay ~, mới tinh / hoàn toàn ~",
+            "note": "Nhấn mạnh mức độ tuyệt đối hoặc vị trí/thời điểm chính xác.",
+            "example": "真新しい（まあたらしい: mới tinh）、真夜中（まよなか: giữa đêm）、真後ろ（まうしろ: ngay đằng sau）"
+          },
+          {
+            "pattern": "元～ (もと)",
+            "connection": "元 + N (nghề nghiệp, vị trí, quan hệ)",
+            "meaning": "Cựu ~, cũ, từng là ~",
+            "note": "Chỉ người từng giữ một nghề nghiệp, chức vụ hoặc mối quan hệ trong quá khứ.",
+            "example": "元医師（もといし: cựu bác sĩ）、元同僚（もとどうりょう: đồng nghiệp cũ）、元首相（もとしゅしょう: cựu thủ tướng）"
+          }
+        ]
+      },
+      {
+        "groupTitle": "Hậu Tố Khó Trong N2 (Nhất Định Cần Ghi Nhớ)",
+        "color": "#0369a1",
+        "items": [
+          {
+            "pattern": "～明け (あけ)",
+            "connection": "N (thời gian / sự kiện) + 明け",
+            "meaning": "Sau khi hết ~, qua ~",
+            "note": "Chỉ thời điểm ngay sau khi kết thúc một khoảng thời gian hoặc sự kiện (slide gốc ghi nhãn ～開け nhưng từ ghép chuẩn dùng 明け).",
+            "example": "徹夜明け（てつやあけ: qua 1 đêm thức trắng）、夏休み明け（なつやすみあけ: hết kỳ nghỉ hè）、年明け（としあけ: năm mới）"
+          },
+          {
+            "pattern": "～下 (か)",
+            "connection": "N + 下",
+            "meaning": "Dưới sự ~",
+            "note": "Biểu thị trạng thái chịu sự quản lý, chỉ huy hoặc chi phối.",
+            "example": "管理下（かんりか: dưới sự quản lý）、指揮下（しきか: dưới sự chỉ huy）、支配下（しはいか: dưới sự chi phối）"
+          },
+          {
+            "pattern": "～界 (かい)",
+            "connection": "N + 界",
+            "meaning": "Giới ~, ngành ~",
+            "note": "Chỉ một lĩnh vực, giới chuyên môn hoặc phạm vi thế giới (slide gốc ghi 医学会 là lỗi đánh máy của 医学界).",
+            "example": "医学界（いがくかい: giới y khoa）、自然界（しぜんかい: giới tự nhiên）、産業界（さんぎょうかい: ngành công nghiệp）"
+          },
+          {
+            "pattern": "～観 (かん)",
+            "connection": "N + 観",
+            "meaning": "Quan điểm ~, ~ quan",
+            "note": "Chỉ cách nhìn nhận, quan điểm về giá trị, thế giới hay hôn nhân.",
+            "example": "価値観（かちかん: quan điểm cá nhân / giá trị quan）、世界観（せかいかん: thế giới quan）、結婚観（けっこんかん: quan điểm hôn nhân）"
+          },
+          {
+            "pattern": "～感 (かん)",
+            "connection": "N + 感",
+            "meaning": "Cảm giác ~",
+            "note": "Biểu thị cảm giác, cảm nhận tâm lý gắn với danh từ đi trước.",
+            "example": "一体感（いったいかん: cảm giác đồng nhất）、緊張感（きんちょうかん: cảm giác căng thẳng）、達成感（たっせいかん: cảm giác đạt được thành tựu）、解放感（かいほうかん: cảm giác giải phóng）、充実感（じゅうじつかん: cảm giác trọn vẹn）、満足感（まんぞくかん: cảm giác hài lòng）"
+          },
+          {
+            "pattern": "～街 (がい)",
+            "connection": "N + 街",
+            "meaning": "Khu ~, khu phố ~",
+            "note": "Chỉ khu vực hoặc tuyến phố tập trung một chức năng đặc trưng.",
+            "example": "温泉街（おんせんがい: khu nghỉ dưỡng tắm nóng）、商店街（しょうてんがい: khu buôn bán）、住宅街（じゅうたくがい: khu dân cư）"
+          },
+          {
+            "pattern": "～型 (がた)",
+            "connection": "N + 型",
+            "meaning": "Nhóm ~, đời ~, kiểu ~, hình thức ~",
+            "note": "Chỉ chủng loại, mẫu mã, đời máy hoặc hình thức tổ chức.",
+            "example": "血液型（けつえきがた: nhóm máu）、最新型（さいしんがた: đời mới nhất）、参加型（さんかがた: hình thức tham gia）"
+          },
+          {
+            "pattern": "～切れ (きれ・ぎれ)",
+            "connection": "N / V-masu + 切れ",
+            "meaning": "Hết ~",
+            "note": "Biểu thị đã cạn kiệt, bán sạch hoặc hết thời hạn.",
+            "example": "売れ切れ（うれきれ: bán hết）、時間切れ（じかんぎれ: hết thời gian）、期限切れ（きげんぎれ: hết hạn）"
+          },
+          {
+            "pattern": "～着 (ぎ)",
+            "connection": "N + 着",
+            "meaning": "Đồ mặc ~, trang phục ~",
+            "note": "Chỉ loại trang phục dùng cho mục đích hoặc hoàn cảnh cụ thể.",
+            "example": "作業着（さぎょうぎ: đồ bảo hộ lao động）、部屋着（へやぎ: quần áo mặc nhà）、普段着（ふだんぎ: trang phục thường ngày）"
+          },
+          {
+            "pattern": "～差 (さ)",
+            "connection": "N + 差",
+            "meaning": "Sự khác biệt, chênh lệch ~",
+            "note": "Chỉ sự chênh lệch giữa nhiệt độ, khu vực hoặc thời đại.",
+            "example": "気温差（きおんさ: sự chênh lệch nhiệt độ）、地域差（ちいきさ: sự khác biệt khu vực）、時代差（じだいさ: sự khác biệt thời đại）"
+          },
+          {
+            "pattern": "～先 (さき)",
+            "connection": "N / V-masu + 先",
+            "meaning": "Nơi ~, địa chỉ ~",
+            "note": "Chỉ địa chỉ nhận, nơi liên lạc, nơi ứng tuyển, nơi đến hoặc nơi làm việc.",
+            "example": "宛先（あてさき: địa chỉ nhận thư）、応募先（おうぼさき: nơi ứng tuyển）、連絡先（れんらくさき: địa chỉ liên lạc）、行先（いきさき: điểm đến）、勤務先（きんむさき: nơi làm việc）、宿泊先（しゅくはくさき: nơi lưu trú）"
+          },
+          {
+            "pattern": "～式 (しき)",
+            "connection": "N / V-masu + 式",
+            "meaning": "Dạng ~, kiểu ~, hình thức ~",
+            "note": "Chỉ phương thức cấu tạo, hình thức thi hoặc phong cách.",
+            "example": "組み立て式（くみたてしき: dạng lắp ghép）、選択式（せんたくしき: thi trắc nghiệm）、日本式（にほんしき: kiểu Nhật Bản）"
+          },
+          {
+            "pattern": "～順 (じゅん)",
+            "connection": "N + 順",
+            "meaning": "Tuần tự, trình tự, theo thứ tự ~",
+            "note": "Biểu thị sự sắp xếp theo một trình tự xác định.",
+            "example": "名簿順（めいぼじゅん: theo thứ tự danh sách）、年代順（ねんだいじゅん: theo thứ tự thời đại）、アルファベット順（アルファベットじゅん: theo thứ tự bảng chữ cái Alphabet）"
+          },
+          {
+            "pattern": "～上 (じょう)",
+            "connection": "N + 上",
+            "meaning": "Về mặt ~, trên phương diện ~",
+            "note": "Chỉ góc độ, phương diện xem xét một vấn đề.",
+            "example": "安全上（あんぜんじょう: về mặt an toàn）、事実上（じじつじょう: về mặt sự thật / trên thực tế）、教育上（きょういくじょう: về mặt giáo dục）"
+          },
+          {
+            "pattern": "～漬け (づけ)",
+            "connection": "N + 漬け",
+            "meaning": "Cắm đầu cắm cổ vào làm ~",
+            "note": "Nghĩa bóng chỉ việc chìm đắm hoàn toàn, dành hết thời gian cho một việc.",
+            "example": "勉強漬け（べんきょうづけ: cắm đầu vào học）、英語漬け（えいごづけ: đắm chìm trong tiếng Anh）、練習漬け（れんしゅうづけ: cắm đầu vào luyện tập）"
+          },
+          {
+            "pattern": "～連れ (づれ)",
+            "connection": "N (người) + 連れ",
+            "meaning": "Dẫn theo ~",
+            "note": "Chỉ việc đi đâu đó có dắt theo con cái hoặc đi cùng gia đình.",
+            "example": "親子連れ（おやこづれ: bố mẹ dẫn theo con）、子ども連れ（こどもづれ: dẫn theo trẻ em）、家族連れ（かぞくづれ: đi cùng gia đình）"
+          },
+          {
+            "pattern": "～離れ (ばなれ)",
+            "connection": "N + 離れ",
+            "meaning": "Xa rời ~, tách biệt ~, không hay làm ~ nữa",
+            "note": "Biểu thị xu hướng ngày càng xa rời, ít gắn bó hoặc thoát khỏi điều gì.",
+            "example": "読書離れ（どくしょばなれ: không hay đọc sách）、親離れ（おやばなれ: tách biệt bố mẹ / tự lập）、事実離れ（じじつばなれ: xa rời thực tế）"
+          },
+          {
+            "pattern": "～別 (べつ)",
+            "connection": "N + 別",
+            "meaning": "Phân chia theo ~",
+            "note": "Biểu thị sự phân nhóm, phân loại theo tiêu chí.",
+            "example": "学年別（がくねんべつ: phân chia theo năm học）、地域別（ちいきべつ: phân chia theo khu vực）、種類別（しゅるいべつ: phân chia theo chủng loại）"
+          },
+          {
+            "pattern": "～元 (もと)",
+            "connection": "N + 元",
+            "meaning": "Nguồn ~, nơi gửi ~",
+            "note": "Chỉ nơi xuất phát, nguồn gốc thông tin hoặc người gửi.",
+            "example": "引用元（いんようもと: nguồn trích dẫn）、発信元（はっしんもと: nguồn thông tin）、送信元（そうしんもと: nơi gửi）"
+          },
+          {
+            "pattern": "～流 (りゅう)",
+            "connection": "N + 流",
+            "meaning": "Kiểu ~, phong cách ~",
+            "note": "Chỉ cách làm hoặc phong cách riêng của một quốc gia hay cá nhân.",
+            "example": "アメリカ流（アメリカりゅう: kiểu Mỹ）、日本流（にほんりゅう: kiểu Nhật）、自分流（じぶんりゅう: kiểu riêng của bản thân / kiểu \"tổ tiên mách bảo\"）"
+          },
+          {
+            "pattern": "～量 (りょう)",
+            "connection": "N + 量",
+            "meaning": "Số lượng ~",
+            "note": "Chỉ khối lượng, số lượng vận động, tiêu thụ, công việc hoặc sản xuất.",
+            "example": "運動量（うんどうりょう: lượng vận động）、消費量（しょうひりょう: lượng tiêu thụ）、作業量（さぎょうりょう: khối lượng công việc）、生産量（せいさんりょう: sản lượng）"
+          },
+          {
+            "pattern": "～類 (るい)",
+            "connection": "N + 類",
+            "meaning": "Loại ~, các loại đồ ~",
+            "note": "Chỉ nhóm đồ vật, hàng hóa cùng chủng loại.",
+            "example": "食器類（しょっきるい: dụng cụ ăn uống）、割れ物類（われものるい: loại hàng dễ vỡ）、プラスチック類（プラスチックるい: hàng nhựa）"
+          },
+          {
+            "pattern": "～料 (りょう)",
+            "connection": "N + 料",
+            "meaning": "Chi phí ~, lệ phí ~",
+            "note": "Chỉ khoản phí phải trả cho khóa học, dịch vụ hoặc sử dụng.",
+            "example": "受講料（じゅこうりょう: chi phí khóa học）、手数料（てすうりょう: phí thủ tục / phí dịch vụ）、使用料（しようりょう: phí sử dụng）"
+          },
+          {
+            "pattern": "～率 (りつ)",
+            "connection": "N + 率",
+            "meaning": "Tỉ lệ ~",
+            "note": "Chỉ tỉ lệ phần trăm trong các chỉ số thống kê.",
+            "example": "就職率（しゅうしょくりつ: tỉ lệ có việc làm）、進学率（しんがくりつ: tỉ lệ học lên）、投票率（とうひょうりつ: tỉ lệ bỏ phiếu）、成功率（せいこうりつ: tỉ lệ thành công）"
+          }
+        ]
+      }
+    ]
+  },
+  "cs_tu_dong_nghia_slide": {
+    "id": "cs_tu_dong_nghia_slide",
+    "title": "Sổ Tay Từ Đồng Nghĩa N2 & Ứng Dụng (59 Slide Gốc)",
+    "subtitle": "Trọn bộ 200 cặp từ đồng nghĩa trọng điểm Mondai 5 kèm giải nghĩa sắc thái và ví dụ ứng dụng trong câu",
+    "color": "#10b981",
+    "groups": [
+      {
+        "groupTitle": "Phần 1: Từ Đồng Nghĩa Chuyên Sâu N2 (Bộ 1 – 10)",
+        "color": "#10b981",
+        "items": [
+          {
+            "pattern": "たちまち ＝ すぐに",
+            "connection": "Phó từ (たちまち ≈ すぐに)",
+            "meaning": "Ngay lập tức, thoáng chốc",
+            "note": "Dùng khi sự việc xảy ra hoặc lan truyền cực nhanh trong chớp mắt.",
+            "example": "そのニュースはたちまち世界中に広まった。(Tin tức đó ngay lập tức lan truyền ra khắp thế giới.)"
+          },
+          {
+            "pattern": "せっせと ＝ 熱心に（ねっしんに）",
+            "connection": "Phó từ (せっせと ≈ 熱心に)",
+            "meaning": "Chăm chú, cần mẫn, nhiệt tình",
+            "note": "Thường đi với hành động làm việc, ghi chép, tích góp liên tục không nghỉ.",
+            "example": "彼はノートにせっせと何かを書いていた。(Anh ấy chăm chú ghi chép gì đó vào vở.)"
+          },
+          {
+            "pattern": "ミーティング ＝ 会議（かいぎ）",
+            "connection": "Danh từ ngoại lai (ミーティング ≈ 会議)",
+            "meaning": "Cuộc họp",
+            "note": "Từ mượn tiếng Anh (meeting), rất hay dùng trong môi trường công sở Nhật.",
+            "example": "課長は今ミーティング中で、ここにはおりません。(Trưởng phòng hiện đang họp nên không có ở đây.)"
+          },
+          {
+            "pattern": "おそらく ＝ たぶん",
+            "connection": "Phó từ (おそらく ≈ たぶん)",
+            "meaning": "Có lẽ là, chắc hẳn là",
+            "note": "Trang trọng hơn たぶん, thường đi kèm với ～だろう / ～と思う.",
+            "example": "この寒さだとおそらく明日は雪が降るだろう。(Lạnh thế này thì có lẽ ngày mai trời sẽ có tuyết rơi.)"
+          },
+          {
+            "pattern": "やむをえない ＝ しかたがない",
+            "connection": "Cụm tính từ (やむを得ない ≈ 仕方がない)",
+            "meaning": "Bó tay, đành chịu, bất đắc dĩ",
+            "note": "Trang trọng hơn しかたがない, hay đi kèm danh từ như 事情 (hoàn cảnh), 理由 (lý do).",
+            "example": "やむをえない事情で大学をやめることになった。(Vì hoàn cảnh bất đắc dĩ nên tôi phải nghỉ đại học.)"
+          },
+          {
+            "pattern": "ばったり ＝ 偶然（ぐうぜん）",
+            "connection": "Phó từ (ばったり ≈ 偶然)",
+            "meaning": "Tình cờ, ngẫu nhiên",
+            "note": "Thường đi với động từ 会う / 出会う (tình cờ chạm mặt).",
+            "example": "デパートで小学校の同級生にばったり会った。(Tôi tình cờ gặp lại bạn học tiểu học ở trung tâm thương mại.)"
+          },
+          {
+            "pattern": "ひきょうな（卑怯な） ＝ ずるい",
+            "connection": "Tính từ đuôi な (卑怯な・ひきょうな ≈ ずるい)",
+            "meaning": "Xảo quyệt, ranh ma, đê tiện, lươn lẹo",
+            "note": "Chỉ cách làm không đường hoàng, chơi xấu, thiếu công bằng.",
+            "example": "彼のひきょうなやり方にみんな驚いた。(Mọi người đều bất ngờ trước cách làm xảo quyệt của anh ta.)"
+          },
+          {
+            "pattern": "一段と（いちだんと） ＝ ますます",
+            "connection": "Phó từ (一段と・いちだんと ≈ ますます)",
+            "meaning": "Ngày càng... hơn nữa",
+            "note": "Nhấn mạnh mức độ tăng tiến rõ rệt hơn hẳn một bậc so với trước.",
+            "example": "３年ぶりに会った彼女は一段ときれいになっていた。(Sau 3 năm gặp lại, cô ấy ngày càng trở nên xinh đẹp hơn.)"
+          },
+          {
+            "pattern": "あわただしい ＝ 忙しい（いそがしい）",
+            "connection": "Tính từ đuôi い (慌ただしい・あわただしい ≈ 忙しい)",
+            "meaning": "Tối mắt tối mũi, quay cuồng bận rộn",
+            "note": "Diễn tả cảm giác tất bật, vội vã, không có chút thời gian nghỉ ngơi.",
+            "example": "今日はとてもあわただしい一日だった。(Hôm nay quả là một ngày quay cuồng bận rộn.)"
+          },
+          {
+            "pattern": "ためらう ＝ 迷う（まよう）",
+            "connection": "Động từ (ためらう ≈ 迷う)",
+            "meaning": "Lưỡng lự, phân vân, chần chừ",
+            "note": "Dùng khi đứng trước quyết định nào đó mà chưa dám hành động ngay.",
+            "example": "彼はあの会社に入ることをためらっているようだ。(Có vẻ anh ấy đang lưỡng lự việc vào công ty đó.)"
+          },
+          {
+            "pattern": "とっくに ＝ だいぶ前に（だいぶまえに）",
+            "connection": "Phó từ (とっくに ≈ だいぶ前に)",
+            "meaning": "Đã rất lâu rồi, đã qua từ lâu rồi",
+            "note": "Nhấn mạnh thời điểm đã trôi qua sớm hơn nhiều so với dự tính.",
+            "example": "時計を見たら、とっくに約束の時間を過ぎていた。(Nhìn đồng hồ thì thấy đã quá giờ hẹn từ rất lâu rồi.)"
+          },
+          {
+            "pattern": "引き受ける（ひきうける） ＝ やる",
+            "connection": "Động từ (引き受ける・ひきうける ≈ やる)",
+            "meaning": "Chấp nhận, đồng ý làm, đảm nhận",
+            "note": "Dùng khi nhận trách nhiệm thực hiện một công việc hoặc lời nhờ vả.",
+            "example": "彼はこの仕事を引き受けると言った。(Anh ấy nói sẽ nhận làm công việc này.)"
+          },
+          {
+            "pattern": "はたして ＝ 本当に（ほんとうに）",
+            "connection": "Phó từ (果たして・はたして ≈ 本当に)",
+            "meaning": "Quả đúng thực là, liệu có thật là...",
+            "note": "Thường đi kèm cấu trúc nghi vấn はたして～だろうか để bày tỏ sự hoài nghi.",
+            "example": "はたしてその考えは正しいのだろうか。(Liệu suy nghĩ đó có thực sự đúng không?)"
+          },
+          {
+            "pattern": "手を組む（てをくむ） ＝ 協力する（きょうりょくする）",
+            "connection": "Quán dụng ngữ (手を組む・てをくむ ≈ 協力する)",
+            "meaning": "Bắt tay hợp tác, hỗ trợ, hiệp lực",
+            "note": "Nghĩa bóng chỉ hai hay nhiều bên cùng liên kết để đạt mục tiêu chung.",
+            "example": "あの二人が手を組めば、新しい店は成功するだろう。(Nếu hai người đó bắt tay hợp tác thì cửa hàng mới chắc sẽ thành công.)"
+          },
+          {
+            "pattern": "優れている（すぐれている） ＝ 他より上である（ほかよりうえである）",
+            "connection": "Động từ (優れる・すぐれる ≈ 他より上である)",
+            "meaning": "Giỏi giang, xuất chúng, xuất sắc, vượt trội",
+            "note": "Dùng để đánh giá năng lực, tính năng, phẩm chất nổi trội hơn mặt bằng chung.",
+            "example": "このパソコンは性能が優れている。(Chiếc máy tính này có tính năng vượt trội.)"
+          },
+          {
+            "pattern": "なるべく ＝ できるだけ",
+            "connection": "Phó từ (なるべく ≈ できるだけ)",
+            "meaning": "Cố gắng hết sức có thể, càng... càng tốt",
+            "note": "Dùng khi muốn làm việc gì đó trong khả năng tối đa cho phép.",
+            "example": "今日はなるべく早く帰るよ。(Hôm nay tôi sẽ cố gắng về sớm nhất có thể.)"
+          },
+          {
+            "pattern": "おわびする（お詫びする） ＝ 謝る（あやまる）",
+            "connection": "Động từ (お詫びする・おわびする ≈ 謝る)",
+            "meaning": "Xin lỗi, tạ lỗi",
+            "note": "Cách nói lịch sự, trang trọng hơn 謝る, thường dùng với cấp trên, đàn anh, khách hàng.",
+            "example": "先輩に昨晩のことをおわびした。(Tôi đã xin lỗi đàn anh về chuyện tối qua.)"
+          },
+          {
+            "pattern": "はりきる（張り切る） ＝ やる気をもつ（やるきをもつ）",
+            "connection": "Động từ (張り切る・はりきる ≈ やる気をもつ)",
+            "meaning": "Hào hứng, hăm hở, tràn đầy nhiệt huyết",
+            "note": "Diễn tả tinh thần hăng hái, phấn chấn bắt tay vào làm việc.",
+            "example": "お客さんが多かったので、はりきって働いた。(Vì có nhiều khách nên tôi đã làm việc đầy hăm hở.)"
+          },
+          {
+            "pattern": "明け方（あけがた） ＝ 朝早く（あさはやく）",
+            "connection": "Danh từ (明け方・あけがた ≈ 朝早く)",
+            "meaning": "Bình minh, sáng sớm",
+            "note": "Khoảng thời gian trời vừa hửng sáng (khoảng 3h–5h sáng).",
+            "example": "明け方、母から電話があった。(Sáng sớm tinh mơ, mẹ đã gọi điện cho tôi.)"
+          },
+          {
+            "pattern": "みっともない ＝ はずかしい",
+            "connection": "Tính từ đuôi い (みっともない ≈ 恥ずかしい)",
+            "meaning": "Bôi bác, khó coi, đáng hổ thẹn",
+            "note": "Chỉ vẻ ngoài hoặc hành vi không phù hợp khiến người khác nhìn vào thấy kỳ cục, xấu hổ.",
+            "example": "パーティーにそんな服で行くのはみっともないよ。(Mặc bộ đồ như thế đến dự tiệc thì thật khó coi/đáng xấu hổ đấy.)"
+          },
+          {
+            "pattern": "水に流す（みずにながす） ＝ 忘れる（わすれる）",
+            "connection": "Quán dụng ngữ (水に流す・みずにながす ≈ 忘れる)",
+            "meaning": "Quên đi, bỏ qua, cho vào dĩ vãng",
+            "note": "Cách nhớ: thả chuyện cũ xuống dòng nước cho chảy trôi đi luôn, không để bụng nữa.",
+            "example": "あの時のことは水に流して、これから一緒にがんばりましょう。(Chuyện lúc đó hãy cho vào dĩ vãng, từ giờ hãy cùng nhau cố gắng nhé.)"
+          },
+          {
+            "pattern": "やがて ＝ 時間が経てば（じかんがたてば）",
+            "connection": "Phó từ (やがて ≈ 時間が経てば)",
+            "meaning": "Chẳng mấy chốc, thời gian trôi qua thì...",
+            "note": "Diễn tả sự biến đổi tất yếu sẽ xảy ra sau một khoảng thời gian.",
+            "example": "やがて人間が他の星に住む時代が来るだろう。(Chẳng mấy chốc thời đại con người sống ở hành tinh khác sẽ đến.)"
+          },
+          {
+            "pattern": "ぼんやりと ＝ はっきりしない",
+            "connection": "Phó từ (ぼんやりと ≈ はっきりしない)",
+            "meaning": "Mờ ảo, lờ mờ, không rõ ràng",
+            "note": "Dùng cho ánh sáng, hình ảnh, ký ức không sắc nét.",
+            "example": "暗い道の先にぼんやりと光が見えた。(Phía trước con đường tối có ánh sáng lờ mờ hiện ra.)"
+          },
+          {
+            "pattern": "コレクションする ＝ 集める（あつめる）",
+            "connection": "Danh từ ngoại lai + する (コレクションする ≈ 集める)",
+            "meaning": "Sưu tầm, sưu tập",
+            "note": "Từ mượn tiếng Anh (collection), mang nghĩa thu thập theo sở thích.",
+            "example": "古いおもちゃをコレクションしている。(Tôi đang sưu tập những món đồ chơi cũ.)"
+          },
+          {
+            "pattern": "にぶい ＝ おそい",
+            "connection": "Tính từ đuôi い (鈍い・にぶい ≈ 遅い)",
+            "meaning": "Chậm chạp, lù đù",
+            "note": "Dùng cho động tác chậm chạp hoặc phản ứng kém nhanh nhạy (trái nghĩa: すばやい).",
+            "example": "彼女はいつも動きがにぶい。(Động tác của cô ấy lúc nào cũng chậm chạp.)"
+          },
+          {
+            "pattern": "しあげる（仕上げる） ＝ 終わらせる（おわらせる）",
+            "connection": "Động từ (仕上げる・しあげる ≈ 終わらせる)",
+            "meaning": "Làm cho xong, hoàn thành, hoàn thiện",
+            "note": "Nhấn mạnh công đoạn cuối cùng để hoàn tất một sản phẩm hay báo cáo.",
+            "example": "このレポートは今日中にしあげてしまおう。(Hãy hoàn thành xong bản báo cáo này trong ngày hôm nay.)"
+          },
+          {
+            "pattern": "しょっちゅう ＝ 何度も（なんども）",
+            "connection": "Phó từ (しょっちゅう ≈ 何度も)",
+            "meaning": "Hay, thường xuyên, nhiều lần",
+            "note": "Từ khẩu ngữ, thường dùng khi hành động lặp đi lặp lại quá thường xuyên.",
+            "example": "彼は仕事中、しょっちゅう携帯電話を見ている。(Trong giờ làm việc, anh ấy cứ liên tục xem điện thoại.)"
+          },
+          {
+            "pattern": "年中（ねんじゅう） ＝ いつも",
+            "connection": "Danh từ / Phó từ (年中・ねんじゅう ≈ いつも)",
+            "meaning": "Suốt cả năm, lúc nào cũng vậy",
+            "note": "Phân biệt với 一年間 (trong vòng 1 năm); 年中 nhấn mạnh trạng thái diễn ra quanh năm, hầu như lúc nào cũng vậy.",
+            "example": "父は仕事で年中家を留守にしている。(Bố tôi vì công việc nên quanh năm vắng nhà.)"
+          },
+          {
+            "pattern": "冷静に（れいせいに） ＝ 落ち着いて（おちついて）",
+            "connection": "Tính từ đuôi な (冷静に・れいせいに ≈ 落ち着いて)",
+            "meaning": "Bình tĩnh, điềm tĩnh",
+            "note": "Giữ được sự tỉnh táo, không hoảng loạn hay bị cảm xúc chi phối.",
+            "example": "彼は何事にも冷静に対応する。(Anh ấy ứng phó bình tĩnh trước mọi chuyện.)"
+          },
+          {
+            "pattern": "すまない ＝ 申しわけない（もうしわけない）",
+            "connection": "Tính từ đuôi い (済まない・すまない ≈ 申し訳ない)",
+            "meaning": "Xin lỗi, cảm thấy áy náy, có lỗi",
+            "note": "Thường dùng trong văn nói hoặc cụm すまないと思っている để bày tỏ sự hối lỗi.",
+            "example": "約束の時間に遅れてしまって、本当にすまないと思っています。(Tôi thực sự rất xin lỗi vì đã đến trễ giờ hẹn.)"
+          }
+        ]
+      },
+      {
+        "groupTitle": "Phần 2: Từ Đồng Nghĩa Chuyên Sâu N2 (Bộ 11 – 20)",
+        "color": "#0ea5e9",
+        "items": [
+          {
+            "pattern": "至急（しきゅう） ＝ すぐに",
+            "connection": "Phó từ (至急・しきゅう ≈ すぐに)",
+            "meaning": "Nhanh chóng, khẩn cấp, ngay lập tức",
+            "note": "Hay dùng trong công việc, email, văn bản hành chính khi yêu cầu xử lý gấp.",
+            "example": "すみませんが、至急、書類を送ってください。(Xin lỗi, vui lòng gửi tài liệu gấp giúp tôi ngay lập tức.)"
+          },
+          {
+            "pattern": "ただの ＝ 普通の（ふつうの）",
+            "connection": "Liên thể từ (ただの ≈ 普通の)",
+            "meaning": "Chỉ là, đơn thuần là, thông thường",
+            "note": "Trong câu phủ định ただのNではない hiểu là 'không đơn thuần là N thông thường'.",
+            "example": "医者の話によると、これはただの風邪ではないようだ。(Theo lời bác sĩ thì đây có vẻ không đơn thuần là cảm cúm thông thường.)"
+          },
+          {
+            "pattern": "ぱっと ＝ 急に（きゅうに）",
+            "connection": "Phó từ (ぱっと ≈ 急に)",
+            "meaning": "Đột nhiên, bừng lên",
+            "note": "Diễn tả sự thay đổi nhanh chóng, rõ rệt (như ánh sáng bừng sáng).",
+            "example": "空がぱっと明るくなった。(Bầu trời đột nhiên bừng sáng lên.)"
+          },
+          {
+            "pattern": "みごとだ（見事だ） ＝ すばらしい",
+            "connection": "Tính từ đuôi な (見事だ・みごとだ ≈ 素晴らしい)",
+            "meaning": "Hấp dẫn, tuyệt vời, ngoạn mục",
+            "note": "Khen ngợi kỹ năng, thành quả xuất sắc đáng ngưỡng mộ.",
+            "example": "彼女のピアノの演奏はみごとだった。(Màn trình diễn piano của cô ấy thật tuyệt vời.)"
+          },
+          {
+            "pattern": "要するに（ようするに） ＝ つまり",
+            "connection": "Phó từ / Liên từ (要するに・ようするに ≈ つまり)",
+            "meaning": "Tóm lại là",
+            "note": "Dùng để tổng kết ngắn gọn ý chính của những điều vừa nói trước đó.",
+            "example": "要するに、今日は参加できないということですね。(Tóm lại là hôm nay bạn không thể tham gia đúng không?)"
+          },
+          {
+            "pattern": "そわそわしている ＝ 落ち着きがない（おちつきがない）",
+            "connection": "Phó từ + する (そわそわする ≈ 落ち着きがない)",
+            "meaning": "Bồn chồn, hoang mang, thấp thỏm",
+            "note": "Chỉ tâm trạng hồi hộp, lo lắng hoặc mong ngóng khiến cử chỉ đứng ngồi không yên.",
+            "example": "昨日から姉が何だかそわそわしている。(Từ hôm qua không hiểu sao chị gái cứ bồn chồn, đứng ngồi không yên.)"
+          },
+          {
+            "pattern": "再三（さいさん） ＝ 何度も（なんども）",
+            "connection": "Phó từ (再三・さいさん ≈ 何度も)",
+            "meaning": "Năm lần bảy lượt, nhiều lần",
+            "note": "Mang sắc thái trang trọng, thường dùng khi nhắc nhở, cảnh báo lặp đi lặp lại.",
+            "example": "彼は遅刻が多いので再三注意をしたが、まだ直らない。(Vì anh ta đi muộn nhiều nên đã nhắc nhở năm lần bảy lượt mà vẫn chưa sửa.)"
+          },
+          {
+            "pattern": "たまらない ＝ がまんできない",
+            "connection": "Động từ phủ định (たまらない ≈ 我慢できない)",
+            "meaning": "Cực kỳ, kinh khủng, dã man, không chịu nổi",
+            "note": "Có mẫu câu ngữ pháp N2: ～てたまらない (cực kỳ..., không chịu nổi).",
+            "example": "この夏の暑さは本当にたまらない。(Cái nóng mùa hè này thực sự không thể chịu nổi.)"
+          },
+          {
+            "pattern": "虫がいい（むしがいい） ＝ 自分勝手な（じぶんかってな）",
+            "connection": "Quán dụng ngữ (虫がいい・むしがいい ≈ 自分勝手な)",
+            "meaning": "Ích kỷ, hẹp hòi, chỉ biết đến mình",
+            "note": "Chỉ người đòi hỏi điều có lợi cho bản thân mà không nghĩ đến người khác.",
+            "example": "その考えは、ちょっと虫がいいんじゃないかと思う。(Tôi nghĩ suy nghĩ đó hơi ích kỷ, chỉ nghĩ cho bản thân quá đấy.)"
+          },
+          {
+            "pattern": "ぶっそうだ ＝ 危ない（あぶない）",
+            "connection": "Tính từ đuôi な (物騒だ・ぶっそうだ ≈ 危ない)",
+            "meaning": "Loạn lạc, bạo động, nguy hiểm, mất an ninh",
+            "note": "Thường dùng cho nơi vắng vẻ dễ xảy ra tội phạm hoặc tình hình bất ổn.",
+            "example": "夜になるとこの通りはぶっそうだ。(Khi đêm xuống thì con phố này rất nguy hiểm/mất an ninh.)"
+          },
+          {
+            "pattern": "奇妙な（きみょうな） ＝ ふしぎな",
+            "connection": "Tính từ đuôi な (奇妙な・きみょうな ≈ 不思議な)",
+            "meaning": "Kỳ diệu, kỳ lạ, lạ lùng",
+            "note": "Diễn tả điều khác thường, khó lý giải, đôi khi hơi kỳ quặc.",
+            "example": "最近よく奇妙な夢を見る。(Gần đây tôi hay mơ những giấc mơ kỳ lạ.)"
+          },
+          {
+            "pattern": "まずまず ＝ まあまあいい",
+            "connection": "Phó từ / Danh từ (まずまず ≈ まあまあいい)",
+            "meaning": "Tạm được, tạm ổn, chấp nhận được",
+            "note": "Đánh giá kết quả tuy chưa xuất sắc tuyệt đối nhưng cũng khá hài lòng.",
+            "example": "A：これでいかがでしょうか。B：まずまずですね。(A: Thế này có được không ạ? B: Tạm ổn rồi đấy.)"
+          },
+          {
+            "pattern": "あらゆる ＝ すべての",
+            "connection": "Liên thể từ (あらゆる ≈ すべての)",
+            "meaning": "Mọi cái, tất cả",
+            "note": "Đứng trực tiếp trước danh từ, nhấn mạnh toàn bộ không trừ loại nào.",
+            "example": "この薬は、あらゆる病気に効くと言われている。(Loại thuốc này được cho là có tác dụng với mọi loại bệnh.)"
+          },
+          {
+            "pattern": "ふと ＝ なんとなく",
+            "connection": "Phó từ (ふと ≈ なんとなく)",
+            "meaning": "Bất giác, chợt, không hiểu sao lại làm thế",
+            "note": "Chỉ hành động hoặc suy nghĩ nảy ra tình cờ, vô thức, không có chủ đích trước.",
+            "example": "ふと外を見たら雪が降っていた。(Bất giác nhìn ra ngoài thì thấy tuyết đang rơi.)"
+          },
+          {
+            "pattern": "手を焼く（てをやく） ＝ 困っている（こまっている）",
+            "connection": "Quán dụng ngữ (手を焼く・てをやく ≈ 困る)",
+            "meaning": "Bó tay, không trị nổi, đau đầu khó xử",
+            "note": "Diễn tả việc gặp rắc rối lớn trong cách xử lý hay quản lý ai đó/việc gì đó.",
+            "example": "病気でもないのに欠席が多い彼に、先生方は手を焼いている。(Các thầy cô đều bó tay với cậu ấy vì không ốm đau mà cứ hay nghỉ học.)"
+          },
+          {
+            "pattern": "きまり ＝ 規則（きそく）",
+            "connection": "Danh từ (決まり・きまり ≈ 規則)",
+            "meaning": "Quy tắc, quy định",
+            "note": "Quy định chung trong trường học, tổ chức, gia đình (nhẹ hơn 法律 - pháp luật).",
+            "example": "この学校には、バイクで通学してはいけないというきまりがある。(Trường này có quy định không được đi học bằng xe máy.)"
+          },
+          {
+            "pattern": "もっともだ（尤もだ） ＝ 当然だ（とうぜんだ）",
+            "connection": "Tính từ đuôi な (尤もだ・もっともだ ≈ 当然だ)",
+            "meaning": "Đương nhiên, tất nhiên, có lý",
+            "note": "Lưu ý chữ Hán là 尤も, KHÔNG phải 最も (nhất).",
+            "example": "あの時、先生が学生たちを注意したのはもっともだと思った。(Tôi thấy việc thầy giáo nhắc nhở sinh viên lúc đó là hoàn toàn đương nhiên.)"
+          },
+          {
+            "pattern": "しぼむ ＝ 小さくなる（ちいさくなる）",
+            "connection": "Động từ (萎む・しぼむ ≈ 小さくなる)",
+            "meaning": "Héo, úa, xẹp xuống, teo nhỏ lại",
+            "note": "Dùng cho hoa héo rũ, bóng bay xì hơi hoặc khí thế suy giảm.",
+            "example": "花瓶の花がしぼんでしまった。(Hoa trong bình đã bị héo mất rồi.)"
+          },
+          {
+            "pattern": "あいまいだ ＝ はっきりしない",
+            "connection": "Tính từ đuôi な (曖昧だ・あいまいだ ≈ はっきりしない)",
+            "meaning": "Mơ hồ, mập mờ, không rõ ràng",
+            "note": "Dùng cho câu trả lời, thái độ, ký ức không dứt khoát.",
+            "example": "彼の返事はいつもあいまいだ。(Câu trả lời của anh ấy lúc nào cũng mơ hồ.)"
+          },
+          {
+            "pattern": "続々と（ぞくぞくと） ＝ どんどん",
+            "connection": "Phó từ (続々と・ぞくぞくと ≈ どんどん)",
+            "meaning": "Liên tục, liên tiếp, nối đuôi nhau",
+            "note": "Chỉ người hoặc sự việc kéo đến nối tiếp nhau không ngớt.",
+            "example": "コンサートが始まる時間になり、続々と人が集まってきた。(Đến giờ buổi hòa nhạc bắt đầu, mọi người liên tiếp kéo đến tập trung.)"
+          },
+          {
+            "pattern": "気にする（きにする） ＝ 心配する（しんぱいする）",
+            "connection": "Cụm động từ (気にする・きにする ≈ 心配する)",
+            "meaning": "Bận tâm, để ý, lo lắng",
+            "note": "Hay dùng ở dạng 気にしないでください (Xin đừng bận tâm).",
+            "example": "昨日のことはもういいですから、気にしないでください。(Chuyện hôm qua thôi bỏ qua đi, xin đừng bận tâm nữa.)"
+          },
+          {
+            "pattern": "つねに ＝ いつも",
+            "connection": "Phó từ (常に・つねに ≈ いつも)",
+            "meaning": "Thường xuyên, liên tục, luôn luôn",
+            "note": "Văn phong trang trọng, hay dùng trong văn viết hơn いつも.",
+            "example": "約束は守るよう、つねに子どもに言い聞かせている。(Tôi luôn dặn dò con cái phải giữ lời hứa.)"
+          },
+          {
+            "pattern": "わずかだ ＝ 少ししかない（すこししかない）",
+            "connection": "Tính từ đuôi な (僅かだ・わずかだ ≈ 少ししかない)",
+            "meaning": "Chút ít, ít ỏi",
+            "note": "Nhấn mạnh số lượng, tiền bạc hoặc thời gian còn lại rất nhỏ.",
+            "example": "財布の中のお金はわずかだ。(Tiền trong ví chỉ còn lại chút ít.)"
+          },
+          {
+            "pattern": "気が進まない（きがすすまない） ＝ やりたくない",
+            "connection": "Quán dụng ngữ (気が進まない・きがすすまない ≈ やりたくない)",
+            "meaning": "Không muốn làm, không hứng làm",
+            "note": "Diễn tả tâm trạng miễn cưỡng, thiếu động lực để bắt tay vào việc gì đó.",
+            "example": "一人でこの仕事をするのは気が進まない。(Tôi không có hứng làm công việc này một mình.)"
+          },
+          {
+            "pattern": "さわがしい ＝ うるさい",
+            "connection": "Tính từ đuôi い (騒がしい・さわがしい ≈ うるさい)",
+            "meaning": "Ồn ào, ầm ĩ",
+            "note": "Chỉ âm thanh ồn ào của nhiều người nói chuyện, la hét hoặc dư luận xôn xao.",
+            "example": "教室の中が急にさわがしくなった。(Trong lớp học đột nhiên trở nên ồn ào.)"
+          },
+          {
+            "pattern": "これといった ＝ 特に（とくに）",
+            "connection": "Liên thể từ (これといった ≈ 特に)",
+            "meaning": "Không có gì đặc biệt (khi đi với phủ định)",
+            "note": "Thường đi với dạng phủ định: これといった + N + はない.",
+            "example": "新しい家に住んで１カ月だが、まだこれといった問題はない。(Chuyển đến nhà mới sống được 1 tháng rồi nhưng vẫn chưa có vấn đề gì đặc biệt.)"
+          },
+          {
+            "pattern": "平凡な（へいぼんな） ＝ 普通の（ふつうの）",
+            "connection": "Tính từ đuôi な (平凡な・へいぼんな ≈ 普通の)",
+            "meaning": "Bình thường, bình dị",
+            "note": "Chỉ cuộc sống, năng lực, kết quả ở mức bình thường, không có gì nổi bật.",
+            "example": "祖父の人生はとても平凡なものだった。(Cuộc đời của ông tôi là một cuộc đời rất bình thường.)"
+          },
+          {
+            "pattern": "まずしい（貧しい） ＝ お金がない（おかねがない）",
+            "connection": "Tính từ đuôi い (貧しい・まずしい ≈ お金がない)",
+            "meaning": "Nghèo khổ, nghèo nàn",
+            "note": "Chủ yếu chỉ sự thiếu thốn về tiền bạc, vật chất.",
+            "example": "私は１０年前、今とは違ってとてもまずしかった。(10 năm trước, khác với bây giờ, tôi đã rất nghèo khổ.)"
+          },
+          {
+            "pattern": "そうぞうしい ＝ うるさい",
+            "connection": "Tính từ đuôi い (騒々しい・そうぞうしい ≈ うるさい)",
+            "meaning": "Ồn ào, inh ỏi",
+            "note": "Nhấn mạnh tiếng ồn gây khó chịu, mất trật tự (gần nghĩa với さわがしい).",
+            "example": "隣の部屋がそうぞうしい。何かあったのだろうか。(Phòng bên cạnh ồn ào inh ỏi quá. Không biết có chuyện gì xảy ra không?)"
+          },
+          {
+            "pattern": "オーダーする ＝ 注文する（ちゅうもんする）",
+            "connection": "Danh từ ngoại lai + する (オーダーする ≈ 注文する)",
+            "meaning": "Đặt hàng, gọi món",
+            "note": "Từ mượn tiếng Anh (order).",
+            "example": "６時までに商品をオーダーしてください。(Vui lòng đặt hàng sản phẩm trước 6 giờ.)"
+          }
+        ]
+      },
+      {
+        "groupTitle": "Phần 3: Từ Đồng Nghĩa Chuyên Sâu N2 (Bộ 21 – 30)",
+        "color": "#8b5cf6",
+        "items": [
+          {
+            "pattern": "検索する（けんさくする） ＝ 探す（さがす）",
+            "connection": "Danh từ + する (検索する・けんさくする ≈ 探す)",
+            "meaning": "Tìm kiếm, tra cứu",
+            "note": "Thường dùng khi tra cứu thông tin, tài liệu trên máy tính, thư viện, từ điển.",
+            "example": "レポートに必要な本を図書館で検索した。(Tôi đã tra cứu cuốn sách cần cho báo cáo ở thư viện.)"
+          },
+          {
+            "pattern": "とぼしい（乏しい） ＝ ほとんどない",
+            "connection": "Tính từ đuôi い (乏しい・とぼしい ≈ ほとんどない)",
+            "meaning": "Nghèo nàn, thiếu thốn",
+            "note": "Dùng cho sự thiếu thốn về kiến thức, tài năng, căn cứ, kinh nghiệm...",
+            "example": "彼はコンピューターの知識がとぼしい。(Anh ấy rất nghèo nàn kiến thức về máy tính.)"
+          },
+          {
+            "pattern": "用いる（もちいる） ＝ 使う（つかう）",
+            "connection": "Động từ (用いる・もちいる ≈ 使う)",
+            "meaning": "Sử dụng, dùng",
+            "note": "Cách nói trang trọng, văn viết của 使う, hay dùng trong nghiên cứu, thí nghiệm.",
+            "example": "この実験では多くの薬物を用いる。(Trong thí nghiệm này sử dụng rất nhiều loại hóa chất.)"
+          },
+          {
+            "pattern": "たまたま ＝ 偶然（ぐうぜん）",
+            "connection": "Phó từ (たまたま ≈ 偶然)",
+            "meaning": "Tình cờ, ngẫu nhiên",
+            "note": "Diễn tả sự việc xảy ra ngoài dự tính (phân biệt với たまに: thỉnh thoảng).",
+            "example": "その時、たまたま彼の隣に座っていたのが私でした。(Lúc đó, người tình cờ ngồi cạnh anh ấy chính là tôi.)"
+          },
+          {
+            "pattern": "ブーム ＝ 流行している（りゅうこうしている）",
+            "connection": "Danh từ ngoại lai (ブーム ≈ 流行している)",
+            "meaning": "Trào lưu, bùng nổ, thịnh hành",
+            "note": "Từ mượn tiếng Anh (boom), chỉ hiện tượng đang rất thịnh hành trong xã hội.",
+            "example": "今、若い女性の間で温泉旅行がブームだそうだ。(Nghe nói hiện nay du lịch suối nước nóng đang là trào lưu trong giới phụ nữ trẻ.)"
+          },
+          {
+            "pattern": "ささやく（囁く） ＝ 小さな声で言う（ちいさなこえでいう）",
+            "connection": "Động từ (囁く・ささやく ≈ 小さな声で言う)",
+            "meaning": "Thì thầm, nói nhỏ",
+            "note": "Ghé sát lại nói khẽ để người khác không nghe thấy.",
+            "example": "彼女は私の近くに来て、「静かにしてください」とささやいた。(Cô ấy lại gần tôi và thì thầm: \"Xin hãy giữ im lặng\".)"
+          },
+          {
+            "pattern": "たびたび ＝ 何度も（なんども）",
+            "connection": "Phó từ (度々・たびたび ≈ 何度も)",
+            "meaning": "Thường xuyên, nhiều lần",
+            "note": "Trang trọng hơn しょっちゅう, dùng tốt trong cả văn nói lịch sự lẫn văn viết.",
+            "example": "私は旅行が趣味で、海外にもたびたび出かけています。(Sở thích của tôi là du lịch nên tôi thường xuyên đi ra nước ngoài.)"
+          },
+          {
+            "pattern": "うやまう（敬う） ＝ 尊敬する（そんけいする）",
+            "connection": "Động từ (敬う・うやまう ≈ 尊敬する)",
+            "meaning": "Kính trọng, tôn kính",
+            "note": "Bày tỏ lòng tôn trọng sâu sắc đối với người lớn tuổi, bậc tiền bối.",
+            "example": "年上の人はうやまうべきだ。(Nên kính trọng những người lớn tuổi hơn mình.)"
+          },
+          {
+            "pattern": "リフォームする ＝ 作り直す（つくりなおす）",
+            "connection": "Danh từ ngoại lai + する (リフォームする ≈ 作り直す)",
+            "meaning": "Làm lại, sửa sang lại, cải tạo",
+            "note": "Thường dùng cho việc cải tạo, sửa sang lại nhà cửa hoặc chỉnh sửa quần áo.",
+            "example": "両親の家をリフォームすることにした。(Tôi quyết định sửa sang lại ngôi nhà của bố mẹ.)"
+          },
+          {
+            "pattern": "おさまる（収まる） ＝ やむ",
+            "connection": "Động từ (収まる・おさまる ≈ 止む・やむ)",
+            "meaning": "Ngừng lại, dịu xuống, lắng xuống",
+            "note": "Dùng cho gió, bão, cơn đau hoặc sự hỗn loạn dần chấm dứt.",
+            "example": "外の様子を見ると、どうも風がおさまったようだ。(Nhìn tình hình bên ngoài thì có vẻ gió đã ngừng rồi.)"
+          },
+          {
+            "pattern": "くよくよする ＝ 悩む（なやむ）",
+            "connection": "Phó từ + する (くよくよする ≈ 悩む)",
+            "meaning": "Bồn chồn, lo lắng không yên, phiền muộn",
+            "note": "Chỉ trạng thái cứ dằn vặt, nghĩ quẩn về chuyện đã qua hoặc chuyện nhỏ nhặt.",
+            "example": "過去のことをいつまでもくよくよするな。(Đừng cứ mãi phiền muộn về chuyện quá khứ nữa.)"
+          },
+          {
+            "pattern": "黒字になる（くろじになる） ＝ 利益が出る（りえきがでる）",
+            "connection": "Danh từ + になる (黒字・くろじ ≈ 利益が出る)",
+            "meaning": "Có lãi, có lời",
+            "note": "Trái nghĩa với 赤字（あかじ）: bị lỗ, thâm hụt.",
+            "example": "この店も、今月はついに黒字になりそうだ。(Cửa hàng này tháng này cuối cùng cũng sắp có lãi rồi.)"
+          },
+          {
+            "pattern": "ぐんぐん ＝ とても速く（とてもはやく）",
+            "connection": "Phó từ (ぐんぐん ≈ とても速く)",
+            "meaning": "Nhanh chóng, vèo vèo",
+            "note": "Diễn tả sự tiến bộ, phát triển hoặc tốc độ tăng lên mạnh mẽ, rõ rệt.",
+            "example": "実力がぐんぐんついてきた。(Thực lực tăng lên vèo vèo.)"
+          },
+          {
+            "pattern": "こなす ＝ 終わらせる（おわらせる）",
+            "connection": "Động từ (こなす ≈ 終わらせる)",
+            "meaning": "Nắm vững, thành thạo, làm xong xuôi",
+            "note": "Dùng khi xử lý gọn gàng công việc hoặc vận dụng thành thạo kỹ năng.",
+            "example": "彼は自分の仕事をこなして、１時間前に会社を出た。(Anh ấy đã hoàn thành xong xuôi công việc của mình và rời công ty từ 1 tiếng trước.)"
+          },
+          {
+            "pattern": "プリントアウト ＝ 印刷（いんさつ）",
+            "connection": "Danh từ ngoại lai (プリントアウト ≈ 印刷)",
+            "meaning": "In ra",
+            "note": "Từ mượn tiếng Anh (print out), chỉ việc in dữ liệu từ máy tính ra giấy.",
+            "example": "インターネットで調べたデータをプリントアウトしてください。(Hãy in dữ liệu đã tra cứu trên Internet ra.)"
+          },
+          {
+            "pattern": "のろい ＝ 遅い（おそい）",
+            "connection": "Tính từ đuôi い (鈍い・のろい ≈ 遅い)",
+            "meaning": "Chậm chạp, lề mề",
+            "note": "Mang sắc thái chê bai, phàn nàn về tốc độ làm việc hay di chuyển quá chậm.",
+            "example": "先輩に「仕事がのろい」と叱られた。(Tôi bị đàn anh mắng là \"làm việc chậm chạp quá\".)"
+          },
+          {
+            "pattern": "ひっそりしている ＝ しずかだ",
+            "connection": "Phó từ + する (ひっそりする ≈ 静かだ)",
+            "meaning": "Tĩnh mịch, yên ắng",
+            "note": "Diễn tả không gian im ắng, vắng vẻ, ít tiếng động.",
+            "example": "この辺りはひっそりしている。(Khu vực quanh đây rất yên ắng, tĩnh mịch.)"
+          },
+          {
+            "pattern": "覚悟する（かくごする） ＝ 心の準備をする（こころのじゅんびをする）",
+            "connection": "Danh từ + する (覚悟する・かくごする ≈ 心の準備をする)",
+            "meaning": "Chuẩn bị về mặt tinh thần, hiểu rõ và sẵn sàng đón nhận",
+            "note": "Chuẩn bị tâm lý trước cho điều khó khăn, vất vả sắp xảy ra.",
+            "example": "かなり時間がかかるので、覚悟しておいてください。(Vì sẽ mất khá nhiều thời gian nên hãy chuẩn bị tinh thần trước đi nhé.)"
+          },
+          {
+            "pattern": "素人（しろうと） ＝ 知識がない人（ちしきがないひと）",
+            "connection": "Danh từ (素人・しろうと ≈ 知識がない人)",
+            "meaning": "Người nghiệp dư, tay mơ",
+            "note": "Trái nghĩa với 玄人（くろうと）: người chuyên nghiệp, lão luyện.",
+            "example": "これは素人の意見だからあまり役に立たないだろう。(Đây là ý kiến của người nghiệp dư nên chắc chẳng giúp ích được mấy đâu.)"
+          },
+          {
+            "pattern": "かしこい（賢い） ＝ 頭がいい（あたまがいい）",
+            "connection": "Tính từ đuôi い (賢い・かしこい ≈ 頭がいい)",
+            "meaning": "Thông minh, sáng dạ",
+            "note": "Dùng để khen trẻ nhỏ lanh lợi, thông minh hoặc lựa chọn khôn ngoan.",
+            "example": "この子はとてもかしこいから、将来が楽しみだ。(Đứa bé này rất thông minh nên tương lai thật đáng mong đợi.)"
+          },
+          {
+            "pattern": "ステップ ＝ 段階（だんかい）",
+            "connection": "Danh từ ngoại lai (ステップ ≈ 段階)",
+            "meaning": "Giai đoạn, bước",
+            "note": "Từ mượn tiếng Anh (step), chỉ các nấc thang tiến trình học tập hay công việc.",
+            "example": "まず基本をよく練習してから、次のステップに進みましょう。(Trước hết hãy luyện tập thật kỹ phần cơ bản rồi mới tiến sang bước tiếp theo.)"
+          },
+          {
+            "pattern": "先端（せんたん） ＝ 進んだ（すすんだ）",
+            "connection": "Danh từ (先端・せんたん ≈ 進んだ)",
+            "meaning": "Tiên tiến, đi đầu (công nghệ cao)",
+            "note": "Thường ghép thành 先端技術 (kỹ thuật tiên tiến, công nghệ cao).",
+            "example": "この会社では、先端技術を使った研究が進められている。(Tại công ty này, các nghiên cứu sử dụng công nghệ tiên tiến đang được xúc tiến.)"
+          },
+          {
+            "pattern": "ずうずうしい ＝ 迷惑を考えない（めいわくをかんがえない）",
+            "connection": "Tính từ đuôi い (図々しい・ずうずうしい ≈ 迷惑を考えない)",
+            "meaning": "Trơ tráo, mặt dày",
+            "note": "Chỉ người hành xử không biết ngại, không nghĩ đến phiền phức gây ra cho người khác.",
+            "example": "家族旅行にまでついてくるなんて、ずうずうしい人ですね。(Đi theo cả vào chuyến du lịch gia đình người khác, đúng là người mặt dày thật đấy.)"
+          },
+          {
+            "pattern": "こしらえる ＝ 作る（つくる）",
+            "connection": "Động từ (拵える・こしらえる ≈ 作る)",
+            "meaning": "Tạo ra, chế biến, làm",
+            "note": "Hay dùng khi tự tay nấu nướng món ngon đãi tiệc hoặc làm đồ thủ công.",
+            "example": "パーティーのためにたくさんごちそうをこしらえた。(Tôi đã làm rất nhiều món ngon cho bữa tiệc.)"
+          },
+          {
+            "pattern": "システム ＝ 仕組み（しくみ）",
+            "connection": "Danh từ ngoại lai (システム ≈ 仕組み)",
+            "meaning": "Hệ thống, cơ chế",
+            "note": "Từ mượn tiếng Anh (system), chỉ cách thức tổ chức, vận hành.",
+            "example": "時代とともに社会のシステムが複雑になってきた。(Cùng với thời đại, hệ thống xã hội ngày càng trở nên phức tạp.)"
+          },
+          {
+            "pattern": "ことづけ ＝ 伝言（でんごん）",
+            "connection": "Danh từ (言付け・ことづけ ≈ 伝言)",
+            "meaning": "Lời nhắn, nhắn nhủ",
+            "note": "Nhờ người trung gian chuyển lời nhắn khi không gặp trực tiếp được.",
+            "example": "急用で行けなくなったので、友人にことづけを頼んだ。(Vì có việc gấp không đi được nên tôi đã nhờ bạn chuyển lời nhắn giúp.)"
+          },
+          {
+            "pattern": "ゆかいな（愉快な） ＝ 楽しい（たのしい）",
+            "connection": "Tính từ đuôi な (愉快な・ゆかいな ≈ 楽しい)",
+            "meaning": "Hài lòng, thỏa mãn, vui vẻ",
+            "note": "Diễn tả tâm trạng sảng khoái, vui vẻ, dễ chịu.",
+            "example": "今日はゆかいな一日だった。(Hôm nay quả là một ngày thật vui vẻ.)"
+          },
+          {
+            "pattern": "しきりに ＝ 何度も（なんども）",
+            "connection": "Phó từ (頻りに・しきりに ≈ 何度も)",
+            "meaning": "Triền miên, liên tục, không ngớt",
+            "note": "Diễn tả hành động hay trạng thái lặp đi lặp lại liên hồi trong thời gian ngắn.",
+            "example": "母はしきりに「寒い」と言っていた。(Mẹ cứ nói \"lạnh quá\" liên tục không ngớt.)"
+          },
+          {
+            "pattern": "こごえる（凍える） ＝ 冷える（ひえる）",
+            "connection": "Động từ (凍える・こごえる ≈ 冷える)",
+            "meaning": "Lạnh cóng",
+            "note": "Mức độ lạnh sâu hơn 冷える, khiến tay chân tê cứng vì lạnh.",
+            "example": "ずっと外にいたので手足がこごえてしまった。(Vì ở ngoài trời suốt nên tay chân tôi lạnh cóng hết cả rồi.)"
+          },
+          {
+            "pattern": "どく（退く） ＝ 動く（うごく）",
+            "connection": "Động từ (退く・どく ≈ 動く)",
+            "meaning": "Tránh ra, dẹp ra chỗ khác",
+            "note": "Dùng khi yêu cầu ai đó dịch chuyển ra khỏi vị trí đang chắn lối đi.",
+            "example": "人が通るので、そこをどいてくれませんか。(Có người đi qua nên bạn có thể tránh khỏi chỗ đó một chút được không?)"
+          }
+        ]
+      },
+      {
+        "groupTitle": "Phần 2A: Hệ thống Từ đồng nghĩa N2 (Slide 1–23)",
+        "color": "#059669",
+        "items": [
+          {
+            "pattern": "一変 ＝ 大きく変わること",
+            "connection": "Danh từ / する・いっぺん ＝ おおきくかわること",
+            "meaning": "Thay đổi hoàn toàn, chóng mặt",
+            "note": "Thường dùng khi tình hình, bầu không khí hay thái độ thay đổi đột ngột 180 độ.",
+            "example": ""
+          },
+          {
+            "pattern": "差し支え ＝ 問題",
+            "connection": "Danh từ・さしつかえ ＝ もんだい",
+            "meaning": "Trở ngại, vướng mắc",
+            "note": "Hay gặp trong mẫu câu lịch sự 「差し支えなければ」(Nếu không có gì bất tiện/trở ngại).",
+            "example": ""
+          },
+          {
+            "pattern": "選択 ＝ 決定",
+            "connection": "Danh từ / する・せんたく ＝ けってい",
+            "meaning": "Chọn lựa, quyết định",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "メカニズム ＝ 仕組み",
+            "connection": "Danh từ・メカニズム ＝ しくみ",
+            "meaning": "Cơ chế, cơ cấu",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "ライブ ＝ 生演奏",
+            "connection": "Danh từ・ライブ ＝ なまえんそう",
+            "meaning": "Buổi biểu diễn trực tiếp, Live",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "頭が下がる ＝ 感心する",
+            "connection": "Cụm động từ・あたまがさがる ＝ かんしんする",
+            "meaning": "Cúi đầu, cảm phục",
+            "note": "Diễn tả sự kính phục chân thành trước nỗ lực hoặc nhân cách của người khác.",
+            "example": ""
+          },
+          {
+            "pattern": "威張る ＝ 態度が大きい",
+            "connection": "Động từ / Cụm tính từ・いばる ＝ たいどがおおきい",
+            "meaning": "Tinh vi, tinh tướng, ngạo mạn",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "受け持つ ＝ 担当する",
+            "connection": "Động từ・うけもつ ＝ たんとうする",
+            "meaning": "Phụ trách, đảm nhiệm",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "書き取る ＝ メモする",
+            "connection": "Động từ・かきとる ＝ メモする",
+            "meaning": "Ghi chép",
+            "note": "Nghe rồi ghi chép lại nội dung.",
+            "example": ""
+          },
+          {
+            "pattern": "欠ける ＝ 足りない",
+            "connection": "Động từ・かける ＝ たりない",
+            "meaning": "Thiếu, không đủ",
+            "note": "Thường dùng cho yếu tố trừu tượng như thiếu kinh nghiệm, thiếu quyết đoán (経験に欠ける).",
+            "example": ""
+          },
+          {
+            "pattern": "気にする ＝ 意識する",
+            "connection": "Động từ・きにする ＝ いしきする",
+            "meaning": "Ý thức, để ý",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "くたびれる ＝ 疲れる",
+            "connection": "Động từ・くたびれる ＝ つかれる",
+            "meaning": "Mệt mỏi",
+            "note": "くたびれる mang sắc thái khẩu ngữ hơn 疲れる.",
+            "example": ""
+          },
+          {
+            "pattern": "けなす ＝ 悪く言う",
+            "connection": "Động từ・けなす（貶す）＝ わるくいう",
+            "meaning": "Chê bai, bôi nhọ",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "注目をした ＝ 関心を持った",
+            "connection": "Cụm động từ・ちゅうもくをした ＝ かんしんをもった",
+            "meaning": "Chú ý, để ý tới việc gì đó",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "向く ＝ 適する",
+            "connection": "Động từ・むく ＝ てきする",
+            "meaning": "Phù hợp với...",
+            "note": "Thường dùng dưới dạng 「～に向いている」(phù hợp với...).",
+            "example": ""
+          },
+          {
+            "pattern": "目立たない ＝ 見えにくい",
+            "connection": "Động từ phủ định / Tính từ・めだたない ＝ みえにくい",
+            "meaning": "Không nổi trội, không nổi bật",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "詫びる ＝ 謝る",
+            "connection": "Động từ・わびる ＝ あやまる",
+            "meaning": "Xin lỗi",
+            "note": "詫びる trang trọng hơn 謝る.",
+            "example": ""
+          },
+          {
+            "pattern": "偉大だ ＝ 立派だ",
+            "connection": "Tính từ đuôi な・いだいだ ＝ りっぱだ",
+            "meaning": "Vĩ đại, hoành tráng",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "穏やかだ ＝ 落ち着く",
+            "connection": "Tính từ な / Động từ・おだやかだ ＝ おちつく",
+            "meaning": "Điềm đạm, nhẹ nhàng (tính cách)",
+            "note": "Cũng dùng để tả thời tiết ôn hòa, biển êm.",
+            "example": ""
+          },
+          {
+            "pattern": "大人しい ＝ 静かだ",
+            "connection": "Tính từ い / な・おとなしい ＝ しずかだ",
+            "meaning": "Trầm tính",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "思いがけない ＝ 意外だ",
+            "connection": "Tính từ い / な・おもいがけない ＝ いがいだ",
+            "meaning": "Không ngờ tới, ngoài dự đoán",
+            "note": "Slide gốc ghi nhầm kanji là 「以外だ」, chữ Hán đúng là 「意外だ」.",
+            "example": ""
+          },
+          {
+            "pattern": "くだらない ＝ ばからしい",
+            "connection": "Tính từ đuôi い・くだらない ＝ ばからしい",
+            "meaning": "Vô vị, nhàm chán, vớ vẩn",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "すまない ＝ 申し訳ない",
+            "connection": "Tính từ đuôi い・すまない ＝ もうしわけない",
+            "meaning": "Xin lỗi",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "フレッシュだ ＝ 新鮮だ",
+            "connection": "Tính từ đuôi な・フレッシュだ ＝ しんせんだ",
+            "meaning": "Tươi mới",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "またとない ＝ なかなかない",
+            "connection": "Cụm tính từ・またとない ＝ なかなかない",
+            "meaning": "Độc nhất vô nhị, duy nhất, hiếm có khó tìm",
+            "note": "Hay đi với danh từ như 「またとないチャンス」(cơ hội có một không hai).",
+            "example": ""
+          },
+          {
+            "pattern": "もっともだ ＝ その通りだ（当然）",
+            "connection": "Tính từ đuôi な・もっともだ ＝ そのとおりだ（とうぜん）",
+            "meaning": "Hợp lý, đương nhiên",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "改めて ＝ もう一度",
+            "connection": "Phó từ・あらためて ＝ もういちど",
+            "meaning": "Lại lần nữa...",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "次第に ＝ 徐々に",
+            "connection": "Phó từ・しだいに ＝ じょじょに",
+            "meaning": "Dần dần",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "なんとなく ＝ よくわからないが",
+            "connection": "Phó từ・なんとなく ＝ よくわからないが",
+            "meaning": "Không hiểu sao (lại thế), mơ hồ không rõ lý do",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "まもなく ＝ もうすぐ",
+            "connection": "Phó từ・まもなく（間もなく）＝ もうすぐ",
+            "meaning": "Sắp sửa",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "ようやく ＝ やっと",
+            "connection": "Phó từ・ようやく ＝ やっと",
+            "meaning": "Cuối cùng thì...",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "案の定 ＝ やっぱり",
+            "connection": "Phó từ・あんのじょう ＝ やっぱり",
+            "meaning": "Đúng như dự tính",
+            "note": "Thường dùng với kết quả không mong muốn đúng như đã lo ngại.",
+            "example": ""
+          },
+          {
+            "pattern": "依然 ＝ まだ",
+            "connection": "Phó từ・いぜん ＝ まだ",
+            "meaning": "Như cũ, vẫn vậy",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "欠かせない ＝ ないと困る",
+            "connection": "Động từ khả năng phủ định・かかせない ＝ ないとこまる",
+            "meaning": "Không thể thiếu",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "くるんで ＝ つつんで",
+            "connection": "Động từ (thể て)・くるんで（包んで）＝ つつんで（包んで）",
+            "meaning": "Bao, bọc lại",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "指図する ＝ 命令する",
+            "connection": "Động từ・さしずする ＝ めいれいする",
+            "meaning": "Chỉ dẫn, đưa ra mệnh lệnh",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "仕事に取り掛かる ＝ 仕事を始める",
+            "connection": "Cụm động từ・しごとにとりかかる ＝ しごとをはじめる",
+            "meaning": "Bắt tay vào việc",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "人柄 ＝ 性格",
+            "connection": "Danh từ・ひとがら ＝ せいかく",
+            "meaning": "Bản chất, tính cách (con người)",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "最寄りの ＝ 一番近い",
+            "connection": "Cụm định ngữ・もよりの ＝ いちばんちかい",
+            "meaning": "Nơi gần nhất",
+            "note": "Hay dùng trong 「最寄りの駅」(nhà ga gần nhất).",
+            "example": ""
+          },
+          {
+            "pattern": "レンタルして ＝ 借りて",
+            "connection": "Động từ (thể て)・レンタルして ＝ かりて",
+            "meaning": "Đi mượn, thuê",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "いじる ＝ さわる",
+            "connection": "Động từ・いじる ＝ さわる（触る）",
+            "meaning": "Sờ, chạm vào (tóc, đồ vật...)",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "終日 ＝ 一日中",
+            "connection": "Danh từ / Phó từ・しゅうじつ ＝ いちにちじゅう",
+            "meaning": "Cả ngày",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "真剣に ＝ 真面目に",
+            "connection": "Phó từ・しんけんに ＝ まじめに",
+            "meaning": "Nghiêm túc",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "まれだ ＝ あまりない",
+            "connection": "Tính từ đuôi な・まれだ（稀だ）＝ あまりない",
+            "meaning": "Hiếm, ít có",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "かかりつけの ＝ いつもいく",
+            "connection": "Cụm định ngữ・かかりつけの ＝ いつもいく（いつも行く）",
+            "meaning": "Nơi mình thường đến (bác sĩ riêng, phòng khám của gia đình)",
+            "note": "Thường đi với 医者 / 病院 (bác sĩ/bệnh viện quen hay khám).",
+            "example": ""
+          },
+          {
+            "pattern": "定める ＝ 決める",
+            "connection": "Động từ・さだめる ＝ きめる",
+            "meaning": "Quyết định, xác định, quy định",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "同情した ＝ かわいそうだと思った",
+            "connection": "Động từ (quá khứ)・どうじょうした ＝ かわいそうだとおもった",
+            "meaning": "Đồng cảm, thương cảm",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "動揺した ＝ 不安になった",
+            "connection": "Động từ (quá khứ)・どうようした ＝ ふあんになった",
+            "meaning": "Bất an, dao động",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "引き返す ＝ 戻った",
+            "connection": "Động từ・ひきかえす ＝ もどった（戻る）",
+            "meaning": "Quay trở lại (chỗ ban đầu)",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "物騒になる ＝ 安全じゃない",
+            "connection": "Cụm tính từ な・ぶっそうになる ＝ あんぜんじゃない",
+            "meaning": "Loạn lạc, bất ổn định, mất an ninh",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "一転する ＝ すっかり変わった",
+            "connection": "Động từ・いってんする ＝ すっかりかわった",
+            "meaning": "Thay đổi, xoay 180 độ",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "うつむく ＝ 下を向く",
+            "connection": "Động từ・うつむく（俯く）＝ したをむく",
+            "meaning": "Cúi đầu (xấu hổ, buồn bã)",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "くどい ＝ しつこい",
+            "connection": "Tính từ đuôi い・くどい ＝ しつこい",
+            "meaning": "Dai dẳng, lằng nhằng, lặp đi lặp lại gây chán",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "じたばたしても ＝ 慌てても",
+            "connection": "Động từ (thể ても)・じたばたしても ＝ あわてても",
+            "meaning": "Loay hoay, hoảng hốt, luống cuống",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "テクニック ＝ 技術",
+            "connection": "Danh từ・テクニック ＝ ぎじゅつ",
+            "meaning": "Kỹ thuật",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "当分 ＝ しばらく",
+            "connection": "Phó từ・とうぶん ＝ しばらく",
+            "meaning": "Một chốc, một lát, một thời gian (chưa sử dụng tới)",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "用心した ＝ 気を付けた",
+            "connection": "Động từ (quá khứ)・ようじんした ＝ きをつけた",
+            "meaning": "Cẩn thận, chú ý, cảnh giác",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "誤り ＝ 間違っているところ",
+            "connection": "Danh từ・あやまり ＝ まちがっているところ",
+            "meaning": "Nhầm lẫn, lỗi sai",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "臆病 ＝ 何でも怖がる",
+            "connection": "Tính từ な / Danh từ・おくびょう ＝ なんでもこわがる",
+            "meaning": "Nhút nhát, bẽn lẽn, nhát gan",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "過剰な ＝ 多すぎる",
+            "connection": "Tính từ đuôi な・かじょうな ＝ おおすぎる",
+            "meaning": "Dư thừa quá mức",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "とっくに ＝ ずっとまえに",
+            "connection": "Phó từ・とっくに ＝ ずっとまえに（ずっと前に）",
+            "meaning": "Đã lâu rồi",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "不平 ＝ 文句",
+            "connection": "Danh từ・ふへい ＝ もんく",
+            "meaning": "Bất bình, phàn nàn",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "むかつく ＝ 怒る",
+            "connection": "Động từ・むかつく ＝ おこる",
+            "meaning": "Nổi giận, khó chịu, tức tối",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "息抜きした ＝ 休んだ",
+            "connection": "Động từ (quá khứ)・いきぬきした ＝ やすんだ",
+            "meaning": "Xả hơi, nghỉ ngơi xả stress",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "じかに ＝ 直接",
+            "connection": "Phó từ・じかに（直に）＝ ちょくせつ",
+            "meaning": "Trực tiếp làm V",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "たびたび ＝ 何度も",
+            "connection": "Phó từ・たびたび（度々）＝ なんども",
+            "meaning": "Thường xuyên, nhiều lần",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "ついていた ＝ 運がよかった",
+            "connection": "Động từ (quá khứ)・ついていた ＝ うんがよかった",
+            "meaning": "May mắn",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "卑怯な ＝ ずるい",
+            "connection": "Tính từ な / い・ひきょうな ＝ ずるい",
+            "meaning": "Khôn lỏi, xảo quyệt, hèn hạ",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "愉快な人 ＝ 面白い人",
+            "connection": "Cụm danh từ・ゆかいなひと ＝ おもしろいひと",
+            "meaning": "Người vui tính, vui vẻ",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "かつて ＝ 以前",
+            "connection": "Phó từ・かつて ＝ いぜん",
+            "meaning": "Trước đây",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "ささやく ＝ 小声で話す",
+            "connection": "Động từ・ささやく（囁く）＝ こごえではなす",
+            "meaning": "Thì thầm",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "収納する ＝ しまう",
+            "connection": "Động từ・しゅうのうする ＝ しまう",
+            "meaning": "Thu dọn, cất dọn",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "明らかな ＝ はっきりした",
+            "connection": "Tính từ đuôi な・あきらかな ＝ はっきりした",
+            "meaning": "Rõ ràng",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "お勘定は済ませました ＝ お金は払いました",
+            "connection": "Câu giao tiếp・おかんじょうはすませました ＝ おかねははらいました",
+            "meaning": "Thanh toán xong xuôi",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "買いしめる ＝ 全部買う",
+            "connection": "Động từ・かいしめる（買い占める）＝ ぜんぶかう",
+            "meaning": "Mua hết, mua sạch (để tích trữ, đầu tư...)",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "間際 ＝ 直前",
+            "connection": "Danh từ・まぎわ ＝ ちょくぜん",
+            "meaning": "Ngay trước khi (xuất phát...)",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "およそ ＝ だいたい",
+            "connection": "Phó từ・およそ ＝ だいたい（大体）",
+            "meaning": "Đại khái, khoảng chừng",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "山のふもと ＝ 山の下の方",
+            "connection": "Cụm danh từ・やまのふもと（山の麓）＝ やまのしたのほう",
+            "meaning": "Chân núi",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "過ち ＝ 正しくない",
+            "connection": "Danh từ・あやまち ＝ ただしくない",
+            "meaning": "Sai lầm",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "かさかさしている ＝ 乾燥している",
+            "connection": "Động từ・かさかさしている ＝ かんそうしている",
+            "meaning": "Khô không khốc",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "じっと ＝ 動かないで",
+            "connection": "Phó từ・じっと ＝ うごかないで",
+            "meaning": "Đứng im, không di chuyển",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "相当 ＝ かなり",
+            "connection": "Phó từ・そうとう ＝ かなり",
+            "meaning": "Khá là / tương đối",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "追加する ＝ 足す",
+            "connection": "Động từ・ついかする ＝ たす",
+            "meaning": "Order thêm, lấy thêm, bổ sung thêm",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "日中 ＝ 昼間",
+            "connection": "Danh từ・にっちゅう ＝ ひるま",
+            "meaning": "Ban ngày",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "くたくただ ＝ ひどく疲れた",
+            "connection": "Tính từ đuôi な・くたくただ ＝ ひどくつかれた",
+            "meaning": "Mệt phờ phạc",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "慎重に ＝ 十分注意して",
+            "connection": "Phó từ・しんちょうに ＝ じゅうぶんちゅういして",
+            "meaning": "Thận trọng, cẩn thận",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "ブーム ＝ 流行",
+            "connection": "Danh từ・ブーム ＝ りゅうこう",
+            "meaning": "Trào lưu, bùng nổ",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "見解 ＝ 考え方",
+            "connection": "Danh từ・けんかい ＝ かんがえかた",
+            "meaning": "Quan điểm, suy nghĩ",
+            "note": "Slide gốc ghi 「見解な」, thực tế 見解 là danh từ.",
+            "example": ""
+          },
+          {
+            "pattern": "ゆずる ＝ あげる／売る",
+            "connection": "Động từ・ゆずる（譲る）＝ あげる／うる",
+            "meaning": "Nhường, cho / nhượng, bán rẻ lại",
+            "note": "",
+            "example": ""
+          },
+          {
+            "pattern": "ぶかぶかだ ＝ とても大きい",
+            "connection": "Tính từ đuôi な・ぶかぶかだ ＝ とてもおおきい",
+            "meaning": "Rộng thùng thình",
+            "note": "Thường dùng để tả quần áo, giày dép rộng quá cỡ.",
+            "example": ""
+          }
+        ]
+      },
+      {
+        "groupTitle": "Phần 2B: Từ đồng nghĩa N2 Ứng dụng trong câu (Slide 1–5)",
+        "color": "#047857",
+        "items": [
+          {
+            "pattern": "とりあえず ＝ いちおう",
+            "connection": "Phó từ・とりあえず ＝ いちおう（一応）",
+            "meaning": "Tạm thời, trước mắt",
+            "note": "Các đáp án nhiễu trên slide: ちゃんと, そのうち, 至急.",
+            "example": "この件はとりあえず課長に報告しましょう。(Vụ việc này trước mắt hãy báo cáo cho trưởng phòng đã.)"
+          },
+          {
+            "pattern": "つりあい ＝ バランス",
+            "connection": "Danh từ・つりあい（釣り合い）＝ バランス",
+            "meaning": "Mối quan hệ giữa 2 cái – cân bằng thu chi",
+            "note": "Các đáp án nhiễu trên slide: データ, スケール, タイミング.",
+            "example": "今月は収入と支出のつりあいがとれない。(Tháng này thu nhập và chi tiêu không cân bằng được.)"
+          },
+          {
+            "pattern": "衝突した ＝ ぶつかった",
+            "connection": "Động từ・しょうとつした ＝ ぶつかった",
+            "meaning": "Va chạm, xung đột",
+            "note": "Các đáp án nhiễu trên slide: けがをした, すべった, 落とした.",
+            "example": "たぶん衝突したときにこわれたと思います。(Có lẽ nó đã bị hỏng lúc va chạm.)"
+          },
+          {
+            "pattern": "たびたび ＝ 何度も",
+            "connection": "Phó từ・たびたび（度々）＝ なんども",
+            "meaning": "Thường xuyên, liên tục",
+            "note": "Các đáp án nhiễu trên slide: たまに, いつも, どうしても.",
+            "example": "会社に行くときたびたび電車が遅れて困る。(Khi đi làm tàu điện thường xuyên bị trễ nên thật phiền.)"
+          },
+          {
+            "pattern": "かつて ＝ 以前",
+            "connection": "Phó từ・かつて ＝ いぜん",
+            "meaning": "Ngày trước, trước đây",
+            "note": "Các đáp án nhiễu trên slide: 一度, 一応, 以後.",
+            "example": "このあたりにはかつて大きな湖があったそうだ。(Nghe nói khu vực này trước đây từng có một cái hồ lớn.)"
+          },
+          {
+            "pattern": "テンポ ＝ 速さ",
+            "connection": "Danh từ・テンポ ＝ はやさ",
+            "meaning": "Nhịp, tốc độ",
+            "note": "Các đáp án nhiễu trên slide: 高さ, 意味, 流れ.",
+            "example": "曲のテンポに合わせて踊るのはむずかしい。(Nhảy khớp với nhịp của bản nhạc thật khó.)"
+          },
+          {
+            "pattern": "用心 ＝ 警戒",
+            "connection": "Danh từ / する・ようじん ＝ けいかい",
+            "meaning": "Để ý, lưu tâm, cảnh giác",
+            "note": "Các đáp án nhiễu trên slide: 感謝, 配慮, 遠慮.",
+            "example": "あの人には用心したほうがいいと思います。(Tôi nghĩ nên cảnh giác với người đó thì hơn.)"
+          },
+          {
+            "pattern": "たちまち ＝ すぐに",
+            "connection": "Phó từ・たちまち ＝ すぐに",
+            "meaning": "Ngay lập tức",
+            "note": "Các đáp án nhiễu trên slide: だんだん, しばらく, 一気に.",
+            "example": "先生が教室を出るとたちまちうるさくなった。(Giáo viên vừa ra khỏi lớp là ngay lập tức trở nên ồn ào.)"
+          },
+          {
+            "pattern": "依然として ＝ かわりなく",
+            "connection": "Phó từ・いぜんとして ＝ かわりなく（変わりなく）",
+            "meaning": "Vẫn như cũ, như trước đây",
+            "note": "Các đáp án nhiễu trên slide: まちがいなく, 予想どおり, 思いがけず.",
+            "example": "台風は依然としてゆっくり北に進んでいる。(Cơn bão vẫn như cũ đang từ từ tiến về phía bắc.)"
+          },
+          {
+            "pattern": "無口 ＝ 話をしないほう",
+            "connection": "Tính từ な / Danh từ・むくち ＝ はなしをしないほう",
+            "meaning": "Ít nói",
+            "note": "Các đáp án nhiễu trên slide: 友だちが少ないほう, まじめなほう, 食べないほう.",
+            "example": "弟は子供のころから無口だった。(Em trai tôi từ hồi nhỏ đã ít nói.)"
+          },
+          {
+            "pattern": "みずから ＝ 自分で",
+            "connection": "Phó từ・みずから（自ら）＝ じぶんで",
+            "meaning": "Tự mình",
+            "note": "Các đáp án nhiễu trên slide: やがて, 結局, 友人と.",
+            "example": "彼は会社につとめていたが、みずから留学する道を選んだ。(Anh ấy vốn đang làm việc ở công ty, nhưng đã tự mình chọn con đường đi du học.)"
+          },
+          {
+            "pattern": "あいまいな ＝ はっきりしない",
+            "connection": "Tính từ đuôi な・あいまいな（曖昧な）＝ はっきりしない",
+            "meaning": "Mơ hồ, không rõ ràng",
+            "note": "Các đáp án nhiễu trên slide: 元気がない, 簡単な, 真剣な.",
+            "example": "さっき課長に聞いたらあいまいな返事だった。(Vừa nãy hỏi trưởng phòng thì nhận được câu trả lời mơ hồ.)"
+          },
+          {
+            "pattern": "かさかさする ＝ 乾く",
+            "connection": "Động từ・かさかさする ＝ かわく",
+            "meaning": "Khô (da)",
+            "note": "Các đáp án nhiễu trên slide: 赤くなる, はれる, 痛む.",
+            "example": "冬は顔がかさかさするのでクリームをぬります。(Mùa đông mặt bị khô nên tôi bôi kem dưỡng.)"
+          },
+          {
+            "pattern": "うなずいた ＝ 受け入れた",
+            "connection": "Động từ (quá khứ)・うなずいた（頷いた）＝ うけいれた",
+            "meaning": "Gật đầu đồng ý, chấp thuận",
+            "note": "Các đáp án nhiễu trên slide: 興味を持った, びっくりした, 断った.",
+            "example": "僕の提案を聞いて、彼女はうなずいた。(Nghe đề xuất của tôi, cô ấy đã gật đầu chấp thuận.)"
+          },
+          {
+            "pattern": "ただちに ＝ すぐに",
+            "connection": "Phó từ・ただちに（直ちに）＝ すぐに",
+            "meaning": "Ngay lập tức",
+            "note": "Các đáp án nhiễu trên slide: たちまち, 徐々に, 今にも. ただちに nhấn mạnh lập tức hành động ngay sau điều kiện.",
+            "example": "連絡があればただちに出発できるように準備した。(Tôi đã chuẩn bị để hễ có liên lạc là có thể xuất phát ngay lập tức.)"
+          },
+          {
+            "pattern": "うつむいて ＝ 下を向いて",
+            "connection": "Động từ (thể て)・うつむいて（俯いて）＝ したをむいて",
+            "meaning": "Cúi gằm xuống",
+            "note": "Các đáp án nhiễu trên slide: 上を向いて, 笑って, 泣いて.",
+            "example": "その子供は何も言わないでずっとうつむいていました。(Đứa trẻ đó chẳng nói gì mà cứ cúi gằm xuống mãi.)"
+          },
+          {
+            "pattern": "あらかじめ ＝ 先に",
+            "connection": "Phó từ・あらかじめ（予め）＝ さきに",
+            "meaning": "Làm trước, làm sẵn",
+            "note": "Các đáp án nhiễu trên slide: もう一度, 念のため, 後で.",
+            "example": "私があらかじめ確認しておきます。(Tôi sẽ xác nhận trước.)"
+          },
+          {
+            "pattern": "ちぢむ ＝ 小さくなる",
+            "connection": "Động từ・ちぢむ（縮む）＝ ちいさくなる",
+            "meaning": "Co lại, bé lại",
+            "note": "Các đáp án nhiễu trên slide: 固くなる, 柔らかくなる, 大きくなる.",
+            "example": "水分がなくなるとちぢむ性質があります。(Có tính chất co nhỏ lại khi mất độ ẩm.)"
+          },
+          {
+            "pattern": "さわがれている ＝ 話題になっている",
+            "connection": "Động từ (bị động)・さわがれている（騒がれている）＝ わだいになっている",
+            "meaning": "Bị làm ầm lên, trở thành chủ đề bàn tán",
+            "note": "Các đáp án nhiễu trên slide: 人気が出ている, 嫌われている, お金をもうけている.",
+            "example": "あのタレントは、最近マスコミでずいぶんさわがれている。(Nghệ sĩ đó dạo gần đây bị truyền thông làm ầm lên rất nhiều.)"
+          },
+          {
+            "pattern": "生意気な ＝ 遠慮をしらない",
+            "connection": "Tính từ đuôi な・なまいきな ＝ えんりょをしらない",
+            "meaning": "Xấc xược, trơ tráo",
+            "note": "Các đáp án nhiễu trên slide: 人より頭がいい, どうしようもない, もったいない.",
+            "example": "中村さんは素直だと言われるが、実は生意気な人だ。(Anh Nakamura được nói là ngoan ngoãn, nhưng thực ra là người xấc xược.)"
+          }
         ]
       }
     ]

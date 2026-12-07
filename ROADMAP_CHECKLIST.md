@@ -34,15 +34,15 @@
 
 ---
 
-## 🖼️ GIAI ĐOẠN 3 (P3): Số hóa 5 bộ Slide / Ảnh bài giảng trong `BÍ KÍP LUYỆN ĐỀ N2`
+## ✅ GIAI ĐOẠN 3 (P3): Số hóa 5 bộ Slide / Ảnh bài giảng trong `BÍ KÍP LUYỆN ĐỀ N2` *(Hoàn thành 5/5)*
 
 | Mã | Trạng thái | Công việc | Nguồn trên ổ `G:` |
 | :---: | :---: | :--- | :--- |
-| **P3-01** | ☐ | Số hóa bộ ảnh **Tips Đọc Hiểu** vào Cẩm nang | `TIPS ĐỌC HIỂU\` (11 ảnh) |
-| **P3-02** | ☐ | Số hóa bộ ảnh **Tips Làm Bài Dấu Sao ★** vào Cẩm nang | `HÁI SAO\Tips làm bài sao\` & `DẤU SAO\` (21 ảnh) |
-| **P3-03** | ☐ | Số hóa bộ slide **Tiền tố – Hậu tố cần ghi nhớ** | `TIỀN TỐ - HẬU TỐ\1–4\` & `Tiền tố nhất định cần ghi nhớ (2)\` (86 ảnh) |
-| **P3-04** | ☐ | Số hóa bộ slide **Từ đồng nghĩa N2 & Ứng dụng** | `Từ đồng nghĩa\` + `Từ đồng nghĩa N2 (1)\` + `ỨNG DỤNG\` (59 ảnh) |
-| **P3-05** | ☐ | Số hóa bộ slide **Động từ phức** | `KỸ NĂNG TỔNG HỢP\ĐỘNG TỪ PHỨC\` (4 slides) |
+| **P3-01** | ☑ | ~~Số hóa bộ ảnh **Tips Đọc Hiểu** vào Cẩm nang~~ *(11 mục / 49 điểm → `cs_tips_doc_hieu`)* | `TIPS ĐỌC HIỂU\` (11 ảnh) |
+| **P3-02** | ☑ | ~~Số hóa bộ ảnh **Tips Làm Bài Dấu Sao ★** vào Cẩm nang~~ *(10 mục / 57 quy tắc → `cs_tips_dau_sao`)* | `HÁI SAO\Tips làm bài sao\` & `DẤU SAO\` (16 ảnh duy nhất) |
+| **P3-03** | ☑ | ~~Số hóa bộ slide **Tiền tố – Hậu tố cần ghi nhớ**~~ *(109 tiền/hậu tố / 9 nhóm → `cs_tien_to_hau_to`)* | `TIỀN TỐ - HẬU TỐ\1–4\` & `Tiền tố nhất định cần ghi nhớ (2)\` (86 ảnh) |
+| **P3-04** | ☑ | ~~Số hóa bộ slide **Từ đồng nghĩa N2 & Ứng dụng**~~ *(200 cặp từ / 5 nhóm → `cs_tu_dong_nghia_slide`)* | `Từ đồng nghĩa\` + `Từ đồng nghĩa N2 (1)\` + `ỨNG DỤNG\` (59 ảnh) |
+| **P3-05** | ☑ | ~~Số hóa bộ slide **Động từ phức**~~ *(+54 động từ phức theo 16 tiền tố → gộp vào `cs_dong_tu_phuc`)* | `KỸ NĂNG TỔNG HỢP\ĐỘNG TỪ PHỨC\` (4 slides) |
 
 ---
 

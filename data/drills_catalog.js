@@ -179,8 +179,8 @@ window.JLPT_CHEATSHEETS = [
   },
   {
     "id": "cs_dong_tu_phuc",
-    "title": "Sổ Tay Lý Thuyết Động Từ Phức N2 – N3 (22 Trang)",
-    "subtitle": "10 quy tắc hậu tố V2 cốt lõi & 162 động từ phức trọng điểm (～込む, ～出す, ～切る, ～直す, 受け～, 取り～...)",
+    "title": "Sổ Tay Lý Thuyết Động Từ Phức N2 – N3 (22 Trang + 4 Slide)",
+    "subtitle": "10 quy tắc hậu tố V2 cốt lõi & 216 động từ phức trọng điểm (～込む, ～出す, ～切る, 受け～, 取り～, 見～...)",
     "icon": "fa-puzzle-piece",
     "color": "#0ea5e9"
   },
@@ -190,5 +190,33 @@ window.JLPT_CHEATSHEETS = [
     "subtitle": "3 sơ đồ chuẩn (ビジネスレター, お知らせ文, 募集広告), bộ từ khóa chốt ý chính & bẫy chú thích ※/★",
     "icon": "fa-envelope-open-text",
     "color": "#f97316"
+  },
+  {
+    "id": "cs_tips_doc_hieu",
+    "title": "Tips & Chiến Thuật Đọc Hiểu N2 (11 Slide Gốc)",
+    "subtitle": "11 chủ điểm mẹo đọc lướt, từ nối chuyển ý, tìm ý tác giả & tránh bẫy Đọc hiểu JLPT N2 (49 lưu ý thực chiến)",
+    "icon": "fa-lightbulb",
+    "color": "#059669"
+  },
+  {
+    "id": "cs_tips_dau_sao",
+    "title": "Bí Kíp & Tips Hái Sao ★ Mondai 8 (16 Slide Gốc)",
+    "subtitle": "10 bộ quy tắc ghép cụm từ, cặp phó từ, bẫy Nを/Vて & bổ nghĩa danh từ (57 quy tắc chốt hạ dấu sao ★)",
+    "icon": "fa-magic",
+    "color": "#8b5cf6"
+  },
+  {
+    "id": "cs_tien_to_hau_to",
+    "title": "Sổ Tay Tiền Tố – Hậu Tố N2 Cần Ghi Nhớ (86 Slide Gốc)",
+    "subtitle": "109 tiền tố & hậu tố thông dụng + khó trong JLPT N2 (9 nhóm đầy đủ cách ghép, sắc thái & từ ví dụ)",
+    "icon": "fa-tags",
+    "color": "#0284c7"
+  },
+  {
+    "id": "cs_tu_dong_nghia_slide",
+    "title": "Sổ Tay Từ Đồng Nghĩa N2 & Ứng Dụng (59 Slide Gốc)",
+    "subtitle": "200 cặp từ đồng nghĩa trọng điểm Mondai 5 (5 nhóm chuyên sâu + ứng dụng thực tế trong câu)",
+    "icon": "fa-exchange-alt",
+    "color": "#10b981"
   }
 ];
