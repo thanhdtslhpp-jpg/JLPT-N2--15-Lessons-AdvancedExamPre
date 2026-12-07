@@ -181,6 +181,45 @@ window.JLPT_DRILLS = [
       "totalQuestions": 102,
       "type": "full_exam"
     }
+  },
+  {
+    "id": "de_that_2019_12",
+    "title": "Đề Thi Thật JLPT N2 — Tháng 12/2019 (Full 4 Kỹ Năng)",
+    "badge": "Đề Thật 12/2019",
+    "badgeColor": "#be123c",
+    "description": "Trọn bộ Đề Thi Thật JLPT N2 Tháng 12/2019 (102 câu: 30 Từ vựng, 22 Ngữ pháp & Dấu sao, 20 Đọc hiểu giải thích đủ 4 đáp án, 30 Nghe hiểu cắt từng câu kèm Script Nhật-Việt).",
+    "ready": true,
+    "file": "data/de_that_2019_12.js",
+    "stats": {
+      "totalQuestions": 102,
+      "type": "full_exam"
+    }
+  },
+  {
+    "id": "de_that_2019_07",
+    "title": "Đề Thi Thật JLPT N2 — Tháng 07/2019 (Full 4 Kỹ Năng)",
+    "badge": "Đề Thật 07/2019",
+    "badgeColor": "#9f1239",
+    "description": "Trọn bộ Đề Thi Thật JLPT N2 Tháng 07/2019 (103 câu: 30 Từ vựng, 22 Ngữ pháp & Dấu sao, 21 Đọc hiểu giải thích đủ 4 đáp án, 30 Nghe hiểu cắt từng câu kèm Script Nhật-Việt).",
+    "ready": true,
+    "file": "data/de_that_2019_07.js",
+    "stats": {
+      "totalQuestions": 103,
+      "type": "full_exam"
+    }
+  },
+  {
+    "id": "de_that_2018_12",
+    "title": "Đề Thi Thật JLPT N2 — Tháng 12/2018 (Full 4 Kỹ Năng)",
+    "badge": "Đề Thật 12/2018",
+    "badgeColor": "#881337",
+    "description": "Trọn bộ Đề Thi Thật JLPT N2 Tháng 12/2018 (103 câu: 30 Từ vựng, 22 Ngữ pháp & Dấu sao, 21 Đọc hiểu giải thích đủ 4 đáp án, 30 Nghe hiểu cắt từng câu kèm Script Nhật-Việt).",
+    "ready": true,
+    "file": "data/de_that_2018_12.js",
+    "stats": {
+      "totalQuestions": 103,
+      "type": "full_exam"
+    }
   }
 ];
 
