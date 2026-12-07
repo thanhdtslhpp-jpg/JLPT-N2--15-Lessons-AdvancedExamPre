@@ -12,13 +12,13 @@
 
 ---
 
-## 🟡 GIAI ĐOẠN 1 (P1): Nâng cấp chất lượng & Dọn dẹp App hiện tại *(Ưu tiên cao)*
+## ✅ GIAI ĐOẠN 1 (P1): Nâng cấp chất lượng & Dọn dẹp App hiện tại *(Hoàn thành 3/3)*
 
 | Mã | Trạng thái | Công việc | Phạm vi / File liên quan |
 | :---: | :---: | :--- | :--- |
-| **P1-01** | ☐ | Nâng cấp 137 câu giải thích ngắn (< 40 ký tự) ở Buổi 15 | `data/buoi_15.js` |
-| **P1-02** | ☐ | Nâng cấp 97 câu giải thích ngắn ở Buổi 8, 10, 11, 14 | `buoi_08` (17), `buoi_10` (28), `buoi_11` (21), `buoi_14` (31) |
-| **P1-03** | ☐ | Dọn key trùng `cs_pho_tu_dac_dinh` & cập nhật bảng tiến độ `AGENTS.md` | `data/cheatsheets_data.js`, `AGENTS.md` |
+| **P1-01** | ☑ | ~~Nâng cấp 137 câu giải thích ngắn (< 40 ký tự) ở Buổi 15~~ *(Đã hoàn thiện đủ 4 phương án)* | `data/buoi_15.js` |
+| **P1-02** | ☑ | ~~Nâng cấp 97 câu giải thích ngắn ở Buổi 8, 10, 11, 14~~ *(Đã hoàn thiện đủ 4 phương án)* | `buoi_08` (17), `buoi_10` (28), `buoi_11` (21), `buoi_14` (31) |
+| **P1-03** | ☑ | ~~Dọn key trùng `cs_pho_tu_dac_dinh` & cập nhật bảng tiến độ `AGENTS.md`~~ *(Đã dọn sạch & đồng bộ)* | `data/cheatsheets_data.js`, `AGENTS.md` |
 
 ---
 

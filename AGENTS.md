@@ -103,23 +103,24 @@
 
 
 
-| Buổi | Thư mục nguồn tại (15 BUỔI) LUYỆN ĐỀ CHUYÊN SÂU\ | File đích tại dự án | Tiến độ Đọc - Viết | Tiến độ Nghe hiểu (Choukai) |
-| :--- | :--- | :--- | :---: | :---: |
-| **Buổi 1** | BUỔI 1 *(Đề T12/2024, Đề 12/2015, Mondai 2, Sougou)* | data/buoi_01.js | ✅ **Hoàn thành** (71 câu) | ✅ **Hoàn thành** (11 câu Audio M1-M2) |
-| **Buổi 2** | BUỔI 2 *(Đề Thi Thật 07/2024, Chokuzen 8, So sánh)* | data/buoi_02.js | ✅ **Hoàn thành** (161 câu) | ✅ **Hoàn thành** (11 câu Audio M1-M2) |
-| **Buổi 3** | BUỔI 3 *(Mondai 6, Hán tự Tiền tố, Super NP, Choukai M2)* | data/buoi_03.js | ✅ **Hoàn thành** (80 câu) | ✅ **Hoàn thành** (6 câu Audio M2) |
-| **Buổi 4** | BUỔI 4 *(Goukaku Moshi, Super NP, Choukai M3 & M4)* | data/buoi_04.js | ✅ **Hoàn thành** (168 câu) | ✅ **Hoàn thành** (17 câu Audio M3-M4) |
-| **Buổi 5** | BUỔI 5 *(Đề T7/2016, Chuyên đề Dấu sao ★, Choukai M2-M3)* | data/buoi_05.js | ✅ **Hoàn thành** (109 câu) | ✅ **Hoàn thành** (10 câu Audio M2-M3) |
-| **Buổi 6** | BUỔI 6 *(Đề 07/2018, Dấu sao ★, Choukai Mondai 1 & 2)* | data/buoi_06.js | ✅ **Hoàn thành** (165 câu) | ✅ **Hoàn thành** (11 câu Audio M1-M2) |
-| **Buổi 7** | BUỔI 7 *(Đề Tổng hợp 합격시グナル, M4, M5, Choukai M1 & 2)* | data/buoi_07.js | ✅ **Hoàn thành** (177 câu) | ✅ **Hoàn thành** (11 câu Audio M1-M2) |
-| **Buổi 8** | BUỔI 8 *(Đề Mô phỏng 2 3A, Super 3, Choukai M1 & 2)* | data/buoi_08.js | ✅ **Hoàn thành** (124 câu) | ✅ **Hoàn thành** (11 câu Audio M1-M2) |
-| **Buổi 9** | BUỔI 9 *(Đề Mô phỏng 4, Phó từ, Shinkanzen, Choukai M1 & 2)* | data/buoi_09.js | ✅ **Hoàn thành** (122 câu) | ✅ **Hoàn thành** (11 câu Audio M1-M2) |
-| **Buổi 10** | BUỔI 10 *(Đề Thi Thật 07/2025, Động từ & Tính từ, Choukai M1 & 2)* | data/buoi_10.js | ✅ **Hoàn thành** (172 câu) | ✅ **Hoàn thành** (11 câu Audio M1-M2) |
-| **Buổi 11** | BUỔI 11 *(Đề Thi Thử Đề 5, Quán dụng ngữ, Choukai M1 & 2)* | data/buoi_11.js | ✅ **Hoàn thành** (179 câu) | ✅ **Hoàn thành** (11 câu Audio M1-M2) |
-| **Buổi 12** | BUỔI 12 *(Đề Thi Thật 07/2021, Đọc hiểu chuyên sâu)* | data/buoi_12.js | ✅ **Hoàn thành** (138 câu) | ✅ **Hoàn thành** (11 câu Audio M1-M2) |
-| **Buổi 13** | BUỔI 13 *(Kính ngữ, Goukaku Moshi Đề 2)* | data/buoi_13.js | ✅ **Hoàn thành** (140 câu) | ✅ **Hoàn thành** (12 câu Audio M1-M2) |
-| **Buổi 14** | BUỔI 14 *(Đề Thi Thử HQ 1, Siêu chuyên đề 10)* | data/buoi_14.js | ✅ **Hoàn thành** (109 câu) | ✅ **Hoàn thành** (11 câu Audio M1-M2) |
-| **Buổi 15** | BUỔI 15 *(Mock Test 3 Kanzen Moshi, Đại tổng ôn)* | data/buoi_15.js | ✅ **Hoàn thành** (110 câu) | ✅ **Hoàn thành** (11 câu Audio M1-M2) |
+| Buổi | Thư mục nguồn tại (15 BUỔI) LUYỆN ĐỀ CHUYÊN SÂU\ | File đích tại dự án | Tiến độ Đọc - Viết | Tiến độ Nghe hiểu (Choukai) | Tổng câu |
+| :--- | :--- | :--- | :---: | :---: | :---: |
+| **Buổi 1** | BUỔI 1 *(Đề T12/2024, Đề 12/2015, Mondai 2, Sougou)* | data/buoi_01.js | ✅ **Hoàn thành** (220 câu) | ✅ **Hoàn thành** (30 câu Audio M1-M5) | **250** |
+| **Buổi 2** | BUỔI 2 *(Đề Thi Thật 07/2024, Chokuzen 8, Mondai 4, So sánh)* | data/buoi_02.js | ✅ **Hoàn thành** (173 câu) | ✅ **Hoàn thành** (30 câu Audio M1-M5) | **203** |
+| **Buổi 3** | BUỔI 3 *(Mondai 6, Hán tự Tiền tố, Super TV-NP, Thư/Mail)* | data/buoi_03.js | ✅ **Hoàn thành** (128 câu) | ✅ **Hoàn thành** (6 câu Audio M2) | **134** |
+| **Buổi 4** | BUỔI 4 *(Đề 12/2023, Goukaku Moshi 1-2, Dấu sao ★, Shin 13)* | data/buoi_04.js | ✅ **Hoàn thành** (190 câu) | ✅ **Hoàn thành** (17 câu Audio M3-M4) | **207** |
+| **Buổi 5** | BUỔI 5 *(Đề T7/2016, GOI Shin 4-5, NP Drill, Dấu sao ★)* | data/buoi_05.js | ✅ **Hoàn thành** (222 câu) | ✅ **Hoàn thành** (42 câu Audio) | **264** |
+| **Buổi 6** | BUỔI 6 *(Đề 07/2018, TV-NP Tổng hợp, Dấu sao ★, Mondai 6)* | data/buoi_06.js | ✅ **Hoàn thành** (219 câu) | ✅ **Hoàn thành** (41 câu Audio) | **260** |
+| **Buổi 7** | BUỔI 7 *(Đề 합격시グナル, Đề T7/2026, M4, M5, NP 2, Đục lỗ)* | data/buoi_07.js | ✅ **Hoàn thành** (252 câu) | ✅ **Hoàn thành** (94 câu Audio M1-M5) | **346** |
+| **Buổi 8** | BUỔI 8 *(3A Moshi 2, Super 3, Đục lỗ 30, TKTT 8, TV-NP 59)* | data/buoi_08.js | ✅ **Hoàn thành** (221 câu) | ✅ **Hoàn thành** (32 câu Audio M1-M5) | **253** |
+| **Buổi 9** | BUỔI 9 *(Đề Tổng, Phó từ, Shinkanzen 1, TV 5, NP 4, Đọc hiểu 4)* | data/buoi_09.js | ✅ **Hoàn thành** (190 câu) | ✅ **Hoàn thành** (32 câu Audio M1-M5) | **222** |
+| **Buổi 10** | BUỔI 10 *(Đề Thi Thật 07/2025, ĐT-TT, Chokuzen 8-9, Riaru 2)* | data/buoi_10.js | ✅ **Hoàn thành** (333 câu) | ✅ **Hoàn thành** (30 câu Audio M1-M5) | **363** |
+| **Buổi 11** | BUỔI 11 *(Đề 5, Danh từ, QDN, NP Hàn, Chokuzen 10, Kanzen/Best 2)* | data/buoi_11.js | ✅ **Hoàn thành** (391 câu) | ✅ **Hoàn thành** (86 câu Audio M1-M5) | **477** |
+| **Buổi 12** | BUỔI 12 *(Đề Thi Thật 07/2021, Mondai 6, NP, TV, So sánh)* | data/buoi_12.js | ✅ **Hoàn thành** (140 câu) | ✅ **Hoàn thành** (30 câu Audio M1-M5) | **170** |
+| **Buổi 13** | BUỔI 13 *(Goukaku Moshi 2, Kính ngữ, Đồng nghĩa, M4, Đọc hiểu)* | data/buoi_13.js | ✅ **Hoàn thành** (143 câu) | ✅ **Hoàn thành** (12 câu Audio M4) | **155** |
+| **Buổi 14** | BUỔI 14 *(Đề HQ 1, HQ 2026 Đề 1-2, TV/NP 10, Đọc hiểu)* | data/buoi_14.js | ✅ **Hoàn thành** (354 câu) | ✅ **Hoàn thành** (41 câu Audio M1-M5) | **395** |
+| **Buổi 15** | BUỔI 15 *(Kanzen Moshi, Đọc hiểu M10-14, Taisaku, Đại tổng ôn)* | data/buoi_15.js | ✅ **Hoàn thành** (396 câu) | ✅ **Hoàn thành** (32 câu Audio M1-M5) | **428** |
+| **Tổng 15 Buổi** | **Toàn bộ 15 Buổi + 8 Bộ Chuyên Đề (`chuyende_*.js`: 928 câu) + 8 Cẩm Nang** | `data/buoi_01..15.js` | **3.724 câu** | **535 câu Audio** | **4.259** *(+928 Chuyên đề = 5.187 câu)* |
 > 🎧 **Tài nguyên Nghe hiểu:** Sử dụng nguồn audio trực tiếp trong từng thư mục buổi hoặc thư mục `LUYỆN TẬP NGHE HIỂU`. Các file audio đều được phân phối về thư mục chuẩn `audio/buoi_XX/`.
 
 
