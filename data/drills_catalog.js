@@ -144,6 +144,58 @@ window.JLPT_DRILLS = [
     }
   },
   {
+    "id": "kho_de_thi_de_02",
+    "title": "Kho Đề Thi N2: Đề Thi Thử Số 2 — JLPTリアル模試 第1回 (75 Câu)",
+    "badge": "Mock Test 75",
+    "badgeColor": "#7c3aed",
+    "description": "Đề thi thử Full Đọc–Viết từ Kho Đề Thi JLPT N2 (32 Từ vựng, 22 Ngữ pháp & Dấu sao ★, 21 Đọc hiểu Mondai 10–14 giải thích đủ 4 đáp án Đúng/Sai).",
+    "ready": true,
+    "file": "data/kho_de_thi_de_02.js",
+    "stats": {
+      "totalQuestions": 75,
+      "type": "full_exam"
+    }
+  },
+  {
+    "id": "sach_doc_hieu_drill",
+    "title": "Sách Đọc Hiểu Drill N2 — Đoản Văn & Trung Văn (22 Câu)",
+    "badge": "Sách Đọc Hiểu",
+    "badgeColor": "#059669",
+    "description": "Tuyển chọn 第1回 & 第2回 từ giáo trình Đọc Hiểu Drill N2 (10 Đoản văn + 12 Trung văn) kèm giải thích chi tiết cả 4 phương án Đúng/Sai.",
+    "ready": true,
+    "file": "data/sach_doc_hieu_drill.js",
+    "stats": {
+      "totalQuestions": 22,
+      "type": "reading"
+    }
+  },
+  {
+    "id": "sach_power_drill_goi",
+    "title": "Sách Power Drill Từ Vựng N2 — Tests 1–3 (54 Câu)",
+    "badge": "Power Drill Goi",
+    "badgeColor": "#2563eb",
+    "description": "Trọn bộ Tests 1–3 từ giáo trình Power Drill Từ Vựng N2 (54 câu phủ đủ 6 dạng Mondai 1–6) kèm dịch câu và phân tích đáp án.",
+    "ready": true,
+    "file": "data/sach_power_drill_goi.js",
+    "stats": {
+      "totalQuestions": 54,
+      "type": "vocab"
+    }
+  },
+  {
+    "id": "sach_power_drill_bunpou",
+    "title": "Sách Power Drill Ngữ Pháp N2 — Tests 1–5 (85 Câu)",
+    "badge": "Power Drill NP",
+    "badgeColor": "#9333ea",
+    "description": "Trọn bộ 第1回–第5回 từ giáo trình Power Drill Ngữ Pháp N2 (50 câu Mondai 7, 20 câu Dấu sao ★ Mondai 8, 15 câu Đục lỗ Mondai 9).",
+    "ready": true,
+    "file": "data/sach_power_drill_bunpou.js",
+    "stats": {
+      "totalQuestions": 85,
+      "type": "grammar"
+    }
+  },
+  {
     "id": "de_that_2025_12",
     "title": "Đề Thi Thật JLPT N2 — Tháng 12/2025 (Full 4 Kỹ Năng)",
     "badge": "Đề Thật 12/2025",

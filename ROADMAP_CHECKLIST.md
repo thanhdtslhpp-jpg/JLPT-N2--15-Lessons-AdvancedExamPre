@@ -46,12 +46,12 @@
 
 ---
 
-## 🚀 GIAI ĐOẠN 4 (P4): Mở rộng 5 kho tài liệu & sách luyện đề mới trên ổ `G:`
+## ✅ GIAI ĐOẠN 4 (P4): Mở rộng 5 kho tài liệu & sách luyện đề mới trên ổ `G:` *(Hoàn thành 5/5)*
 
 | Mã | Trạng thái | Công việc | Nguồn trên ổ `G:` |
 | :---: | :---: | :--- | :--- |
-| **P4-01** | ☑ | ~~Quét chi tiết & lọc trùng 5 kho mới với 15 Buổi đã làm~~ *(Xem [P4_INVENTORY_REPORT.md](P4_INVENTORY_REPORT.md): 23 đề thật mới + 3 cẩm nang đọc + sách mới)* | 5 kho shortcut mới trên `G:\.shortcut-targets-by-id\` |
+| **P4-01** | ☑ | ~~Quét chi tiết & lọc trùng 5 kho mới với 15 Buổi đã làm~~ *(Xem [P4_INVENTORY_REPORT.md](P4_INVENTORY_REPORT.md))* | 5 kho shortcut mới trên `G:\.shortcut-targets-by-id\` |
 | **P4-02** | ☑ | ~~Số hóa **Đề Thi Thật Các Năm**~~ *(Hoàn thành 100% trọn bộ 9 đề mới 2018–2026: **915 câu + 270 Audio**; bỏ qua 14 đề cũ 2010–2017 theo yêu cầu)* | `ĐỀ THI THẬT CÁC NĂM` (77 PDF, 32 Audio) |
-| **P4-03** | ☑ | ~~Số hóa kho **Đọc Hiểu – Nghe Hiểu N2**~~ *(3 Cẩm nang mới: Từ nối 68 mục, TKTT 18 điểm, Dịch câu 15 điểm + Chuyên Đề 9 Đọc hiểu & Chuyên Đề 10 Nghe hiểu 63 câu / 58 Audio)* | `ĐỌC HIỂU - NGHE HIỂU N2` (117 PDF, 143 Audio, 18 Ảnh) |
-| **P4-04** | ☐ | Số hóa **Chuyên Đề Bổ Sung** & **Kho Đề Thi JLPT N2** | `CHUYÊN ĐỀ BỔ SUNG` (25 PDF), `KHO ĐỀ THI JLPT N2` (30 PDF) |
-| **P4-05** | ☐ | Số hóa **Các Sách Luyện Đề** & **3 sách Tài liệu bổ trợ** | `CÁC SÁCH LUYỆN ĐỀ` (24 PDF) + `Best Sougou`, `Power Drill`, `Yosou` |
+| **P4-03** | ☑ | ~~Số hóa kho **Đọc Hiểu – Nghe Hiểu N2**~~ *(3 Cẩm nang mới: Từ nối 68 mục, TKTT 18 điểm, Dịch câu 15 điểm + Chuyên Đề 9 Đọc hiểu 29 câu & Chuyên Đề 10 Nghe hiểu 63 câu / 58 Audio)* | `ĐỌC HIỂU - NGHE HIỂU N2` (117 PDF, 143 Audio, 18 Ảnh) |
+| **P4-04** | ☑ | ~~Số hóa **Chuyên Đề Bổ Sung** & **Kho Đề Thi JLPT N2**~~ *(Chuyên Đề 11 Tiền tố–Hậu tố +76 câu, TKTT Mondai 14 +19 câu & Kho Đề Thi Đề 2 Full `JLPTリアル模試 第1回` 75 câu)* | `CHUYÊN ĐỀ BỔ SUNG` (25 PDF), `KHO ĐỀ THI JLPT N2` (30 PDF) |
+| **P4-05** | ☑ | ~~Số hóa **Các Sách Luyện Đề** & **Tài liệu bổ trợ**~~ *(Sách Đọc Hiểu Drill 22 câu, Sách Power Drill Từ Vựng Tests 1–3: 54 câu, Sách Power Drill Ngữ Pháp Tests 1–5: 85 câu)* | `CÁC SÁCH LUYỆN ĐỀ` (24 PDF) + Power Drill / Đọc Hiểu Drill |
