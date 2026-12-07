@@ -129,6 +129,32 @@ window.JLPT_DRILLS = [
       "totalQuestions": 101,
       "type": "full_exam"
     }
+  },
+  {
+    "id": "de_that_2021_12",
+    "title": "Đề Thi Thật JLPT N2 — Tháng 12/2021 (Full 4 Kỹ Năng)",
+    "badge": "Đề Thật 12/2021",
+    "badgeColor": "#b91c1c",
+    "description": "Trọn bộ Đề Thi Thật JLPT N2 Tháng 12/2021 (101 câu: 30 Từ vựng, 21 Ngữ pháp & Dấu sao, 20 Đọc hiểu giải thích đủ 4 đáp án, 30 Nghe hiểu cắt từng câu kèm Script Nhật-Việt).",
+    "ready": true,
+    "file": "data/de_that_2021_12.js",
+    "stats": {
+      "totalQuestions": 101,
+      "type": "full_exam"
+    }
+  },
+  {
+    "id": "de_that_2020_12",
+    "title": "Đề Thi Thật JLPT N2 — Tháng 12/2020 (Full 4 Kỹ Năng)",
+    "badge": "Đề Thật 12/2020",
+    "badgeColor": "#991b1b",
+    "description": "Trọn bộ Đề Thi Thật JLPT N2 Tháng 12/2020 (102 câu: 30 Từ vựng, 21 Ngữ pháp & Dấu sao, 21 Đọc hiểu giải thích đủ 4 đáp án, 30 Nghe hiểu cắt từng câu kèm Script Nhật-Việt).",
+    "ready": true,
+    "file": "data/de_that_2020_12.js",
+    "stats": {
+      "totalQuestions": 102,
+      "type": "full_exam"
+    }
   }
 ];
 
