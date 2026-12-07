@@ -51,7 +51,7 @@
 | Mã | Trạng thái | Công việc | Nguồn trên ổ `G:` |
 | :---: | :---: | :--- | :--- |
 | **P4-01** | ☑ | ~~Quét chi tiết & lọc trùng 5 kho mới với 15 Buổi đã làm~~ *(Xem [P4_INVENTORY_REPORT.md](P4_INVENTORY_REPORT.md): 23 đề thật mới + 3 cẩm nang đọc + sách mới)* | 5 kho shortcut mới trên `G:\.shortcut-targets-by-id\` |
-| **P4-02** | ☐ | Số hóa **Đề Thi Thật Các Năm** (các năm chưa có trên App) | `ĐỀ THI THẬT CÁC NĂM` (77 PDF, 32 Audio) |
+| **P4-02** | 🟡 | Số hóa **Đề Thi Thật Các Năm** *(Đã xong 2/23 đề mới: **`07/2023`** & **`07/2022`** — 202 câu + 60 track Audio; còn 21 đề)* | `ĐỀ THI THẬT CÁC NĂM` (77 PDF, 32 Audio) |
 | **P4-03** | ☐ | Số hóa kho **Đọc Hiểu – Nghe Hiểu N2** | `ĐỌC HIỂU - NGHE HIỂU N2` (117 PDF, 143 Audio, 18 Ảnh) |
 | **P4-04** | ☐ | Số hóa **Chuyên Đề Bổ Sung** & **Kho Đề Thi JLPT N2** | `CHUYÊN ĐỀ BỔ SUNG` (25 PDF), `KHO ĐỀ THI JLPT N2` (30 PDF) |
 | **P4-05** | ☐ | Số hóa **Các Sách Luyện Đề** & **3 sách Tài liệu bổ trợ** | `CÁC SÁCH LUYỆN ĐỀ` (24 PDF) + `Best Sougou`, `Power Drill`, `Yosou` |

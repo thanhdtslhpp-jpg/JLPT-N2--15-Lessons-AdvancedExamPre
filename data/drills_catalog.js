@@ -103,6 +103,32 @@ window.JLPT_DRILLS = [
       "totalQuestions": 160,
       "type": "listening"
     }
+  },
+  {
+    "id": "de_that_2023_07",
+    "title": "Đề Thi Thật JLPT N2 — Tháng 07/2023 (Full 4 Kỹ Năng)",
+    "badge": "Đề Thật 07/2023",
+    "badgeColor": "#dc2626",
+    "description": "Trọn bộ Đề Thi Thật JLPT N2 Tháng 07/2023 (101 câu: 30 Từ vựng, 21 Ngữ pháp & Dấu sao, 20 Đọc hiểu giải thích đủ 4 đáp án, 30 Nghe hiểu cắt từng câu kèm Script Nhật-Việt).",
+    "ready": true,
+    "file": "data/de_that_2023_07.js",
+    "stats": {
+      "totalQuestions": 101,
+      "type": "full_exam"
+    }
+  },
+  {
+    "id": "de_that_2022_07",
+    "title": "Đề Thi Thật JLPT N2 — Tháng 07/2022 (Full 4 Kỹ Năng)",
+    "badge": "Đề Thật 07/2022",
+    "badgeColor": "#e11d48",
+    "description": "Trọn bộ Đề Thi Thật JLPT N2 Tháng 07/2022 (101 câu: 30 Từ vựng, 21 Ngữ pháp & Dấu sao, 20 Đọc hiểu giải thích đủ 4 đáp án, 30 Nghe hiểu cắt từng câu kèm Script Nhật-Việt).",
+    "ready": true,
+    "file": "data/de_that_2022_07.js",
+    "stats": {
+      "totalQuestions": 101,
+      "type": "full_exam"
+    }
   }
 ];
 
