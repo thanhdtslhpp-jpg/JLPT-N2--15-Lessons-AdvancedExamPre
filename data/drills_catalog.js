@@ -105,6 +105,19 @@ window.JLPT_DRILLS = [
     }
   },
   {
+    "id": "de_that_2025_12",
+    "title": "Đề Thi Thật JLPT N2 — Tháng 12/2025 (Full 4 Kỹ Năng)",
+    "badge": "Đề Thật 12/2025",
+    "badgeColor": "#ef4444",
+    "description": "Trọn bộ Đề Thi Thật JLPT N2 Tháng 12/2025 mới nhất (101 câu: 30 Từ vựng, 21 Ngữ pháp & Dấu sao, 20 Đọc hiểu giải thích đủ 4 đáp án, 30 Nghe hiểu cắt từng câu kèm Script Nhật-Việt).",
+    "ready": true,
+    "file": "data/de_that_2025_12.js",
+    "stats": {
+      "totalQuestions": 101,
+      "type": "full_exam"
+    }
+  },
+  {
     "id": "de_that_2023_07",
     "title": "Đề Thi Thật JLPT N2 — Tháng 07/2023 (Full 4 Kỹ Năng)",
     "badge": "Đề Thật 07/2023",
@@ -112,6 +125,19 @@ window.JLPT_DRILLS = [
     "description": "Trọn bộ Đề Thi Thật JLPT N2 Tháng 07/2023 (101 câu: 30 Từ vựng, 21 Ngữ pháp & Dấu sao, 20 Đọc hiểu giải thích đủ 4 đáp án, 30 Nghe hiểu cắt từng câu kèm Script Nhật-Việt).",
     "ready": true,
     "file": "data/de_that_2023_07.js",
+    "stats": {
+      "totalQuestions": 101,
+      "type": "full_exam"
+    }
+  },
+  {
+    "id": "de_that_2022_12",
+    "title": "Đề Thi Thật JLPT N2 — Tháng 12/2022 (Full 4 Kỹ Năng)",
+    "badge": "Đề Thật 12/2022",
+    "badgeColor": "#f43f5e",
+    "description": "Trọn bộ Đề Thi Thật JLPT N2 Tháng 12/2022 (101 câu: 30 Từ vựng, 21 Ngữ pháp & Dấu sao, 20 Đọc hiểu giải thích đủ 4 đáp án, 30 Nghe hiểu cắt từng câu kèm Script Nhật-Việt).",
+    "ready": true,
+    "file": "data/de_that_2022_12.js",
     "stats": {
       "totalQuestions": 101,
       "type": "full_exam"
