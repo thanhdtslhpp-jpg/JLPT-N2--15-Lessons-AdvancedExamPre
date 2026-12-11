@@ -5424,7 +5424,7 @@ class JLPTApp {
           ${q.explanation ? `<div>${q.explanation}</div>` : ""}
           ${translationHTML}
           <div style="margin-top: 0.6rem; display: flex; justify-content: flex-end;">
-            <button class="btn btn-outline" style="font-size: 0.75rem; padding: 0.25rem 0.65rem;" onclick="app.resetQuestion(${q.id})">
+            <button type="button" class="btn btn-outline" style="font-size: 0.75rem; padding: 0.25rem 0.65rem;" onclick="app.resetQuestion(${q.id}, event)">
               <i class="fas fa-redo"></i> Làm lại câu này <kbd class="nav-kbd">R</kbd>
             </button>
           </div>
@@ -5827,7 +5827,7 @@ class JLPTApp {
           ${orderWarningHTML}
           <div>${this.formatStarExplanationHTML(q)}</div>
           <div style="margin-top: 0.6rem; display: flex; justify-content: flex-end;">
-            <button class="btn btn-outline" style="font-size: 0.75rem; padding: 0.25rem 0.65rem;" onclick="app.resetStarQuestion(${q.id})">
+            <button type="button" class="btn btn-outline" style="font-size: 0.75rem; padding: 0.25rem 0.65rem;" onclick="app.resetStarQuestion(${q.id}, event)">
               <i class="fas fa-redo"></i> Xếp lại câu này <kbd class="nav-kbd">R</kbd>
             </button>
           </div>
@@ -5900,7 +5900,7 @@ class JLPTApp {
       </div>
 
       <div style="margin: 0.4rem 0 0.8rem 0; display: flex; gap: 0.5rem; align-items: center;">
-        <button class="btn btn-outline" style="font-size: 0.78rem; padding: 0.3rem 0.65rem;" onclick="app.resetStarQuestion(${q.id})">
+        <button type="button" class="btn btn-outline" style="font-size: 0.78rem; padding: 0.3rem 0.65rem;" onclick="app.resetStarQuestion(${q.id}, event)">
           <i class="fas fa-undo"></i> Xếp lại từ đầu <kbd class="nav-kbd">R</kbd>
         </button>
         ${placedCount > 0 ? `<span style="font-size: 0.78rem; color: var(--text-sub);">Đã xếp: ${placedCount}/4 từ</span>` : ""}
@@ -6140,6 +6140,9 @@ class JLPTApp {
   }
 
   clickStarFragment(qId, fragId) {
+    if (this._recentResetGuard && this._recentResetGuard.qId === qId && Date.now() < this._recentResetGuard.until) {
+      return;
+    }
     const slots = this.getStarSlots(qId);
     const isComplete = slots.every(s => s !== null);
 
@@ -6178,7 +6181,21 @@ class JLPTApp {
     }
   }
 
-  resetStarQuestion(qId) {
+  resetStarQuestion(qId, evt = null) {
+    if (evt) {
+      if (typeof evt.stopPropagation === "function") evt.stopPropagation();
+      if (typeof evt.preventDefault === "function") evt.preventDefault();
+    }
+    if (document.activeElement && typeof document.activeElement.blur === "function") {
+      document.activeElement.blur();
+    }
+
+    const beforeEl = document.getElementById(`q-subitem-${qId}`) || document.getElementById(`q-card-${qId}`);
+    const prevTop = beforeEl ? beforeEl.getBoundingClientRect().top : null;
+
+    this.isProgrammaticScrolling = true;
+    this._recentResetGuard = { qId, until: Date.now() + 240 };
+
     this.starAnswers[qId] = [null, null, null, null];
     delete this.userAnswers[qId];
     this.selectedStarSlot = null;
@@ -6186,7 +6203,7 @@ class JLPTApp {
     this.renderSingleQuestion(qId);
     this.updatePallet();
     if (typeof this.renderFilterTabs === "function") this.renderFilterTabs();
-    this.scrollToQuestionTop(qId);
+    this.stabilizeQuestionAfterReset(qId, prevTop);
   }
 
   // Hỗ trợ cảm ứng kéo thả trên Mobile & Tablet (Touch Drag & Drop)
@@ -6283,10 +6300,18 @@ class JLPTApp {
   }
 
   selectOption(qId, optNum) {
+    // Chống chạm nhầm (ghost tap) ngay sau khi bấm "Làm lại câu này" trên điện thoại
+    if (this._recentResetGuard && this._recentResetGuard.qId === qId && Date.now() < this._recentResetGuard.until) {
+      return;
+    }
+
     // Trong chế độ luyện tập: nếu đã chọn đáp án rồi thì khóa, chỉ được chọn 1 lần (muốn làm lại bấm nút "Làm lại câu này")
     if (this.currentMode === "practice" && this.userAnswers[qId] !== undefined) {
       return;
     }
+
+    const beforeEl = document.getElementById(`q-subitem-${qId}`) || document.getElementById(`q-card-${qId}`);
+    const prevTop = beforeEl ? beforeEl.getBoundingClientRect().top : null;
 
     this.userAnswers[qId] = optNum;
 
@@ -6318,9 +6343,35 @@ class JLPTApp {
     this.updatePallet();
     this.renderFilterTabs();
     this.setActiveQuestion(qId, false);
+
+    // Giữ cố định vị trí câu vừa chọn nếu các câu phía trên cùng đoạn văn có thay đổi chiều cao
+    if (prevTop !== null) {
+      const afterEl = document.getElementById(`q-subitem-${qId}`) || document.getElementById(`q-card-${qId}`);
+      if (afterEl) {
+        const diff = afterEl.getBoundingClientRect().top - prevTop;
+        if (Math.abs(diff) > 1) {
+          const curY = window.pageYOffset || document.documentElement.scrollTop || document.body.scrollTop || 0;
+          window.scrollTo({ top: Math.max(0, Math.round(curY + diff)), behavior: "instant" });
+        }
+      }
+    }
   }
 
-  resetQuestion(qId) {
+  resetQuestion(qId, evt = null) {
+    if (evt) {
+      if (typeof evt.stopPropagation === "function") evt.stopPropagation();
+      if (typeof evt.preventDefault === "function") evt.preventDefault();
+    }
+    if (document.activeElement && typeof document.activeElement.blur === "function") {
+      document.activeElement.blur();
+    }
+
+    const beforeEl = document.getElementById(`q-subitem-${qId}`) || document.getElementById(`q-card-${qId}`);
+    const prevTop = beforeEl ? beforeEl.getBoundingClientRect().top : null;
+
+    this.isProgrammaticScrolling = true;
+    this._recentResetGuard = { qId, until: Date.now() + 240 };
+
     delete this.userAnswers[qId];
     delete this.audioListened[qId];
     delete this.choukaiPeek[qId];
@@ -6341,7 +6392,48 @@ class JLPTApp {
     }
     this.updatePallet();
     if (typeof this.renderFilterTabs === "function") this.renderFilterTabs();
-    this.scrollToQuestionTop(qId);
+    this.stabilizeQuestionAfterReset(qId, prevTop);
+  }
+
+  stabilizeQuestionAfterReset(qId, prevTop = null) {
+    const el = document.getElementById(`q-subitem-${qId}`) || document.getElementById(`q-card-${qId}`);
+    if (!el) {
+      this.isProgrammaticScrolling = false;
+      return;
+    }
+
+    const headerOffset = this.getVisibleHeaderHeight() + 12;
+    const rect = el.getBoundingClientRect();
+    const currentScrollY = window.pageYOffset || document.documentElement.scrollTop || document.body.scrollTop || 0;
+    const viewportH = window.innerHeight || document.documentElement.clientHeight || 800;
+
+    // Nếu phần đầu câu hỏi vốn đã nằm gọn trong tầm nhìn -> ghim nguyên vị trí pixel cũ (0px xê dịch, không nháy)
+    // Nếu người dùng đã cuộn sâu xuống đọc giải thích làm khuất câu hỏi -> đưa ngay câu hỏi về vị trí chuẩn tức thì (instant, không trượt smooth)
+    const wasComfortablyVisible =
+      prevTop !== null &&
+      prevTop >= headerOffset - 8 &&
+      prevTop <= Math.max(headerOffset + 40, viewportH * 0.55);
+
+    let targetY = null;
+    if (wasComfortablyVisible) {
+      const diff = rect.top - prevTop;
+      if (Math.abs(diff) > 1) {
+        targetY = Math.max(0, currentScrollY + diff);
+      }
+    } else {
+      targetY = Math.max(0, currentScrollY + rect.top - headerOffset);
+    }
+
+    if (targetY !== null) {
+      window.scrollTo({ top: Math.round(targetY), behavior: "instant" });
+    }
+
+    this.setActiveQuestion(qId, false);
+
+    clearTimeout(this.programmaticScrollTimer);
+    this.programmaticScrollTimer = setTimeout(() => {
+      this.isProgrammaticScrolling = false;
+    }, 150);
   }
 
   toggleChoukaiPeek(qId) {
@@ -6500,7 +6592,7 @@ class JLPTApp {
   }
 
   scrollToQuestionTop(qId) {
-    this.scrollToQuestion(qId);
+    this.stabilizeQuestionAfterReset(qId, null);
   }
 
   scrollToQuestion(qId, evt = null) {

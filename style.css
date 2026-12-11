@@ -1662,6 +1662,18 @@ body {
 
 
 
+.questions-list,
+.question-card {
+  overflow-anchor: none;
+}
+
+.opt-btn,
+.star-fragment-chip,
+.star-slot,
+.btn {
+  touch-action: manipulation;
+}
+
 .question-card {
 
 
