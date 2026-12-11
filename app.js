@@ -4697,8 +4697,12 @@ class JLPTApp {
   getQuestionPassage(q, allQuestions) {
     const rawOwn = q.passage || q.readingPassage || q.dokkaiPassage;
     const clean = (str) => (str || "").replace(/<[^>]+>/g, "").replace(/\s+/g, "").trim();
+    const isPlaceholderPassage = (str) => {
+      const t = (str || "").trim();
+      return t.length > 0 && t.length < 100 && /^[（(].*(?:参照|tham khảo|xem lại).*[)）]$/i.test(t);
+    };
 
-    if (rawOwn && rawOwn.trim().length > 0) {
+    if (rawOwn && rawOwn.trim().length > 0 && !isPlaceholderPassage(rawOwn)) {
       let sourceId = q.id;
       let isShared = false;
       if (q.mondai >= 9 && allQuestions) {
@@ -4707,7 +4711,7 @@ class JLPTApp {
         for (let i = 0; i < currIdx; i++) {
           const prev = allQuestions[i];
           const prevRaw = prev.passage || prev.readingPassage || prev.dokkaiPassage;
-          if (prev.mondai === q.mondai && prevRaw && clean(prevRaw) === ownClean) {
+          if (prev.mondai === q.mondai && prevRaw && !isPlaceholderPassage(prevRaw) && clean(prevRaw) === ownClean) {
             sourceId = prev.id;
             isShared = true;
             break;
@@ -4723,7 +4727,7 @@ class JLPTApp {
         for (let i = currIdx - 1; i >= 0; i--) {
           const prev = allQuestions[i];
           const prevRaw = prev.passage || prev.readingPassage || prev.dokkaiPassage;
-          if (prev.mondai === q.mondai && prevRaw && prevRaw.trim().length > 0) {
+          if (prev.mondai === q.mondai && prevRaw && prevRaw.trim().length > 0 && !isPlaceholderPassage(prevRaw)) {
             return { passage: prevRaw, isShared: true, sourceId: prev.id };
           }
         }
@@ -4877,8 +4881,13 @@ class JLPTApp {
   formatDokkaiPassage(text) {
     if (!text) return "";
     
-    // If already contains rich html formatting, return directly
-    if (text.includes("dokkai-email-frame") || text.includes("dokkai-notes-box") || text.includes("dokkai-para")) {
+    // If already contains rich html formatting or block-level HTML tags, return directly
+    if (
+      text.includes("dokkai-email-frame") ||
+      text.includes("dokkai-notes-box") ||
+      text.includes("dokkai-para") ||
+      /<(?:div|table|h[1-6]|ul|ol)\b/i.test(text)
+    ) {
       return text;
     }
 
@@ -5127,7 +5136,7 @@ class JLPTApp {
 
     // Audio Choukai player
     let audioHTML = "";
-    const audioUrl = q.audio || q.audioSrc;
+    const audioUrl = q.audio || q.audioSrc || q.audioUrl;
     if (audioUrl) {
       const curSpeed = this.getAudioSpeed(q.id);
       audioHTML = `
@@ -6776,11 +6785,12 @@ class JLPTApp {
 
     const filtered = this.getFilteredQuestions();
     let idx = filtered.findIndex(x => x.id === qId);
-    if (idx === -1) idx = all.findIndex(x => x.id === qId);
+    const useAllFallback = idx === -1;
+    if (useAllFallback) idx = all.findIndex(x => x.id === qId);
 
     const card = document.getElementById(`q-card-${qId}`);
     if (card) {
-      const list = filtered.length > 0 ? filtered : all;
+      const list = (!useAllFallback && filtered.length > 0) ? filtered : all;
       const groupState = !q.isStarQuestion ? this.getPassageGroupState(q, idx, list) : { cardGroupClass: "" };
       card.className = "question-card" + groupState.cardGroupClass + (this.activeQuestionId === q.id ? " active-target" : "");
       if (q.isStarQuestion) {

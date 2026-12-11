@@ -7121,6 +7121,12 @@ body.hide-furigana ruby:hover rt {
 
 }
 
+.dokkai-translation-body .info-doc {
+
+  white-space: normal;
+
+}
+
 
 
 [data-theme="dark"] .dokkai-translation-box {
