@@ -286,8 +286,10 @@ class JLPTApp {
         this.renderFilterTabs();
       }
     }
-    if (this.currentDashboardTab === "drills" && typeof this.renderDrillsDashboard === "function") {
+    if ((this.currentDashboardTab === "drills" || this.currentDashboardTab === "exams") && typeof this.renderDrillsDashboard === "function") {
       this.renderDrillsDashboard();
+    } else if (this.currentDashboardTab === "theory" && typeof this.renderTheoryDashboard === "function") {
+      this.renderTheoryDashboard();
     } else {
       this.renderDashboard();
     }
@@ -1219,8 +1221,8 @@ class JLPTApp {
     this.setHeaderCollapsed(false, false);
     const floatBtn = document.getElementById("btn-floating-pallet");
     if (floatBtn) floatBtn.style.display = "none";
-    if (this.currentDashboardTab === "drills") {
-      this.switchDashboardTab("drills");
+    if (this.currentDashboardTab === "drills" || this.currentDashboardTab === "exams" || this.currentDashboardTab === "theory") {
+      this.switchDashboardTab(this.currentDashboardTab);
     } else {
       this.switchDashboardTab("sessions");
     }
@@ -1517,36 +1519,29 @@ class JLPTApp {
 
   switchDashboardTab(tab) {
     this.currentDashboardTab = tab;
-    const btnSessions = document.getElementById("tab-btn-sessions");
-    const btnDrills = document.getElementById("tab-btn-drills");
-    const paneSessions = document.getElementById("tab-content-sessions");
-    const paneDrills = document.getElementById("tab-content-drills");
+    const tabs = ["sessions", "exams", "drills", "theory"];
+    tabs.forEach(t => {
+      const btn = document.getElementById(`tab-btn-${t}`);
+      const pane = document.getElementById(`tab-content-${t}`);
+      const active = (t === tab);
+      if (btn) btn.classList.toggle("active", active);
+      if (pane) pane.style.display = active ? "block" : "none";
+    });
 
-    if (tab === "drills") {
-      if (btnSessions) btnSessions.classList.remove("active");
-      if (btnDrills) btnDrills.classList.add("active");
-      if (paneSessions) paneSessions.style.display = "none";
-      if (paneDrills) paneDrills.style.display = "block";
+    if (tab === "exams" || tab === "drills") {
       this.renderDrillsDashboard();
+    } else if (tab === "theory") {
+      const filterEl = document.getElementById("theory-filter-input");
+      this.renderTheoryDashboard(filterEl ? filterEl.value : "");
     } else {
-      if (btnSessions) btnSessions.classList.add("active");
-      if (btnDrills) btnDrills.classList.remove("active");
-      if (paneSessions) paneSessions.style.display = "block";
-      if (paneDrills) paneDrills.style.display = "none";
       this.renderDashboard();
     }
   }
 
-  renderDrillsDashboard() {
-    const mobBar = document.getElementById("mobile-bottom-bar");
-    if (mobBar) mobBar.style.display = "none";
-    const drillsGrid = document.getElementById("drills-grid");
-    if (!drillsGrid) return;
-    drillsGrid.innerHTML = "";
-
-    const drills = window.JLPT_DRILLS || [];
-
-    drills.forEach((item) => {
+  renderDrillCardList(container, items, ctaLabel) {
+    if (!container) return;
+    container.innerHTML = "";
+    items.forEach((item) => {
       const hist = this.history[item.id];
       const isDataAvailable = window.JLPT_DATA && !!window.JLPT_DATA[item.id];
       const isReady = item.ready || isDataAvailable;
@@ -1601,7 +1596,7 @@ class JLPTApp {
       } else {
         actionButtons = `
           <button class="btn btn-primary" style="width: 100%; justify-content: center;" onclick="app.loadSession('${item.id}')">
-            ${hist ? '<i class="fas fa-redo"></i> Luyện Lại Chuyên Đề Này' : '<i class="fas fa-bolt"></i> Bắt Đầu Luyện Cấp Tốc'}
+            ${hist ? '<i class="fas fa-redo"></i> Làm Lại Bộ Này' : ctaLabel}
           </button>
         `;
       }
@@ -1619,7 +1614,7 @@ class JLPTApp {
           <p class="session-card-desc">${item.description}</p>
           <div class="session-meta">
             <span>⭐ ${totalQ} câu hỏi</span>
-            <span>⚡ Luyện phản xạ</span>
+            <span>${item.stats && item.stats.type === "full_exam" ? "📝 Full Đề Thi" : "⚡ Luyện phản xạ"}</span>
             ${hist ? `<span>Điểm: <b>${hist.score}/${hist.total}</b> (${Math.round((hist.score/hist.total)*100)}%)</span>` : ""}
           </div>
           ${hasDraft ? `
@@ -1641,38 +1636,68 @@ class JLPTApp {
           ${actionButtons}
         </div>
       `;
-      drillsGrid.appendChild(card);
+      container.appendChild(card);
     });
+  }
 
-    // Render Cheatsheets
+  renderDrillsDashboard() {
+    const mobBar = document.getElementById("mobile-bottom-bar");
+    if (mobBar) mobBar.style.display = "none";
+
+    const allDrills = window.JLPT_DRILLS || [];
+    const examItems = allDrills.filter(it => it.stats && it.stats.type === "full_exam");
+    const drillItems = allDrills.filter(it => !(it.stats && it.stats.type === "full_exam"));
+
+    this.renderDrillCardList(
+      document.getElementById("exams-grid"),
+      examItems,
+      '<i class="fas fa-play-circle"></i> Bắt Đầu Làm Đề'
+    );
+    this.renderDrillCardList(
+      document.getElementById("drills-grid"),
+      drillItems,
+      '<i class="fas fa-bolt"></i> Bắt Đầu Luyện Cấp Tốc'
+    );
+  }
+
+  renderTheoryDashboard(filterQuery = "") {
+    const mobBar = document.getElementById("mobile-bottom-bar");
+    if (mobBar) mobBar.style.display = "none";
     const csGrid = document.getElementById("cheatsheets-grid");
-    if (csGrid) {
-      csGrid.innerHTML = "";
-      const cheatsheets = window.JLPT_CHEATSHEETS || [];
-      cheatsheets.forEach(cs => {
-        const card = document.createElement("div");
-        card.className = "cheatsheet-card";
-        card.style.cursor = "pointer";
-        card.onclick = () => this.openCheatsheet(cs.id);
-        card.innerHTML = `
-          <div class="cheatsheet-icon-box" style="background: ${cs.color || '#6366f1'};">
-            <i class="fas ${cs.icon || 'fa-book'}"></i>
-          </div>
-          <div style="flex: 1;">
-            <div style="font-weight: 700; font-size: 1.05rem; margin-bottom: 0.25rem; color: var(--text-main);">
-              ${cs.title}
-            </div>
-            <div style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.4;">
-              ${cs.subtitle}
-            </div>
-          </div>
-          <div style="color: var(--primary); font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; gap: 0.25rem; align-self: center;">
-            <span>Tra cứu</span> <i class="fas fa-arrow-right"></i>
-          </div>
-        `;
-        csGrid.appendChild(card);
-      });
+    if (!csGrid) return;
+    csGrid.innerHTML = "";
+    const q = (filterQuery || "").trim().toLowerCase();
+    const cheatsheets = (window.JLPT_CHEATSHEETS || []).filter(cs => {
+      if (!q) return true;
+      return (cs.title || "").toLowerCase().includes(q) || (cs.subtitle || "").toLowerCase().includes(q);
+    });
+    if (cheatsheets.length === 0) {
+      csGrid.innerHTML = `<div style="grid-column: 1 / -1; text-align: center; padding: 2.5rem; color: var(--text-muted);">Không tìm thấy cẩm nang nào khớp với "${filterQuery}"</div>`;
+      return;
     }
+    cheatsheets.forEach(cs => {
+      const card = document.createElement("div");
+      card.className = "cheatsheet-card";
+      card.style.cursor = "pointer";
+      card.onclick = () => this.openCheatsheet(cs.id);
+      card.innerHTML = `
+        <div class="cheatsheet-icon-box" style="background: ${cs.color || '#6366f1'};">
+          <i class="fas ${cs.icon || 'fa-book'}"></i>
+        </div>
+        <div style="flex: 1;">
+          <div style="font-weight: 700; font-size: 1.05rem; margin-bottom: 0.25rem; color: var(--text-main);">
+            ${cs.title}
+          </div>
+          <div style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.4;">
+            ${cs.subtitle}
+          </div>
+        </div>
+        <div style="color: var(--primary); font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; gap: 0.25rem; align-self: center;">
+          <span>Tra cứu</span> <i class="fas fa-arrow-right"></i>
+        </div>
+      `;
+      csGrid.appendChild(card);
+    });
   }
 
   setupCheatsheetModal() {
@@ -3122,6 +3147,116 @@ class JLPTApp {
       `;
       return;
     }
+
+    // 8. UNIVERSAL RENDERER CHO CẨM NANG CÓ CẤU TRÚC GROUPS (BẢNG) HOẶC SECTIONS (THẺ CHIẾN THUẬT)
+    const genericDoc = allData[csId];
+    if (genericDoc && Array.isArray(genericDoc.groups)) {
+      const accent = genericDoc.color || "#2563eb";
+      const filteredGroups = genericDoc.groups.map(g => {
+        const items = (g.items || []).filter(it => {
+          if (!query) return true;
+          return (it.pattern && it.pattern.toLowerCase().includes(qLower)) ||
+                 (it.connection && it.connection.toLowerCase().includes(qLower)) ||
+                 (it.meaning && it.meaning.toLowerCase().includes(qLower)) ||
+                 (it.note && it.note.toLowerCase().includes(qLower)) ||
+                 (it.example && it.example.toLowerCase().includes(qLower));
+        });
+        return { ...g, items };
+      }).filter(g => g.items.length > 0);
+
+      if (filteredGroups.length === 0 && query) {
+        body.innerHTML = `<div style="text-align:center;padding:3rem;color:var(--text-sub);"><i class="fas fa-search" style="font-size:2.5rem;margin-bottom:0.85rem;display:block;opacity:0.6;"></i>Không tìm thấy mục nào khớp với "${query}"</div>`;
+        return;
+      }
+
+      body.innerHTML = `
+        <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+          ${filteredGroups.map(g => {
+            const gColor = g.color || accent;
+            return `
+              <div style="background: var(--card-bg); border: 1px solid var(--border); border-radius: 16px; padding: 1.35rem; box-shadow: 0 4px 16px -2px rgba(0,0,0,0.06);">
+                <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 0.85rem; flex-wrap: wrap; gap: 0.5rem; border-bottom: 1px solid var(--border); padding-bottom: 0.7rem;">
+                  <h3 style="font-size: calc(1.12rem * var(--cs-scale)); font-weight: 800; color: ${gColor}; margin: 0;">${hl(g.groupTitle || "")}</h3>
+                  <span class="cs-badge-pill" style="background: ${gColor}22; color: ${gColor}; font-size: calc(0.84rem * var(--cs-scale)); font-weight: 700;">${g.items.length} mục</span>
+                </div>
+                <div class="cs-table-wrap">
+                  <table class="cs-table">
+                    <thead>
+                      <tr>
+                        <th style="width: 26%;">Cấu trúc / Từ vựng</th>
+                        <th style="width: 34%;">Ý nghĩa &amp; Lưu ý</th>
+                        <th style="width: 40%;">Ví dụ song ngữ</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      ${g.items.map(it => {
+                        const b = formatBilingual(it.example || "");
+                        return `
+                          <tr>
+                            <td style="vertical-align: top;">
+                              <span class="cs-highlight-term" style="color: ${gColor}; background: ${gColor}15; border-color: ${gColor}33; font-weight: 800;">${hl(it.pattern || "")}</span>
+                              ${it.connection ? `<div style="color: var(--text-sub); font-size: calc(0.83rem * var(--cs-scale)); margin-top: 0.35rem;"><b>Cách ghép:</b> ${hl(it.connection)}</div>` : ""}
+                            </td>
+                            <td style="vertical-align: top;">
+                              <div style="font-weight: 600; color: var(--text-main); font-size: calc(0.95rem * var(--cs-scale));">${hl(it.meaning || "")}</div>
+                              ${it.note ? `<div style="color: var(--text-sub); font-size: calc(0.87rem * var(--cs-scale)); margin-top: 0.25rem;"><i class="fas fa-lightbulb" style="color: #f59e0b; margin-right: 0.25rem;"></i>${hl(it.note)}</div>` : ""}
+                            </td>
+                            <td style="vertical-align: top;">
+                              ${b.ja ? `
+                                <div style="padding: 0.45rem 0.65rem; background: ${gColor}08; border-left: 3px solid ${gColor}; border-radius: 4px;">
+                                  <div class="cs-ex-ja" style="font-size: calc(0.93rem * var(--cs-scale)); font-weight: 600; color: var(--text-main);"><span style="color: ${gColor}; font-weight: 700;">例：</span>${hl(b.ja)}</div>
+                                  ${b.vi ? `<div class="cs-ex-vi" style="font-size: calc(0.87rem * var(--cs-scale)); color: var(--text-sub); margin-top: 0.25rem;"><span style="color: #059669; font-weight: 700;">🇻🇳 Dịch:</span> ${hl(b.vi)}</div>` : ""}
+                                </div>
+                              ` : "-"}
+                            </td>
+                          </tr>
+                        `;
+                      }).join("")}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      `;
+      return;
+    }
+
+    if (genericDoc && Array.isArray(genericDoc.sections)) {
+      const accent = genericDoc.color || "#f97316";
+      const sections = genericDoc.sections.filter(sec => {
+        if (!query) return true;
+        const t = (sec.title || "").toLowerCase();
+        const s = (sec.summary || "").toLowerCase();
+        const pts = (sec.points || []).join(" ").toLowerCase();
+        return t.includes(qLower) || s.includes(qLower) || pts.includes(qLower);
+      });
+      if (sections.length === 0 && query) {
+        body.innerHTML = `<div style="text-align:center;padding:3rem;color:var(--text-sub);"><i class="fas fa-search" style="font-size:2.5rem;margin-bottom:0.85rem;display:block;opacity:0.6;"></i>Không tìm thấy nội dung nào khớp với "${query}"</div>`;
+        return;
+      }
+      body.innerHTML = `
+        <div class="cs-card-grid">
+          ${sections.map(sec => {
+            const sColor = sec.color || accent;
+            return `
+              <div class="cs-grammar-card" style="border-left-color: ${sColor};">
+                <div class="cs-pattern-head">
+                  <span class="cs-pattern-title" style="color: ${sColor};">${hl(sec.title || "")}</span>
+                  ${sec.badge ? `<span style="background:${sColor}20;color:${sColor};padding:0.2rem 0.6rem;border-radius:999px;font-size:0.8rem;font-weight:700;">${hl(sec.badge)}</span>` : ""}
+                </div>
+                ${sec.summary ? `<div class="cs-meaning-text">${hl(sec.summary)}</div>` : ""}
+                <ul style="margin:0.5rem 0 0 1.2rem;padding:0;display:flex;flex-direction:column;gap:0.45rem;font-size:calc(0.95rem * var(--cs-scale));line-height:1.6;">
+                  ${(sec.points || []).map(pt => `<li>${hl(pt)}</li>`).join("")}
+                </ul>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      `;
+      return;
+    }
   }
 
   selectKeigoOption(exId, chosenOpt) {
@@ -3194,8 +3329,10 @@ class JLPTApp {
         this.starAnswers = {};
       }
       if (this.cloudSync) this.cloudSync.triggerDebouncedPush();
-      if (this.currentDashboardTab === "drills") {
+      if (this.currentDashboardTab === "drills" || this.currentDashboardTab === "exams") {
         this.renderDrillsDashboard();
+      } else if (this.currentDashboardTab === "theory") {
+        this.renderTheoryDashboard();
       } else {
         this.renderDashboard();
       }

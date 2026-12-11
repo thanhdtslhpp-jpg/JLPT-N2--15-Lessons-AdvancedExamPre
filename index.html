@@ -179,37 +179,61 @@
         </div>
       </div>
 
-      <!-- Dashboard Navigation Tabs: 15 Buổi vs Luyện Chuyên Đề & Bí Kíp -->
-      <div class="dashboard-tabs-container">
+      <!-- Dashboard Navigation Tabs: 4 Tab Gọn Gàng -->
+      <div class="dashboard-tabs-container" style="flex-wrap: wrap;">
         <button id="tab-btn-sessions" class="dash-tab-btn active" onclick="app.switchDashboardTab('sessions')">
-          <i class="fas fa-trophy"></i> 15 Buổi Luyện Đề Chuẩn JLPT
+          <i class="fas fa-trophy"></i> 15 Buổi Luyện Đề
+        </button>
+        <button id="tab-btn-exams" class="dash-tab-btn" onclick="app.switchDashboardTab('exams')">
+          <i class="fas fa-file-signature"></i> Đề Thi Thật &amp; Thi Thử
         </button>
         <button id="tab-btn-drills" class="dash-tab-btn" onclick="app.switchDashboardTab('drills')">
-          <i class="fas fa-bolt"></i> Luyện Chuyên Đề & Bí Kíp Cấp Tốc
+          <i class="fas fa-bolt"></i> Chuyên Đề &amp; Sách Drill
+        </button>
+        <button id="tab-btn-theory" class="dash-tab-btn" onclick="app.switchDashboardTab('theory')">
+          <i class="fas fa-book-open"></i> Lý Thuyết &amp; Bí Kíp
         </button>
       </div>
 
       <!-- Tab Pane 1: 15 Buổi Luyện Đề -->
       <div id="tab-content-sessions" class="tab-pane">
         <div style="margin-bottom: 1.25rem; font-weight: 700; font-size: 1.25rem;">
-          📚 Danh Sách Các Buổi Luyện Đề
+          📚 Danh Sách 15 Buổi Luyện Đề Chuyên Sâu
         </div>
         <div class="grid-sessions" id="sessions-grid">
           <!-- Rendered by app.js -->
         </div>
       </div>
 
-      <!-- Tab Pane 2: Chuyên Đề & Bí Kíp -->
+      <!-- Tab Pane 2: Kho Đề Thi Thật & Thi Thử -->
+      <div id="tab-content-exams" class="tab-pane" style="display: none;">
+        <div style="margin-bottom: 1.25rem; font-weight: 700; font-size: 1.25rem;">
+          📝 Kho Đề Thi Thật JLPT N2 (2018–2025) &amp; Đề Thi Thử Full Kỹ Năng
+        </div>
+        <div class="grid-sessions" id="exams-grid">
+          <!-- Rendered by app.js from window.JLPT_DRILLS (type === 'full_exam') -->
+        </div>
+      </div>
+
+      <!-- Tab Pane 3: Chuyên Đề & Sách Luyện Đề Drill -->
       <div id="tab-content-drills" class="tab-pane" style="display: none;">
         <div style="margin-bottom: 1.25rem; font-weight: 700; font-size: 1.25rem;">
-          ⚡ Ngân Hàng Luyện Cấp Tốc Từng Dạng Bài (Mondai Drills)
+          ⚡ Ngân Hàng Chuyên Đề Từng Dạng Bài &amp; Sách Luyện Đề Drill
         </div>
         <div class="grid-sessions" id="drills-grid">
-          <!-- Rendered by app.js from window.JLPT_DRILLS -->
+          <!-- Rendered by app.js from window.JLPT_DRILLS (non-full_exam) -->
         </div>
+      </div>
 
-        <div style="margin-top: 2.5rem; margin-bottom: 1.25rem; font-weight: 700; font-size: 1.25rem;">
-          📖 Thư Viện Bí Kíp Bỏ Túi & Tra Cứu Tốc Hành
+      <!-- Tab Pane 4: Toàn Bộ Lý Thuyết & Bí Kíp (19 Cẩm Nang) -->
+      <div id="tab-content-theory" class="tab-pane" style="display: none;">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1.25rem;">
+          <div style="font-weight: 700; font-size: 1.25rem;">
+            📖 Thư Viện Lý Thuyết, Bí Kíp &amp; Sổ Tay Tra Cứu N2 (19 Cẩm Nang)
+          </div>
+          <input id="theory-filter-input" type="text" placeholder="🔍 Lọc nhanh cẩm nang (VD: ngữ pháp, đọc hiểu, dấu sao...)"
+                 oninput="app.renderTheoryDashboard(this.value)"
+                 style="padding: 0.5rem 0.9rem; border-radius: 999px; border: 1px solid var(--border); background: var(--card-bg); color: var(--text-main); font-size: 0.9rem; min-width: 260px; max-width: 100%;" />
         </div>
         <div class="grid-sessions" id="cheatsheets-grid">
           <!-- Rendered by app.js from window.JLPT_CHEATSHEETS -->
@@ -774,8 +798,8 @@
   <script src="data/buoi_15.js?v=20261103_1_0"></script>
   <script src="data/passage_translations.js?v=20261211_2130"></script>
   <script src="data/star_translations.js?v=20261103_1_0"></script>
-  <script src="data/drills_catalog.js?v=20261104_1_0"></script>
-  <script src="data/cheatsheets_data.js?v=20261110_4_0"></script>
+  <script src="data/drills_catalog.js?v=20261207_p4final"></script>
+  <script src="data/cheatsheets_data.js?v=20261207_p403"></script>
   <script src="data/chuyende_dau_sao.js?v=20261112_2115_0"></script>
   <script src="data/chuyende_cach_dung_tu.js?v=20261104_1_0"></script>
   <script src="data/chuyende_tien_to_hau_to.js?v=20261104_1_0"></script>
@@ -784,6 +808,22 @@
   <script src="data/chuyende_ngu_phap_n2.js?v=20261104_1_0"></script>
   <script src="data/chuyende_ngu_phap_n3.js?v=20261104_1_0"></script>
   <script src="data/chuyende_nghe_hieu.js?v=20261120_1_0"></script>
+  <script src="data/chuyende_doc_hieu_bo_sung.js?v=20261207_p403"></script>
+  <script src="data/chuyende_nghe_hieu_bo_sung.js?v=20261207_p403"></script>
+  <script src="data/chuyende_tien_to_bo_sung.js?v=20261207_p403"></script>
+  <script src="data/kho_de_thi_de_02.js?v=20261207_p4final"></script>
+  <script src="data/sach_doc_hieu_drill.js?v=20261207_p4final"></script>
+  <script src="data/sach_power_drill_goi.js?v=20261207_p4final"></script>
+  <script src="data/sach_power_drill_bunpou.js?v=20261207_p4final"></script>
+  <script src="data/de_that_2025_12.js?v=20261207_p4w2"></script>
+  <script src="data/de_that_2023_07.js?v=20261207_p4"></script>
+  <script src="data/de_that_2022_12.js?v=20261207_p4w2"></script>
+  <script src="data/de_that_2022_07.js?v=20261207_p4"></script>
+  <script src="data/de_that_2021_12.js?v=20261207_p4w1"></script>
+  <script src="data/de_that_2020_12.js?v=20261207_p4w1"></script>
+  <script src="data/de_that_2019_12.js?v=20261207_p4w3"></script>
+  <script src="data/de_that_2019_07.js?v=20261207_p4w3"></script>
+  <script src="data/de_that_2018_12.js?v=20261207_p4w3"></script>
   <script src="user_data.js?v=20261103_1_0"></script>
   <script src="cloud_sync.js?v=20261123_1925"></script>
   <script src="app.js?v=20261211_2130"></script>
