@@ -1767,6 +1767,23 @@ class JLPTApp {
     }
 
     if (tabsContainer) {
+      // Tự động bổ sung tab cho tất cả sổ tay trong window.JLPT_CHEATSHEETS nếu chưa có trong HTML
+      const existingCsIds = new Set(
+        Array.from(tabsContainer.querySelectorAll(".cs-tab-btn")).map(b => b.dataset.cs)
+      );
+      (window.JLPT_CHEATSHEETS || []).forEach(cs => {
+        if (!existingCsIds.has(cs.id)) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "cs-tab-btn";
+          btn.dataset.cs = cs.id;
+          const shortTitle = (cs.title || cs.id).replace(/\s*\([^)]*\)\s*/g, "").trim();
+          btn.innerHTML = `<i class="fas ${cs.icon || "fa-book"}"></i> ${shortTitle}`;
+          tabsContainer.appendChild(btn);
+          existingCsIds.add(cs.id);
+        }
+      });
+
       tabsContainer.addEventListener("click", (e) => {
         const btn = e.target.closest(".cs-tab-btn");
         if (btn && btn.dataset.cs) {
