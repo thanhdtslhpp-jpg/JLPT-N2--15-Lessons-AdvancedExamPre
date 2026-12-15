@@ -58,10 +58,16 @@ class JLPTApp {
   syncFromDisk() {
     if (window.JLPT_SYNC_DATA && typeof window.JLPT_SYNC_DATA === "object") {
       try {
+        const globalResetAt = parseInt(localStorage.getItem("jlpt_global_reset_at") || "0", 10);
         const sync = window.JLPT_SYNC_DATA;
         for (const [key, val] of Object.entries(sync)) {
           if (!val) continue;
           const strVal = typeof val === "object" ? JSON.stringify(val) : String(val);
+
+          // Nếu người dùng đã bấm Reset Toàn Bộ Bài Tập -> không nạp lại dữ liệu bài làm cũ từ user_data.js
+          if (globalResetAt > 0 && key !== "jlpt_dict_cache") {
+            continue;
+          }
 
           if (key === "jlpt_dict_cache") {
             const currentVal = localStorage.getItem("jlpt_dict_cache");
@@ -174,8 +180,36 @@ class JLPTApp {
   importAllUserData(dataObj) {
     if (!dataObj || typeof dataObj !== "object") return false;
     let count = 0;
+
+    // Xử lý đồng bộ lệnh Reset Toàn Bộ Bài Tập giữa các thiết bị
+    const incomingGlobalResetAt = parseInt(dataObj.jlpt_global_reset_at || "0", 10);
+    const localGlobalResetAt = parseInt(localStorage.getItem("jlpt_global_reset_at") || "0", 10);
+    if (incomingGlobalResetAt > localGlobalResetAt) {
+      this._clearAllExerciseStorageKeys();
+      localStorage.setItem("jlpt_global_reset_at", String(incomingGlobalResetAt));
+    }
+
+    const isProgressKey = (k) =>
+      k.startsWith("jlpt_draft_") ||
+      k === "jlpt_n2_bookmarks" ||
+      k === "jlpt_n2_wrong_questions" ||
+      k === "jlpt_n2_history" ||
+      k === "jlpt_audio_listened" ||
+      k === "jlpt_highlights" ||
+      k === "jlpt_keigo_practice_answers";
+
     for (const [key, val] of Object.entries(dataObj)) {
       if (!val) continue;
+      if (key === "jlpt_global_reset_at") {
+        const bestResetAt = Math.max(incomingGlobalResetAt, localGlobalResetAt);
+        if (bestResetAt > 0) localStorage.setItem("jlpt_global_reset_at", String(bestResetAt));
+        continue;
+      }
+      // Nếu thiết bị này vừa Reset Toàn Bộ mới hơn bản cloud gửi về -> bỏ qua dữ liệu bài làm cũ
+      if (localGlobalResetAt > incomingGlobalResetAt && isProgressKey(key)) {
+        continue;
+      }
+
       const strVal = typeof val === "object" ? JSON.stringify(val) : String(val);
 
       if (key.startsWith("jlpt_draft_")) {
@@ -273,9 +307,15 @@ class JLPTApp {
     this.history = JSON.parse(localStorage.getItem("jlpt_n2_history") || "{}");
     this.bookmarks = JSON.parse(localStorage.getItem("jlpt_n2_bookmarks") || "{}");
     this.wrongQuestions = JSON.parse(localStorage.getItem("jlpt_n2_wrong_questions") || "{}");
+    this.highlights = JSON.parse(localStorage.getItem("jlpt_highlights") || "{}");
     try {
       this.audioListened = JSON.parse(localStorage.getItem("jlpt_audio_listened") || "{}");
     } catch (e) {}
+    try {
+      this.keigoPracticeAnswers = JSON.parse(localStorage.getItem("jlpt_keigo_practice_answers") || "{}");
+    } catch (e) {
+      this.keigoPracticeAnswers = {};
+    }
     if (this.currentSessionId) {
       this.loadDraftAnswers(this.currentSessionId);
       this.syncWrongAndBookmarkedQuestions(this.currentSessionId);
@@ -644,6 +684,32 @@ class JLPTApp {
     const btnReset = document.getElementById("btn-reset-session");
     if (btnReset) {
       btnReset.addEventListener("click", () => this.resetCurrentSession());
+    }
+
+    const btnResetAllHero = document.getElementById("btn-reset-all-progress");
+    if (btnResetAllHero) {
+      btnResetAllHero.addEventListener("click", () => this.openResetAllModal());
+    }
+    const btnResetAllSyncModal = document.getElementById("btn-reset-all-progress-modal");
+    if (btnResetAllSyncModal) {
+      btnResetAllSyncModal.addEventListener("click", () => {
+        this.closeSyncModal();
+        this.openResetAllModal();
+      });
+    }
+    const btnCancelResetAll = document.getElementById("btn-cancel-reset-all");
+    if (btnCancelResetAll) {
+      btnCancelResetAll.addEventListener("click", () => this.closeResetAllModal());
+    }
+    const btnConfirmResetAll = document.getElementById("btn-confirm-reset-all");
+    if (btnConfirmResetAll) {
+      btnConfirmResetAll.addEventListener("click", () => this.resetAllProgress());
+    }
+    const resetAllModal = document.getElementById("reset-all-modal");
+    if (resetAllModal) {
+      resetAllModal.addEventListener("click", (e) => {
+        if (e.target === resetAllModal) this.closeResetAllModal();
+      });
     }
 
     const btnFloating = document.getElementById("btn-floating-pallet");
@@ -1402,6 +1468,94 @@ class JLPTApp {
     this.renderFilterTabs();
     this.renderQuestions();
     this.updatePallet();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  _clearAllExerciseStorageKeys() {
+    const keysToRemove = [];
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (
+        k &&
+        (k.startsWith("jlpt_draft_") ||
+          k.startsWith("jlpt_clean_unanswered_stars_") ||
+          k === "jlpt_keigo_practice_answers")
+      ) {
+        keysToRemove.push(k);
+      }
+    }
+    keysToRemove.forEach((k) => {
+      try {
+        localStorage.removeItem(k);
+      } catch (e) {}
+    });
+    localStorage.setItem("jlpt_n2_history", "{}");
+    localStorage.setItem("jlpt_n2_bookmarks", "{}");
+    localStorage.setItem("jlpt_n2_wrong_questions", "{}");
+    localStorage.setItem("jlpt_audio_listened", "{}");
+    localStorage.setItem("jlpt_highlights", "{}");
+  }
+
+  openResetAllModal() {
+    const modal = document.getElementById("reset-all-modal");
+    if (modal) modal.style.display = "flex";
+  }
+
+  closeResetAllModal() {
+    const modal = document.getElementById("reset-all-modal");
+    if (modal) modal.style.display = "none";
+  }
+
+  async resetAllProgress() {
+    this.closeResetAllModal();
+    this.closeSyncModal();
+
+    const now = Date.now();
+    this._clearAllExerciseStorageKeys();
+    localStorage.setItem("jlpt_global_reset_at", String(now));
+
+    // Đặt lại toàn bộ trạng thái trong bộ nhớ về như mới chưa làm
+    this.userAnswers = {};
+    this.starAnswers = {};
+    this.selectedStarSlot = null;
+    this.isExamSubmitted = false;
+    this.history = {};
+    this.bookmarks = {};
+    this.wrongQuestions = {};
+    this.audioListened = {};
+    this.choukaiPeek = {};
+    this.highlights = {};
+    this.keigoPracticeAnswers = {};
+    this.keigoShowAllAnswers = false;
+    this.activeFilter = "all";
+
+    // Nếu đang ở màn hình làm bài thì làm mới giao diện câu hỏi & bảng tiến độ
+    const practiceView = document.getElementById("view-practice");
+    if (practiceView && practiceView.style.display !== "none" && this.currentSessionId) {
+      this.renderFilterTabs();
+      this.renderQuestions();
+      this.updatePallet();
+    }
+
+    // Làm mới toàn bộ các tab Dashboard (15 Buổi, Đề Thi Thật, Chuyên Đề Drill)
+    this.renderDashboard();
+    if (typeof this.renderDrillsDashboard === "function") {
+      this.renderDrillsDashboard();
+    }
+    if (typeof this.renderTheoryDashboard === "function") {
+      this.renderTheoryDashboard();
+    }
+
+    // Đẩy ngay bản reset lên Cloud (bỏ qua bước gộp cũ để không kéo lại bài làm cũ)
+    if (this.cloudSync && this.cloudSync.config && this.cloudSync.config.enabled) {
+      try {
+        await this.cloudSync.push(true, true);
+      } catch (e) {
+        console.warn("[JLPT Reset All] Cloud sync push warning:", e);
+      }
+    }
+
+    this.showToast("✅ Đã reset toàn bộ bài tập về như mới chưa làm!", "success");
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 

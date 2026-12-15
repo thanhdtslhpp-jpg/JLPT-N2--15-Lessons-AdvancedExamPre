@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261211_2220">
+  <link rel="stylesheet" href="style.css?v=20261215_resetall">
   <!-- Font Awesome Icons for clean UI -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <script src="security.js?v=20261106_1_0"></script>
@@ -167,15 +167,20 @@
             <b>Từ vựng, Chữ Hán, Ngữ pháp Dấu sao ★, Đọc hiểu chuyên sâu và Nghe hiểu (Choukai)</b>.
           </p>
         </div>
-        <div class="hero-stats">
-          <div class="hero-stat-card">
-            <div class="hero-stat-num" id="stat-completed-days">0/15</div>
-            <div class="hero-stat-label">Buổi Hoàn Thành</div>
+        <div class="hero-right-panel">
+          <div class="hero-stats">
+            <div class="hero-stat-card">
+              <div class="hero-stat-num" id="stat-completed-days">0/15</div>
+              <div class="hero-stat-label">Buổi Hoàn Thành</div>
+            </div>
+            <div class="hero-stat-card">
+              <div class="hero-stat-num" id="stat-accuracy">0%</div>
+              <div class="hero-stat-label">Tỷ Lệ Đúng TB</div>
+            </div>
           </div>
-          <div class="hero-stat-card">
-            <div class="hero-stat-num" id="stat-accuracy">0%</div>
-            <div class="hero-stat-label">Tỷ Lệ Đúng TB</div>
-          </div>
+          <button type="button" id="btn-reset-all-progress" class="btn-reset-all-hero" title="Xóa toàn bộ tiến độ & bài đã làm để bắt đầu lại từ đầu như mới">
+            <i class="fas fa-rotate-left"></i> Reset Toàn Bộ Bài Tập
+          </button>
         </div>
       </div>
 
@@ -544,7 +549,50 @@
         </div>
       </details>
 
+      <!-- Mục nguy hiểm: Reset toàn bộ bài tập về trạng thái mới -->
+      <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px dashed var(--border); display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; flex-wrap: wrap;">
+        <div style="font-size: 0.82rem; color: var(--text-sub); flex: 1; min-width: 200px;">
+          <b style="color: var(--error);">Làm mới toàn bộ tiến độ?</b> Xóa hết bài đã làm của tất cả buổi, đề thi &amp; chuyên đề về như mới.
+        </div>
+        <button type="button" id="btn-reset-all-progress-modal" class="btn btn-outline" style="border-color: var(--error); color: var(--error); font-size: 0.82rem; font-weight: 600; white-space: nowrap;">
+          <i class="fas fa-rotate-left"></i> Reset Toàn Bộ Bài Tập
+        </button>
+      </div>
+
       <div id="sync-status-msg" style="margin-top: 1rem; font-size: 0.88rem; font-weight: 600; display: none; padding: 0.6rem 0.8rem; border-radius: 6px; background: rgba(99, 102, 241, 0.08);"></div>
+    </div>
+  </div>
+
+  <!-- 3.2. Reset All Progress Confirmation Modal -->
+  <div class="modal-overlay" id="reset-all-modal" style="display: none;">
+    <div class="modal-card reset-all-modal-card">
+      <div class="reset-all-icon-wrap">
+        <i class="fas fa-rotate-left"></i>
+      </div>
+      <h2 class="reset-all-title">Reset Toàn Bộ Bài Tập Về Như Mới?</h2>
+      <p class="reset-all-desc">
+        Thao tác này sẽ đưa toàn bộ ứng dụng về trạng thái <b>chưa làm câu nào (0%)</b> để bạn bắt đầu ôn luyện lại từ đầu.
+      </p>
+      <div class="reset-all-summary-box">
+        <div class="reset-all-list-title is-danger"><i class="fas fa-trash-alt"></i> Sẽ xóa sạch:</div>
+        <ul class="reset-all-list">
+          <li>Toàn bộ bài làm &amp; tiến độ của <b>15 Buổi</b>, <b>Đề Thi Thật</b> &amp; <b>Chuyên Đề Drill</b></li>
+          <li>Lịch sử điểm, câu đã lưu (⭐), câu làm sai, trạng thái đã nghe Audio, bôi vàng đọc hiểu &amp; bài tập Kính ngữ</li>
+          <li>Đồng bộ trạng thái mới lên <b>Đám Mây Cloud</b> (nếu đang bật)</li>
+        </ul>
+        <div class="reset-all-list-title is-safe"><i class="fas fa-shield-alt"></i> Vẫn giữ nguyên:</div>
+        <ul class="reset-all-list">
+          <li>Cài đặt giao diện (Sáng/Tối, cỡ chữ, Furigana, Mazii), bộ đệm từ điển &amp; tài khoản Đồng Bộ Cloud</li>
+        </ul>
+      </div>
+      <div class="reset-all-actions">
+        <button type="button" id="btn-cancel-reset-all" class="btn btn-outline">
+          <i class="fas fa-times"></i> Hủy Bỏ
+        </button>
+        <button type="button" id="btn-confirm-reset-all" class="btn btn-danger-solid">
+          <i class="fas fa-rotate-left"></i> Xác Nhận Reset Toàn Bộ
+        </button>
+      </div>
     </div>
   </div>
 
@@ -826,6 +874,6 @@
   <script src="data/de_that_2018_12.js?v=20261207_p4w3"></script>
   <script src="user_data.js?v=20261103_1_0"></script>
   <script src="cloud_sync.js?v=20261123_1925"></script>
-  <script src="app.js?v=20261211_2220"></script>
+  <script src="app.js?v=20261215_resetall"></script>
 </body>
 </html>
