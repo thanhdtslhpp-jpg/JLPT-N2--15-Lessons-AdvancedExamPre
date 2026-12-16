@@ -245,11 +245,35 @@ class JLPTCloudSync {
       }
 
       if (decryptedData) {
+        const incomingGlobalResetAt = parseInt(decryptedData.jlpt_global_reset_at || "0", 10);
+        const localGlobalResetAt = parseInt(localStorage.getItem("jlpt_global_reset_at") || "0", 10);
+        const remoteHadStalePreResetDrafts =
+          localGlobalResetAt > incomingGlobalResetAt ||
+          (localGlobalResetAt > 0 &&
+            Object.entries(decryptedData).some(([k, v]) => {
+              if (!k.startsWith("jlpt_draft_") || !v) return false;
+              try {
+                const obj = typeof v === "string" ? JSON.parse(v) : v;
+                const hasAns =
+                  Object.keys(obj.userAnswers || {}).length > 0 ||
+                  Object.keys(obj.starAnswers || {}).length > 0;
+                return hasAns && (obj.updatedAt || 0) <= localGlobalResetAt;
+              } catch (e) {
+                return false;
+              }
+            }));
+
         // Nhập và hòa trộn dữ liệu vào máy này
         this.app.importAllUserData(decryptedData);
         this.lastSyncTime = payload.updatedAt || Date.now();
         this.saveConfig({ lastSyncedAt: this.lastSyncTime });
         this.updateCloudStatusUI("success", `Đã đồng bộ từ đám mây (${this.formatTime(this.lastSyncTime)})`);
+
+        // Nếu đám mây vẫn còn giữ bản nháp cũ trước mốc Reset Toàn Bộ -> lập tức đẩy bản sạch lên ghi đè
+        if (remoteHadStalePreResetDrafts) {
+          this.isSyncing = false;
+          await this.push(true, true);
+        }
         return true;
       }
     } catch (e) {

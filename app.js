@@ -13,6 +13,7 @@ class JLPTApp {
     this.timeLeftSeconds = 105 * 60; // 105 phút thi thật N2
     this.cleanSharedDraftsOnce();
     this.syncFromDisk();
+    this.enforceGlobalResetConsistency();
     this.history = JSON.parse(localStorage.getItem("jlpt_n2_history") || "{}");
     this.bookmarks = JSON.parse(localStorage.getItem("jlpt_n2_bookmarks") || "{}");
     this.wrongQuestions = JSON.parse(localStorage.getItem("jlpt_n2_wrong_questions") || "{}");
@@ -177,6 +178,71 @@ class JLPTApp {
     return data;
   }
 
+  enforceGlobalResetConsistency() {
+    try {
+      const globalResetAt = parseInt(localStorage.getItem("jlpt_global_reset_at") || "0", 10);
+      if (!globalResetAt || globalResetAt <= 0) return;
+
+      let cleaned = false;
+      const keys = [];
+      for (let i = 0; i < localStorage.length; i++) {
+        const k = localStorage.key(i);
+        if (k && k.startsWith("jlpt_draft_")) keys.push(k);
+      }
+      keys.forEach((k) => {
+        try {
+          const obj = JSON.parse(localStorage.getItem(k) || "{}");
+          const hasAnswers =
+            Object.keys(obj.userAnswers || {}).length > 0 ||
+            Object.keys(obj.starAnswers || {}).length > 0;
+          const updatedAt = obj.updatedAt || 0;
+          if (hasAnswers && updatedAt <= globalResetAt) {
+            localStorage.setItem(k, JSON.stringify({
+              userAnswers: {},
+              starAnswers: {},
+              updatedAt: globalResetAt,
+              resetAt: globalResetAt
+            }));
+            cleaned = true;
+          }
+        } catch (e) {}
+      });
+
+      // Dọn các bản ghi history cũ hơn mốc globalResetAt
+      try {
+        const hist = JSON.parse(localStorage.getItem("jlpt_n2_history") || "{}");
+        let histChanged = false;
+        for (const [sess, entry] of Object.entries(hist)) {
+          if (Array.isArray(entry)) {
+            const filtered = entry.filter((item) => {
+              const t = item && (item.updatedAt || Date.parse(item.date || ""));
+              return t && !isNaN(t) && t > globalResetAt;
+            });
+            if (filtered.length !== entry.length) {
+              if (filtered.length > 0) hist[sess] = filtered;
+              else delete hist[sess];
+              histChanged = true;
+            }
+          } else if (entry && typeof entry === "object") {
+            const t = entry.updatedAt || Date.parse(entry.date || "") || 0;
+            if (!t || isNaN(t) || t <= globalResetAt) {
+              delete hist[sess];
+              histChanged = true;
+            }
+          }
+        }
+        if (histChanged) {
+          localStorage.setItem("jlpt_n2_history", JSON.stringify(hist));
+          cleaned = true;
+        }
+      } catch (e) {}
+
+      if (cleaned) {
+        console.log("[JLPT Reset] Đã tự động dọn dẹp dữ liệu cũ trước mốc Reset Toàn Bộ.");
+      }
+    } catch (e) {}
+  }
+
   importAllUserData(dataObj) {
     if (!dataObj || typeof dataObj !== "object") return false;
     let count = 0;
@@ -184,8 +250,9 @@ class JLPTApp {
     // Xử lý đồng bộ lệnh Reset Toàn Bộ Bài Tập giữa các thiết bị
     const incomingGlobalResetAt = parseInt(dataObj.jlpt_global_reset_at || "0", 10);
     const localGlobalResetAt = parseInt(localStorage.getItem("jlpt_global_reset_at") || "0", 10);
+    const effectiveGlobalResetAt = Math.max(incomingGlobalResetAt, localGlobalResetAt);
     if (incomingGlobalResetAt > localGlobalResetAt) {
-      this._clearAllExerciseStorageKeys();
+      this._clearAllExerciseStorageKeys(incomingGlobalResetAt);
       localStorage.setItem("jlpt_global_reset_at", String(incomingGlobalResetAt));
     }
 
@@ -201,8 +268,9 @@ class JLPTApp {
     for (const [key, val] of Object.entries(dataObj)) {
       if (!val) continue;
       if (key === "jlpt_global_reset_at") {
-        const bestResetAt = Math.max(incomingGlobalResetAt, localGlobalResetAt);
-        if (bestResetAt > 0) localStorage.setItem("jlpt_global_reset_at", String(bestResetAt));
+        if (effectiveGlobalResetAt > 0) {
+          localStorage.setItem("jlpt_global_reset_at", String(effectiveGlobalResetAt));
+        }
         continue;
       }
       // Nếu thiết bị này vừa Reset Toàn Bộ mới hơn bản cloud gửi về -> bỏ qua dữ liệu bài làm cũ
@@ -213,13 +281,29 @@ class JLPTApp {
       const strVal = typeof val === "object" ? JSON.stringify(val) : String(val);
 
       if (key.startsWith("jlpt_draft_")) {
+        let syncObj = null;
+        try {
+          syncObj = typeof val === "string" ? JSON.parse(val) : val;
+        } catch (e) {}
+
+        // Chặn tuyệt đối mọi bản nháp có dữ liệu cũ hơn hoặc bằng mốc Reset Toàn Bộ
+        if (syncObj && effectiveGlobalResetAt > 0) {
+          const syncHasAnswers =
+            Object.keys(syncObj.userAnswers || {}).length > 0 ||
+            Object.keys(syncObj.starAnswers || {}).length > 0;
+          const syncUpdated = syncObj.updatedAt || 0;
+          if (syncHasAnswers && syncUpdated <= effectiveGlobalResetAt) {
+            continue;
+          }
+        }
+
         const curVal = localStorage.getItem(key);
         if (!curVal) {
           localStorage.setItem(key, strVal);
         } else {
           try {
             const curObj = JSON.parse(curVal);
-            const syncObj = typeof val === "string" ? JSON.parse(val) : val;
+            if (!syncObj) syncObj = typeof val === "string" ? JSON.parse(val) : val;
             const curTime = curObj.updatedAt || 0;
             const syncTime = syncObj.updatedAt || 0;
 
@@ -272,11 +356,19 @@ class JLPTApp {
             if (Array.isArray(entry)) {
               curHist[sess] = Array.isArray(curHist[sess]) ? curHist[sess] : [];
               for (const item of entry) {
+                const itemTs = item && (item.updatedAt || Date.parse(item.date || "") || 0);
+                if (effectiveGlobalResetAt > 0 && (!itemTs || isNaN(itemTs) || itemTs <= effectiveGlobalResetAt)) {
+                  continue;
+                }
                 if (!curHist[sess].some(x => x.date === item.date)) {
                   curHist[sess].push(item);
                 }
               }
             } else if (entry && typeof entry === "object") {
+              const entryTs = entry.updatedAt || Date.parse(entry.date || "") || 0;
+              if (effectiveGlobalResetAt > 0 && (!entryTs || isNaN(entryTs) || entryTs <= effectiveGlobalResetAt)) {
+                continue;
+              }
               const curEntry = curHist[sess];
               if (!curEntry || (entry.updatedAt || 0) >= (curEntry.updatedAt || 0)) {
                 curHist[sess] = entry;
@@ -303,6 +395,9 @@ class JLPTApp {
       }
     }
 
+    // Dọn lại một lần nữa để bảo đảm không sót bản nháp cũ hơn mốc Reset Toàn Bộ
+    this.enforceGlobalResetConsistency();
+
     // Refresh current instance state
     this.history = JSON.parse(localStorage.getItem("jlpt_n2_history") || "{}");
     this.bookmarks = JSON.parse(localStorage.getItem("jlpt_n2_bookmarks") || "{}");
@@ -326,12 +421,12 @@ class JLPTApp {
         this.renderFilterTabs();
       }
     }
-    if ((this.currentDashboardTab === "drills" || this.currentDashboardTab === "exams") && typeof this.renderDrillsDashboard === "function") {
+    this.renderDashboard();
+    if (typeof this.renderDrillsDashboard === "function") {
       this.renderDrillsDashboard();
-    } else if (this.currentDashboardTab === "theory" && typeof this.renderTheoryDashboard === "function") {
+    }
+    if (this.currentDashboardTab === "theory" && typeof this.renderTheoryDashboard === "function") {
       this.renderTheoryDashboard();
-    } else {
-      this.renderDashboard();
     }
     return true;
   }
@@ -1471,7 +1566,28 @@ class JLPTApp {
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
-  _clearAllExerciseStorageKeys() {
+  _getAllKnownExerciseIds() {
+    const ids = new Set();
+    (window.JLPT_SYLLABUS || []).forEach((s) => {
+      if (s && s.id !== undefined) ids.add(String(s.id));
+    });
+    (window.JLPT_DRILLS || []).forEach((d) => {
+      if (d && d.id !== undefined) ids.add(String(d.id));
+    });
+    if (window.JLPT_DATA && typeof window.JLPT_DATA === "object") {
+      Object.keys(window.JLPT_DATA).forEach((k) => ids.add(String(k)));
+    }
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (k && k.startsWith("jlpt_draft_")) {
+        ids.add(k.slice("jlpt_draft_".length));
+      }
+    }
+    return Array.from(ids);
+  }
+
+  _clearAllExerciseStorageKeys(resetTs = Date.now()) {
+    const allIds = this._getAllKnownExerciseIds();
     const keysToRemove = [];
     for (let i = 0; i < localStorage.length; i++) {
       const k = localStorage.key(i);
@@ -1489,6 +1605,20 @@ class JLPTApp {
         localStorage.removeItem(k);
       } catch (e) {}
     });
+
+    // Ghi dấu mốc resetAt cho toàn bộ buổi / đề thi / chuyên đề để kể cả thiết bị/tab chạy bản cũ cũng bị xóa sạch khi đồng bộ
+    const emptyTombstone = JSON.stringify({
+      userAnswers: {},
+      starAnswers: {},
+      updatedAt: resetTs,
+      resetAt: resetTs
+    });
+    allIds.forEach((id) => {
+      try {
+        localStorage.setItem(`jlpt_draft_${id}`, emptyTombstone);
+      } catch (e) {}
+    });
+
     localStorage.setItem("jlpt_n2_history", "{}");
     localStorage.setItem("jlpt_n2_bookmarks", "{}");
     localStorage.setItem("jlpt_n2_wrong_questions", "{}");
@@ -1510,8 +1640,14 @@ class JLPTApp {
     this.closeResetAllModal();
     this.closeSyncModal();
 
+    // Hủy mọi lệnh push trễ đang chờ để không đẩy đè dữ liệu cũ
+    if (this.cloudSync && this.cloudSync.debounceTimer) {
+      clearTimeout(this.cloudSync.debounceTimer);
+      this.cloudSync.debounceTimer = null;
+    }
+
     const now = Date.now();
-    this._clearAllExerciseStorageKeys();
+    this._clearAllExerciseStorageKeys(now);
     localStorage.setItem("jlpt_global_reset_at", String(now));
 
     // Đặt lại toàn bộ trạng thái trong bộ nhớ về như mới chưa làm
@@ -1547,15 +1683,25 @@ class JLPTApp {
     }
 
     // Đẩy ngay bản reset lên Cloud (bỏ qua bước gộp cũ để không kéo lại bài làm cũ)
+    let cloudPushOk = true;
     if (this.cloudSync && this.cloudSync.config && this.cloudSync.config.enabled) {
       try {
-        await this.cloudSync.push(true, true);
+        cloudPushOk = await this.cloudSync.push(true, true);
+        if (!cloudPushOk) {
+          this.cloudSync.hasPendingPush = true;
+        }
       } catch (e) {
+        cloudPushOk = false;
+        this.cloudSync.hasPendingPush = true;
         console.warn("[JLPT Reset All] Cloud sync push warning:", e);
       }
     }
 
-    this.showToast("✅ Đã reset toàn bộ bài tập về như mới chưa làm!", "success");
+    if (cloudPushOk) {
+      this.showToast("✅ Đã reset toàn bộ bài tập về như mới chưa làm!", "success");
+    } else {
+      this.showToast("⚠️ Đã reset trên máy này, nhưng chưa đẩy được lên Cloud (sẽ tự đồng bộ lại khi có mạng).", "info");
+    }
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
