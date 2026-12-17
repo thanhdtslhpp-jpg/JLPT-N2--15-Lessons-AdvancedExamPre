@@ -1798,55 +1798,29 @@ class AnkiWidgetApp:
         hira = ""
         meaning = ""
 
-        # 1. Tra nhanh trong vocab.json cục bộ
+        # 1. Lấy phiên âm Hiragana (ưu tiên kana chuẩn trong vocab.json nếu khớp, còn lại dùng pykakasi)
         local_map = self._get_local_vocab_map()
-        if word in local_map:
-            hira, meaning = local_map[word]
+        local_hira, local_mean = local_map.get(word, ("", ""))
+        hira = local_hira or self._to_hiragana(word)
 
-        # 2. Tra từ điển Nhật-Việt Mazii để có phiên âm chuẩn + nghĩa chi tiết
-        if not meaning:
-            try:
-                import requests
-                resp = requests.post(
-                    "https://mazii.net/api/search",
-                    json={"dict": "javi", "type": "word", "query": word, "limit": 3},
-                    timeout=5,
-                )
-                if resp.status_code == 200:
-                    data = resp.json()
-                    if data.get("found") is True and data.get("data"):
-                        entries = data["data"]
-                        picked = next((e for e in entries if (e.get("word") or "").strip() == word), entries[0])
-                        phonetic = (picked.get("phonetic") or "").strip()
-                        short_m = (picked.get("short_mean") or "").strip()
-                        if not short_m:
-                            means_list = [m.get("mean", "").strip() for m in (picked.get("means") or []) if m.get("mean")]
-                            short_m = "; ".join(means_list[:3])
-                        if phonetic:
-                            hira = phonetic.split(" ")[0].strip()
-                        if short_m:
-                            meaning = short_m
-            except Exception:
-                pass
+        # 2. Ưu tiên dùng Google Translate cho nghĩa tiếng Việt
+        try:
+            import requests
+            resp = requests.get(
+                "https://translate.googleapis.com/translate_a/single",
+                params={"client": "gtx", "sl": "ja", "tl": "vi", "dt": "t", "q": word},
+                timeout=5,
+            )
+            if resp.status_code == 200:
+                payload = resp.json()
+                if payload and isinstance(payload[0], list):
+                    meaning = "".join(seg[0] for seg in payload[0] if seg and seg[0]).strip()
+        except Exception:
+            pass
 
-        # 3. Dự phòng: pykakasi (Hiragana offline) + Google Translate (nghĩa tiếng Việt)
-        if not hira:
-            hira = self._to_hiragana(word)
-
-        if not meaning:
-            try:
-                import requests
-                resp = requests.get(
-                    "https://translate.googleapis.com/translate_a/single",
-                    params={"client": "gtx", "sl": "ja", "tl": "vi", "dt": "t", "q": word},
-                    timeout=5,
-                )
-                if resp.status_code == 200:
-                    payload = resp.json()
-                    if payload and isinstance(payload[0], list):
-                        meaning = "".join(seg[0] for seg in payload[0] if seg and seg[0]).strip()
-            except Exception:
-                pass
+        # 3. Dự phòng từ vocab.json cục bộ nếu Google Translate không kết nối được
+        if not meaning and local_mean:
+            meaning = local_mean
 
         if hira or meaning:
             self._translate_cache[word] = (hira, meaning)
