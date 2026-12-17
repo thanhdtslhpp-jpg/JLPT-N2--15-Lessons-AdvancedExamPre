@@ -115,6 +115,10 @@ class AnkiWidgetApp:
         self._drag_x = 0
         self._drag_y = 0
         self._is_dragging = False
+        self._translate_popup = None
+        self._translate_cache = {}
+        self._local_vocab_map = None
+        self._kakasi = None
 
         # Cửa sổ không viền + bo góc qua transparent color
         self.root.overrideredirect(True)
@@ -285,6 +289,7 @@ class AnkiWidgetApp:
             highlightthickness=0,
             justify="center",
             insertwidth=0,
+            exportselection=False,
             state="readonly",
         )
         self._bind_readonly_keys(self.entry_kanji)
@@ -326,6 +331,8 @@ class AnkiWidgetApp:
             pady=0,
             spacing1=1,
             spacing2=2,
+            exportselection=False,
+            cursor="xterm",
         )
         self._bind_readonly_keys(self.txt_example)
         self.txt_example.pack(fill="both", expand=True)
@@ -440,24 +447,65 @@ class AnkiWidgetApp:
         ]
         return self.canvas.create_polygon(points, **kwargs, smooth=True)
 
+    def _copy_widget_selection(self, widget):
+        text = self._get_widget_selection(widget)
+        if text:
+            self.root.clipboard_clear()
+            self.root.clipboard_append(text)
+            self.root.update_idletasks()
+            return "break"
+        return None
+
+    def _get_widget_selection(self, widget):
+        if widget is None:
+            return ""
+        try:
+            if isinstance(widget, tk.Text):
+                ranges = widget.tag_ranges("sel")
+                if ranges:
+                    return widget.get(ranges[0], ranges[1]).strip()
+            elif isinstance(widget, tk.Entry):
+                if widget.selection_present():
+                    return widget.selection_get().strip()
+            return widget.selection_get().strip()
+        except Exception:
+            return ""
+
     def _bind_readonly_keys(self, widget):
         def _block(event):
-            if event.state & 4 and event.keysym.lower() in ("c", "a"):
-                return None
-            # Cho phép các phím tắt của Widget đi qua thay vì bị nuốt
-            if event.keycode in (32, 13, 49, 50, 51, 52, 69, 70, 82, 83, 97, 98, 99, 100):
+            if event.state & 4:
+                ks_low = (event.keysym or "").lower()
+                if ks_low == "c" or getattr(event, "keycode", 0) == 67:
+                    return self._copy_widget_selection(widget)
+                if ks_low == "a" or getattr(event, "keycode", 0) == 65:
+                    return None
+            # Cho phép Esc đóng popup dịch và các phím tắt của Widget đi qua thay vì bị nuốt
+            if event.keycode in (27, 32, 13, 49, 50, 51, 52, 69, 70, 82, 83, 97, 98, 99, 100):
                 return self._on_global_key(event)
-            if event.keysym in ("Left", "Right", "Up", "Down", "Home", "End", "Shift_L", "Shift_R", "Control_L", "Control_R"):
+            if event.keysym in ("Left", "Right", "Up", "Down", "Home", "End", "Prior", "Next", "Shift_L", "Shift_R", "Control_L", "Control_R"):
                 return None
             return "break"
         widget.bind("<Key>", _block)
+        widget.bind("<<Paste>>", lambda e: "break")
+        widget.bind("<<Cut>>", lambda e: "break")
+        widget.bind("<Button-2>", lambda e: "break")
 
     def _ensure_focus(self, event):
+        # Đóng popup dịch nếu click ra ngoài popup
+        if self._translate_popup is not None:
+            try:
+                if event.widget.winfo_toplevel() is not self._translate_popup:
+                    self._close_translate_popup()
+            except Exception:
+                self._close_translate_popup()
+
         # Cửa sổ overrideredirect(True) trên Windows cần focus_force() khi click mới nhận phím tắt
         try:
             top = event.widget.winfo_toplevel()
             if top is self.root:
                 self.root.focus_force()
+                if event.widget in (self.txt_example, self.entry_kanji):
+                    event.widget.focus_set()
         except Exception:
             pass
 
@@ -499,6 +547,10 @@ class AnkiWidgetApp:
 
         kc = getattr(event, "keycode", 0)
         ks = (getattr(event, "keysym", "") or "").lower()
+
+        if (kc == 27 or ks == "escape") and self._translate_popup is not None:
+            self._close_translate_popup()
+            return "break"
 
         # Space (32) hoặc Enter (13) -> Hiện đáp án (hoặc Đã nhớ khi đang ở mặt sau chế độ Ôn khó)
         if kc in (32, 13) or ks in ("space", "return", "kp_enter"):
@@ -606,11 +658,18 @@ class AnkiWidgetApp:
             highlightbackground=c["outline"], highlightcolor=c["outline"],
         )
         self.lbl_kana.config(bg=bg, fg=c["kana"])
-        self.entry_kanji.config(fg=c["kanji"], bg=bg, readonlybackground=bg)
+        self.entry_kanji.config(
+            fg=c["kanji"], bg=bg, readonlybackground=bg,
+            selectbackground=c["accent"], selectforeground=c["accent_fg"],
+        )
         self.lbl_meaning.config(bg=bg, fg=c["meaning"])
 
         self.ex_panel.config(bg=panel)
-        self.txt_example.config(bg=panel, fg=c["ex"])
+        self.txt_example.config(
+            bg=panel, fg=c["ex"],
+            selectbackground=c["accent"], selectforeground=c["accent_fg"],
+            inactiveselectbackground=c["btn_hover"],
+        )
         self.txt_example.tag_configure("jp", foreground=c["ex"], font=("Meiryo", 10), spacing1=1, spacing2=2)
         self.txt_example.tag_configure("vi", foreground=c["ex_vi"], font=("Segoe UI", 9, "italic"), spacing1=6, spacing2=2)
 
@@ -1322,7 +1381,6 @@ class AnkiWidgetApp:
                 self.txt_example.insert("end", "\n", "jp")
             self.txt_example.insert("end", vi_text, "vi")
         self.txt_example.see("1.0")
-        self.txt_example.config(state="disabled")
 
     def _format_card_id_label(self, card):
         base = card.get("id_label", "")
@@ -1334,6 +1392,7 @@ class AnkiWidgetApp:
         return base
 
     def _show_front_view(self, card):
+        self._close_translate_popup()
         self.view_state = "front"
         self.msg_view.pack_forget()
         self.card_view.pack(fill="both", expand=True)
@@ -1518,19 +1577,29 @@ class AnkiWidgetApp:
     # Menu chuột phải & Cài đặt
     # ------------------------------------------------------------------
     def show_context_menu(self, event):
-        selected_text = ""
-        focused = self.root.focus_get()
-        if focused:
-            try:
-                selected_text = focused.selection_get()
-            except Exception:
-                pass
+        self._close_translate_popup()
+        selected_text = self._get_widget_selection(getattr(event, "widget", None))
+        if not selected_text:
+            selected_text = self._get_widget_selection(self.txt_example)
+        if not selected_text:
+            selected_text = self._get_widget_selection(self.entry_kanji)
+        if not selected_text:
+            selected_text = self._get_widget_selection(self.root.focus_get())
 
         self.menu.delete(0, "end")
         if selected_text:
+            preview = selected_text if len(selected_text) <= 18 else selected_text[:18] + "…"
             self.menu.add_command(
                 label="📋 Sao chép (Copy)",
-                command=lambda: (self.root.clipboard_clear(), self.root.clipboard_append(selected_text)),
+                command=lambda t=selected_text: (
+                    self.root.clipboard_clear(),
+                    self.root.clipboard_append(t),
+                    self.root.update_idletasks(),
+                ),
+            )
+            self.menu.add_command(
+                label=f'🔍 Dịch "{preview}"',
+                command=lambda t=selected_text, x=event.x_root, y=event.y_root: self.show_translate_popup(t, x, y),
             )
             self.menu.add_separator()
 
@@ -1550,6 +1619,238 @@ class AnkiWidgetApp:
         self.menu.add_command(label="⚙ Cài đặt", command=self.open_settings)
         self.menu.add_command(label="🚪 Thoát", command=self.on_exit)
         self.menu.post(event.x_root, event.y_root)
+
+    # ------------------------------------------------------------------
+    # Popup dịch nhanh (Hiragana + Nghĩa tiếng Việt)
+    # ------------------------------------------------------------------
+    def _close_translate_popup(self):
+        pop = getattr(self, "_translate_popup", None)
+        if pop is not None:
+            self._translate_popup = None
+            try:
+                if pop.winfo_exists():
+                    pop.destroy()
+            except Exception:
+                pass
+
+    def _check_popup_focus(self):
+        pop = getattr(self, "_translate_popup", None)
+        if pop is None:
+            return
+        try:
+            if not pop.winfo_exists():
+                self._translate_popup = None
+                return
+            focused = self.root.focus_get()
+            if focused is None or focused.winfo_toplevel() is not pop:
+                self._close_translate_popup()
+        except Exception:
+            self._close_translate_popup()
+
+    def _position_translate_popup(self, pop, x_root, y_root):
+        pop.update_idletasks()
+        pw = max(pop.winfo_reqwidth(), 220)
+        ph = pop.winfo_reqheight()
+        sw = self.root.winfo_screenwidth()
+        sh = self.root.winfo_screenheight()
+        px = min(max(8, x_root + 8), max(8, sw - pw - 12))
+        py = y_root + 12
+        if py + ph > sh - 16:
+            py = max(8, y_root - ph - 10)
+        pop.geometry(f"+{px}+{py}")
+
+    def show_translate_popup(self, word, x_root, y_root):
+        word = (word or "").strip()
+        if not word:
+            return
+        self._close_translate_popup()
+
+        c = self._c()
+        bg = c["card_bg"]
+        border = c["accent"]
+        panel = c["panel_bg"]
+
+        pop = tk.Toplevel(self.root)
+        self._translate_popup = pop
+        pop.overrideredirect(True)
+        pop.attributes("-topmost", True)
+        pop.config(bg=border)
+
+        outer = tk.Frame(pop, bg=bg, padx=12, pady=10)
+        outer.pack(fill="both", expand=True, padx=1, pady=1)
+
+        header = tk.Frame(outer, bg=bg)
+        header.pack(fill="x", pady=(0, 4))
+
+        lbl_word = tk.Label(
+            header,
+            text=word,
+            font=("Meiryo", 12, "bold"),
+            fg=c["kanji"],
+            bg=bg,
+            anchor="w",
+        )
+        lbl_word.pack(side="left", fill="x", expand=True)
+
+        btn_x = tk.Button(
+            header,
+            text="✕",
+            font=("Segoe UI", 9),
+            fg=c["muted"],
+            bg=bg,
+            activebackground=c["btn_hover"],
+            activeforeground=c["kanji"],
+            bd=0,
+            relief="flat",
+            cursor="hand2",
+            padx=4,
+            command=self._close_translate_popup,
+        )
+        btn_x.pack(side="right", padx=(8, 0))
+
+        lbl_hira = tk.Label(
+            outer,
+            text="⏳ Đang tra...",
+            font=("Meiryo", 10, "bold"),
+            fg=c["kana"],
+            bg=bg,
+            anchor="w",
+            justify="left",
+            wraplength=260,
+        )
+        lbl_hira.pack(fill="x", pady=(0, 4))
+
+        sep = tk.Frame(outer, bg=c["outline"], height=1)
+        sep.pack(fill="x", pady=(2, 6))
+
+        mean_box = tk.Frame(outer, bg=panel, padx=8, pady=6)
+        mean_box.pack(fill="x")
+
+        lbl_mean = tk.Label(
+            mean_box,
+            text="Đang tìm nghĩa tiếng Việt...",
+            font=("Segoe UI", 10),
+            fg=c["meaning"],
+            bg=panel,
+            anchor="w",
+            justify="left",
+            wraplength=250,
+        )
+        lbl_mean.pack(fill="x")
+
+        pop.bind("<Escape>", lambda e: (self._close_translate_popup(), "break")[1])
+        pop.bind("<FocusOut>", lambda e: self.root.after(60, self._check_popup_focus))
+
+        self._position_translate_popup(pop, x_root, y_root)
+        pop.lift()
+        pop.focus_force()
+
+        def _worker():
+            hira, mean = self._lookup_japanese_word(word)
+
+            def _apply():
+                if self._translate_popup is not pop or not pop.winfo_exists():
+                    return
+                lbl_hira.config(text=f"【{hira}】" if hira else "")
+                lbl_mean.config(text=mean if mean else "Không tìm thấy nghĩa tiếng Việt.")
+                self._position_translate_popup(pop, x_root, y_root)
+
+            self._ui(_apply)
+
+        self._run_async(_worker)
+
+    def _get_local_vocab_map(self):
+        if self._local_vocab_map is not None:
+            return self._local_vocab_map
+        mapping = {}
+        try:
+            if os.path.exists(VOCAB_FILE):
+                with open(VOCAB_FILE, "r", encoding="utf-8") as f:
+                    items = json.load(f)
+                for item in items:
+                    raw_k = (item.get("kanji") or "").strip()
+                    clean_k = re.sub(r"^#\d+\s*", "", raw_k).strip()
+                    kana = (item.get("kana") or "").strip()
+                    meaning = (item.get("meaning") or "").strip()
+                    if clean_k and meaning:
+                        mapping[clean_k] = (kana, meaning)
+                    if kana and meaning and kana not in mapping:
+                        mapping[kana] = (kana, meaning)
+        except Exception:
+            pass
+        self._local_vocab_map = mapping
+        return mapping
+
+    def _to_hiragana(self, text):
+        try:
+            if self._kakasi is None:
+                import pykakasi
+                self._kakasi = pykakasi.kakasi()
+            res = self._kakasi.convert(text)
+            return "".join(part.get("hira", "") for part in res).strip()
+        except Exception:
+            return ""
+
+    def _lookup_japanese_word(self, word):
+        if word in self._translate_cache:
+            return self._translate_cache[word]
+
+        hira = ""
+        meaning = ""
+
+        # 1. Tra nhanh trong vocab.json cục bộ
+        local_map = self._get_local_vocab_map()
+        if word in local_map:
+            hira, meaning = local_map[word]
+
+        # 2. Tra từ điển Nhật-Việt Mazii để có phiên âm chuẩn + nghĩa chi tiết
+        if not meaning:
+            try:
+                import requests
+                resp = requests.post(
+                    "https://mazii.net/api/search",
+                    json={"dict": "javi", "type": "word", "query": word, "limit": 3},
+                    timeout=5,
+                )
+                if resp.status_code == 200:
+                    data = resp.json()
+                    if data.get("found") is True and data.get("data"):
+                        entries = data["data"]
+                        picked = next((e for e in entries if (e.get("word") or "").strip() == word), entries[0])
+                        phonetic = (picked.get("phonetic") or "").strip()
+                        short_m = (picked.get("short_mean") or "").strip()
+                        if not short_m:
+                            means_list = [m.get("mean", "").strip() for m in (picked.get("means") or []) if m.get("mean")]
+                            short_m = "; ".join(means_list[:3])
+                        if phonetic:
+                            hira = phonetic.split(" ")[0].strip()
+                        if short_m:
+                            meaning = short_m
+            except Exception:
+                pass
+
+        # 3. Dự phòng: pykakasi (Hiragana offline) + Google Translate (nghĩa tiếng Việt)
+        if not hira:
+            hira = self._to_hiragana(word)
+
+        if not meaning:
+            try:
+                import requests
+                resp = requests.get(
+                    "https://translate.googleapis.com/translate_a/single",
+                    params={"client": "gtx", "sl": "ja", "tl": "vi", "dt": "t", "q": word},
+                    timeout=5,
+                )
+                if resp.status_code == 200:
+                    payload = resp.json()
+                    if payload and isinstance(payload[0], list):
+                        meaning = "".join(seg[0] for seg in payload[0] if seg and seg[0]).strip()
+            except Exception:
+                pass
+
+        if hira or meaning:
+            self._translate_cache[word] = (hira, meaning)
+        return hira, meaning
 
     def _startup_shortcut_path(self):
         startup_dir = os.path.join(os.environ["APPDATA"], r"Microsoft\Windows\Start Menu\Programs\Startup")
@@ -1747,6 +2048,7 @@ class AnkiWidgetApp:
         if self._is_exiting:
             return
         self._is_exiting = True
+        self._close_translate_popup()
         self.audio.stop()
 
         # Hủy toàn bộ timer nền tránh gọi ngược khi đang đóng
