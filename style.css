@@ -11883,5 +11883,92 @@ body.app-locked .header-expand-pill {
   }
 }
 
+/* ==========================================================================
+   TOP RETRY BUTTON & MOBILE/IPAD SCROLL ANCHOR STABILITY
+   ========================================================================== */
+#questions-list,
+.question-card,
+.passage-subquestion-item {
+  overflow-anchor: none;
+}
+
+.q-header {
+  flex-wrap: wrap;
+}
+
+.q-header-actions {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-shrink: 0;
+}
+
+.q-header-actions .btn-bookmark,
+.q-sub-right .btn-bookmark {
+  margin-left: 0;
+}
+
+.btn-retry-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 30px;
+  padding: 0.25rem 0.65rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  font-family: inherit;
+  color: var(--primary);
+  background: rgba(79, 70, 229, 0.08);
+  border: 1.5px solid rgba(79, 70, 229, 0.28);
+  border-radius: 999px;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+  white-space: nowrap;
+}
+
+.btn-retry-top:hover,
+.btn-retry-top:active {
+  background: var(--primary);
+  color: #ffffff;
+  border-color: var(--primary);
+}
+
+.btn-retry-top.is-wrong {
+  color: #dc2626;
+  background: rgba(239, 68, 68, 0.1);
+  border-color: rgba(239, 68, 68, 0.48);
+  font-weight: 700;
+}
+
+.btn-retry-top.is-wrong:hover,
+.btn-retry-top.is-wrong:active {
+  background: #dc2626;
+  color: #ffffff;
+  border-color: #dc2626;
+}
+
+[data-theme="dark"] .btn-retry-top {
+  color: #a5b4fc;
+  background: rgba(129, 140, 248, 0.14);
+  border-color: rgba(129, 140, 248, 0.36);
+}
+
+[data-theme="dark"] .btn-retry-top.is-wrong {
+  color: #fca5a5;
+  background: rgba(239, 68, 68, 0.18);
+  border-color: rgba(248, 113, 113, 0.5);
+}
+
+@media (max-width: 600px) {
+  .btn-retry-top {
+    min-height: 32px;
+    padding: 0.28rem 0.7rem;
+    font-size: 0.8rem;
+  }
+}
+
 
 

@@ -545,11 +545,36 @@ class JLPTApp {
       this.keigoPracticeAnswers = {};
     }
     if (this.currentSessionId) {
+      const beforeSessionState = JSON.stringify({
+        u: this.userAnswers || {},
+        s: this.starAnswers || {}
+      });
       this.loadDraftAnswers(this.currentSessionId);
       this.syncWrongAndBookmarkedQuestions(this.currentSessionId);
+      const afterSessionState = JSON.stringify({
+        u: this.userAnswers || {},
+        s: this.starAnswers || {}
+      });
       const practiceView = document.getElementById("view-practice");
       if (practiceView && practiceView.style.display !== "none") {
-        this.renderQuestions();
+        if (beforeSessionState !== afterSessionState) {
+          const anchorQId = this.activeQuestionId;
+          const anchorEl = anchorQId
+            ? (document.getElementById(`q-subitem-${anchorQId}`) || document.getElementById(`q-card-${anchorQId}`))
+            : null;
+          const anchorTop = anchorEl ? anchorEl.getBoundingClientRect().top : null;
+          this.renderQuestions();
+          if (anchorQId && anchorTop !== null) {
+            const newAnchorEl = document.getElementById(`q-subitem-${anchorQId}`) || document.getElementById(`q-card-${anchorQId}`);
+            if (newAnchorEl) {
+              const diff = newAnchorEl.getBoundingClientRect().top - anchorTop;
+              if (Math.abs(diff) > 2) {
+                const curY = window.pageYOffset || document.documentElement.scrollTop || document.body.scrollTop || 0;
+                window.scrollTo(0, Math.max(0, Math.round(curY + diff)));
+              }
+            }
+          }
+        }
         this.updatePallet();
         this.renderFilterTabs();
       }
@@ -5910,6 +5935,13 @@ class JLPTApp {
       </div>
     ` : "";
 
+    // Nút "Làm lại" đặt ngay đầu câu hỏi (cạnh nút ⭐) để trên điện thoại/iPad bấm được ngay không cần cuộn qua giải thích dài
+    const topRetryBtnHTML = showFeedback ? `
+      <button type="button" class="btn-retry-top ${!isCorrect ? "is-wrong" : ""}" onclick="app.resetQuestion(${q.id}, event)" title="Làm lại câu này (Phím R)">
+        <i class="fas fa-redo"></i><span>Làm lại</span>
+      </button>
+    ` : "";
+
     // Header của từng câu hỏi (luôn hiển thị BÊN DƯỚI đoạn văn cho cả Câu đầu và các Câu tiếp theo)
     const questionHeaderHTML = hasPassage ? `
       <div class="q-header q-sub-header">
@@ -5924,6 +5956,7 @@ class JLPTApp {
         </div>
         <div class="q-sub-right">
           <span class="q-index">Câu ${q.id}</span>
+          ${topRetryBtnHTML}
           <button class="btn-bookmark ${isBookmarked ? "active" : ""}" onclick="app.toggleBookmark(${q.id})" title="${isBookmarked ? "Bỏ đánh dấu" : "Đánh dấu câu này"}">
             <i class="${isBookmarked ? "fas" : "far"} fa-star"></i>
           </button>
@@ -5933,9 +5966,12 @@ class JLPTApp {
       <div class="q-header">
         <span class="q-mondai-badge">${q.mondaiName || "Mondai " + q.mondai}</span>
         <span class="q-index">Câu ${q.id}</span>
-        <button class="btn-bookmark ${isBookmarked ? "active" : ""}" onclick="app.toggleBookmark(${q.id})" title="${isBookmarked ? "Bỏ đánh dấu" : "Đánh dấu câu này"}">
-          <i class="${isBookmarked ? "fas" : "far"} fa-star"></i>
-        </button>
+        <div class="q-header-actions">
+          ${topRetryBtnHTML}
+          <button class="btn-bookmark ${isBookmarked ? "active" : ""}" onclick="app.toggleBookmark(${q.id})" title="${isBookmarked ? "Bỏ đánh dấu" : "Đánh dấu câu này"}">
+            <i class="${isBookmarked ? "fas" : "far"} fa-star"></i>
+          </button>
+        </div>
       </div>
     `;
 
@@ -6300,13 +6336,22 @@ class JLPTApp {
       helperText = `👉 <b>Kéo thả</b> đáp án vào <b>bất kì ô nào</b> (Ô số <b>${starPos}</b> là dấu ★), hoặc bấm từ để điền. Bấm vào ô đã điền để gỡ ra:`;
     }
 
+      const topStarRetryBtnHTML = showFeedback ? `
+        <button type="button" class="btn-retry-top ${(!isStarCorrect || !isFullOrderCorrect) ? "is-wrong" : ""}" onclick="app.resetStarQuestion(${q.id}, event)" title="Xếp lại câu này (Phím R)">
+          <i class="fas fa-redo"></i><span>Xếp lại</span>
+        </button>
+      ` : "";
+
       return `
       <div class="q-header">
         <span class="q-mondai-badge">${q.mondaiName || "Mondai 8 (Dấu Sao ★)"}</span>
         <span class="q-index">Câu ${q.id} (Dấu Sao ★)</span>
-        <button class="btn-bookmark ${isBookmarked ? "active" : ""}" onclick="app.toggleBookmark(${q.id})" title="${isBookmarked ? "Bỏ đánh dấu" : "Đánh dấu câu này"}">
-          <i class="${isBookmarked ? "fas" : "far"} fa-star"></i>
-        </button>
+        <div class="q-header-actions">
+          ${topStarRetryBtnHTML}
+          <button class="btn-bookmark ${isBookmarked ? "active" : ""}" onclick="app.toggleBookmark(${q.id})" title="${isBookmarked ? "Bỏ đánh dấu" : "Đánh dấu câu này"}">
+            <i class="${isBookmarked ? "fas" : "far"} fa-star"></i>
+          </button>
+        </div>
       </div>
 
       <div class="star-sentence-box" lang="ja">
@@ -6633,7 +6678,7 @@ class JLPTApp {
     const prevTop = beforeEl ? beforeEl.getBoundingClientRect().top : null;
 
     this.isProgrammaticScrolling = true;
-    this._recentResetGuard = { qId, until: Date.now() + 240 };
+    this._recentResetGuard = { qId, until: Date.now() + 350 };
 
     this.starAnswers[qId] = [null, null, null, null];
     delete this.userAnswers[qId];
@@ -6809,7 +6854,7 @@ class JLPTApp {
     const prevTop = beforeEl ? beforeEl.getBoundingClientRect().top : null;
 
     this.isProgrammaticScrolling = true;
-    this._recentResetGuard = { qId, until: Date.now() + 240 };
+    this._recentResetGuard = { qId, until: Date.now() + 350 };
 
     delete this.userAnswers[qId];
     delete this.audioListened[qId];
@@ -6835,44 +6880,58 @@ class JLPTApp {
   }
 
   stabilizeQuestionAfterReset(qId, prevTop = null) {
-    const el = document.getElementById(`q-subitem-${qId}`) || document.getElementById(`q-card-${qId}`);
+    const getTargetEl = () => document.getElementById(`q-subitem-${qId}`) || document.getElementById(`q-card-${qId}`);
+    const el = getTargetEl();
     if (!el) {
       this.isProgrammaticScrolling = false;
       return;
     }
 
     const headerOffset = this.getVisibleHeaderHeight() + 12;
-    const rect = el.getBoundingClientRect();
-    const currentScrollY = window.pageYOffset || document.documentElement.scrollTop || document.body.scrollTop || 0;
     const viewportH = window.innerHeight || document.documentElement.clientHeight || 800;
 
     // Nếu phần đầu câu hỏi vốn đã nằm gọn trong tầm nhìn -> ghim nguyên vị trí pixel cũ (0px xê dịch, không nháy)
-    // Nếu người dùng đã cuộn sâu xuống đọc giải thích làm khuất câu hỏi -> đưa ngay câu hỏi về vị trí chuẩn tức thì (instant, không trượt smooth)
+    // Nếu người dùng đã cuộn sâu xuống đọc giải thích làm khuất câu hỏi -> đưa ngay câu hỏi về vị trí chuẩn tức thì (không trượt)
     const wasComfortablyVisible =
       prevTop !== null &&
       prevTop >= headerOffset - 8 &&
       prevTop <= Math.max(headerOffset + 40, viewportH * 0.55);
 
-    let targetY = null;
-    if (wasComfortablyVisible) {
-      const diff = rect.top - prevTop;
-      if (Math.abs(diff) > 1) {
-        targetY = Math.max(0, currentScrollY + diff);
-      }
-    } else {
-      targetY = Math.max(0, currentScrollY + rect.top - headerOffset);
-    }
+    const desiredTop = wasComfortablyVisible ? prevTop : headerOffset;
 
-    if (targetY !== null) {
-      window.scrollTo({ top: Math.round(targetY), behavior: "instant" });
-    }
+    const pinToDesiredTop = () => {
+      const targetEl = getTargetEl();
+      if (!targetEl) return;
+      const curRect = targetEl.getBoundingClientRect();
+      const diff = curRect.top - desiredTop;
+      if (Math.abs(diff) > 1.5) {
+        const curY = window.pageYOffset || document.documentElement.scrollTop || document.body.scrollTop || 0;
+        const nextY = Math.max(0, Math.round(curY + diff));
+        // Dùng window.scrollTo(0, nextY) chuẩn cổ điển để 100% tức thì trên mọi phiên bản iOS/iPadOS Safari
+        window.scrollTo(0, nextY);
+      }
+      this._headerExpandedScrollY = window.pageYOffset || document.documentElement.scrollTop || 0;
+    };
+
+    // 1. Ghim tức thì ngay sau khi cập nhật DOM
+    pinToDesiredTop();
+
+    // 2. Ghim lại sau 1-2 frame paint để triệt tiêu hoàn toàn hiện tượng iOS/iPadOS tự đẩy lệch scroll sau khi thu gọn hộp giải thích
+    window.requestAnimationFrame(() => {
+      pinToDesiredTop();
+      window.requestAnimationFrame(() => {
+        pinToDesiredTop();
+      });
+    });
 
     this.setActiveQuestion(qId, false);
 
+    // Giữ khóa programmatic scroll đủ lâu (450ms) để iOS/iPadOS không kích hoạt ScrollSpy hoặc tự gập header làm xê dịch màn hình
     clearTimeout(this.programmaticScrollTimer);
     this.programmaticScrollTimer = setTimeout(() => {
       this.isProgrammaticScrolling = false;
-    }, 150);
+      this._headerExpandedScrollY = window.pageYOffset || document.documentElement.scrollTop || 0;
+    }, 450);
   }
 
   toggleChoukaiPeek(qId) {
