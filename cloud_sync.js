@@ -151,7 +151,11 @@ class JLPTCloudSync {
 
   async push(force = false, skipMergeCheck = false) {
     if (!this.config.enabled || !this.config.syncId || !this.config.passphrase) return false;
-    if (this.isSyncing && !force) return false;
+    if (this.isSyncing && !force) {
+      this.hasPendingPush = true;
+      this.triggerDebouncedPush(1500);
+      return false;
+    }
 
     this.isSyncing = true;
     this.updateCloudStatusUI("syncing", "Đang lưu lên đám mây...");
@@ -184,13 +188,19 @@ class JLPTCloudSync {
 
       const allData = this.app.exportAllUserData();
       const encryptedPayload = await this.encrypt(allData, this.config.passphrase);
-
-      const res = await fetch(url, {
+      const bodyStr = JSON.stringify(encryptedPayload);
+      const fetchOpts = {
         method: "PUT",
         cache: "no-store",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(encryptedPayload)
-      });
+        body: bodyStr
+      };
+      // Dùng keepalive khi payload nhỏ (<60KB) để trình duyệt điện thoại không hủy request khi ẩn tab
+      if (bodyStr.length < 60000) {
+        fetchOpts.keepalive = true;
+      }
+
+      const res = await fetch(url, fetchOpts);
 
       if (!res.ok) throw new Error(`Lỗi kết nối Firebase (HTTP ${res.status})`);
 
@@ -201,6 +211,7 @@ class JLPTCloudSync {
       return true;
     } catch (e) {
       console.warn("Cloud push error:", e);
+      this.hasPendingPush = true;
       this.updateCloudStatusUI("error", `Không thể gửi dữ liệu: ${e.message}`);
       return false;
     } finally {
@@ -247,6 +258,29 @@ class JLPTCloudSync {
       if (decryptedData) {
         const incomingGlobalResetAt = parseInt(decryptedData.jlpt_global_reset_at || "0", 10);
         const localGlobalResetAt = parseInt(localStorage.getItem("jlpt_global_reset_at") || "0", 10);
+        const effectiveResetAt = Math.max(incomingGlobalResetAt, localGlobalResetAt);
+        const remoteUpdatedAt = payload.updatedAt || 0;
+
+        // Kiểm tra xem máy này có bài làm cục bộ mới hơn bản trên đám mây chưa được đẩy lên không
+        let localHasNewerUnsyncedWork = this.hasPendingPush;
+        if (!localHasNewerUnsyncedWork) {
+          for (let i = 0; i < localStorage.length; i++) {
+            const k = localStorage.key(i);
+            if (!k || !k.startsWith("jlpt_draft_")) continue;
+            try {
+              const obj = JSON.parse(localStorage.getItem(k) || "{}");
+              const hasAns =
+                Object.keys(obj.userAnswers || {}).length > 0 ||
+                Object.keys(obj.starAnswers || {}).length > 0;
+              const ts = obj.updatedAt || 0;
+              if (hasAns && ts > effectiveResetAt && ts > remoteUpdatedAt) {
+                localHasNewerUnsyncedWork = true;
+                break;
+              }
+            } catch (e) {}
+          }
+        }
+
         const remoteHadStalePreResetDrafts =
           localGlobalResetAt > incomingGlobalResetAt ||
           (localGlobalResetAt > 0 &&
@@ -269,8 +303,8 @@ class JLPTCloudSync {
         this.saveConfig({ lastSyncedAt: this.lastSyncTime });
         this.updateCloudStatusUI("success", `Đã đồng bộ từ đám mây (${this.formatTime(this.lastSyncTime)})`);
 
-        // Nếu đám mây vẫn còn giữ bản nháp cũ trước mốc Reset Toàn Bộ -> lập tức đẩy bản sạch lên ghi đè
-        if (remoteHadStalePreResetDrafts) {
+        // Nếu đám mây còn bản nháp cũ trước mốc Reset hoặc máy này có bài làm mới hơn -> đẩy bản đã gộp lên ngay
+        if (remoteHadStalePreResetDrafts || localHasNewerUnsyncedWork) {
           this.isSyncing = false;
           await this.push(true, true);
         }
@@ -320,21 +354,34 @@ class JLPTCloudSync {
     const triggerPullIfStale = () => {
       if (!this.config.enabled) return;
       const now = Date.now();
+      if (this.hasPendingPush) {
+        this.syncNow(true);
+        return;
+      }
       if (now - this.lastPullCheckAt < 3000) return;
       this.pull(true);
+    };
+
+    const flushPendingPush = () => {
+      if (!this.config.enabled || !this.hasPendingPush) return;
+      if (this.debounceTimer) {
+        clearTimeout(this.debounceTimer);
+        this.debounceTimer = null;
+      }
+      this.push(true);
     };
 
     document.addEventListener("visibilitychange", () => {
       if (!this.config.enabled) return;
       if (document.visibilityState === "visible") {
         triggerPullIfStale();
-      } else if (document.visibilityState === "hidden" && this.hasPendingPush) {
-        if (this.debounceTimer) {
-          clearTimeout(this.debounceTimer);
-          this.debounceTimer = null;
-        }
-        this.push(true);
+      } else if (document.visibilityState === "hidden") {
+        flushPendingPush();
       }
+    });
+
+    window.addEventListener("pagehide", () => {
+      flushPendingPush();
     });
 
     window.addEventListener("focus", () => {

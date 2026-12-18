@@ -243,27 +243,139 @@ class JLPTApp {
     } catch (e) {}
   }
 
+  _pruneLocalDataBeforeReset(resetTs) {
+    if (!resetTs || resetTs <= 0) return;
+    const postResetSessions = new Set();
+
+    // 1. Kiểm tra các bản nháp cục bộ: GIỮ NGUYÊN mọi bản nháp làm SAU mốc resetTs
+    const draftKeys = [];
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (k && k.startsWith("jlpt_draft_")) draftKeys.push(k);
+    }
+
+    const emptyTombstone = JSON.stringify({
+      userAnswers: {},
+      starAnswers: {},
+      updatedAt: resetTs,
+      resetAt: resetTs
+    });
+
+    draftKeys.forEach((k) => {
+      const sessId = k.slice("jlpt_draft_".length);
+      try {
+        const obj = JSON.parse(localStorage.getItem(k) || "{}");
+        const hasAnswers =
+          Object.keys(obj.userAnswers || {}).length > 0 ||
+          Object.keys(obj.starAnswers || {}).length > 0;
+        const updatedAt = obj.updatedAt || 0;
+        if (hasAnswers && updatedAt > resetTs) {
+          postResetSessions.add(sessId);
+        } else if (updatedAt <= resetTs) {
+          localStorage.setItem(k, emptyTombstone);
+        }
+      } catch (e) {
+        localStorage.setItem(k, emptyTombstone);
+      }
+    });
+
+    // 2. Dọn lịch sử cũ hơn hoặc bằng resetTs, giữ lịch sử mới hơn resetTs
+    try {
+      const hist = JSON.parse(localStorage.getItem("jlpt_n2_history") || "{}");
+      for (const [sess, entry] of Object.entries(hist)) {
+        if (Array.isArray(entry)) {
+          const filtered = entry.filter((item) => {
+            const t = item && (item.updatedAt || Date.parse(item.date || ""));
+            return t && !isNaN(t) && t > resetTs;
+          });
+          if (filtered.length > 0) {
+            hist[sess] = filtered;
+            postResetSessions.add(String(sess));
+          } else {
+            delete hist[sess];
+          }
+        } else if (entry && typeof entry === "object") {
+          const t = entry.updatedAt || Date.parse(entry.date || "") || 0;
+          if (t && !isNaN(t) && t > resetTs) {
+            postResetSessions.add(String(sess));
+          } else {
+            delete hist[sess];
+          }
+        }
+      }
+      localStorage.setItem("jlpt_n2_history", JSON.stringify(hist));
+    } catch (e) {}
+
+    // 3. Chỉ xóa bookmarks & wrong_questions của các buổi KHÔNG có bài làm mới sau mốc resetTs
+    ["jlpt_n2_bookmarks", "jlpt_n2_wrong_questions"].forEach((mapKey) => {
+      try {
+        const curMap = JSON.parse(localStorage.getItem(mapKey) || "{}");
+        const nextMap = {};
+        for (const [sess, list] of Object.entries(curMap)) {
+          if (postResetSessions.has(String(sess))) {
+            nextMap[sess] = list;
+          }
+        }
+        localStorage.setItem(mapKey, JSON.stringify(nextMap));
+      } catch (e) {}
+    });
+
+    // 4. Nếu không có bài làm cục bộ nào mới hơn mốc reset -> dọn các state phụ
+    if (postResetSessions.size === 0) {
+      localStorage.setItem("jlpt_audio_listened", "{}");
+      localStorage.setItem("jlpt_highlights", "{}");
+      try {
+        localStorage.removeItem("jlpt_keigo_practice_answers");
+      } catch (e) {}
+    }
+  }
+
   importAllUserData(dataObj) {
     if (!dataObj || typeof dataObj !== "object") return false;
     let count = 0;
 
     // Xử lý đồng bộ lệnh Reset Toàn Bộ Bài Tập giữa các thiết bị
+    // QUAN TRỌNG: Chỉ xóa dữ liệu có timestamp <= mốc reset, TUYỆT ĐỐI KHÔNG xóa bài làm mới hơn mốc reset!
     const incomingGlobalResetAt = parseInt(dataObj.jlpt_global_reset_at || "0", 10);
     const localGlobalResetAt = parseInt(localStorage.getItem("jlpt_global_reset_at") || "0", 10);
     const effectiveGlobalResetAt = Math.max(incomingGlobalResetAt, localGlobalResetAt);
     if (incomingGlobalResetAt > localGlobalResetAt) {
-      this._clearAllExerciseStorageKeys(incomingGlobalResetAt);
+      this._pruneLocalDataBeforeReset(incomingGlobalResetAt);
       localStorage.setItem("jlpt_global_reset_at", String(incomingGlobalResetAt));
     }
 
-    const isProgressKey = (k) =>
-      k.startsWith("jlpt_draft_") ||
-      k === "jlpt_n2_bookmarks" ||
-      k === "jlpt_n2_wrong_questions" ||
-      k === "jlpt_n2_history" ||
-      k === "jlpt_audio_listened" ||
-      k === "jlpt_highlights" ||
-      k === "jlpt_keigo_practice_answers";
+    // Xác định các buổi/chuyên đề trong bản dữ liệu đến có bài làm MỚI HƠN mốc effectiveGlobalResetAt
+    const incomingPostResetSessions = new Set();
+    if (effectiveGlobalResetAt > 0) {
+      for (const [k, v] of Object.entries(dataObj)) {
+        if (!v) continue;
+        if (k.startsWith("jlpt_draft_")) {
+          try {
+            const obj = typeof v === "string" ? JSON.parse(v) : v;
+            const hasAns =
+              Object.keys(obj.userAnswers || {}).length > 0 ||
+              Object.keys(obj.starAnswers || {}).length > 0;
+            if (hasAns && (obj.updatedAt || 0) > effectiveGlobalResetAt) {
+              incomingPostResetSessions.add(k.slice("jlpt_draft_".length));
+            }
+          } catch (e) {}
+        } else if (k === "jlpt_n2_history") {
+          try {
+            const hObj = typeof v === "string" ? JSON.parse(v) : v;
+            for (const [sess, entry] of Object.entries(hObj)) {
+              if (Array.isArray(entry)) {
+                if (entry.some((it) => it && (it.updatedAt || Date.parse(it.date || "") || 0) > effectiveGlobalResetAt)) {
+                  incomingPostResetSessions.add(String(sess));
+                }
+              } else if (entry && typeof entry === "object") {
+                const t = entry.updatedAt || Date.parse(entry.date || "") || 0;
+                if (t > effectiveGlobalResetAt) incomingPostResetSessions.add(String(sess));
+              }
+            }
+          } catch (e) {}
+        }
+      }
+    }
 
     for (const [key, val] of Object.entries(dataObj)) {
       if (!val) continue;
@@ -271,10 +383,6 @@ class JLPTApp {
         if (effectiveGlobalResetAt > 0) {
           localStorage.setItem("jlpt_global_reset_at", String(effectiveGlobalResetAt));
         }
-        continue;
-      }
-      // Nếu thiết bị này vừa Reset Toàn Bộ mới hơn bản cloud gửi về -> bỏ qua dữ liệu bài làm cũ
-      if (localGlobalResetAt > incomingGlobalResetAt && isProgressKey(key)) {
         continue;
       }
 
@@ -286,7 +394,8 @@ class JLPTApp {
           syncObj = typeof val === "string" ? JSON.parse(val) : val;
         } catch (e) {}
 
-        // Chặn tuyệt đối mọi bản nháp có dữ liệu cũ hơn hoặc bằng mốc Reset Toàn Bộ
+        // Chặn mọi bản nháp có dữ liệu cũ hơn hoặc bằng mốc Reset Toàn Bộ,
+        // nhưng LUÔN CHO PHÉP nhập bản nháp có updatedAt > effectiveGlobalResetAt (kể cả khi thiết bị kia chưa nhận mốc reset)
         if (syncObj && effectiveGlobalResetAt > 0) {
           const syncHasAnswers =
             Object.keys(syncObj.userAnswers || {}).length > 0 ||
@@ -339,6 +448,10 @@ class JLPTApp {
           const curMap = JSON.parse(localStorage.getItem(key) || "{}");
           const syncMap = typeof val === "string" ? JSON.parse(val) : val;
           for (const [sess, list] of Object.entries(syncMap)) {
+            // Nếu máy này có mốc reset mới hơn bản cloud -> chỉ nhập bookmark/câu sai của các buổi làm SAU mốc reset
+            if (localGlobalResetAt > incomingGlobalResetAt && !incomingPostResetSessions.has(String(sess))) {
+              continue;
+            }
             if (Array.isArray(list)) {
               curMap[sess] = Array.from(new Set([...(curMap[sess] || []), ...list]));
             }
@@ -381,6 +494,9 @@ class JLPTApp {
         }
         count++;
       } else if (key === "jlpt_audio_listened") {
+        if (localGlobalResetAt > incomingGlobalResetAt && incomingPostResetSessions.size === 0) {
+          continue;
+        }
         try {
           const curAudio = JSON.parse(localStorage.getItem(key) || "{}");
           const syncAudio = typeof val === "string" ? JSON.parse(val) : val;
@@ -388,6 +504,12 @@ class JLPTApp {
         } catch (e) {
           localStorage.setItem(key, strVal);
         }
+        count++;
+      } else if (key === "jlpt_highlights" || key === "jlpt_keigo_practice_answers") {
+        if (localGlobalResetAt > incomingGlobalResetAt && incomingPostResetSessions.size === 0) {
+          continue;
+        }
+        localStorage.setItem(key, strVal);
         count++;
       } else {
         localStorage.setItem(key, strVal);
