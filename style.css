@@ -11970,5 +11970,112 @@ body.app-locked .header-expand-pill {
   }
 }
 
+/* ==========================================================================
+   COLLAPSIBLE EXPLANATION BOX (Mặc định thu gọn, bấm mở giải thích tùy ý)
+   ========================================================================== */
+.explanation-box.is-collapsed {
+  padding: 0.6rem 0.9rem;
+}
+
+.explanation-box.is-expanded {
+  padding: 0.85rem 1rem 1rem;
+}
+
+.explanation-toggle-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  cursor: pointer;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.explanation-box.is-expanded .explanation-toggle-bar {
+  padding-bottom: 0.65rem;
+  margin-bottom: 0.75rem;
+  border-bottom: 1px dashed var(--border);
+}
+
+.explanation-status-badge {
+  font-weight: 700;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.btn-toggle-explanation {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 32px;
+  padding: 0.3rem 0.8rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  font-family: inherit;
+  color: var(--primary);
+  background: rgba(79, 70, 229, 0.08);
+  border: 1.5px solid rgba(79, 70, 229, 0.3);
+  border-radius: 999px;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+  white-space: nowrap;
+}
+
+.btn-toggle-explanation:hover,
+.btn-toggle-explanation:active {
+  background: var(--primary);
+  color: #ffffff;
+  border-color: var(--primary);
+}
+
+.explanation-box.is-wrong-state .btn-toggle-explanation:not(.expanded) {
+  color: #b45309;
+  background: rgba(245, 158, 11, 0.12);
+  border-color: rgba(245, 158, 11, 0.45);
+}
+
+.explanation-box.is-wrong-state .btn-toggle-explanation:not(.expanded):hover,
+.explanation-box.is-wrong-state .btn-toggle-explanation:not(.expanded):active {
+  background: #d97706;
+  color: #ffffff;
+  border-color: #d97706;
+}
+
+[data-theme="dark"] .btn-toggle-explanation {
+  color: #a5b4fc;
+  background: rgba(129, 140, 248, 0.14);
+  border-color: rgba(129, 140, 248, 0.35);
+}
+
+[data-theme="dark"] .explanation-box.is-wrong-state .btn-toggle-explanation:not(.expanded) {
+  color: #fcd34d;
+  background: rgba(245, 158, 11, 0.16);
+  border-color: rgba(251, 191, 36, 0.45);
+}
+
+.explanation-subtitle {
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: var(--text-sub);
+  margin-bottom: 0.45rem;
+}
+
+.explanation-body {
+  animation: fadeInExp 0.16s ease-out;
+}
+
+@keyframes fadeInExp {
+  from {
+    opacity: 0;
+    transform: translateY(-2px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 
 

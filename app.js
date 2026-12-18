@@ -26,6 +26,7 @@ class JLPTApp {
     this.audioListened = JSON.parse(localStorage.getItem("jlpt_audio_listened") || "{}");
     this.audioSpeeds = {};
     this.choukaiPeek = {};
+    this.expandedExplanations = {};
     this.isExamSubmitted = false;
     this.keigoPracticeAnswers = {};
     this.keigoShowAllAnswers = false;
@@ -1569,6 +1570,7 @@ class JLPTApp {
 
   loadSession(sessionId, pushHistory = true) {
     this.currentSessionId = sessionId;
+    this.expandedExplanations = {};
     const sessionData = this.getSessionData(sessionId);
 
     if (!sessionData) {
@@ -5797,6 +5799,8 @@ class JLPTApp {
     let optionsHTML = "";
     const opts = q.optionsDisplay || q.options || [];
     const isLockedInPractice = this.currentMode === "practice" && isAnswered;
+    const isExpExpanded = !!this.expandedExplanations[q.id];
+    const revealCorrectAnswer = isCorrect || isExpExpanded;
 
     opts.forEach((optText, i) => {
       const optNum = i + 1;
@@ -5805,8 +5809,8 @@ class JLPTApp {
       if (isAnswered) {
         if (userSelected === optNum) optClass += " selected";
         if (showFeedback) {
-          if (optNum === q.correctAnswer) optClass += " correct";
-          else if (userSelected === optNum) optClass += " incorrect";
+          if (optNum === q.correctAnswer && revealCorrectAnswer) optClass += " correct";
+          else if (userSelected === optNum && !isCorrect) optClass += " incorrect";
         }
       }
 
@@ -5848,50 +5852,70 @@ class JLPTApp {
     }
 
     if (showFeedback && (q.explanation || (trans && trans.trim()))) {
-      const statusText = isCorrect 
-        ? (isBookmarked ? "✓ Chính xác (Đã tự động bỏ dấu sao ⭐)" : "✓ Chính xác") 
-        : `✗ Chưa đúng (Đáp án: ${q.correctAnswer} - Đã tự động lưu ⭐)`;
+      const statusText = isCorrect
+        ? (isBookmarked ? "✓ Chính xác (Đã tự động bỏ dấu sao ⭐)" : "✓ Chính xác")
+        : (isExpExpanded
+            ? `✗ Chưa đúng (Đáp án: ${q.correctAnswer} - Đã tự động lưu ⭐)`
+            : "✗ Chưa đúng (Đã tự động lưu ⭐)");
 
       // Dokkai Full Passage Translation: Chỉ hiển thị ở vị trí cuối cùng trong đoạn văn
       let translationHTML = "";
-      if (isLastInPassageGroup) {
-        if (trans && trans.trim()) {
+      if (isExpExpanded) {
+        if (isLastInPassageGroup) {
+          if (trans && trans.trim()) {
+            translationHTML = `
+              <div class="dokkai-translation-box">
+                <div class="dokkai-translation-header">
+                  <i class="fas fa-language"></i> 📖 DỊCH TIẾNG VIỆT TOÀN BỘ BÀI ĐỌC:
+                </div>
+                <div class="dokkai-translation-body">
+                  ${trans.trim()}
+                </div>
+              </div>
+            `;
+          }
+        } else if (isMultiQuestionPassage && trans && trans.trim()) {
+          const lastQId = lastQuestionInGroup ? lastQuestionInGroup.id : "";
           translationHTML = `
-            <div class="dokkai-translation-box">
-              <div class="dokkai-translation-header">
-                <i class="fas fa-language"></i> 📖 DỊCH TIẾNG VIỆT TOÀN BỘ BÀI ĐỌC:
-              </div>
-              <div class="dokkai-translation-body">
-                ${trans.trim()}
-              </div>
+            <div class="dokkai-translation-hint" style="margin-top: 0.65rem; padding: 0.5rem 0.85rem; background: rgba(59, 130, 246, 0.08); border-left: 3px solid var(--primary); font-size: 0.82rem; color: var(--text-sub); border-radius: 4px; display: flex; align-items: center; gap: 0.45rem;">
+              <i class="fas fa-info-circle" style="color: var(--primary); flex-shrink: 0;"></i>
+              <span>Đã hoàn thành <b>${answeredInGroup}/${passageGroup.length}</b> câu trong đoạn văn — Bản dịch toàn bài sẽ xuất hiện ở vị trí cuối cùng${lastQId ? ` (<b>Câu ${lastQId}</b>)` : ""} để tránh lộ trước đáp án.</span>
             </div>
           `;
         }
-      } else if (isMultiQuestionPassage && trans && trans.trim()) {
-        const lastQId = lastQuestionInGroup ? lastQuestionInGroup.id : "";
-        translationHTML = `
-          <div class="dokkai-translation-hint" style="margin-top: 0.65rem; padding: 0.5rem 0.85rem; background: rgba(59, 130, 246, 0.08); border-left: 3px solid var(--primary); font-size: 0.82rem; color: var(--text-sub); border-radius: 4px; display: flex; align-items: center; gap: 0.45rem;">
-            <i class="fas fa-info-circle" style="color: var(--primary); flex-shrink: 0;"></i>
-            <span>Đã hoàn thành <b>${answeredInGroup}/${passageGroup.length}</b> câu trong đoạn văn — Bản dịch toàn bài sẽ xuất hiện ở vị trí cuối cùng${lastQId ? ` (<b>Câu ${lastQId}</b>)` : ""} để tránh lộ trước đáp án.</span>
-          </div>
-        `;
       }
 
+      const toggleBtnLabel = isExpExpanded
+        ? `<i class="fas fa-chevron-up"></i> Thu gọn giải thích`
+        : (!isCorrect
+            ? `<i class="fas fa-eye"></i> Xem đáp án &amp; giải thích <i class="fas fa-chevron-down"></i>`
+            : `<i class="fas fa-lightbulb"></i> Xem giải thích${isChoukai ? " &amp; Script" : ""} <i class="fas fa-chevron-down"></i>`);
+
       explanationHTML = `
-        <div class="explanation-box" lang="ja">
-          <div class="explanation-title">
-            <span>💡 Giải thích chi tiết${isChoukai ? " & Script hội thoại" : ""}:</span>
-            <span style="margin-left: auto; font-weight: 700; color: ${isCorrect ? "var(--success)" : "var(--error)"};">
+        <div class="explanation-box ${isExpExpanded ? "is-expanded" : "is-collapsed"} ${!isCorrect ? "is-wrong-state" : "is-correct-state"}" lang="ja">
+          <div class="explanation-toggle-bar" onclick="app.toggleExplanation(${q.id}, event)" role="button" tabindex="0">
+            <span class="explanation-status-badge" style="color: ${isCorrect ? "var(--success)" : "var(--error)"};">
               ${statusText}
             </span>
-          </div>
-          ${q.explanation ? `<div>${q.explanation}</div>` : ""}
-          ${translationHTML}
-          <div style="margin-top: 0.6rem; display: flex; justify-content: flex-end;">
-            <button type="button" class="btn btn-outline" style="font-size: 0.75rem; padding: 0.25rem 0.65rem;" onclick="app.resetQuestion(${q.id}, event)">
-              <i class="fas fa-redo"></i> Làm lại câu này <kbd class="nav-kbd">R</kbd>
+            <button type="button" class="btn-toggle-explanation ${isExpExpanded ? "expanded" : ""}" onclick="app.toggleExplanation(${q.id}, event)">
+              ${toggleBtnLabel}
             </button>
           </div>
+          ${isExpExpanded ? `
+            <div class="explanation-body">
+              <div class="explanation-subtitle">💡 Giải thích chi tiết${isChoukai ? " &amp; Script hội thoại" : ""}:</div>
+              ${q.explanation ? `<div>${q.explanation}</div>` : ""}
+              ${translationHTML}
+              <div style="margin-top: 0.6rem; display: flex; justify-content: flex-end; gap: 0.5rem; flex-wrap: wrap;">
+                <button type="button" class="btn btn-outline" style="font-size: 0.75rem; padding: 0.25rem 0.65rem;" onclick="app.toggleExplanation(${q.id}, event)">
+                  <i class="fas fa-chevron-up"></i> Thu gọn
+                </button>
+                <button type="button" class="btn btn-outline" style="font-size: 0.75rem; padding: 0.25rem 0.65rem;" onclick="app.resetQuestion(${q.id}, event)">
+                  <i class="fas fa-redo"></i> Làm lại câu này <kbd class="nav-kbd">R</kbd>
+                </button>
+              </div>
+            </div>
+          ` : ""}
         </div>
       `;
     }
@@ -6257,12 +6281,14 @@ class JLPTApp {
     });
 
     let explanationHTML = "";
+    const isStarExpExpanded = !!this.expandedExplanations[q.id];
     if (showFeedback && q.explanation) {
       let statusText = "";
       let statusColor = "";
       let orderWarningHTML = "";
+      const isStarFullyRight = isStarCorrect && isFullOrderCorrect;
 
-      if (isStarCorrect && isFullOrderCorrect) {
+      if (isStarFullyRight) {
         statusText = isBookmarked ? "✓ Đúng vị trí dấu ★ & Đúng cả câu (Đã bỏ dấu sao ⭐)" : "✓ Đúng vị trí dấu ★ & Đúng cả câu";
         statusColor = "var(--success)";
       } else if (isStarCorrect && !isFullOrderCorrect) {
@@ -6282,7 +6308,7 @@ class JLPTApp {
               • <b>Thứ tự bạn đã xếp:</b> <span style="font-family: monospace; font-weight: 700;">${userOrderStr}</span><br>
               • <b>Thứ tự câu đúng:</b> <span style="font-family: monospace; font-weight: 700; color: var(--success);">${correctOrderStr}</span><br>
               • Từ ở vị trí dấu <b>[ ★ ]</b> của bạn đạt điểm thi, nhưng ngữ pháp câu thực tế cần ghép theo đúng trật tự chuẩn.<br>
-              👉 <i>Hệ thống đã <b>tự động lưu dấu sao ⭐</b> câu này vào danh sách ôn tập. Hãy bấm nút <b>"Xếp lại câu này"</b> bên dưới để luyện xếp lại cho thật chuẩn nhé!</i>
+              👉 <i>Hệ thống đã <b>tự động lưu dấu sao ⭐</b> câu này vào danh sách ôn tập. Hãy bấm nút <b>"Xếp lại câu này"</b> để luyện xếp lại cho thật chuẩn nhé!</i>
             </div>
           </div>
         `;
@@ -6291,21 +6317,37 @@ class JLPTApp {
         statusColor = "var(--error)";
       }
 
+      const starToggleBtnLabel = isStarExpExpanded
+        ? `<i class="fas fa-chevron-up"></i> Thu gọn giải thích`
+        : (!isStarFullyRight
+            ? `<i class="fas fa-eye"></i> Xem đáp án &amp; giải thích <i class="fas fa-chevron-down"></i>`
+            : `<i class="fas fa-lightbulb"></i> Xem giải thích <i class="fas fa-chevron-down"></i>`);
+
       explanationHTML = `
-        <div class="explanation-box" lang="ja">
-          <div class="explanation-title">
-            <span>💡 Giải thích chi tiết sắp xếp câu:</span>
-            <span style="margin-left: auto; font-weight: 700; color: ${statusColor};">
+        <div class="explanation-box ${isStarExpExpanded ? "is-expanded" : "is-collapsed"} ${!isStarFullyRight ? "is-wrong-state" : "is-correct-state"}" lang="ja">
+          <div class="explanation-toggle-bar" onclick="app.toggleExplanation(${q.id}, event)" role="button" tabindex="0">
+            <span class="explanation-status-badge" style="color: ${statusColor};">
               ${statusText}
             </span>
-          </div>
-          ${orderWarningHTML}
-          <div>${this.formatStarExplanationHTML(q)}</div>
-          <div style="margin-top: 0.6rem; display: flex; justify-content: flex-end;">
-            <button type="button" class="btn btn-outline" style="font-size: 0.75rem; padding: 0.25rem 0.65rem;" onclick="app.resetStarQuestion(${q.id}, event)">
-              <i class="fas fa-redo"></i> Xếp lại câu này <kbd class="nav-kbd">R</kbd>
+            <button type="button" class="btn-toggle-explanation ${isStarExpExpanded ? "expanded" : ""}" onclick="app.toggleExplanation(${q.id}, event)">
+              ${starToggleBtnLabel}
             </button>
           </div>
+          ${isStarExpExpanded ? `
+            <div class="explanation-body">
+              <div class="explanation-subtitle">💡 Giải thích chi tiết sắp xếp câu:</div>
+              ${orderWarningHTML}
+              <div>${this.formatStarExplanationHTML(q)}</div>
+              <div style="margin-top: 0.6rem; display: flex; justify-content: flex-end; gap: 0.5rem; flex-wrap: wrap;">
+                <button type="button" class="btn btn-outline" style="font-size: 0.75rem; padding: 0.25rem 0.65rem;" onclick="app.toggleExplanation(${q.id}, event)">
+                  <i class="fas fa-chevron-up"></i> Thu gọn
+                </button>
+                <button type="button" class="btn btn-outline" style="font-size: 0.75rem; padding: 0.25rem 0.65rem;" onclick="app.resetStarQuestion(${q.id}, event)">
+                  <i class="fas fa-redo"></i> Xếp lại câu này <kbd class="nav-kbd">R</kbd>
+                </button>
+              </div>
+            </div>
+          ` : ""}
         </div>
       `;
     }
@@ -6682,6 +6724,7 @@ class JLPTApp {
 
     this.starAnswers[qId] = [null, null, null, null];
     delete this.userAnswers[qId];
+    delete this.expandedExplanations[qId];
     this.selectedStarSlot = null;
     this.saveDraftAnswers();
     this.renderSingleQuestion(qId);
@@ -6857,6 +6900,7 @@ class JLPTApp {
     this._recentResetGuard = { qId, until: Date.now() + 350 };
 
     delete this.userAnswers[qId];
+    delete this.expandedExplanations[qId];
     delete this.audioListened[qId];
     delete this.choukaiPeek[qId];
     try {
@@ -6932,6 +6976,29 @@ class JLPTApp {
       this.isProgrammaticScrolling = false;
       this._headerExpandedScrollY = window.pageYOffset || document.documentElement.scrollTop || 0;
     }, 450);
+  }
+
+  toggleExplanation(qId, evt = null) {
+    if (evt) {
+      if (typeof evt.stopPropagation === "function") evt.stopPropagation();
+      if (typeof evt.preventDefault === "function") evt.preventDefault();
+    }
+    const beforeEl = document.getElementById(`q-subitem-${qId}`) || document.getElementById(`q-card-${qId}`);
+    const prevTop = beforeEl ? beforeEl.getBoundingClientRect().top : null;
+
+    this.expandedExplanations[qId] = !this.expandedExplanations[qId];
+    this.renderSingleQuestion(qId);
+
+    if (prevTop !== null) {
+      const afterEl = document.getElementById(`q-subitem-${qId}`) || document.getElementById(`q-card-${qId}`);
+      if (afterEl) {
+        const diff = afterEl.getBoundingClientRect().top - prevTop;
+        if (Math.abs(diff) > 1.5) {
+          const curY = window.pageYOffset || document.documentElement.scrollTop || document.body.scrollTop || 0;
+          window.scrollTo(0, Math.max(0, Math.round(curY + diff)));
+        }
+      }
+    }
   }
 
   toggleChoukaiPeek(qId) {
