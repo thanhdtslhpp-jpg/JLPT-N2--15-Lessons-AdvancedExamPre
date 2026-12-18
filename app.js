@@ -167,11 +167,18 @@ class JLPTApp {
     if (modal) modal.style.display = "none";
   }
 
-  exportAllUserData() {
+  exportAllUserData(options = {}) {
+    const excludeDictCache = !!(options && options.excludeDictCache);
     const data = {};
     for (let i = 0; i < localStorage.length; i++) {
       const k = localStorage.key(i);
-      if (k && (k.startsWith("jlpt_") || k.includes("jlpt")) && k !== "jlpt_cloud_sync_config") {
+      if (
+        k &&
+        (k.startsWith("jlpt_") || k.includes("jlpt")) &&
+        k !== "jlpt_cloud_sync_config" &&
+        k !== "jlpt_cloud_pending_push" &&
+        !(excludeDictCache && k === "jlpt_dict_cache")
+      ) {
         data[k] = localStorage.getItem(k);
       }
     }
@@ -433,7 +440,11 @@ class JLPTApp {
               curObj.userAnswers = mergedAnswers;
               curObj.starAnswers = mergedStar;
               curObj.updatedAt = Math.max(syncTime, curTime);
-              if (syncObj.resetAt || curObj.resetAt) {
+              const hasMergedAns =
+                Object.keys(mergedAnswers).length > 0 || Object.keys(mergedStar).length > 0;
+              if (hasMergedAns) {
+                delete curObj.resetAt;
+              } else if (syncObj.resetAt || curObj.resetAt) {
                 curObj.resetAt = Math.max(syncObj.resetAt || 0, curObj.resetAt || 0);
               }
               localStorage.setItem(key, JSON.stringify(curObj));
@@ -642,7 +653,11 @@ class JLPTApp {
       this.cloudSync.updateCloudStatusUI();
       this.cloudSync.setupAutoSync();
       if (this.cloudSync.config.enabled) {
-        this.cloudSync.pull(true);
+        if (this.cloudSync.hasPendingPush) {
+          this.cloudSync.syncNow(true);
+        } else {
+          this.cloudSync.pull(true);
+        }
       }
     }
   }
@@ -1809,12 +1824,14 @@ class JLPTApp {
     if (this.cloudSync && this.cloudSync.config && this.cloudSync.config.enabled) {
       try {
         cloudPushOk = await this.cloudSync.push(true, true);
-        if (!cloudPushOk) {
-          this.cloudSync.hasPendingPush = true;
+        if (!cloudPushOk && typeof this.cloudSync.setPendingPushFlag === "function") {
+          this.cloudSync.setPendingPushFlag(true);
         }
       } catch (e) {
         cloudPushOk = false;
-        this.cloudSync.hasPendingPush = true;
+        if (typeof this.cloudSync.setPendingPushFlag === "function") {
+          this.cloudSync.setPendingPushFlag(true);
+        }
         console.warn("[JLPT Reset All] Cloud sync push warning:", e);
       }
     }

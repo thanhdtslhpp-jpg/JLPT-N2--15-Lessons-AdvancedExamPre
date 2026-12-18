@@ -6,14 +6,48 @@ class JLPTCloudSync {
     this.app = app;
     this.defaultDbUrl = "https://jlpt-n215-lessons-default-rtdb.firebaseio.com";
     this.storageKey = "jlpt_cloud_sync_config";
+    this.pendingPushKey = "jlpt_cloud_pending_push";
     this.config = this.loadConfig();
     this.isSyncing = false;
     this.debounceTimer = null;
-    this.hasPendingPush = false;
+    this.hasPendingPush = this.loadPendingPushFlag();
     this.lastSyncTime = this.config.lastSyncedAt || null;
     this.lastPullCheckAt = 0;
     this.autoSyncInitialized = false;
     this.pollIntervalId = null;
+  }
+
+  loadPendingPushFlag() {
+    try {
+      return localStorage.getItem(this.pendingPushKey) === "1";
+    } catch (e) {
+      return false;
+    }
+  }
+
+  setPendingPushFlag(pending) {
+    this.hasPendingPush = !!pending;
+    try {
+      if (this.hasPendingPush) {
+        localStorage.setItem(this.pendingPushKey, "1");
+      } else {
+        localStorage.removeItem(this.pendingPushKey);
+      }
+    } catch (e) {}
+  }
+
+  countTotalAnswers(dataObj) {
+    if (!dataObj || typeof dataObj !== "object") return 0;
+    let total = 0;
+    for (const [k, v] of Object.entries(dataObj)) {
+      if (!k.startsWith("jlpt_draft_") || !v) continue;
+      try {
+        const obj = typeof v === "string" ? JSON.parse(v) : v;
+        total += Object.keys(obj.userAnswers || {}).length;
+        total += Object.keys(obj.starAnswers || {}).length;
+      } catch (e) {}
+    }
+    return total;
   }
 
   loadConfig() {
@@ -151,9 +185,11 @@ class JLPTCloudSync {
 
   async push(force = false, skipMergeCheck = false) {
     if (!this.config.enabled || !this.config.syncId || !this.config.passphrase) return false;
-    if (this.isSyncing && !force) {
-      this.hasPendingPush = true;
-      this.triggerDebouncedPush(1500);
+    if (this.isSyncing) {
+      this.setPendingPushFlag(true);
+      if (!force) {
+        this.triggerDebouncedPush(1200);
+      }
       return false;
     }
 
@@ -163,6 +199,9 @@ class JLPTCloudSync {
     try {
       const userHash = await this.hashId(this.config.syncId);
       const url = `${this.getEndpointUrl()}/jlpt_users/${userHash}.json`;
+
+      let remoteAnswerCount = 0;
+      let remoteGlobalResetAt = 0;
 
       // Trước khi ghi đè lên đám mây, kiểm tra xem thiết bị khác có bản mới hơn chưa để gộp an toàn
       if (!skipMergeCheck) {
@@ -174,6 +213,8 @@ class JLPTCloudSync {
               try {
                 const decryptedRemote = await this.decrypt(remotePayload, this.config.passphrase);
                 if (decryptedRemote) {
+                  remoteAnswerCount = this.countTotalAnswers(decryptedRemote);
+                  remoteGlobalResetAt = parseInt(decryptedRemote.jlpt_global_reset_at || "0", 10);
                   this.app.importAllUserData(decryptedRemote);
                 }
               } catch (decryptErr) {
@@ -186,7 +227,20 @@ class JLPTCloudSync {
         }
       }
 
-      const allData = this.app.exportAllUserData();
+      // Loại bỏ jlpt_dict_cache (~100KB+) để gói đồng bộ chỉ còn ~5-15KB -> cực nhanh và luôn chạy được keepalive trên điện thoại
+      const allData = this.app.exportAllUserData({ excludeDictCache: true });
+
+      // Khiên chống ghi đè trắng dữ liệu: trong push thông thường (không phải Reset Toàn Bộ),
+      // tuyệt đối không cho phép đẩy dữ liệu rỗng đè lên đám mây đang có bài làm!
+      const localAnswerCount = this.countTotalAnswers(allData);
+      const localGlobalResetAt = parseInt(allData.jlpt_global_reset_at || "0", 10);
+      if (!skipMergeCheck && remoteAnswerCount > 0 && localAnswerCount === 0 && localGlobalResetAt <= remoteGlobalResetAt) {
+        console.warn("[JLPT CloudSync] Chặn ghi đè dữ liệu trống lên Cloud khi Cloud đang có bài làm!");
+        this.setPendingPushFlag(false);
+        this.updateCloudStatusUI("success", `Đã bảo vệ dữ liệu đám mây (${this.formatTime(Date.now())})`);
+        return false;
+      }
+
       const encryptedPayload = await this.encrypt(allData, this.config.passphrase);
       const bodyStr = JSON.stringify(encryptedPayload);
       const fetchOpts = {
@@ -195,7 +249,7 @@ class JLPTCloudSync {
         headers: { "Content-Type": "application/json" },
         body: bodyStr
       };
-      // Dùng keepalive khi payload nhỏ (<60KB) để trình duyệt điện thoại không hủy request khi ẩn tab
+      // Dùng keepalive khi payload nhỏ (<60KB) để trình duyệt điện thoại không hủy request khi ẩn tab / khóa màn hình
       if (bodyStr.length < 60000) {
         fetchOpts.keepalive = true;
       }
@@ -204,15 +258,15 @@ class JLPTCloudSync {
 
       if (!res.ok) throw new Error(`Lỗi kết nối Firebase (HTTP ${res.status})`);
 
-      this.hasPendingPush = false;
+      this.setPendingPushFlag(false);
       this.lastSyncTime = encryptedPayload.updatedAt;
       this.saveConfig({ lastSyncedAt: this.lastSyncTime });
       this.updateCloudStatusUI("success", `Đã đồng bộ lên đám mây (${this.formatTime(this.lastSyncTime)})`);
       return true;
     } catch (e) {
       console.warn("Cloud push error:", e);
-      this.hasPendingPush = true;
-      this.updateCloudStatusUI("error", `Không thể gửi dữ liệu: ${e.message}`);
+      this.setPendingPushFlag(true);
+      this.updateCloudStatusUI("error", `Chưa gửi được (sẽ tự thử lại): ${e.message}`);
       return false;
     } finally {
       this.isSyncing = false;
@@ -316,6 +370,13 @@ class JLPTCloudSync {
       return false;
     } finally {
       this.isSyncing = false;
+      if (this.hasPendingPush && !this.debounceTimer) {
+        setTimeout(() => {
+          if (this.hasPendingPush && !this.isSyncing) {
+            this.push();
+          }
+        }, 400);
+      }
     }
   }
 
@@ -394,16 +455,21 @@ class JLPTCloudSync {
       }
     });
 
-    // Kiểm tra cập nhật mới từ thiết bị khác mỗi 25 giây khi đang mở trang
+    // Kiểm tra cập nhật mới từ thiết bị khác và tự động đẩy lại nếu còn dữ liệu đang chờ mỗi 20 giây
     this.pollIntervalId = setInterval(() => {
-      this.checkForRemoteUpdates();
-    }, 25000);
+      if (this.hasPendingPush && !this.isSyncing) {
+        this.push();
+      } else {
+        this.checkForRemoteUpdates();
+      }
+    }, 20000);
   }
 
   // Tự động kích hoạt lưu ngầm sau khi người dùng dừng thao tác
-  triggerDebouncedPush(delayMs = 1200) {
+  triggerDebouncedPush(delayMs = 800) {
     if (!this.config.enabled) return;
-    this.hasPendingPush = true;
+    this.setPendingPushFlag(true);
+    this.updateCloudStatusUI("pending", "Chờ đồng bộ...");
     if (this.debounceTimer) clearTimeout(this.debounceTimer);
     this.debounceTimer = setTimeout(() => {
       this.debounceTimer = null;
@@ -434,6 +500,9 @@ class JLPTCloudSync {
       if (state === "syncing") {
         dotColor = "#3b82f6"; // blue
         displayText = "Đang đồng bộ...";
+      } else if (state === "pending" || (state === null && this.hasPendingPush)) {
+        dotColor = "#f59e0b"; // amber
+        displayText = "Chờ đồng bộ...";
       } else if (state === "error") {
         dotColor = "#ef4444"; // red
         displayText = "Lỗi đồng bộ";
