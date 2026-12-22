@@ -4,3 +4,10 @@ __pycache__/
 *.pyc
 .DS_Store
 Thumbs.db
+
+# Widget Nihongo large binaries & raw scans
+widget_nihongo/anki_decks/*.apkg
+widget_nihongo/materials/
+widget_nihongo/crash_log.txt
+widget_nihongo/cloud_sync_state.json
+widget_nihongo/config.json

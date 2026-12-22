@@ -50,6 +50,8 @@ class JLPTApp {
     }
 
     this.cloudSync = window.JLPTCloudSync ? new window.JLPTCloudSync(this) : null;
+    this.flashcardApp = window.JLPTFlashcardModule ? new window.JLPTFlashcardModule(this) : null;
+    window.flashcardApp = this.flashcardApp;
     this.init();
   }
 
@@ -1985,7 +1987,7 @@ class JLPTApp {
 
   switchDashboardTab(tab) {
     this.currentDashboardTab = tab;
-    const tabs = ["sessions", "exams", "drills", "theory"];
+    const tabs = ["sessions", "exams", "drills", "theory", "flashcards"];
     tabs.forEach(t => {
       const btn = document.getElementById(`tab-btn-${t}`);
       const pane = document.getElementById(`tab-content-${t}`);
@@ -1999,6 +2001,8 @@ class JLPTApp {
     } else if (tab === "theory") {
       const filterEl = document.getElementById("theory-filter-input");
       this.renderTheoryDashboard(filterEl ? filterEl.value : "");
+    } else if (tab === "flashcards") {
+      if (this.flashcardApp) this.flashcardApp.onTabActivated();
     } else {
       this.renderDashboard();
     }

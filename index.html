@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261218_expcollapse">
+  <link rel="stylesheet" href="style.css?v=20261222_fc1">
   <!-- Font Awesome Icons for clean UI -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <script src="security.js?v=20261106_1_0"></script>
@@ -198,6 +198,9 @@
         <button id="tab-btn-theory" class="dash-tab-btn" onclick="app.switchDashboardTab('theory')">
           <i class="fas fa-book-open"></i> Lý Thuyết &amp; Bí Kíp
         </button>
+        <button id="tab-btn-flashcards" class="dash-tab-btn" onclick="app.switchDashboardTab('flashcards')">
+          <i class="fas fa-layer-group"></i> Flashcard N2 <span id="fc-tab-badge" class="fc-tab-badge" style="display: none;">0</span>
+        </button>
       </div>
 
       <!-- Tab Pane 1: 15 Buổi Luyện Đề -->
@@ -242,6 +245,13 @@
         </div>
         <div class="grid-sessions" id="cheatsheets-grid">
           <!-- Rendered by app.js from window.JLPT_CHEATSHEETS -->
+        </div>
+      </div>
+
+      <!-- Tab Pane 5: Flashcard N2 (Đồng bộ 3 chiều với Widget PC & Anki Desktop) -->
+      <div id="tab-content-flashcards" class="tab-pane" style="display: none;">
+        <div id="flashcard-app-root">
+          <!-- Rendered by flashcard.js -->
         </div>
       </div>
     </section>
@@ -872,8 +882,10 @@
   <script src="data/de_that_2019_12.js?v=20261207_p4w3"></script>
   <script src="data/de_that_2019_07.js?v=20261207_p4w3"></script>
   <script src="data/de_that_2018_12.js?v=20261207_p4w3"></script>
+  <script src="data/flashcards_n2.js?v=20261222_fc1"></script>
   <script src="user_data.js?v=20261103_1_0"></script>
   <script src="cloud_sync.js?v=20261218_expcollapse"></script>
-  <script src="app.js?v=20261218_expcollapse"></script>
+  <script src="flashcard.js?v=20261222_fc1"></script>
+  <script src="app.js?v=20261222_fc1"></script>
 </body>
 </html>

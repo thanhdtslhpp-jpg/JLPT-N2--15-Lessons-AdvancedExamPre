@@ -18,6 +18,7 @@ from datetime import datetime
 
 from anki_client import AnkiClient, AnkiConnectError, DEFAULT_DECK
 from audio_player import AudioPlayer
+from cloud_anki_sync import CloudAnkiSync, CloudAnkiSyncError, DEFAULT_DB_URL
 from themes import THEMES
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -92,6 +93,14 @@ class AnkiWidgetApp:
 
         self.client = AnkiClient()
         self.audio = AudioPlayer()
+        self.cloud_sync = CloudAnkiSync(
+            sync_id=self.config.get("cloud_sync_id", ""),
+            passphrase=self.config.get("cloud_sync_passphrase", ""),
+            db_url=self.config.get("cloud_sync_db_url", DEFAULT_DB_URL),
+            enabled=bool(self.config.get("cloud_sync_enabled", False)),
+        )
+        self._cloud_push_after_id = None
+        self._is_cloud_pushing = False
 
         # Trạng thái phiên học
         self.view_state = "connecting"  # connecting | disconnected | front | back | waiting | done
@@ -900,10 +909,22 @@ class AnkiWidgetApp:
                 self._ui(self._show_disconnected_view)
                 return
 
+        # Nếu đã bật đồng bộ Cloud Web Tool -> kéo lượt ôn tối qua từ điện thoại về Anki Desktop trước khi hiện thẻ
+        if self.cloud_sync.is_ready():
+            try:
+                self._ui(self._set_status, "Đang đồng bộ Web Tool...")
+                cloud_res = self.cloud_sync.sync_with_cloud(self.client)
+                applied = int(cloud_res.get("applied_count", 0))
+                if applied > 0:
+                    self._ui(self._set_status, f"Đã cập nhật {applied} thẻ từ ĐT")
+            except CloudAnkiSyncError:
+                self._ui(self._set_status, "Lỗi sync Cloud (dùng Anki)")
+
         # Luôn tải thẻ lên NGAY LẬP TỨC (không gọi AnkiWeb sync ngầm để tránh khóa AnkiConnect)
         ok = self._load_next_card_worker()
         if ok:
             self._ui(self._schedule_local_sync_poll)
+            self._ui(self._schedule_periodic_sync)
 
     def _schedule_local_sync_poll(self):
         if self._local_sync_after_id:
@@ -1082,6 +1103,7 @@ class AnkiWidgetApp:
                 self.client.answer_card(ease)
                 self.dirty_for_sync = True
                 self._ui(self._schedule_idle_sync)
+                self._ui(self._schedule_cloud_snapshot_push)
                 self._load_next_card_worker(use_existing_review=True)
             except AnkiConnectError:
                 self._ui(self._show_disconnected_view)
@@ -1129,10 +1151,26 @@ class AnkiWidgetApp:
             if not self.client.is_connected():
                 self._ui(self._show_disconnected_view)
                 return
-            self.client.sync()
+
+            cloud_msg = ""
+            if self.cloud_sync.is_ready():
+                try:
+                    c_res = self.cloud_sync.sync_with_cloud(self.client)
+                    applied = int(c_res.get("applied_count", 0))
+                    if applied > 0:
+                        cloud_msg = f" (+{applied} ĐT)"
+                except CloudAnkiSyncError:
+                    cloud_msg = " (lỗi Cloud)"
+
+            try:
+                self.client.sync()
+            except AnkiConnectError:
+                if not self.cloud_sync.is_ready():
+                    raise
+
             self.dirty_for_sync = False
             now_str = datetime.now().strftime("%H:%M")
-            self._ui(self._set_status, f"Đã sync {now_str}")
+            self._ui(self._set_status, f"Đã sync {now_str}{cloud_msg}")
             if silent_reload and not self.practice_mode:
                 self._load_next_card_worker()
         except AnkiConnectError as exc:
@@ -1143,6 +1181,34 @@ class AnkiWidgetApp:
                 self._ui(self._set_status, "Lỗi sync")
         finally:
             self.is_syncing = False
+
+    def _schedule_cloud_snapshot_push(self):
+        """Đẩy nhanh Snapshot lên Firebase sau 4 giây kể từ lần chấm thẻ cuối ở PC."""
+        if not self.cloud_sync.is_ready():
+            return
+        if self._cloud_push_after_id:
+            try:
+                self.root.after_cancel(self._cloud_push_after_id)
+            except Exception:
+                pass
+
+        def _do_push():
+            if self._is_cloud_pushing or self.is_syncing:
+                return
+            self._is_cloud_pushing = True
+
+            def _worker():
+                try:
+                    if self.client.is_connected():
+                        self.cloud_sync.push_snapshot_only(self.client)
+                except Exception:
+                    pass
+                finally:
+                    self._is_cloud_pushing = False
+
+            self._run_async(_worker)
+
+        self._cloud_push_after_id = self.root.after(4000, _do_push)
 
     def _schedule_idle_sync(self):
         if not self.auto_sync:
@@ -1873,7 +1939,7 @@ class AnkiWidgetApp:
         win.resizable(False, False)
         win.config(bg=bg)
 
-        w_w, w_h = 360, 350
+        w_w, w_h = 380, 505
         sx = (win.winfo_screenwidth() - w_w) // 2
         sy = (win.winfo_screenheight() - w_h) // 2
         win.geometry(f"{w_w}x{w_h}+{sx}+{sy}")
@@ -1944,6 +2010,33 @@ class AnkiWidgetApp:
             activebackground=bg, activeforeground=fg, font=("Segoe UI", 9), anchor="w",
         ).pack(fill="x", pady=(2, 8))
 
+        # 5. Đồng bộ 3 chiều với Web Tool (Firebase E2EE)
+        tk.Frame(body, height=1, bg=c["outline"]).pack(fill="x", pady=(2, 8))
+        var_cloud_en = tk.BooleanVar(value=bool(self.config.get("cloud_sync_enabled", False)))
+        tk.Checkbutton(
+            body, text="☁ Đồng bộ Web Tool điện thoại (Firebase E2EE)",
+            variable=var_cloud_en, bg=bg, fg=c["accent"], selectcolor=c["btn_bg"],
+            activebackground=bg, activeforeground=c["accent"], font=("Segoe UI", 9, "bold"), anchor="w",
+        ).pack(fill="x", pady=(0, 4))
+
+        row_sid = tk.Frame(body, bg=bg)
+        row_sid.pack(fill="x", pady=(0, 4))
+        tk.Label(row_sid, text="Sync ID:", width=11, anchor="w", font=("Segoe UI", 8), fg=c["ex_vi"], bg=bg).pack(side="left")
+        var_cloud_id = tk.StringVar(value=self.config.get("cloud_sync_id", ""))
+        tk.Entry(row_sid, textvariable=var_cloud_id, bg=c["btn_bg"], fg=fg, insertbackground=fg, bd=0, font=("Segoe UI", 9)).pack(side="left", fill="x", expand=True, ipady=3)
+
+        row_pass = tk.Frame(body, bg=bg)
+        row_pass.pack(fill="x", pady=(0, 4))
+        tk.Label(row_pass, text="Passphrase:", width=11, anchor="w", font=("Segoe UI", 8), fg=c["ex_vi"], bg=bg).pack(side="left")
+        var_cloud_pass = tk.StringVar(value=self.config.get("cloud_sync_passphrase", ""))
+        tk.Entry(row_pass, textvariable=var_cloud_pass, show="•", bg=c["btn_bg"], fg=fg, insertbackground=fg, bd=0, font=("Segoe UI", 9)).pack(side="left", fill="x", expand=True, ipady=3)
+
+        tk.Label(
+            body,
+            text="Nhập đúng Sync ID & Mật khẩu của mục Đồng Bộ Cloud trên Web Tool.",
+            font=("Segoe UI", 7), fg=c["muted"], bg=bg, anchor="w", wraplength=330, justify="left",
+        ).pack(fill="x", pady=(0, 4))
+
         def _save():
             new_deck = var_deck.get()
             new_theme = theme_name_to_key.get(var_theme.get(), "matcha")
@@ -1953,6 +2046,10 @@ class AnkiWidgetApp:
             except ValueError:
                 new_interval = 10
             new_topmost = bool(var_topmost.get())
+
+            new_cloud_en = bool(var_cloud_en.get())
+            new_cloud_id = var_cloud_id.get().strip()
+            new_cloud_pass = var_cloud_pass.get().strip()
 
             deck_changed = new_deck != self.deck_name
             self.deck_name = new_deck
@@ -1965,14 +2062,26 @@ class AnkiWidgetApp:
             self.config["theme"] = self.theme_key
             self.config["auto_sync"] = self.auto_sync
             self.config["auto_sync_minutes"] = self.auto_sync_minutes
+            self.config["cloud_sync_enabled"] = new_cloud_en
+            self.config["cloud_sync_id"] = new_cloud_id
+            self.config["cloud_sync_passphrase"] = new_cloud_pass
             self.save_config()
+
+            self.cloud_sync.configure(
+                sync_id=new_cloud_id,
+                passphrase=new_cloud_pass,
+                db_url=self.config.get("cloud_sync_db_url", DEFAULT_DB_URL),
+                enabled=new_cloud_en,
+            )
 
             self._apply_win_topmost(self.always_on_top, force_reset=self.always_on_top)
             self.apply_theme()
             self._schedule_periodic_sync()
             win.destroy()
 
-            if deck_changed:
+            if self.cloud_sync.is_ready():
+                self._run_async(lambda: self._sync_worker(silent_reload=True))
+            elif deck_changed:
                 if self.practice_mode:
                     self._run_async(self._load_practice_cards_worker)
                 else:
@@ -2032,6 +2141,7 @@ class AnkiWidgetApp:
             "_reconnect_after_id",
             "_learn_poll_after_id",
             "_local_sync_after_id",
+            "_cloud_push_after_id",
         ):
             tid = getattr(self, attr, None)
             if tid:
@@ -2053,6 +2163,12 @@ class AnkiWidgetApp:
                         self.client.invoke("guiDeckBrowser", timeout=5)
                     except AnkiConnectError:
                         pass
+                    # Đẩy Snapshot mới nhất lên Firebase cho Web Tool trước khi đóng
+                    if self.cloud_sync.is_ready():
+                        try:
+                            self.cloud_sync.push_snapshot_only(self.client)
+                        except Exception:
+                            pass
                     # Đồng bộ tiến độ lên AnkiWeb (chờ tối đa 15s để không bị treo nếu mất mạng)
                     if not self.is_syncing:
                         self.is_syncing = True
