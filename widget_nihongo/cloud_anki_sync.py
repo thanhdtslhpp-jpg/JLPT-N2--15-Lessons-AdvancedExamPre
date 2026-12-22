@@ -134,7 +134,7 @@ class CloudAnkiSync:
     # ------------------------------------------------------------------
     def _node_url(self, subpath):
         user_hash = self.hash_id(self.sync_id)
-        return f"{self.db_url}/jlpt_anki_sync/{user_hash}/{subpath}.json"
+        return f"{self.db_url}/jlpt_users/{user_hash}_anki_{subpath}.json"
 
     def _http_get(self, subpath, timeout=12):
         url = self._node_url(subpath)

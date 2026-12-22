@@ -194,7 +194,7 @@ class JLPTFlashcardModule {
   async getAnkiNodeUrl(subpath) {
     const cs = this.getCloudSync();
     const userHash = await cs.hashId(cs.config.syncId);
-    return `${cs.getEndpointUrl()}/jlpt_anki_sync/${userHash}/${subpath}.json`;
+    return `${cs.getEndpointUrl()}/jlpt_users/${userHash}_anki_${subpath}.json`;
   }
 
   async syncWithCloud(silent = false) {
