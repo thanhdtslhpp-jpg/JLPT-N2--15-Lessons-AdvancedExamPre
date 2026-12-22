@@ -18,6 +18,12 @@ class JLPTFlashcardModule {
     this.lastSyncMsg = "";
     this.pushTimer = null;
 
+    // Trạng thái hộp thoại "Danh sách hôm nay" (xem trước / xem lại)
+    this.showTodayModal = false;
+    this.todayModalTab = "upcoming"; // upcoming | studied
+    this.todayHideMeaning = false;
+    this.todaySearch = "";
+
     // Hàng đợi phiên hiện tại
     this.queues = { vocab: [], grammar: [] };
     this.practiceQueue = [];
@@ -491,7 +497,11 @@ class JLPTFlashcardModule {
 
   playCurrentAudio(kind = "word") {
     if (!this.currentCardItem) return;
-    const card = this.getCardData(this.currentCardItem.id);
+    this.playCardAudioById(this.currentCardItem.id, kind);
+  }
+
+  playCardAudioById(cardId, kind = "word") {
+    const card = this.getCardData(cardId);
     if (!card) return;
     const fname = kind === "example" ? card.exAudio : (card.audio || card.exAudio);
     if (!fname) return;
@@ -499,6 +509,180 @@ class JLPTFlashcardModule {
     this.stopAudio();
     this.audioEl.src = base + fname;
     this.audioEl.play().catch(() => {});
+  }
+
+  // ------------------------------------------------------------------
+  // Danh sách thẻ hôm nay (Sẽ học & Đã học) cho cả Từ vựng lẫn Ngữ pháp
+  // ------------------------------------------------------------------
+  getAnkiTodayKey() {
+    const d = new Date();
+    if (d.getHours() < 4) d.setDate(d.getDate() - 1);
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, "0");
+    const day = String(d.getDate()).padStart(2, "0");
+    return `${y}-${m}-${day}`;
+  }
+
+  getTodayLists(deckKey) {
+    const upcoming = (this.queues[deckKey] || []).map(item => ({
+      id: Number(item.id),
+      qType: item.qType || "review"
+    }));
+
+    const studiedMap = new Map();
+    const snapDeck = this.snapshot && this.snapshot.decks ? this.snapshot.decks[deckKey] : null;
+    const todayKey = this.getAnkiTodayKey();
+
+    // 1. Các thẻ đã học hôm nay từ Anki Desktop (rated:1)
+    if (snapDeck && Array.isArray(snapDeck.studiedTodayIds) && (!this.snapshot.dayKey || this.snapshot.dayKey === todayKey)) {
+      for (const cid of snapDeck.studiedTodayIds) {
+        studiedMap.set(Number(cid), { id: Number(cid), source: "anki" });
+      }
+    }
+
+    // 2. Gộp thêm các thẻ vừa học hôm nay trên điện thoại (pendingOps)
+    for (const op of this.pendingOps) {
+      if (op.deckKey !== deckKey) continue;
+      const cid = Number(op.cardId);
+      studiedMap.set(cid, { id: cid, source: "mobile", lastEase: op.ease });
+    }
+
+    return {
+      upcoming,
+      studied: Array.from(studiedMap.values())
+    };
+  }
+
+  openTodayModal(tab = null) {
+    if (tab) {
+      this.todayModalTab = tab;
+    } else {
+      const lists = this.getTodayLists(this.activeDeck);
+      this.todayModalTab = lists.upcoming.length > 0 ? "upcoming" : "studied";
+    }
+    this.todaySearch = "";
+    this.showTodayModal = true;
+    this.render();
+  }
+
+  closeTodayModal() {
+    this.showTodayModal = false;
+    this.render();
+  }
+
+  switchTodayTab(tab) {
+    this.todayModalTab = tab;
+    this.render();
+  }
+
+  toggleTodayHideMeaning() {
+    this.todayHideMeaning = !this.todayHideMeaning;
+    this.render();
+  }
+
+  setTodaySearch(val) {
+    this.todaySearch = val || "";
+    const listEl = document.getElementById("fc-today-list-body");
+    if (listEl) {
+      listEl.innerHTML = this.buildTodayListRowsHtml();
+    }
+  }
+
+  buildTodayListRowsHtml() {
+    const lists = this.getTodayLists(this.activeDeck);
+    const items = this.todayModalTab === "studied" ? lists.studied : lists.upcoming;
+    const kw = (this.todaySearch || "").trim().toLowerCase();
+
+    const filtered = [];
+    for (const it of items) {
+      const card = this.getCardData(it.id);
+      if (!card) continue;
+      if (kw) {
+        const hay = `${card.label} ${card.kanji} ${card.kana} ${card.meaning} ${card.example}`.toLowerCase();
+        if (!hay.includes(kw)) continue;
+      }
+      filtered.push({ item: it, card });
+    }
+
+    if (filtered.length === 0) {
+      const emptyMsg = kw
+        ? "Không tìm thấy thẻ nào khớp từ khóa."
+        : (this.todayModalTab === "studied"
+            ? "Hôm nay chưa có thẻ nào đã học trong bộ này."
+            : "🎉 Tuyệt vời! Không còn thẻ nào cần học hôm nay trong bộ này.");
+      return `<div class="fc-today-empty">${emptyMsg}</div>`;
+    }
+
+    const hideCls = this.todayHideMeaning ? "fc-blur-secret" : "";
+    return filtered.map(({ item, card }, idx) => {
+      let tagText = "Đã học";
+      let tagCls = "fc-tag-done";
+      if (this.todayModalTab === "upcoming") {
+        if (item.qType === "new") { tagText = "Mới"; tagCls = "fc-tag-new"; }
+        else if (item.qType === "learn") { tagText = "Đang học"; tagCls = "fc-tag-learn"; }
+        else { tagText = "Cần ôn"; tagCls = "fc-tag-rev"; }
+      }
+      const exHtml = card.example ? `<div class="fc-today-ex ${hideCls}"><span>${this.escapeHtml(card.example)}</span>${card.exampleMeaning ? `<div class="fc-today-ex-vi">${this.escapeHtml(card.exampleMeaning).replace(/\n/g, "<br>")}</div>` : ""}</div>` : "";
+      return `
+        <div class="fc-today-row">
+          <div class="fc-today-row-top">
+            <div class="fc-today-row-head">
+              <span class="fc-today-idx">${idx + 1}.</span>
+              <span class="fc-today-kanji">${this.escapeHtml(card.kanji)}</span>
+              ${card.kana ? `<span class="fc-today-kana ${hideCls}">${this.escapeHtml(card.kana)}</span>` : ""}
+              <span class="fc-today-tag ${tagCls}">${tagText}</span>
+            </div>
+            <div class="fc-today-row-audio">
+              ${card.audio ? `<button class="fc-mini-audio" onclick="flashcardApp.playCardAudioById(${card.id}, 'word')" title="Nghe từ"><i class="fas fa-volume-up"></i></button>` : ""}
+              ${card.exAudio ? `<button class="fc-mini-audio" onclick="flashcardApp.playCardAudioById(${card.id}, 'example')" title="Nghe ví dụ"><i class="fas fa-headphones"></i></button>` : ""}
+            </div>
+          </div>
+          <div class="fc-today-meaning ${hideCls}">${this.escapeHtml(card.meaning)}</div>
+          ${exHtml}
+        </div>
+      `;
+    }).join("");
+  }
+
+  buildTodayModalHtml() {
+    if (!this.showTodayModal) return "";
+    const lists = this.getTodayLists(this.activeDeck);
+    const deckName = this.activeDeck === "vocab" ? "Mimi Kara Oboeru (Từ vựng N2)" : "Ngữ Pháp Cốt Lõi (153 Mẫu)";
+    return `
+      <div class="fc-modal-backdrop" onclick="if(event.target===this) flashcardApp.closeTodayModal()">
+        <div class="fc-modal-dialog">
+          <div class="fc-modal-head">
+            <div>
+              <div class="fc-modal-title">📋 Danh sách hôm nay</div>
+              <div class="fc-modal-sub">${deckName}</div>
+            </div>
+            <button class="fc-modal-close" onclick="flashcardApp.closeTodayModal()" title="Đóng">✕</button>
+          </div>
+
+          <div class="fc-modal-tabs">
+            <button class="fc-modal-tab ${this.todayModalTab === "upcoming" ? "active" : ""}" onclick="flashcardApp.switchTodayTab('upcoming')">
+              📌 Sẽ học / Còn lại (${lists.upcoming.length})
+            </button>
+            <button class="fc-modal-tab ${this.todayModalTab === "studied" ? "active" : ""}" onclick="flashcardApp.switchTodayTab('studied')">
+              ✅ Đã học hôm nay (${lists.studied.length})
+            </button>
+          </div>
+
+          <div class="fc-modal-controls">
+            <input type="text" class="fc-modal-search" placeholder="🔍 Tìm nhanh Kanji, Kana, nghĩa..."
+                   value="${this.escapeHtml(this.todaySearch)}"
+                   oninput="flashcardApp.setTodaySearch(this.value)" />
+            <button class="fc-tool-btn ${this.todayHideMeaning ? "active-fire" : ""}" onclick="flashcardApp.toggleTodayHideMeaning()" title="Ẩn/hiện nghĩa và cách đọc để tự kiểm tra nhanh">
+              ${this.todayHideMeaning ? "👁 Hiện nghĩa" : "🙈 Ẩn nghĩa"}
+            </button>
+          </div>
+
+          <div id="fc-today-list-body" class="fc-modal-list">
+            ${this.buildTodayListRowsHtml()}
+          </div>
+        </div>
+      </div>
+    `;
   }
 
   toggleAutoPlay() {
@@ -523,6 +707,14 @@ class JLPTFlashcardModule {
       const dash = document.getElementById("view-dashboard");
       if (dash && dash.style.display === "none") return;
       if (e.target && (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA")) return;
+
+      if (this.showTodayModal) {
+        if (e.key === "Escape") {
+          e.preventDefault();
+          this.closeTodayModal();
+        }
+        return;
+      }
 
       if (e.code === "Space" || e.code === "Enter") {
         if (!this.isFlipped && this.currentCardItem) {
@@ -601,6 +793,8 @@ class JLPTFlashcardModule {
     const snapDeck = this.snapshot && this.snapshot.decks ? this.snapshot.decks[this.activeDeck] : null;
     const stats = this.snapshot && this.snapshot.stats ? this.snapshot.stats : {};
     const hardCount = snapDeck && Array.isArray(snapDeck.hardCards) ? snapDeck.hardCards.length : 0;
+    const todayLists = this.getTodayLists(this.activeDeck);
+    const todayTotalList = todayLists.upcoming.length + todayLists.studied.length;
 
     const themeClass = `fc-theme-${this.prefs.theme || "matcha"}`;
     const themeLabel = this.prefs.theme === "matcha" ? "Matcha" : (this.prefs.theme === "dark" ? "Tối" : "Sáng");
@@ -752,6 +946,9 @@ class JLPTFlashcardModule {
         <!-- Thanh công cụ phụ & trạng thái đồng bộ -->
         <div class="fc-toolbar">
           <div class="fc-toolbar-left">
+            <button class="fc-tool-btn fc-today-btn" onclick="flashcardApp.openTodayModal()" title="Xem trước các thẻ sẽ học và xem lại các thẻ đã học hôm nay">
+              📋 Hôm nay (${todayLists.upcoming.length} chờ · ${todayLists.studied.length} xong)
+            </button>
             <button class="fc-tool-btn ${this.practiceMode ? "active-fire" : ""}" onclick="flashcardApp.togglePracticeMode()" title="Luyện riêng các thẻ hay quên từ Anki">
               🔥 Thẻ hay quên${hardCount > 0 ? ` (${hardCount})` : ""}
             </button>
@@ -782,6 +979,8 @@ class JLPTFlashcardModule {
           <span>📊 Đã học: <b>${studied}/${total} (${pct}%)</b></span>
           <span>🌟 Thành thạo: <b>${mature}</b></span>
         </div>
+
+        ${this.buildTodayModalHtml()}
       </div>
     `;
   }

@@ -12549,3 +12549,253 @@ body.app-locked .header-expand-pill {
     font-size: 0.9rem;
   }
 }
+
+
+/* --- Modal Danh sách thẻ hôm nay (Xem trước & Xem lại) --- */
+.fc-today-btn {
+  border-color: var(--fc-accent);
+  color: var(--fc-accent);
+}
+
+.fc-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0, 0, 0, 0.62);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.fc-modal-dialog {
+  width: 100%;
+  max-width: 680px;
+  max-height: 86vh;
+  background: var(--fc-bg);
+  color: var(--fc-kanji);
+  border: 1.5px solid var(--fc-border);
+  border-radius: 18px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+}
+
+.fc-modal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.95rem 1.2rem;
+  border-bottom: 1px solid var(--fc-border);
+  background: var(--fc-panel);
+}
+
+.fc-modal-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--fc-accent);
+}
+
+.fc-modal-sub {
+  font-size: 0.8rem;
+  color: var(--fc-muted);
+  margin-top: 2px;
+}
+
+.fc-modal-close {
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  border: 1px solid var(--fc-border);
+  background: var(--fc-btn-bg);
+  color: var(--fc-kanji);
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.fc-modal-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem 0.5rem;
+}
+
+.fc-modal-tab {
+  padding: 0.55rem 0.75rem;
+  border-radius: 11px;
+  border: 1px solid var(--fc-border);
+  background: var(--fc-panel);
+  color: var(--fc-ex-vi);
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.fc-modal-tab.active {
+  background: var(--fc-btn-bg);
+  border-color: var(--fc-accent);
+  color: var(--fc-accent);
+}
+
+.fc-modal-controls {
+  display: flex;
+  gap: 0.5rem;
+  padding: 0.4rem 1rem 0.75rem;
+  border-bottom: 1px solid var(--fc-border);
+}
+
+.fc-modal-search {
+  flex: 1;
+  padding: 0.48rem 0.8rem;
+  border-radius: 10px;
+  border: 1px solid var(--fc-border);
+  background: var(--fc-panel);
+  color: var(--fc-kanji);
+  font-size: 0.88rem;
+  outline: none;
+}
+
+.fc-modal-search:focus {
+  border-color: var(--fc-accent);
+}
+
+.fc-modal-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0.75rem 1rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.fc-today-empty {
+  text-align: center;
+  padding: 2.2rem 1rem;
+  color: var(--fc-muted);
+  font-size: 0.94rem;
+}
+
+.fc-today-row {
+  background: var(--fc-panel);
+  border: 1px solid var(--fc-border);
+  border-radius: 13px;
+  padding: 0.75rem 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.fc-today-row-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.fc-today-row-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.45rem;
+}
+
+.fc-today-idx {
+  font-size: 0.8rem;
+  color: var(--fc-muted);
+  font-weight: 600;
+}
+
+.fc-today-kanji {
+  font-family: "Noto Sans JP", sans-serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--fc-kanji);
+}
+
+.fc-today-kana {
+  font-family: "Noto Sans JP", sans-serif;
+  font-size: 0.9rem;
+  color: var(--fc-kana);
+  font-weight: 600;
+}
+
+.fc-today-tag {
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+}
+
+.fc-tag-new   { background: rgba(122, 162, 247, 0.18); color: var(--fc-new); }
+.fc-tag-learn { background: rgba(235, 122, 140, 0.18); color: var(--fc-learn); }
+.fc-tag-rev   { background: rgba(158, 192, 138, 0.18); color: var(--fc-rev); }
+.fc-tag-done  { background: rgba(16, 185, 129, 0.18); color: #34d399; }
+
+.fc-today-row-audio {
+  display: flex;
+  gap: 0.35rem;
+  flex-shrink: 0;
+}
+
+.fc-mini-audio {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  border: 1px solid var(--fc-border);
+  background: var(--fc-btn-bg);
+  color: var(--fc-accent);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+}
+
+.fc-mini-audio:hover {
+  background: var(--fc-btn-hover);
+}
+
+.fc-today-meaning {
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--fc-meaning);
+  line-height: 1.45;
+}
+
+.fc-today-ex {
+  margin-top: 0.2rem;
+  padding-top: 0.35rem;
+  border-top: 1px dashed var(--fc-border);
+  font-family: "Noto Sans JP", sans-serif;
+  font-size: 0.86rem;
+  color: var(--fc-ex);
+  line-height: 1.5;
+}
+
+.fc-today-ex-vi {
+  font-family: inherit;
+  font-size: 0.82rem;
+  color: var(--fc-ex-vi);
+  margin-top: 2px;
+}
+
+.fc-blur-secret {
+  filter: blur(6px);
+  user-select: none;
+  transition: filter 0.15s ease;
+}
+
+.fc-blur-secret:hover {
+  filter: blur(0);
+}
+
+@media (max-width: 640px) {
+  .fc-modal-backdrop {
+    padding: 0.5rem;
+  }
+  .fc-modal-dialog {
+    max-height: 92vh;
+  }
+}

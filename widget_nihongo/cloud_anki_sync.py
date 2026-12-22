@@ -201,6 +201,7 @@ class CloudAnkiSync:
             new_ids = anki_client.invoke("findCards", query=f'deck:"{deck_name}" is:new -is:suspended -is:buried') or []
             studied_ids = anki_client.invoke("findCards", query=f'deck:"{deck_name}" -is:new -is:suspended') or []
             mature_ids = anki_client.invoke("findCards", query=f'deck:"{deck_name}" prop:ivl>=21 -is:suspended') or []
+            studied_today_ids = anki_client.invoke("findCards", query=f'deck:"{deck_name}" rated:1') or []
 
             # Cắt đúng số thẻ mới được phép học hôm nay theo thứ tự Anki
             new_limit = max(0, int(stats.get("new_count", 0)))
@@ -284,6 +285,7 @@ class CloudAnkiSync:
                 "young": max(0, len(studied_ids) - len(mature_ids)),
                 "newPerDay": new_per_day,
                 "queue": queue,
+                "studiedTodayIds": [int(x) for x in studied_today_ids],
                 "hardCards": hard_ids,
             }
 
