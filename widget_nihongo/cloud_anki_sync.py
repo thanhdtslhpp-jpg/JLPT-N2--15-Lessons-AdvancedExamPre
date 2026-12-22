@@ -7,6 +7,7 @@ import hashlib
 import json
 import os
 import re
+import threading
 import time
 import urllib.error
 import urllib.request
@@ -44,12 +45,15 @@ class CloudAnkiSync:
         self.db_url = (db_url or DEFAULT_DB_URL).rstrip("/")
         self.enabled = bool(enabled)
         self._state = self._load_state()
+        self._last_seen_pending_ts = 0
+        self._lock = threading.Lock()
 
     def configure(self, sync_id, passphrase, db_url=DEFAULT_DB_URL, enabled=True):
         self.sync_id = (sync_id or "").strip()
         self.passphrase = (passphrase or "").strip()
         self.db_url = (db_url or DEFAULT_DB_URL).rstrip("/")
         self.enabled = bool(enabled)
+        self._last_seen_pending_ts = 0
 
     def is_ready(self):
         return bool(self.enabled and self.sync_id and self.passphrase)
@@ -145,6 +149,18 @@ class CloudAnkiSync:
                 return json.loads(raw) if raw else None
         except (urllib.error.URLError, TimeoutError, OSError) as exc:
             raise CloudAnkiSyncError(f"Lỗi kết nối Firebase (GET {subpath}): {exc}") from exc
+
+    def _http_get_field(self, subpath, field, timeout=8):
+        """Đọc siêu nhẹ 1 trường con (ví dụ updatedAt) chỉ tốn ~13 byte."""
+        user_hash = self.hash_id(self.sync_id)
+        url = f"{self.db_url}/jlpt_users/{user_hash}_anki_{subpath}/{field}.json"
+        req = urllib.request.Request(url, method="GET")
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                raw = resp.read().decode("utf-8")
+                return json.loads(raw) if raw else None
+        except (urllib.error.URLError, TimeoutError, OSError) as exc:
+            raise CloudAnkiSyncError(f"Lỗi kết nối Firebase (GET {subpath}/{field}): {exc}") from exc
 
     def _http_put(self, subpath, payload_obj, timeout=15):
         url = self._node_url(subpath)
@@ -323,27 +339,23 @@ class CloudAnkiSync:
     # ------------------------------------------------------------------
     # Đồng bộ 2 chiều: Kéo pending_ops từ điện thoại -> Chấm vào Anki -> Đẩy Snapshot mới
     # ------------------------------------------------------------------
-    def sync_with_cloud(self, anki_client):
-        """Thực hiện chu trình đồng bộ đầy đủ PC <-> Firebase <-> Mobile."""
-        if not self.is_ready():
-            return {"skipped": True, "applied_count": 0, "snapshot_pushed": False}
-
+    def _apply_pending_ops_locked(self, anki_client):
+        """Kéo và chấm bù pending_ops từ Firebase vào Anki Desktop (yêu cầu đang giữ self._lock)."""
         applied_set = set(self._state.get("applied_op_ids", []))
         applied_now = []
         failed_ops = []
 
-        # 1. Kéo hàng đợi chấm thẻ từ điện thoại (pending_ops)
         remote_pending_enc = self._http_get("pending_ops")
         remote_ops = []
-        if remote_pending_enc:
+        remote_ts = 0
+        if isinstance(remote_pending_enc, dict):
+            remote_ts = int(remote_pending_enc.get("updatedAt") or 0)
             decrypted = self.decrypt(remote_pending_enc)
             if isinstance(decrypted, dict) and isinstance(decrypted.get("ops"), list):
                 remote_ops = decrypted["ops"]
 
-        # Sắp xếp theo thời gian chấm thực tế trên điện thoại
         remote_ops.sort(key=lambda op: int(op.get("reviewedAt", 0)))
 
-        # 2. Chấm bù từng thẻ vào Anki Desktop qua AnkiConnect answerCards
         for op in remote_ops:
             op_id = str(op.get("opId") or "")
             card_id = op.get("cardId")
@@ -356,7 +368,7 @@ class CloudAnkiSync:
                 if ease_int not in (1, 2, 3, 4):
                     applied_set.add(op_id)
                     continue
-                res = anki_client.invoke("answerCards", answers=[{"cardId": cid_int, "ease": ease_int}])
+                anki_client.invoke("answerCards", answers=[{"cardId": cid_int, "ease": ease_int}])
                 # Dù thẻ đã không còn ở trạng thái hợp lệ (res=[False]) vẫn đánh dấu đã xử lý để tránh kẹt vòng lặp
                 applied_set.add(op_id)
                 applied_now.append(op_id)
@@ -376,33 +388,76 @@ class CloudAnkiSync:
                     if isinstance(latest_dec, dict) and isinstance(latest_dec.get("ops"), list):
                         latest_ops = latest_dec["ops"]
                 remaining = [op for op in latest_ops if str(op.get("opId") or "") not in applied_set]
-                self._http_put("pending_ops", self.encrypt({"ops": remaining}))
+                cleaned_enc = self.encrypt({"ops": remaining})
+                self._http_put("pending_ops", cleaned_enc)
+                remote_ts = int(cleaned_enc.get("updatedAt") or remote_ts)
             except Exception:
                 pass
 
-        # 3. Tạo Snapshot mới nhất từ Anki Desktop và đẩy lên Firebase
-        snapshot = self.build_snapshot_from_anki(anki_client)
-        self._http_put("snapshot", self.encrypt(snapshot))
-        self._state["last_cloud_sync"] = int(time.time() * 1000)
-        self._save_state()
+        if remote_ts > self._last_seen_pending_ts:
+            self._last_seen_pending_ts = remote_ts
 
-        total_due = sum(
-            d["newCount"] + d["learnCount"] + d["reviewCount"]
-            for d in snapshot["decks"].values()
-        )
-        return {
-            "skipped": False,
-            "applied_count": len(applied_now),
-            "snapshot_pushed": True,
-            "total_due": total_due,
-        }
+        return applied_now, failed_ops
+
+    def sync_with_cloud(self, anki_client):
+        """Thực hiện chu trình đồng bộ đầy đủ PC <-> Firebase <-> Mobile."""
+        if not self.is_ready():
+            return {"skipped": True, "applied_count": 0, "snapshot_pushed": False}
+
+        with self._lock:
+            applied_now, _ = self._apply_pending_ops_locked(anki_client)
+
+            # Tạo Snapshot mới nhất từ Anki Desktop và đẩy lên Firebase
+            snapshot = self.build_snapshot_from_anki(anki_client)
+            self._http_put("snapshot", self.encrypt(snapshot))
+            self._state["last_cloud_sync"] = int(time.time() * 1000)
+            self._save_state()
+
+            total_due = sum(
+                d["newCount"] + d["learnCount"] + d["reviewCount"]
+                for d in snapshot["decks"].values()
+            )
+            return {
+                "skipped": False,
+                "applied_count": len(applied_now),
+                "snapshot_pushed": True,
+                "total_due": total_due,
+            }
+
+    def check_and_apply_pending_ops(self, anki_client):
+        """Kiểm tra siêu nhẹ mỗi 10 giây: chỉ đụng Anki & đẩy Snapshot khi thực sự có thẻ mới từ Web/ĐT."""
+        if not self.is_ready():
+            return {"has_changes": False, "applied_count": 0}
+
+        if not self._lock.acquire(blocking=False):
+            return {"has_changes": False, "applied_count": 0}
+
+        try:
+            remote_ts = self._http_get_field("pending_ops", "updatedAt", timeout=8)
+            remote_ts_int = int(remote_ts) if remote_ts else 0
+            if remote_ts_int <= self._last_seen_pending_ts:
+                return {"has_changes": False, "applied_count": 0}
+
+            applied_now, _ = self._apply_pending_ops_locked(anki_client)
+            if not applied_now:
+                return {"has_changes": False, "applied_count": 0}
+
+            # Chỉ tạo & đẩy Snapshot mới khi thực sự vừa chấm bù thẻ vào Anki
+            snapshot = self.build_snapshot_from_anki(anki_client)
+            self._http_put("snapshot", self.encrypt(snapshot))
+            self._state["last_cloud_sync"] = int(time.time() * 1000)
+            self._save_state()
+            return {"has_changes": True, "applied_count": len(applied_now)}
+        finally:
+            self._lock.release()
 
     def push_snapshot_only(self, anki_client):
         """Đẩy nhanh Snapshot từ Anki lên Firebase sau khi chấm thẻ ở công ty."""
         if not self.is_ready():
             return False
-        snapshot = self.build_snapshot_from_anki(anki_client)
-        self._http_put("snapshot", self.encrypt(snapshot))
-        self._state["last_cloud_sync"] = int(time.time() * 1000)
-        self._save_state()
-        return True
+        with self._lock:
+            snapshot = self.build_snapshot_from_anki(anki_client)
+            self._http_put("snapshot", self.encrypt(snapshot))
+            self._state["last_cloud_sync"] = int(time.time() * 1000)
+            self._save_state()
+            return True

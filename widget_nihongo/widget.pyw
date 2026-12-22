@@ -101,6 +101,8 @@ class AnkiWidgetApp:
         )
         self._cloud_push_after_id = None
         self._is_cloud_pushing = False
+        self._cloud_poll_after_id = None
+        self._is_cloud_polling = False
 
         # Trạng thái phiên học
         self.view_state = "connecting"  # connecting | disconnected | front | back | waiting | done
@@ -925,6 +927,7 @@ class AnkiWidgetApp:
         if ok:
             self._ui(self._schedule_local_sync_poll)
             self._ui(self._schedule_periodic_sync)
+            self._ui(self._schedule_cloud_ops_poll)
 
     def _schedule_local_sync_poll(self):
         if self._local_sync_after_id:
@@ -1233,6 +1236,51 @@ class AnkiWidgetApp:
             self._schedule_periodic_sync()
 
         self._periodic_sync_after_id = self.root.after(self.auto_sync_minutes * 60_000, _tick_sync)
+
+    def _schedule_cloud_ops_poll(self):
+        """Kiểm tra siêu nhẹ pending_ops từ Web/ĐT mỗi 10 giây (chỉ đọc ~13 byte updatedAt)."""
+        if self._cloud_poll_after_id:
+            try:
+                self.root.after_cancel(self._cloud_poll_after_id)
+            except Exception:
+                pass
+            self._cloud_poll_after_id = None
+        if self._is_exiting:
+            return
+        self._cloud_poll_after_id = self.root.after(10_000, self._tick_cloud_ops_poll)
+
+    def _tick_cloud_ops_poll(self):
+        if (
+            self.cloud_sync.is_ready()
+            and not self._is_exiting
+            and not self.is_syncing
+            and not self._is_cloud_polling
+            and not self._is_cloud_pushing
+            and not self.is_busy
+            and self.view_state in ("front", "back", "waiting", "done")
+        ):
+            self._is_cloud_polling = True
+            self._run_async(self._cloud_ops_poll_worker)
+        self._schedule_cloud_ops_poll()
+
+    def _cloud_ops_poll_worker(self):
+        try:
+            if not self.client.is_connected():
+                return
+            res = self.cloud_sync.check_and_apply_pending_ops(self.client)
+            applied = int(res.get("applied_count", 0))
+            if applied > 0:
+                self.dirty_for_sync = True
+                now_str = datetime.now().strftime("%H:%M")
+                self._ui(self._set_status, f"Đã nhận +{applied} Web/ĐT ({now_str})")
+                self._ui(self._schedule_idle_sync)
+                # Chỉ tải lại thẻ trên Widget nếu không đang lật mặt sau giữa chừng hoặc đang Ôn khó
+                if not self.practice_mode and self.view_state in ("front", "waiting", "done") and not self.is_busy:
+                    self._load_next_card_worker()
+        except Exception:
+            pass
+        finally:
+            self._is_cloud_polling = False
 
     def launch_and_connect(self):
         if self.client.is_connected():
@@ -2142,6 +2190,7 @@ class AnkiWidgetApp:
             "_learn_poll_after_id",
             "_local_sync_after_id",
             "_cloud_push_after_id",
+            "_cloud_poll_after_id",
         ):
             tid = getattr(self, attr, None)
             if tid:
