@@ -343,7 +343,37 @@ class JLPTFlashcardModule {
   // ------------------------------------------------------------------
   // Điều khiển phiên học & chấm thẻ
   // ------------------------------------------------------------------
+  async ensureFlashcardsLoaded() {
+    if (window.JLPT_FLASHCARDS) return true;
+    if (this.app && typeof this.app.loadScriptOnce === "function") {
+      await this.app.loadScriptOnce("data/flashcards_n2.js");
+      this.rebuildQueuesFromSnapshot();
+      return !!window.JLPT_FLASHCARDS;
+    }
+    return false;
+  }
+
   onTabActivated() {
+    if (!window.JLPT_FLASHCARDS) {
+      const root = document.getElementById("flashcard-app-root");
+      if (root) {
+        root.innerHTML = `<div style="text-align:center; padding:3rem 1rem; color:var(--text-sub);"><i class="fas fa-spinner fa-spin" style="font-size:1.5rem; margin-bottom:0.75rem; display:block;"></i>Đang tải bộ 1.214 thẻ Flashcard N2...</div>`;
+      }
+      this.ensureFlashcardsLoaded()
+        .then(() => {
+          this.pickCurrentCardIfNeeded();
+          this.render();
+          if (this.isCloudConfigured() && !this.isSyncing) {
+            this.syncWithCloud(true);
+          }
+        })
+        .catch(() => {
+          if (root) {
+            root.innerHTML = `<div style="text-align:center; padding:3rem 1rem; color:var(--error);">Không thể tải dữ liệu Flashcard. Vui lòng kiểm tra mạng và thử lại.</div>`;
+          }
+        });
+      return;
+    }
     this.pickCurrentCardIfNeeded();
     this.render();
     // Tự động đồng bộ nhẹ với Cloud khi mở tab Flashcard

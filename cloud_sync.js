@@ -466,7 +466,7 @@ class JLPTCloudSync {
   }
 
   // Tự động kích hoạt lưu ngầm sau khi người dùng dừng thao tác
-  triggerDebouncedPush(delayMs = 800) {
+  triggerDebouncedPush(delayMs = 1500) {
     if (!this.config.enabled) return;
     this.setPendingPushFlag(true);
     this.updateCloudStatusUI("pending", "Chờ đồng bộ...");

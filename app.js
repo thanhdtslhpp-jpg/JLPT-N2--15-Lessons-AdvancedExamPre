@@ -40,6 +40,11 @@ class JLPTApp {
     this.savedSelectionRange = null;
     this.currentAudioEl = null;
     this.cachedVoices = [];
+    this._loadedScripts = new Set();
+    this._loadingScripts = new Map();
+    this._loadedSessionFiles = new Map();
+    this._sessionLoadReqId = 0;
+    this.DATA_CACHE_VER = "20261224_lazy1";
     if ("speechSynthesis" in window) {
       try {
         this.cachedVoices = window.speechSynthesis.getVoices() || [];
@@ -1555,6 +1560,116 @@ class JLPTApp {
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
+  loadScriptOnce(src) {
+    if (!src) return Promise.reject(new Error("Missing script src"));
+    const cleanSrc = src.split("?")[0];
+    if (this._loadedScripts.has(cleanSrc)) {
+      return Promise.resolve(true);
+    }
+    if (this._loadingScripts.has(cleanSrc)) {
+      return this._loadingScripts.get(cleanSrc);
+    }
+
+    const versionedSrc = src.includes("?") ? src : `${src}?v=${this.DATA_CACHE_VER}`;
+    const promise = new Promise((resolve, reject) => {
+      const script = document.createElement("script");
+      script.src = versionedSrc;
+      script.async = true;
+      script.dataset.lazySrc = cleanSrc;
+      script.onload = () => {
+        this._loadedScripts.add(cleanSrc);
+        this._loadingScripts.delete(cleanSrc);
+        resolve(true);
+      };
+      script.onerror = () => {
+        this._loadingScripts.delete(cleanSrc);
+        if (script.parentNode) script.parentNode.removeChild(script);
+        reject(new Error(`Không thể tải dữ liệu: ${cleanSrc}`));
+      };
+      document.body.appendChild(script);
+    });
+
+    this._loadingScripts.set(cleanSrc, promise);
+    return promise;
+  }
+
+  getSessionScriptPath(sessionId) {
+    const str = String(sessionId).trim();
+    // 1. Tìm trong danh mục chuyên đề / đề thi thật / sách (JLPT_DRILLS)
+    const drills = window.JLPT_DRILLS || [];
+    const drillMeta = drills.find(d => String(d.id) === str);
+    if (drillMeta && drillMeta.file) {
+      return drillMeta.file;
+    }
+    // 2. Buổi 1..15
+    const num = parseInt(str.replace(/\D+/g, ""), 10);
+    if (!isNaN(num) && num >= 1 && num <= 15 && (/^\d+$/.test(str) || /^buoi_?\d+$/i.test(str))) {
+      return `data/buoi_${String(num).padStart(2, "0")}.js`;
+    }
+    return null;
+  }
+
+  pruneUnusedSessionData(keepSessionId) {
+    if (!window.JLPT_DATA) return;
+    const isMobileLike = window.innerWidth <= 1024;
+    const maxKeep = isMobileLike ? 1 : 3;
+    const keepKey = String(keepSessionId);
+    const keepNum = /^\d+$/.test(keepKey) ? parseInt(keepKey, 10) : null;
+
+    const loadedEntries = Array.from(this._loadedSessionFiles.entries());
+    if (loadedEntries.length <= maxKeep) return;
+
+    for (const [sid, scriptPath] of loadedEntries) {
+      if (this._loadedSessionFiles.size <= maxKeep) break;
+      if (sid === keepKey || (keepNum !== null && sid === String(keepNum))) continue;
+
+      // Xóa dữ liệu buổi cũ khỏi RAM để tránh OOM / crash Safari trên điện thoại
+      delete window.JLPT_DATA[sid];
+      const n = /^\d+$/.test(sid) ? parseInt(sid, 10) : NaN;
+      if (!isNaN(n)) {
+        delete window.JLPT_DATA[n];
+        delete window.JLPT_DATA[`buoi_${String(n).padStart(2, "0")}`];
+      }
+      this._loadedSessionFiles.delete(sid);
+      if (scriptPath) {
+        this._loadedScripts.delete(scriptPath);
+        const oldTag = document.querySelector(`script[data-lazy-src="${scriptPath}"]`);
+        if (oldTag && oldTag.parentNode) oldTag.parentNode.removeChild(oldTag);
+      }
+    }
+  }
+
+  async ensureSessionLoaded(sessionId) {
+    const existing = this.getSessionData(sessionId);
+    if (existing) return existing;
+
+    const scriptPath = this.getSessionScriptPath(sessionId);
+    if (!scriptPath) return null;
+
+    await this.loadScriptOnce(scriptPath);
+    this._loadedSessionFiles.set(String(sessionId), scriptPath);
+    this.pruneUnusedSessionData(sessionId);
+    return this.getSessionData(sessionId);
+  }
+
+  async ensureCheatsheetsLoaded() {
+    if (window.JLPT_CHEATSHEETS_DATA) return true;
+    await this.loadScriptOnce("data/cheatsheets_data.js");
+    return !!window.JLPT_CHEATSHEETS_DATA;
+  }
+
+  async ensureStarTranslationsLoaded() {
+    if (window.JLPT_STAR_TRANSLATIONS) return true;
+    await this.loadScriptOnce("data/star_translations.js");
+    return !!window.JLPT_STAR_TRANSLATIONS;
+  }
+
+  async ensurePassageTranslationsLoaded() {
+    if (window.JLPT_PASSAGE_TRANSLATIONS) return true;
+    await this.loadScriptOnce("data/passage_translations.js");
+    return !!window.JLPT_PASSAGE_TRANSLATIONS;
+  }
+
   getSessionData(sessionId) {
     if (!window.JLPT_DATA) return null;
     if (window.JLPT_DATA[sessionId]) return window.JLPT_DATA[sessionId];
@@ -1570,10 +1685,26 @@ class JLPTApp {
     return null;
   }
 
-  loadSession(sessionId, pushHistory = true) {
+  async loadSession(sessionId, pushHistory = true) {
+    const reqId = ++this._sessionLoadReqId;
     this.currentSessionId = sessionId;
     this.expandedExplanations = {};
-    const sessionData = this.getSessionData(sessionId);
+
+    let sessionData = this.getSessionData(sessionId);
+    if (!sessionData) {
+      const scriptPath = this.getSessionScriptPath(sessionId);
+      if (scriptPath) {
+        this.showToast("Đang tải dữ liệu bài học...", "info");
+        try {
+          sessionData = await this.ensureSessionLoaded(sessionId);
+        } catch (err) {
+          console.error("Lazy load session failed:", err);
+          this.showToast("Không thể tải dữ liệu buổi học. Vui lòng kiểm tra mạng và thử lại!", "error");
+          return;
+        }
+        if (reqId !== this._sessionLoadReqId) return;
+      }
+    }
 
     if (!sessionData) {
       const readySessions = (window.JLPT_SYLLABUS || [])
@@ -1582,6 +1713,18 @@ class JLPTApp {
         .join(", ");
       alert(`Buổi ${sessionId} đang được trích xuất dữ liệu. Vui lòng chọn các Buổi đã sẵn sàng (${readySessions || "Buổi 1, 5, 6"})!`);
       return;
+    }
+
+    // Nạp bổ trợ bản dịch dấu sao (50KB) nếu buổi có câu dấu sao
+    const allSessionQs = (sessionData.sections || []).flatMap(sec => sec.questions || []);
+    const hasStarQ = allSessionQs.some(q => q.isStarQuestion || q.mondai === 8);
+    if (hasStarQ && !window.JLPT_STAR_TRANSLATIONS) {
+      try {
+        await this.ensureStarTranslationsLoaded();
+      } catch (e) {
+        console.warn("Star translations lazy load skipped:", e);
+      }
+      if (reqId !== this._sessionLoadReqId) return;
     }
 
     if (pushHistory) {
@@ -2468,6 +2611,26 @@ class JLPTApp {
 
     const searchInput = document.getElementById("cs-search-input");
     const query = searchInput ? searchInput.value.trim() : "";
+    if (!window.JLPT_CHEATSHEETS_DATA) {
+      const body = document.getElementById("cs-modal-body");
+      if (body) {
+        body.innerHTML = `<div style="text-align:center; padding:3rem 1rem; color:var(--text-sub);"><i class="fas fa-spinner fa-spin" style="font-size:1.5rem; margin-bottom:0.75rem; display:block;"></i>Đang tải dữ liệu Sổ Tay Bí Kíp...</div>`;
+      }
+      this.ensureCheatsheetsLoaded()
+        .then(() => {
+          if (this.activeCheatsheetId === csId) {
+            const latestQuery = searchInput ? searchInput.value.trim() : "";
+            this.renderCheatsheetContent(csId, latestQuery, true);
+            this.scrollCheatsheetToTop(false);
+          }
+        })
+        .catch(() => {
+          if (body) {
+            body.innerHTML = `<div style="text-align:center; padding:3rem 1rem; color:var(--error);">Không thể tải dữ liệu sổ tay. Vui lòng kiểm tra mạng và thử lại.</div>`;
+          }
+        });
+      return;
+    }
     this.renderCheatsheetContent(csId, query, true);
     this.scrollCheatsheetToTop(false);
   }
@@ -6871,7 +7034,7 @@ class JLPTApp {
         });
       }
     }
-    this.updatePallet();
+    this.updatePalletItemInPlace(qId);
     this.renderFilterTabs();
     this.setActiveQuestion(qId, false);
 
@@ -6982,7 +7145,7 @@ class JLPTApp {
     }, 450);
   }
 
-  toggleExplanation(qId, evt = null) {
+  async toggleExplanation(qId, evt = null) {
     if (evt) {
       if (typeof evt.stopPropagation === "function") evt.stopPropagation();
       if (typeof evt.preventDefault === "function") evt.preventDefault();
@@ -6990,7 +7153,22 @@ class JLPTApp {
     const beforeEl = document.getElementById(`q-subitem-${qId}`) || document.getElementById(`q-card-${qId}`);
     const prevTop = beforeEl ? beforeEl.getBoundingClientRect().top : null;
 
-    this.expandedExplanations[qId] = !this.expandedExplanations[qId];
+    const willExpand = !this.expandedExplanations[qId];
+    this.expandedExplanations[qId] = willExpand;
+
+    // Nạp bản dịch đọc hiểu (2MB) đúng lúc người dùng bấm mở giải thích câu đọc hiểu -> giữ RAM cực nhẹ trên điện thoại
+    if (willExpand && !window.JLPT_PASSAGE_TRANSLATIONS) {
+      const q = this.getAllQuestions().find(x => x.id === qId);
+      const isDokkai = q && (!!q.passage || (q.mondai >= 9 && q.mondai <= 14));
+      if (isDokkai) {
+        try {
+          await this.ensurePassageTranslationsLoaded();
+        } catch (e) {
+          console.warn("Passage translations lazy load failed:", e);
+        }
+      }
+    }
+
     this.renderSingleQuestion(qId);
 
     if (prevTop !== null) {
@@ -7613,6 +7791,84 @@ class JLPTApp {
       } else {
         card.innerHTML = this.renderStandardQuestionHTML(q, idx, list);
       }
+    }
+  }
+
+  // Cập nhật nhanh 1 ô trong Pallet thay vì xóa & vẽ lại toàn bộ 250-477 DOM nodes mỗi lần chọn đáp án (giảm giật & RAM trên Mobile)
+  updatePalletItemInPlace(qId) {
+    const itemEl = document.getElementById(`pallet-item-${qId}`);
+    if (!itemEl) {
+      this.updatePallet();
+      return;
+    }
+
+    const all = this.getAllQuestions();
+    let answeredCount = 0;
+    let wrongCount = 0;
+    let targetQ = null;
+
+    all.forEach((q) => {
+      if (q.id === qId) targetQ = q;
+      if (this.userAnswers[q.id] !== undefined) {
+        answeredCount++;
+        if (this.userAnswers[q.id] !== this.getTargetAnswer(q)) wrongCount++;
+      }
+    });
+
+    const sessionKey = String(this.currentSessionId);
+    const starredList = this.bookmarks[sessionKey] || [];
+
+    const countStarredEl = document.getElementById("count-starred");
+    if (countStarredEl) countStarredEl.textContent = starredList.length;
+    const countWrongEl = document.getElementById("count-wrong");
+    if (countWrongEl) countWrongEl.textContent = wrongCount;
+
+    const filtered = this.getFilteredQuestions();
+    let filterAnsweredCount = 0;
+    filtered.forEach(q => {
+      if (this.userAnswers[q.id] !== undefined) filterAnsweredCount++;
+    });
+    const filterPct = filtered.length > 0 ? Math.round((filterAnsweredCount / filtered.length) * 100) : 0;
+    const pct = all.length > 0 ? Math.round((answeredCount / all.length) * 100) : 0;
+
+    const statusText = document.getElementById("pallet-status-text");
+    if (statusText) {
+      if (this.activeFilter === "all") {
+        statusText.textContent = `${answeredCount}/${all.length} (${pct}%)`;
+      } else {
+        const secName = this.getActiveFilterName().split("(")[0].trim();
+        statusText.textContent = `${secName}: ${filterAnsweredCount}/${filtered.length} (${filterPct}%)`;
+      }
+    }
+
+    const progressBar = document.getElementById("pallet-progress-bar");
+    if (progressBar) {
+      progressBar.style.width = `${this.activeFilter === "all" ? pct : filterPct}%`;
+    }
+
+    if (targetQ) {
+      const answered = this.userAnswers[targetQ.id] !== undefined;
+      const isStarred = starredList.includes(targetQ.id);
+      const isCorrect = answered && (this.userAnswers[targetQ.id] === this.getTargetAnswer(targetQ));
+      const isWrong = answered && !isCorrect;
+
+      let itemClass = this.activeFilter === "starred" ? "pallet-item has-star" : "pallet-item";
+      if (this.currentMode === "practice") {
+        if (isCorrect) {
+          itemClass += " answered correct" + (isStarred && this.activeFilter !== "starred" ? " has-star" : "");
+        } else if (isWrong) {
+          itemClass += " answered wrong" + (this.activeFilter !== "starred" ? " has-star" : "");
+        } else if (isStarred && this.activeFilter !== "starred") {
+          itemClass += " has-star";
+        }
+      } else {
+        if (isStarred && this.activeFilter !== "starred") itemClass += " has-star";
+        if (answered) itemClass += " answered";
+      }
+      if (targetQ.id === this.activeQuestionId) {
+        itemClass += " active";
+      }
+      itemEl.className = itemClass;
     }
   }
 
