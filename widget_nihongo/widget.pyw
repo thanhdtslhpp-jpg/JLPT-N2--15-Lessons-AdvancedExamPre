@@ -127,6 +127,7 @@ class AnkiWidgetApp:
         self._drag_y = 0
         self._is_dragging = False
         self._translate_popup = None
+        self._context_menu_open = False
         self._translate_cache = {}
         self._local_vocab_map = None
         self._kakasi = None
@@ -858,10 +859,27 @@ class AnkiWidgetApp:
                 return
             if self.root.state() != "normal":
                 return
-            # Không đè lên cửa sổ Cài đặt (Toplevel) nếu đang mở
+            # Không đè lên menu chuột phải, popup tra từ hoặc cửa sổ Cài đặt (Toplevel) nếu đang mở
+            if getattr(self, "_context_menu_open", False):
+                return
+            if getattr(self, "_translate_popup", None) is not None:
+                return
             has_modal = any(isinstance(w, tk.Toplevel) for w in self.root.winfo_children())
             if not has_modal:
                 self._apply_win_topmost(True, force_reset=force_reset)
+        except Exception:
+            pass
+
+    def _raise_popup_topmost(self, win):
+        try:
+            win.attributes("-topmost", True)
+            win.lift()
+            if os.name == "nt" and _user32 is not None:
+                raw_id = win.winfo_id()
+                if raw_id:
+                    hwnd = _user32.GetAncestor(wintypes.HWND(raw_id), GA_ROOT) or raw_id
+                    flags = SWP_NOMOVE | SWP_NOSIZE | SWP_NOACTIVATE
+                    _user32.SetWindowPos(wintypes.HWND(hwnd), HWND_TOPMOST, 0, 0, 0, 0, flags)
         except Exception:
             pass
 
@@ -1732,7 +1750,15 @@ class AnkiWidgetApp:
         self.menu.add_separator()
         self.menu.add_command(label="⚙ Cài đặt", command=self.open_settings)
         self.menu.add_command(label="🚪 Thoát", command=self.on_exit)
-        self.menu.post(event.x_root, event.y_root)
+        self._context_menu_open = True
+        try:
+            self.menu.tk_popup(event.x_root, event.y_root)
+        finally:
+            try:
+                self.menu.grab_release()
+            except Exception:
+                pass
+            self.root.after(150, lambda: setattr(self, "_context_menu_open", False))
 
     # ------------------------------------------------------------------
     # Popup dịch nhanh (Hiragana + Nghĩa tiếng Việt)
@@ -1761,17 +1787,35 @@ class AnkiWidgetApp:
         except Exception:
             self._close_translate_popup()
 
-    def _position_translate_popup(self, pop, x_root, y_root):
+    def _position_translate_popup(self, pop, x_root=None, y_root=None):
         pop.update_idletasks()
-        pw = max(pop.winfo_reqwidth(), 220)
+        pw = max(pop.winfo_reqwidth(), 240)
         ph = pop.winfo_reqheight()
         sw = self.root.winfo_screenwidth()
         sh = self.root.winfo_screenheight()
-        px = min(max(8, x_root + 8), max(8, sw - pw - 12))
-        py = y_root + 12
-        if py + ph > sh - 16:
-            py = max(8, y_root - ph - 10)
-        pop.geometry(f"+{px}+{py}")
+
+        wx = self.root.winfo_rootx()
+        wy = self.root.winfo_rooty()
+        ww = self.root.winfo_width()
+        wh = self.root.winfo_height()
+        gap = 10
+
+        # Đặt popup sang bên cạnh TRÁI của cửa sổ widget
+        px = wx - pw - gap
+        if px < 8:
+            # Dự phòng nếu widget sát mép trái màn hình thì mở bên cạnh phải
+            px = min(wx + ww + gap, max(8, sw - pw - 8))
+
+        if y_root is not None:
+            py = y_root - 20
+            if wh >= ph:
+                py = max(wy, min(py, wy + wh - ph))
+        else:
+            py = wy + 36
+        py = max(8, min(py, max(8, sh - ph - 16)))
+
+        pop.geometry(f"+{int(px)}+{int(py)}")
+        self._raise_popup_topmost(pop)
 
     def show_translate_popup(self, word, x_root, y_root):
         word = (word or "").strip()
